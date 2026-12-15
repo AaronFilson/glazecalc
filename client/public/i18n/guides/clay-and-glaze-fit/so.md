@@ -36,12 +36,12 @@ Tirada wadarta yaraanta ee soo-saaruhu waxay u qaadataa qadar biyo gaar ah, hab 
 Table: Xadadka caadiga ah ee nuugista biyaha heerka dhoobada ahaan
 Label: Nuugista biyaha caadiga ah heerka dhoobada ahaan
 
-| Heerka dhoobada   | Nuugista biyaha caadiga ah | Macnaha wax ku oolka ah ee weelka shaqada                               |
-| ----------------- | -------------------------: | ----------------------------------------------------------------------- |
-| Porcelain         |                     0–0.5% | Si buuxda u vitrified, cufan, iftiin gudbisa marka ay khafiif tahay     |
-| Stoneware         |                   0.5–2.5% | Vitrified; ka hoos ~2% waa halbeegga koobabka maalinlaha ah             |
-| White earthenware |                      8–15% | Daloolo leh; waxay gabi ahaan ku tiirsan tahay glaze aan crazing lahayn |
-| Terra cotta       |                      6–15% | Daloolo leh; weelka dhirta iyo weelka gubidda hoose                     |
+| Heerka dhoobada | Nuugista biyaha caadiga ah | Macnaha wax ku oolka ah ee weelka shaqada                               |
+| --------------- | -------------------------: | ----------------------------------------------------------------------- |
+| Porcelain       |                     0–0.5% | Si buuxda u vitrified, cufan, iftiin gudbisa marka ay khafiif tahay     |
+| Stoneware       |                   0.5–2.5% | Vitrified; ka hoos ~2% waa halbeegga koobabka maalinlaha ah             |
+| Earthenware cad |                      8–15% | Daloolo leh; waxay gabi ahaan ku tiirsan tahay glaze aan crazing lahayn |
+| Terra cotta     |                      6–15% | Daloolo leh; weelka dhirta iyo weelka gubidda hoose                     |
 
 ### Dabinka dhoobada Cone 5–10
 

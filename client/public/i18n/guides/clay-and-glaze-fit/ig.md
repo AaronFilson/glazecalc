@@ -12,7 +12,7 @@ Ite a rụchara abụghị glaze nọ nkịtị n'elu brik. Mgbe a na-agba ọk�
 
 ## Mbelata nha, ịkpọ nkụ, na ịhazi nha okpu {#shrinkage-and-sizing}
 
-Ụrọ na-ebelata nha ugboro abụọ: nke mbụ ka mmiri na-apụ n'etiti akụkụ ya (**mbelata nha ịkpọ nkụ**), na ọzọ ka flux na-agbaze ma na-adọkọta akụkụ ọnụ na kiln (**mbelata nha ịgba ọkụ**). **Ngụkọta mbelata nha** bụ mgbanwe pasentị kwụ ọtọ site na mmiri ruo mgbe a gbara ọkụ:
+Ụrọ na-ebelata nha ugboro abụọ: nke mbụ ka mmiri na-apụ n'etiti mkpụrụ ya (**mbelata nha ịkpọ nkụ**), na ọzọ ka flux na-agbaze ma na-adọkọta mkpụrụ ọnụ na kiln (**mbelata nha ịgba ọkụ**). **Ngụkọta mbelata nha** bụ mgbanwe pasentị kwụ ọtọ site na mmiri ruo mgbe a gbara ọkụ:
 
 - **Nha mmiri site na nha a gbara ọkụ ị chọrọ:** `wet = fired / (1 - totalShrinkage / 100)`
 - **Nha a gbara ọkụ site na nha mmiri a tụrụ:** `fired = wet * (1 - totalShrinkage / 100)`
@@ -23,7 +23,7 @@ Maka **ite nwere okpu na teapot**, tụọ dayameta ime ebe okpu na-anọ ma tin
 
 ### Ịtụ ogwe mbelata nha nke gị (SHAB)
 
-Ọnụọgụ ngụkọta mbelata nha nke onye na-emepụta na-eche na e nwere ọnụọgụ mmiri pụrụ iche, ụzọ ịkpụ, na cone. Ịkpụ na wheel na-agbatị akụkụ ụrọ n'ụzọ wheel; ite a kpụrụ n'extruder ma ọ bụ cast nwere ike ibelata nha dị iche n'ogologo karịa obosara. Iji tụọ mbelata nha ụlọ ọrụ nke gị:
+Ọnụọgụ ngụkọta mbelata nha nke onye na-emepụta na-eche na e nwere ọnụọgụ mmiri pụrụ iche, ụzọ ịkpụ, na cone. Ịkpụ na wheel na-agbatị mkpụrụ ụrọ n'ụzọ wheel; ite a kpụrụ n'extruder ma ọ bụ cast nwere ike ibelata nha dị iche n'ogologo karịa obosara. Iji tụọ mbelata nha ụlọ ọrụ nke gị:
 
 1. Tụgharịa ogwe dị larịị ma tinye akara abụọ doro anya nke dị kpọmkwem **100 mm** iche mgbe ọ dị leather-hard ma ọ bụ plastic.
 2. Tụọ n'etiti akara ndị ahụ ozugbo ọ kpọrọ nkụ kpamkpam (`drying shrinkage = (wet - dry) / wet * 100`).
@@ -36,12 +36,12 @@ Maka **ite nwere okpu na teapot**, tụọ dayameta ime ebe okpu na-anọ ma tin
 Table: Oke mmịnye mmiri a na-ahụkarị site na klaasị ụrọ
 Label: Mmịnye mmiri a na-ahụkarị site na klaasị ụrọ
 
-| Klaasị ụrọ        | Mmịnye mmiri a na-ahụkarị | Ihe ọ pụtara maka ite e ji eme ihe                                    |
-| ----------------- | ------------------------: | --------------------------------------------------------------------- |
-| Porcelain         |                    0–0.5% | Vitrification zuru ezu, siri ike, na-ekwe ka ìhè gafee mgbe ọ dị mkpa |
-| Stoneware         |                  0.5–2.5% | Ezuola vitrification; n'okpuru ~2% bụ ọkọlọtọ maka iko kwa ụbọchị     |
-| White earthenware |                     8–15% | Nwere oghere; dabere kpamkpam na glaze zuru oke enweghị crazing       |
-| Terra cotta       |                     6–15% | Nwere oghere; ite osisi na ite ọkụ dị ala                             |
+| Klaasị ụrọ       | Mmịnye mmiri a na-ahụkarị | Ihe ọ pụtara maka ite e ji eme ihe                                    |
+| ---------------- | ------------------------: | --------------------------------------------------------------------- |
+| Porcelain        |                    0–0.5% | Vitrification zuru ezu, siri ike, na-ekwe ka ìhè gafee mgbe ọ dị mkpa |
+| Stoneware        |                  0.5–2.5% | Ezuola vitrification; n'okpuru ~2% bụ ọkọlọtọ maka iko kwa ụbọchị     |
+| Earthenware ọcha |                     8–15% | Nwere oghere; dabere kpamkpam na glaze zuru oke enweghị crazing       |
+| Terra cotta      |                     6–15% | Nwere oghere; ite osisi na ite ọkụ dị ala                             |
 
 ### Ọnyà ụrọ Cone 5–10
 

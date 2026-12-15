@@ -39,7 +39,79 @@
     "dryingShrinkage": "Pagkuyos sa pagpauga",
     "firingShrinkage": "Pagkuyos sa pagpaputok",
     "totalShrinkage": "Kinatibuk-ang pagkuyos",
-    "absorption": "Pagsuyop sa tubig"
+    "absorption": "Pagsuyop sa tubig",
+    "firedAtCone": "Napaputok sa cone",
+    "waterOfPlasticity": "Tubig sa plasticity",
+    "finer1um": "Mas pino kaysa 1 µm",
+    "finer2um": "Mas pino kaysa 2 µm",
+    "mesh": "Gidak-on sa partikulo",
+    "dryStrength": "Kusog kung uga",
+    "density": "Densidad sa mga solido",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terra cotta o pula nga earthenware",
+    "whiteEarthenware": "Puti nga earthenware",
+    "stoneware": "Stoneware",
+    "porcelain": "Porcelain",
+    "flameware": "Flameware",
+    "sculptureOrRaku": "Eskultura o raku",
+    "paperClay": "Paper clay"
+  },
+  "forming": {
+    "throwing": "Paghulma sa ligid",
+    "handbuilding": "Paghulma sa kamot",
+    "casting": "Slip casting",
+    "pressing": "Pagpiit",
+    "jiggering": "Jiggering o jollying",
+    "extruding": "Pag-extrude",
+    "sculpture": "Eskultura"
+  },
+  "kinds": {
+    "clayBody": "Luwad",
+    "slip": "Slip",
+    "engobe": "Engobe",
+    "castingSlip": "Casting slip",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g matag 100 g nga uga",
+    "wet": "% sa basa nga luwad"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Fire clay",
+    "stonewareClay": "Luwad nga stoneware",
+    "earthenwareClay": "Luwad nga earthenware o pula nga luwad",
+    "plasticizer": "Bentonite o laing plasticizer",
+    "feldspar": "Feldspar",
+    "nephelineSyenite": "Nepheline syenite",
+    "silica": "Silica",
+    "talc": "Talc",
+    "wollastonite": "Wollastonite",
+    "grog": "Grog o molochite",
+    "refractory": "Kyanite, pyrophyllite o refractory",
+    "deflocculant": "Deflocculant",
+    "flocculant": "Flocculant",
+    "other": "Uban pa"
+  },
+  "fitTests": {
+    "iwct": "300 °F ngadto sa tubig nga may yelo (IWCT)",
+    "bwiw": "Nagbukal nga tubig ngadto sa tubig nga may yelo (BWIW)",
+    "pressure": "Pressure cooker o autoclave",
+    "gbbt": "Pagsulay sa pagbawog sa glaze ug luwad (GBBT)",
+    "other": "Laing pagsulay"
+  },
+  "fitResults": {
+    "passed": "Nakapasar",
+    "crazed": "Nagka-crazing",
+    "shivered": "Nagka-shivering"
+  },
+  "summary": {
+    "shrinkage": "pagkuyos {value}%",
+    "absorption": "pagsuyop {value}%"
   },
   "materialSheet": {
     "heading": "Pisikal nga mga kinaiya (data sheet sa luwad / mineral)",
@@ -89,7 +161,8 @@
     "compareBtn": "Itandi",
     "comparing": "Nagtandi",
     "removeCompare": "Kuhaa ang {name} gikan sa pagtandi",
-    "catalogHeading": "Tan-awa ang tanang {count} ka luwad sumala sa klase"
+    "catalogHeading": "Tan-awa ang tanang {count} ka luwad sumala sa klase",
+    "otherClass": "Uban pa"
   },
   "info": {
     "overviewHeading": "Kinatibuk-ang hulagway",
@@ -140,7 +213,7 @@
   },
   "shrinkage": {
     "title": "Calculator sa pagkuyos sa luwad ug gidak-on sa taklob",
-    "lead": "Kalkulaha ang basa nga sukod sa paghulma gikan sa gitinguha nga napaputok nga sukod, ang napaputok nga sukod gikan sa basa nga sukod, ug ang clearance sa gallery / taklob sa garapon – walay gikinahanglang account.",
+    "lead": "Kalkulaha ang basa nga sukod sa paghulma sa ligid gikan sa gitinguha nga napaputok nga sukod, ang napaputok nga sukod gikan sa basa nga sukod, ug ang clearance sa gallery / taklob sa garapon – walay gikinahanglang account.",
     "rateHeading": "Kinatibuk-ang porsiyento sa pagkuyos",
     "rateLabel": "Kinatibuk-ang pagkuyos (%)",
     "unitLabel": "Mga unit",
@@ -215,7 +288,7 @@
     "title": "Mga luwad ug clay body",
     "lead": "Subaya ang komersyal nga mga luwad, reclaim sa studio, mga SHAB test bar, pagsulay sa pagpabukal ug opsyonal nga mga resipe sa luwad o slip.",
     "newClay": "Bag-ong luwad sa studio",
-    "newClayHeading": "Bag-ong clay body",
+    "newClayHeading": "Bag-ong luwad",
     "addFromStandard": "Idugang gikan sa Standard nga mga luwad",
     "standardPickerHeading": "Kopyaha ang standard nga komersyal o reperensya nga luwad",
     "reclaimMixBtn": "2-luwad / sagol nga reclaim",
@@ -236,12 +309,12 @@
     "coneHigh": "Taas nga cone",
     "targetAbsMax": "Target nga labing taas nga pagsuyop",
     "highIronLabel": "Luwad nga taas sa iron o manganese (mga pahimangno sa itom / puntik-puntik nga luwad)",
-    "sizingHeading": "Paghulma ug gidak-on sa taklob",
+    "sizingHeading": "Paghulma sa ligid ug gidak-on sa taklob",
     "shrinkFromBars": "Naggamit sa nasukod nga mga test bar ({rate}% aberids nga kinatibuk-ang pagkuyos)",
     "shrinkFromSheet": "Naggamit sa gipatik / data sheet nga kinatibuk-ang pagkuyos ({rate}%)",
     "lidFiredCm": "Target nga napaputok nga gallery (cm)",
     "lidResult": "Hulmaha nga basa ang gallery {gallery} cm · taklob {lid} cm (2.5 mm napaputok nga clearance)",
-    "noShrinkageYet": "Pagdugang ug kinatibuk-ang pagkuyos gikan sa data sheet o napaputok nga test bar aron makalkula ang basa nga mga sukod sa paghulma.",
+    "noShrinkageYet": "Pagdugang ug kinatibuk-ang pagkuyos gikan sa data sheet o napaputok nga test bar aron makalkula ang basa nga mga sukod sa paghulma sa ligid.",
     "quickBoilHeading": "Dali nga 2-timbang nga pagsulay sa pagpabukal",
     "logBoilAsBar": "Itala isip test bar",
     "boilLogged": "Ang pagsulay sa pagpabukal gidugang isip test bar. I-save ang luwad aron magpabilin kini.",
@@ -286,7 +359,8 @@
     "saveFailed": "Wala ma-save kini nga luwad.",
     "trashed": "Nabalhin ang luwad ngadto sa Trash.",
     "deleteFailed": "Wala mabalhin kini nga luwad ngadto sa Trash.",
-    "unsavedConfirm": "Adunay mga kausaban niini nga luwad nga wala pa ma-save. Mobiya nga wala gi-save?"
+    "unsavedConfirm": "Adunay mga kausaban niini nga luwad nga wala pa ma-save. Mobiya nga wala gi-save?",
+    "standardClay": "{name} (standard)"
   },
   "shared": {
     "kicker": "Gipaambit nga luwad",

@@ -23,7 +23,7 @@ Bagi **balang berpenutup dan teko**, ukur diameter dalaman bibir galeri dan tamb
 
 ### Mengukur bar pengecutan anda sendiri (SHAB)
 
-Angka jumlah pengecutan pengilang mengandaikan kandungan air, kaedah pembentukan dan kon tertentu. Melarik di atas roda meregangkan zarah tanah liat mengikut arah putaran; barangan yang diekstrud atau dituang boleh mengecut secara berbeza mengikut tinggi berbanding lebar. Untuk mengukur pengecutan studio anda sendiri:
+Angka jumlah pengecutan pengilang mengandaikan kandungan air, kaedah pembentukan dan kon tertentu. Melarik di atas roda meregangkan zarah tanah liat mengikut arah putaran; barangan yang disemperit atau dituang boleh mengecut secara berbeza mengikut tinggi berbanding lebar. Untuk mengukur pengecutan studio anda sendiri:
 
 1. Gelek bar yang sekata dan cap dua tanda yang jelas tepat **100 mm** jaraknya semasa separa kering (leather-hard) atau plastik.
 2. Ukur jarak antara tanda setelah kering sepenuhnya (`drying shrinkage = (wet - dry) / wet * 100`).

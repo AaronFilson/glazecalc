@@ -39,7 +39,79 @@
     "dryingShrinkage": "Kudzikira pakuoma",
     "firingShrinkage": "Kudzikira pakupisa",
     "totalShrinkage": "Kudzikira kwese",
-    "absorption": "Kunwa mvura"
+    "absorption": "Kunwa mvura",
+    "firedAtCone": "Yakapiswa pa cone",
+    "waterOfPlasticity": "Mvura yekupfava",
+    "finer1um": "Diki kupfuura 1 µm",
+    "finer2um": "Diki kupfuura 2 µm",
+    "mesh": "Hukuru hwezvidimbu",
+    "dryStrength": "Simba kana rakaoma",
+    "density": "Density yezvinhu zvakaoma",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terra cotta kana earthenware tsvuku",
+    "whiteEarthenware": "Earthenware chena",
+    "stoneware": "Stoneware",
+    "porcelain": "Porcelain",
+    "flameware": "Flameware",
+    "sculptureOrRaku": "Sculpture kana raku",
+    "paperClay": "Paper clay"
+  },
+  "forming": {
+    "throwing": "Kuumba pavhiri",
+    "handbuilding": "Kuumba nemaoko",
+    "casting": "Kudira slip",
+    "pressing": "Kudzvanya",
+    "jiggering": "Jiggering kana jollying",
+    "extruding": "Kuextrude",
+    "sculpture": "Sculpture"
+  },
+  "kinds": {
+    "clayBody": "Dongo",
+    "slip": "Slip",
+    "engobe": "Engobe",
+    "castingSlip": "Slip yekudira",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g pa100 g yakaoma",
+    "wet": "% yedongo rakanyorova"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Fire clay",
+    "stonewareClay": "Dongo restoneware",
+    "earthenwareClay": "Dongo reearthenware kana dongo dzvuku",
+    "plasticizer": "Bentonite kana imwe plasticizer",
+    "feldspar": "Feldspar",
+    "nephelineSyenite": "Nepheline syenite",
+    "silica": "Silica",
+    "talc": "Talc",
+    "wollastonite": "Wollastonite",
+    "grog": "Grog kana molochite",
+    "refractory": "Kyanite, pyrophyllite kana refractory",
+    "deflocculant": "Deflocculant",
+    "flocculant": "Flocculant",
+    "other": "Zvimwe"
+  },
+  "fitTests": {
+    "iwct": "Kubva pa300 °F kuenda kumvura yeaizi (IWCT)",
+    "bwiw": "Mvura inofashaira kuenda kumvura yeaizi (BWIW)",
+    "pressure": "Pressure cooker kana autoclave",
+    "gbbt": "Muedzo wekukombama weglaze nedongo (GBBT)",
+    "other": "Mumwe muedzo"
+  },
+  "fitResults": {
+    "passed": "Yakapasa",
+    "crazed": "Yakaita crazing",
+    "shivered": "Yakaita shivering"
+  },
+  "summary": {
+    "shrinkage": "kudzikira {value}%",
+    "absorption": "kunwa mvura {value}%"
   },
   "materialSheet": {
     "heading": "Zvimiro zvemuviri (pepa reruzivo redongo / mineral)",
@@ -89,7 +161,8 @@
     "compareBtn": "Enzanisa",
     "comparing": "Iri kuenzanisa",
     "removeCompare": "Bvisa {name} pakuenzanisa",
-    "catalogHeading": "Tarisa madongo ese {count} neboka redongo"
+    "catalogHeading": "Tarisa madongo ese {count} neboka redongo",
+    "otherClass": "Mamwe"
   },
   "info": {
     "overviewHeading": "Pfupiso",
@@ -286,7 +359,8 @@
     "saveFailed": "Hazvina kukwanisa kuchengeta dongo iri.",
     "trashed": "Dongo raendeswa kuTrash.",
     "deleteFailed": "Hazvina kukwanisa kuendesa dongo iri kuTrash.",
-    "unsavedConfirm": "Une shanduko dzisina kuchengetwa padongo iri. Ibva usina kuchengeta?"
+    "unsavedConfirm": "Une shanduko dzisina kuchengetwa padongo iri. Ibva usina kuchengeta?",
+    "standardClay": "{name} (rakajairwa)"
   },
   "shared": {
     "kicker": "Mhando yedongo yakagovaniswa",
@@ -337,7 +411,7 @@
   "import": {
     "saveAsLabel": "Chengeta mareko akaiswa se",
     "saveAsGlaze": "Recipe yeglaze",
-    "saveAsClay": "Mhando yedongo / slip"
+    "saveAsClay": "Dongo / slip"
   },
   "firing": {
     "claysHeading": "Madongo nemabhari ekuedza mukupisa uku"

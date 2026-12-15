@@ -33,6 +33,6 @@
   "body-unclassified-materials": "분류되지 않은 원료({materials})는 원료 분류를 지정하기 전까지 비가소성으로 계산됩니다.",
   "body-porcelain-low-silica": "추가한 규석({silica}%)이 약 {min}%보다 적은 자기는 유약에 빙렬이 생기는 경향이 있으니 유약이 맞는지 시험하세요.",
   "body-drying-shrinkage-high": "건조 수축률({shrinkage}%)이 {max}%를 넘어 갈라짐과 뒤틀림 위험이 높아집니다.",
-  "body-casting-plastic-range": "가소성 점토 비율({plastic}%)이 일반적인 캐스팅 슬립 범위({low}–{high}%) 밖에 있습니다.",
-  "body-casting-bentonite-high": "팽윤성 가소제({plasticizer}%)가 {max}%를 넘어 캐스팅 슬립에 요변성이 생기고 물 빠짐이 느려질 수 있습니다."
+  "body-casting-plastic-range": "가소성 점토 비율({plastic}%)이 일반적인 주입용 슬립 범위({low}–{high}%) 밖에 있습니다.",
+  "body-casting-bentonite-high": "팽윤성 가소제({plasticizer}%)가 {max}%를 넘어 주입용 슬립에 요변성이 생기고 물 빠짐이 느려질 수 있습니다."
 }

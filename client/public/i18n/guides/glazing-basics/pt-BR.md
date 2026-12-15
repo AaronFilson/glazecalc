@@ -32,7 +32,7 @@ A **massa**{{en: clay body}} é a argila de que uma peça é feita. Há três ti
 
 ### Revestimentos e secagem
 
-A **barbotina** é argila em suspensão na água, para moldar por colagem, unir ou decorar. O **engobe** é um revestimento parecido com a barbotina, muitas vezes colorido, com mais materiais que não são argila. A **tinta sob esmalte** é uma decoração de barbotina colorida ou de óxidos, em geral coberta com um esmalte transparente.
+A **barbotina** é argila em suspensão na água, para moldar por fundição, unir ou decorar. O **engobe** é um revestimento parecido com a barbotina, muitas vezes colorido, com mais materiais que não são argila. A **tinta sob esmalte** é uma decoração de barbotina colorida ou de óxidos, em geral coberta com um esmalte transparente.
 
 As peças sem queimar são **peças cruas**{{en: greenware}} (as fontes divergem sobre se a palavra inglesa, greenware, vale para todas as peças sem queimar ou só para as secas). Ao secar, elas chegam ao **ponto de couro**, firmes mas ainda um pouco úmidas, a fase de tornear e de colocar alças; depois ao **ponto de osso**, sem água livre, muito frágeis e prontas para queimar.
 

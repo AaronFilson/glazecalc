@@ -39,7 +39,79 @@
     "dryingShrinkage": "सुक्दा हुने सङ्कुचन",
     "firingShrinkage": "पकाउँदा हुने सङ्कुचन",
     "totalShrinkage": "कुल सङ्कुचन",
-    "absorption": "पानी सोसाइ"
+    "absorption": "पानी सोसाइ",
+    "firedAtCone": "पकाइएको कोन",
+    "waterOfPlasticity": "लचिलोपनको पानी",
+    "finer1um": "1 µm भन्दा मसिनो",
+    "finer2um": "2 µm भन्दा मसिनो",
+    "mesh": "कणको आकार",
+    "dryStrength": "सुक्खा बलियोपन",
+    "density": "ठोस पदार्थको घनत्व",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "टेराकोटा वा रातो अर्थनवेयर",
+    "whiteEarthenware": "सेतो अर्थनवेयर",
+    "stoneware": "स्टोनवेयर",
+    "porcelain": "पोर्सिलेन",
+    "flameware": "फ्लेमवेयर",
+    "sculptureOrRaku": "मूर्तिकला वा राकु",
+    "paperClay": "पेपर क्ले"
+  },
+  "forming": {
+    "throwing": "चक्रमा बनाउने",
+    "handbuilding": "हातले बनाउने",
+    "casting": "स्लिप कास्टिङ",
+    "pressing": "मोल्डमा थिचेर बनाउने",
+    "jiggering": "जिगरिङ वा जोलिङ",
+    "extruding": "एक्सट्रुडिङ",
+    "sculpture": "मूर्तिकला"
+  },
+  "kinds": {
+    "clayBody": "क्ले बडी",
+    "slip": "स्लिप",
+    "engobe": "एन्गोब",
+    "castingSlip": "कास्टिङ स्लिप",
+    "terraSigillata": "टेरा सिगिलाटा"
+  },
+  "waterBases": {
+    "dry": "प्रति 100 g सुक्खा माटोमा g",
+    "wet": "भिजेको माटोको %"
+  },
+  "materialClasses": {
+    "ballClay": "बल क्ले",
+    "kaolin": "काओलिन",
+    "fireClay": "फायर क्ले",
+    "stonewareClay": "स्टोनवेयर क्ले",
+    "earthenwareClay": "अर्थनवेयर वा रातो माटो",
+    "plasticizer": "बेन्टोनाइट वा अन्य प्लास्टिसाइजर",
+    "feldspar": "फेल्डस्पार",
+    "nephelineSyenite": "नेफेलिन साइनाइट",
+    "silica": "सिलिका",
+    "talc": "ट्याल्क",
+    "wollastonite": "वोलास्टोनाइट",
+    "grog": "ग्रग वा molochite",
+    "refractory": "कायानाइट, पाइरोफाइलाइट वा रिफ्र्याक्टरी",
+    "deflocculant": "डिफ्लोकुलेन्ट",
+    "flocculant": "फ्लोकुलेन्ट",
+    "other": "अन्य"
+  },
+  "fitTests": {
+    "iwct": "300 °F बाट बरफको पानीमा (IWCT)",
+    "bwiw": "उम्लिरहेको पानीबाट बरफको पानीमा (BWIW)",
+    "pressure": "प्रेसर कुकर वा अटोक्लेभ",
+    "gbbt": "ग्लेज-बडी झुकाव परीक्षण (GBBT)",
+    "other": "अर्को परीक्षण"
+  },
+  "fitResults": {
+    "passed": "पास भयो",
+    "crazed": "क्रेजिङ भयो",
+    "shivered": "शिभरिङ भयो"
+  },
+  "summary": {
+    "shrinkage": "सङ्कुचन {value}%",
+    "absorption": "पानी सोसाइ {value}%"
   },
   "materialSheet": {
     "heading": "भौतिक गुणहरू (माटो / खनिज डाटा सिट)",
@@ -89,7 +161,8 @@
     "compareBtn": "तुलना गर्नुहोस्",
     "comparing": "तुलना हुँदै",
     "removeCompare": "तुलनाबाट {name} हटाउनुहोस्",
-    "catalogHeading": "बडी वर्गअनुसार सबै {count} माटो हेर्नुहोस्"
+    "catalogHeading": "बडी वर्गअनुसार सबै {count} माटो हेर्नुहोस्",
+    "otherClass": "अन्य"
   },
   "info": {
     "overviewHeading": "सारांश",
@@ -267,7 +340,7 @@
     "gramsCol": "तौल्नुहोस्",
     "chemistryHeading": "हिसाब गरिएको बडी रसायन",
     "makeupLine": "बनावट: {plastic}% लचिलो · {nonPlastic}% अलचिलो · {silica}% मुक्त सिलिका",
-    "waterHeading": "लचिलोपन पानी र स्लिप विशिष्ट गुरुत्व",
+    "waterHeading": "लचिलोपनको पानी र स्लिप विशिष्ट गुरुत्व",
     "waterAmount": "पानी (%)",
     "waterBasis": "पानीको आधार",
     "sgTarget": "लक्ष्य SG",
@@ -286,7 +359,8 @@
     "saveFailed": "यो माटो सेभ गर्न सकिएन.",
     "trashed": "माटो रद्दी टोकरीमा सारियो.",
     "deleteFailed": "यो माटो रद्दी टोकरीमा सार्न सकिएन.",
-    "unsavedConfirm": "यो माटोमा तपाईंका सेभ नभएका परिवर्तनहरू छन्. सेभ नगरी छाड्नुहुन्छ?"
+    "unsavedConfirm": "यो माटोमा तपाईंका सेभ नभएका परिवर्तनहरू छन्. सेभ नगरी छाड्नुहुन्छ?",
+    "standardClay": "{name} (मानक)"
   },
   "shared": {
     "kicker": "सेयर गरिएको क्ले बडी",

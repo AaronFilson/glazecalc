@@ -23,7 +23,7 @@ Ho an’ny **siny misy sarony sy fanaovan-dite**, refeso ny savaivo anatin’ny 
 
 ### Fandrefesana ny bara fihenanao manokana (SHAB)
 
-Ny isan’ny fihenana manontolo avy amin’ny mpanamboatra dia miankina amin’ny habetsahan-drano, fomba fanefena ary kôna manokana. Ny fanefena eo amin’ny kodia dia maninjitra ny poti-tanimanga manaraka ny lalan’ny kodia; mety hihena samihafa amin’ny haavony sy ny sakany ny vilany nopotehina na nararaka tamin’ny lasitra. Mba handrefesana ny fihenan’ny atrikasanao manokana:
+Ny isan’ny fihenana manontolo avy amin’ny mpanamboatra dia miankina amin’ny habetsahan-drano, fomba fanefena ary kôna manokana. Ny fanefena eo amin’ny kodia dia maninjitra ny poti-tanimanga manaraka ny lalan’ny kodia; mety hihena samihafa amin’ny haavony sy ny sakany ny vilany natosika tamin’ny extrudeuse na nararaka tamin’ny lasitra. Mba handrefesana ny fihenan’ny atrikasanao manokana:
 
 1. Horony ho bara mitovy hatevina ary asio marika mazava roa mifanelanelana **100 mm** katroka raha mbola mafy toy ny hoditra na malefaka ny tanimanga.
 2. Refeso ny elanelan’ny marika rehefa maina tanteraka (`drying shrinkage = (wet - dry) / wet * 100`).

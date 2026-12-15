@@ -177,7 +177,7 @@ I-**kiln sitter** yiswitshi yomatshini, ngaphandle kwee-kiln ezininzi eziyisisek
 
 ### Indlela esebenza ngayo
 
-Ityhubhu yeporcelain ingena kwi-kiln. Ekugqibeleni kwayo, i-cone encinci okanye ibha ilele phezu kwezixhasi ezimbini zentsimbi, phantsi kwe-**sensing rod** ejikeleza njengesikelo. Ngaphandle kwe-kiln, elinye icala le-rod libamba isinzi ngecleyi encinci. Xa i-cone ithambisa ize ibhukuqe malunga ne-90°, i-rod iwela kangangokuba ikhulula isinzi, isinzi siwele, kwaye amandla aya kwii-element ayanqunyulwa.
+Ityhubhu ye-porcelain ingena kwi-kiln. Ekugqibeleni kwayo, i-cone encinci okanye ibha ilele phezu kwezixhasi ezimbini zentsimbi, phantsi kwe-**sensing rod** ejikeleza njengesikelo. Ngaphandle kwe-kiln, elinye icala le-rod libamba isinzi ngecleyi encinci. Xa i-cone ithambisa ize ibhukuqe malunga ne-90°, i-rod iwela kangangokuba ikhulula isinzi, isinzi siwele, kwaye amandla aya kwii-element ayanqunyulwa.
 
 Ii-cone ezincinci nebha "zinika unyango olulinganayo lobushushu". UOrton uqaphela ukuba abaqalayo abaninzi bakhetha ibha, kuba ubume bayo obulinganayo lulula ukuyibeka ngendlela efanayo ngalo lonke ixesha. I-cone encinci iyancipha, ngoko indawo yayo ibalulekile: xa icala layo elincinci liphantsi kwe-rod, i-kiln ivala ipholile, kwaye xa icala layo elikhulu liphantsi, ishushu ngakumbi, utshintsho "lukuya kuthi ga kwi-1/2 cone".
 
@@ -193,7 +193,7 @@ Imithombo ayivumelani. U-Dawson, owenze i-sitter, uthi kufuneka kusetyenziswe in
 Inkqubo ka-Dawson, eyenza nokujonga ngaphambi kokutshiswa ngalunye:
 
 1. Cima zonke iiswitshi. Jonga ukuba i-sensing rod ihamba ngokukhululekileyo, ihlala embindini we-tube kwaye ayigobanga okanye ayitshizi. Ukuba ihamba kancinane, u-Dawson uthi kufuneka utshintshe i-tube assembly.
-2. Ukhuphe i-coat encinci ye-**kiln wash** yokutshisa okuphezulu (ingubo ethintela izinto ezincibilikileyo ukuba zingancamathi) kwizixhasi ze-cone nakwi-rod apho idibana ne-cone. Ungawubeki nangalinye kwi-cone okanye kwi-tube yeporcelain.
+2. Ukhuphe i-coat encinci ye-**kiln wash** yokutshisa okuphezulu (ingubo ethintela izinto ezincibilikileyo ukuba zingancamathi) kwizixhasi ze-cone nakwi-rod apho idibana ne-cone. Ungawubeki nangalinye kwi-cone okanye kwi-tube ye-porcelain.
 3. Faka ii-shelf nezitya ubuncinane nge-1 intshi (25 mm) ngaphezulu okanye ngaphantsi kwe-tube, ukuze into ingadibani, ingawi ngakuyo okanye ingayivalela.
 4. Phakamisa isinzi, ucinezele i-claw phezu kwe-trigger, ubeke i-cone okanye ibha ithe tyaba kwizixhasi ngakwinyathelo lentsimbi, njengoko umyalelo wesitter yakho ubonisa, ngendlela efanayo ngalo lonke ixesha. Yiphinde ujonge ngaphambi kokuvala isiciko: "I-CONE OKANYE IBHA EBEKWE NGENDLELA ENGEYO INGABANGELA UKUTSHISWA NGOKUGQITHISILEYO."
 5. Misela i-limit timer uze utyhale i-plunger de ibambeke. Gcina i-kiln ilingene, kwaye isithuba esingaphantsi kwesinzi sicocekile, ukuze isinzi sikwazi ukuwa.
@@ -465,7 +465,7 @@ Ukutshiswa kwe-glaze kuncibilikisa i-glaze ibe yingilazi kwi-bisque. Uninzi lwee
 ### Ukulayisha ukutshiswa kwe-glaze
 
 - Izitya ezinesiglaze akufanele zidibane omnye nomnye okanye nodonga: shiya malunga ne-½ intshi (13 mm).
-- Gcina i-glaze ingekho kwisiseko (**dry-footing**), okanye ubeke izitya ze-low-fire kwii-**stilts**, izixhasi ezincinci ezinamacici. I-stoneware neporcelain akufanele zime kwii-stilts, kuba zingena kwezo bushushu; sebenzisa i-kiln wash yokutshisa okuphezulu okanye i-silica sand endaweni yoko.
+- Gcina i-glaze ingekho kwisiseko (**dry-footing**), okanye ubeke izitya ze-low-fire kwii-**stilts**, izixhasi ezincinci ezinamacici. I-stoneware ne-porcelain akufanele zime kwii-stilts, kuba zingena kwezo bushushu; sebenzisa i-kiln wash yokutshisa okuphezulu okanye i-silica sand endaweni yoko.
 - Shiya ubuncinane i-1 intshi (25 mm) phakathi kwemiphetho ye-shelf kunye nodonga okanye i-sitter.
 
 ### Iishedyuli zecontroller

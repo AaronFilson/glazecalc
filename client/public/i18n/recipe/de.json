@@ -725,7 +725,7 @@
       "semi-matte": "halbmatt",
       "bright": "glänzend",
       "underfired": "zu schwach gebrannt",
-      "crazed": "Haarrisse"
+      "crazed": "haarrissig"
     },
     "at": "Diese Glasur, SiO₂ {silica} und Al₂O₃ {alumina} (Verhältnis {ratio}), liegt im Bereich „{region}“.",
     "inCrazed": "Sie liegt in dem Bereich, in dem Stulls Glasuren Haarrisse bekamen.",

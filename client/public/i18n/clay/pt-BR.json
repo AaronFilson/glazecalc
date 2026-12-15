@@ -39,7 +39,79 @@
     "dryingShrinkage": "Retração de secagem",
     "firingShrinkage": "Retração de queima",
     "totalShrinkage": "Retração total",
-    "absorption": "Absorção de água"
+    "absorption": "Absorção de água",
+    "firedAtCone": "Cone de queima",
+    "waterOfPlasticity": "Água de plasticidade",
+    "finer1um": "Abaixo de 1 µm",
+    "finer2um": "Abaixo de 2 µm",
+    "mesh": "Granulometria",
+    "dryStrength": "Resistência a seco",
+    "density": "Massa específica dos sólidos",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terracota ou barro vermelho",
+    "whiteEarthenware": "Faiança branca",
+    "stoneware": "Grês",
+    "porcelain": "Porcelana",
+    "flameware": "Cerâmica para fogo direto",
+    "sculptureOrRaku": "Escultura ou raku",
+    "paperClay": "Argila com papel"
+  },
+  "forming": {
+    "throwing": "Torneamento",
+    "handbuilding": "Modelagem manual",
+    "casting": "Fundição com barbotina",
+    "pressing": "Prensagem",
+    "jiggering": "Calibragem",
+    "extruding": "Extrusão",
+    "sculpture": "Escultura"
+  },
+  "kinds": {
+    "clayBody": "Massa cerâmica",
+    "slip": "Barbotina",
+    "engobe": "Engobe",
+    "castingSlip": "Barbotina de fundição",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g por 100 g secos",
+    "wet": "% da argila úmida"
+  },
+  "materialClasses": {
+    "ballClay": "Argila plástica (ball clay)",
+    "kaolin": "Caulim",
+    "fireClay": "Argila refratária",
+    "stonewareClay": "Argila de grês",
+    "earthenwareClay": "Argila de faiança ou argila vermelha",
+    "plasticizer": "Bentonita ou outro plastificante",
+    "feldspar": "Feldspato",
+    "nephelineSyenite": "Nefelina sienito",
+    "silica": "Sílica",
+    "talc": "Talco",
+    "wollastonite": "Wollastonita",
+    "grog": "Chamote ou molochite",
+    "refractory": "Cianita, pirofilita ou refratário",
+    "deflocculant": "Defloculante",
+    "flocculant": "Floculante",
+    "other": "Outra"
+  },
+  "fitTests": {
+    "iwct": "De 300 °F para água gelada (IWCT)",
+    "bwiw": "De água fervente para água gelada (BWIW)",
+    "pressure": "Panela de pressão ou autoclave",
+    "gbbt": "Teste de curvatura esmalte-massa (GBBT)",
+    "other": "Outro teste"
+  },
+  "fitResults": {
+    "passed": "Aprovado",
+    "crazed": "Gretado",
+    "shivered": "Descascado"
+  },
+  "summary": {
+    "shrinkage": "retração {value}%",
+    "absorption": "absorção {value}%"
   },
   "materialSheet": {
     "heading": "Propriedades físicas (ficha técnica de argila / mineral)",
@@ -89,7 +161,8 @@
     "compareBtn": "Comparar",
     "comparing": "Comparando",
     "removeCompare": "Remover {name} da comparação",
-    "catalogHeading": "Navegar por todas as {count} argilas por classe de massa"
+    "catalogHeading": "Navegar por todas as {count} argilas por classe de massa",
+    "otherClass": "Outras"
   },
   "info": {
     "overviewHeading": "Visão geral",
@@ -172,7 +245,7 @@
   },
   "vitrification": {
     "title": "Calculadora de vitrificação, absorção de água e corpo de prova SHAB",
-    "lead": "Verifique se uma massa cerâmica queimada está vitrificada para peças utilitárias de bebidas com um teste de fervura com 2 pesagens, cálculo completo ASTM C373 e densidade de barbotina.",
+    "lead": "Verifique se uma massa cerâmica queimada está vitrificada para peças utilitárias de bebidas com um teste de fervura com 2 pesagens, cálculo completo ASTM C373 e densidade da barbotina de fundição.",
     "boilHeading": "Teste rápido de fervura com 2 pesagens",
     "boilHelp": "Pese uma peça queimada seca sem esmalte, ferva por 2 horas (ou ferva por 1 hora e deixe esfriar na água), seque superficialmente com pano úmido e pese novamente.",
     "dryWeight": "Peso seco queimado (g)",
@@ -286,7 +359,8 @@
     "saveFailed": "Não foi possível salvar esta argila.",
     "trashed": "Argila movida para a Lixeira.",
     "deleteFailed": "Não foi possível mover esta argila para a Lixeira.",
-    "unsavedConfirm": "Você tem alterações não salvas nesta argila. Sair sem salvar?"
+    "unsavedConfirm": "Você tem alterações não salvas nesta argila. Sair sem salvar?",
+    "standardClay": "{name} (padrão)"
   },
   "shared": {
     "kicker": "Massa cerâmica compartilhada",
@@ -312,7 +386,7 @@
     "warnHighIron": "Argila escura com ferro/manganês: queime o biscoito devagar com boa ventilação e verifique se há furinhos, empolamento ou mudanças de cor.",
     "benchmark": {
       "above-crazed": "Nota empírica de ajuste ({peers} esmaltes testados nesta argila): a expansão deste esmalte é igual ou maior que a de um esmalte que gretou aqui.",
-      "within-passed": "Nota empírica de ajuste ({peers} esmaltes testados nesta argila): a expansão deste esmalte está dentro da faixa que passou nesta argila.",
+      "within-passed": "Nota empírica de ajuste ({peers} esmaltes testados nesta argila): a expansão deste esmalte está dentro da sua faixa aprovada nesta argila.",
       "below-shivered": "Nota empírica de ajuste ({peers} esmaltes testados nesta argila): a expansão deste esmalte é igual ou menor que a de um esmalte que descascou aqui.",
       "between": "Nota empírica de ajuste ({peers} esmaltes testados nesta argila): a expansão deste esmalte fica entre seus testes aprovados e reprovados — faça um teste BWIW.",
       "mixed": "Nota empírica de ajuste ({peers} esmaltes testados nesta argila): os testes aprovados e reprovados se sobrepõem em expansão — teste diretamente nesta argila."

@@ -44,7 +44,7 @@
     "clayInfo": "{name}: crapadh, ionsú uisce agus bileog sonraí teicniúla an chré-ábhair - Glazecalc",
     "clay": "Créanna agus cré-ábhair - Glazecalc",
     "shrinkage": "Áireamhán craptha cré agus méideanna clúdaigh - Glazecalc",
-    "vitrification": "Áireamhán gloinithe cré, ionsúcháin trí fhiuchadh agus sainmheáchain sliopa - Glazecalc",
+    "vitrification": "Áireamhán gloinithe cré, ionsúcháin trí fhiuchadh agus sainmheáchain sliopa teilgin - Glazecalc",
     "materialsCompare": "Ábhair cheirmeacha agus créanna a chur i gcomparáid taobh le taobh - Glazecalc",
     "clayAndGlazeFit": "Cré-ábhair, gloiniú agus oiriúint ghlónra - Glazecalc"
   },
@@ -225,8 +225,8 @@
     "clays": "Cré-ábhair agus sliopaí tráchtála ó dhéantóirí ar fud an domhain: crapadh, ionsú uisce, raonta bácála, forbairt theirmeach agus sonraí bunúsacha TDS.",
     "clayInfo": "{name}: crapadh, ionsú uisce, raon bácála agus nótaí cré-ábhair ó bhileog sonraí teicniúla i leabharlann créanna caighdeánacha Glazecalc.",
     "shrinkage": "Áireamhán craptha cré saor in aisce do photadóirí: tiontaigh toisí fliucha go toisí bácáilte, ríomh méideanna caite ar roth agus clúdaigh le bearna.",
-    "vitrification": "Seiceáil gloiniú cré agus mugaí a shileann: ionsú uisce trí fhiuchadh, crapadh SHAB, póiriúlacht ASTM C373, toirtdlús agus sainmheáchan sliopa.",
-    "materialsCompare": "Cuir amhábhair cheirmeacha agus créanna i gcomparáid: crapadh, ionsú, plaisteacht, méid cáithníní, dlús, ocsaídí agus caillteanas ar adhaint.",
+    "vitrification": "Seiceáil gloiniú cré agus mugaí a shileann: ionsú uisce trí fhiuchadh, crapadh SHAB, póiriúlacht ASTM C373, toirtdlús agus sainmheáchan sliopa teilgin.",
+    "materialsCompare": "Cuir amhábhair cheirmeacha agus créanna i gcomparáid: crapadh, ionsú, plaisteacht, méid na gcáithníní, dlús, ocsaídí agus caillteanas ar adhaint.",
     "clayAndGlazeFit": "Treoirleabhar soiléir ar chrapadh cré, gloiniú, mugaí a shileann, tástálacha snáithlíonraithe (BWIW agus IWCT) agus bácáil cré dorcha.",
     "imageAlt": "Lógó Glazecalc agus a cheannteideal, ceimic ghlónra saor in aisce do photadóirí, taobh le grianghraf de phacaí cón bácáilte."
   },

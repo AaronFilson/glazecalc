@@ -1077,3 +1077,32 @@ From terms.md, unchanged:
   Laguna, Potclays, Potterycrafts, Valentine Clays, Sibelco, Imerys, Walker Ceramics, Bhoomi, Clay Station and the other
   suppliers named; the poison services in `safety/en.json`.
 - **Placeholders and tags:** `{name}`, `{count}` and the rest, and `<b>`, `<settings>` and other tags.
+
+## Clay labels (2026-12)
+
+| English                                   | Gujarati                                         | Note                                                                                                          |
+| ----------------------------------------- | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------- |
+| fired at cone (data-sheet heading)        | કોન પર પકવેલું                                      | The cone the sheet's figures were fired at. Not ફાયરિંગ કોન, the cone-pack word (2.4). No source.              |
+| water of plasticity                       | સુઘટ્યતાનું પાણી                                     | As the clay file's `materialSheet.waterOfPlasticity`. No source.                                              |
+| particle size; finer than 1 µm            | કણનું કદ; 1 µmથી ઝીણા કણો                          | As the root file's `meta.materialsCompare` ("કણનું કદ"). No source.                                             |
+| dry strength                              | સૂકી મજબૂતાઈ                                       | As the records ("સૂકી મજબૂતાઈ"). No source.                                                                     |
+| density of the solids (g/cm³)             | ઘન પદાર્થોની ઘનતા                                 | ઘનતા, a density in g/cm³ (Pitfalls); never વિશિષ્ટ ગુરુત્વ, which has no unit.                                    |
+| flameware                                 | ફ્લેમવેર                                            | Tier 1. n. As the records. No source.                                                                         |
+| paper clay                                | પેપર ક્લે                                           | Tier 1. f. No source.                                                                                         |
+| terra sigillata                           | ટેરા સિગિલાટા                                     | Tier 1. f. No source.                                                                                         |
+| fire clay (fireclay)                      | ફાયરક્લે                                           | Tier 2. f. As the records; Bhoomi ("Fireclay").                                                               |
+| stoneware clay; earthenware or red clay   | સ્ટોનવેર ક્લે; અર્થનવેર કે લાલ ક્લે                       | Tier 2. f. A clay as a raw material is ક્લે, as in the clay file. No source.                                    |
+| plasticizer                               | સુઘટ્યકારક                                         | Tier 3. m. As the chemistry file ("ફૂલતો સુઘટ્યકારક"); not પ્લાસ્ટિસાઇઝર (પ્લાસ્ટિક is the polymer, 2.3). No source. |
+| grog                                      | ગ્રૉગ                                             | Tier 2. m. As the clay file (`fields.grog`). No source.                                                       |
+| molochite                                 | Molochite                                        | Imerys's trade name, kept in Latin.                                                                           |
+| kyanite, pyrophyllite                     | કાયાનાઇટ, પાયરોફિલાઇટ                            | Tier 2. m. As the records. No source.                                                                         |
+| throwing; handbuilding                    | ચાકડા પર ઘડતર; હાથથી ઘડતર                        | Forming methods, nouns (ઘડતરની રીત). ચાકડો as GVK ("કુંભારના ચાકડા") and the clay file. No source.              |
+| slip casting                              | સ્લિપ કાસ્ટિંગ                                      | Tier 1. n. As the clay file's "કાસ્ટિંગ સ્લિપ". No source.                                                       |
+| pressing (press moulding)                 | મોલ્ડમાં દબાવીને ઘડતર                               | મોલ્ડ as the records ("પ્લાસ્ટર મોલ્ડ"). No source.                                                               |
+| jiggering, jollying                       | જિગરિંગ, જૉલીઇંગ                                   | Tier 1. n. No source.                                                                                         |
+| extruding                                 | એક્સ્ટ્રૂડિંગ                                         | Tier 1. n. As the clay guide ("એક્સ્ટ્રૂડ કે કાસ્ટ કરેલાં વાસણ"). No source.                                          |
+| sculpture (forming; body class)           | શિલ્પકામ; શિલ્પ                                    | The method is શિલ્પકામ, the body class "શિલ્પ કે રાકુ". As the records ("શિલ્પ, રાકુ").                             |
+| boiling to ice water; 300 °F to ice water | ઉકળતા પાણીથી બરફના પાણીમાં; 300 °Fથી બરફના પાણીમાં | The BWIW and IWCT fit tests; the short names kept. No source.                                                 |
+| pressure cooker, autoclave                | પ્રેશર કૂકર, ઑટોક્લેવ                                 | Tier 1. m. ઑટોક્લેવ as the clay guide. No source.                                                               |
+| glaze-body bend test (GBBT)               | ગ્લેઝ-બૉડી વળાંક તપાસ (GBBT)                        | f. વળાંક as the clay file (`vitrification.bowMm`); a fit test is તપાસ, as `recipeFit.testUnset`. No source.    |
+| passed, crazed, shivered (a fit result)   | પાસ, ક્રેઝિંગ, શિવરિંગ                               | Nouns after "ફિટ પરિણામ", so nothing agrees with a gender. No source.                                         |

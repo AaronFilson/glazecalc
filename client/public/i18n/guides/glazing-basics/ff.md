@@ -5,7 +5,7 @@ lead: Ko émail waɗiraa, no four oo waylirta ɗum haa laatoo weero, e kala konn
 
 ## Ko woni émail {#what-a-glaze-is}
 
-**Émail** ({{en: glaze}}) ko cuurel weero ɓuttuɗo ɓolwinaaɗo e dow pottital. Glazy, tuugnorde receteeji émail udditiinde, ina nodda ɗum « formule weero teelaaɗo ngam ɓolwude e jokkondirde e loope e nguleekiiji toɗɗaaɗi ». Omo waɗee e mbaadi layre comci, o ɓolwa e nder four haa o laatoo cuurel weero uddoowel loope ɗee, ngam pottital ngal famɗa siiɗde, taaññeede walla ɓooyde. E dow gulol ngol ɓolwugol ngol ina jaaboo kadi e loope ɗee, ina heewi mahde layre hakkunde mum en jokkondiroore émail oo no tiiɗi. E faïence (earthenware), gulaaɗo ɓurɗo buubde, ndeen layre ina famɗi, kadi émail oo ina heddoo ko ɓuri heewde e dow. E grès e porselen, gulaaɗi ɓurɗi wulde, layre ndee ina tekki, kadi émail oo ina jagga loope ɗee no tiiɗi. Émail oo ina heddoo ko weero, kono: wontataa feccere e loope ɗee.
+**Émail** ({{en: glaze}}) ko cuurel weero ɓuttuɗo ɓolwinaaɗo e dow pottital. Glazy, tuugnorde receteeji émail udditiinde, ina nodda ɗum « formule weero teelaaɗo ngam ɓolwude e jokkondirde e loope e nguleekiiji toɗɗaaɗi ». Omo waɗee e mbaadi layre comci, o ɓolwa e nder four haa o laatoo cuurel weero uddoowel loope ɗee, ngam pottital ngal famɗa siiɗde, taaññeede walla ɓooyde. E dow gulol ngol ɓolwugol ngol ina jaaboo kadi e loope ɗee, ina heewi mahde layre hakkunde mum en jokkondiroore émail oo no tiiɗi. E faïence (earthenware), gulaaɗo ɓurɗo buubde, ndeen layre ina famɗi, kadi émail oo ina heddoo ko ɓuri heewde e dow. E grès e porcelaine, gulaaɗi ɓurɗi wulde, layre ndee ina tekki, kadi émail oo ina jagga loope ɗee no tiiɗi. Émail oo ina heddoo ko weero, kono: wontataa feccere e loope ɗee.
 
 Recette ina limta geɗe gadane, hono feldspath, whiting e kaolin. E nder four oo, feccere e heen gootel fof ina yalta e mbaadi gaas (ndiyam walla dioksid karbon) e ko heddii ina laatoo **oksiduuji** ({{en: oxides}}): jillondiral geɗel tuugnorde e oksijen, hono silis (SiO₂) walla oksid kalsiyom (CaO). Weero gulngo ngoo waɗiraa ko oksiduuji, ko ɗum waɗi mahooɓe loope ina ciforoo émail e mum en. Kala oksid ina waɗa gootel e golle tati.
 
@@ -26,7 +26,7 @@ Recette ina limta geɗe gadane, hono feldspath, whiting e kaolin. E nder four oo
 
 - **Faïence (earthenware)**: loope gulol les, fotde koon 06–02, jogiiɗe wurdere e kooneeji les e ɓurɗe tekkude so ngulaama ɓuri wulde. Keewɗe wonde boɗeeje walla oole, ina cokli émail ngam jogaade ndiyam.
 - **Grès (stoneware)**: loope gulol hakkunde haa toowngol, fotde koon 5–10, laatotooɗe weerooje walla ko ɓadtindii ɗuum.
-- **Porselen (porcelain)**: loope daneeje keewɗe kaolin, keewɗe jalbude annoore. Ko ɓuri heewde e porselen ko gulol toowngol, kono ina woodi porselen koon 6 kadi.
+- **Porcelaine (porcelain)**: loope daneeje keewɗe kaolin, keewɗe jalbude annoore. Ko ɓuri heewde e porcelaine ko gulol toowngol, kono ina woodi porcelaine koon 6 kadi.
 
 **Vitreous** (weeroojo) ina firti ko nanndi e weero e alaa wurdere; **vitrifikasioŋ** ko loope laatotooɗe noon tuma nde ngulata. Mahooɓe loope UK ina keewi diidde keerol ngol e nguleeki wonaa ɗuum: grès ina wulee dow {{2192 °F; 1200 °C}}, faïence les. Gulol hakkunde, koon 5–6, ina jana hakkunde banngeeji ɗiɗi ngoon keerol.
 
@@ -67,8 +67,8 @@ Label: Firing ranges
 | Keeri          | Kooneeji |          °F |          °C | Huutortee ngam            |
 | -------------- | -------- | ----------: | ----------: | ------------------------- |
 | Gulol les      | 06–04    | 1 828–1 945 |   998–1 063 | Émailuuji faïence; bisque |
-| Gulol hakkunde | 5–6      | 2 167–2 232 | 1 186–1 222 | Grès e porselen           |
-| Gulol toowngol | 9–10     | 2 300–2 345 | 1 260–1 285 | Grès e porselen           |
+| Gulol hakkunde | 5–6      | 2 167–2 232 | 1 186–1 222 | Grès e porcelaine         |
+| Gulol toowngol | 9–10     | 2 300–2 345 | 1 260–1 285 | Grès e porcelaine         |
 
 > [!NOTE]
 > Innir e teel guli maa e koon, hiisaa nguleekiiji ɗii ko ɓadtindiiɗi tan. **Koon seede** e etaajer hakkunde pottiti ɗii, walla **koon pak** tati (kooneeji ardinoowo, gulol e reenoowo), ina holla golle nguleeki ɗe pottiti maa keɓi tigi.
@@ -137,7 +137,7 @@ R. T. Stull waɗi natal ngal ummoraade e ƴeewndooji ɗi o yaltini e 1912. O wul
 
 Émail maa ina waawi seertude. Bor, fluxuuji goɗɗi e kooneeji lesɗuɗi fof ina ndimmba diiwanuuji ɗii. E 2025 binndol Ceramics Monthly ƴeewndii émail koon 6 fluksaaɗo e boratuuji e njamndi keewndi. Natal ngal waɗi ɗum e crazed, matte e mo wulaani haa heewi. E goonga omo ɓolwi haa timmi, satin e peccataani. Winndooɓe ɓee ina mbiya émailuuji jogiiɗi boratuuji nattataako no moƴƴi e natal ngal. Ko ɗum waɗi huutoro diiwanuuji ɗii hono tinndinoore, wonaa teelal.
 
-Diiwaan **crazed** oo ko to ƴeewndooji Stull e hoore mum pecci, e loope makko. Haalantaa ma no émail maa fottirta e loope maa. Crazing ina fawii e yaajugol nguleeki émail oo e loope ɗee fof. Limoore yaajugol Glazecalc ina wallitane yerondirde émailuuji, kadi ƴeewndo goonga ina taƴa: ƴeewndo ndiyam galaas e [Fottugol émail e ayibuuji](/guides/glazing-basics#fit-and-defects).
+Diiwaan **crazed** oo ko to ƴeewndooji Stull e hoore mum pecci, e loope makko. Haalantaa ma no émail maa fottirta e loope maa. Crazing ina fawii e yaajugol nguleeki émail oo e loope ɗee fof. Limoore yaajugol Glazecalc ina wallitane yerondirde émailuuji, kadi ƴeewndo goonga ina taƴa: ƴeewndo ndiyam glaas e [Fottugol émail e ayibuuji](/guides/glazing-basics#fit-and-defects).
 
 **Formuluuji keeri** ({{en: limit formulas}}) ko kuutorgal goɗngal ngam naamnal gootal: keeri silis, alumina e fluxuuji ngam émailuuji darniɗi e koon. [Kisal nguura](/guides/glazing-basics#food-safety) ina faamnina ɗi, e ko waɗi ɗi tabitintaa hay huunde e koye mum en.
 
@@ -285,7 +285,7 @@ Comci émail jillaaɗi e ndiyam ko **mbulku** (slurry). **Teddeendi mum keeriind
 
 Paandaale ina ceerti e tuugnorde. Digitalfire ina waɗa émailuuji suuwugol e 1,40–1,50 e émailuuji boroosugol yeeyooɓe e 1,25–1,55, tawa Potclays ina hokka 1,71–1,81 ngam boroosugol e 1,71 ngam piisugol. Wasiya amen: suuw e fotde 1,45 tawa émail oo taƴaama seeɗa, rew e etikeet oo ngam émail boroosugol, winndaa ko gollorotoo.
 
-**Flocculant** (lamɗam Epsom, vineegar walla kilorür kalsiyom) ina taƴa mbulku seeɗa, waɗa ɗum **thixotropic**: ina ila so jillee, ina jooɗoo so darii, ngam « cuurel émail fottungel, ngel toɓɓataa ». **Deflocculant** (silikaat sodiyom walla Darvan) ina loota ɗum. [No émail waɗirtee](/guides/making-a-glaze) ina yaajni jillugol e moyyingol.
+**Floculant** (lamɗam Epsom, vineegar walla kilorür kalsiyom) ina taƴa mbulku seeɗa, waɗa ɗum **thixotropic**: ina ila so jillee, ina jooɗoo so darii, ngam « cuurel émail fottungel, ngel toɓɓataa ». **Défloculant** (silikaat sodiyom walla Darvan) ina loota ɗum. [No émail waɗirtee](/guides/making-a-glaze) ina yaajni jillugol e moyyingol.
 
 ### Waɗde émail e dow
 
@@ -362,7 +362,7 @@ Faïence (Earthenware)
 Feldspath (Feldspar)
 : Miniral hokkoowal flux alkali e alumina e silis: potas, sood walla nefelin sienit.
 
-Flocculant e deflocculant
+Floculant e défloculant (Flocculant and deflocculant)
 : Geɗe ɓeydaaɗe taƴinooje mbulku (lamɗam Epsom, vineegar) walla lootooje ɗum (silikaat sodiyom, Darvan).
 
 Flux
@@ -431,7 +431,7 @@ Oksid (Oxide)
 Pinholing e blistering
 : Wurdere tokoose, walla luggere jogiinde kereteeji ceewɗi, to gaas ruttii rewrude e ɓolwugol ngol.
 
-Porselen (Porcelain)
+Porcelaine (Porcelain)
 : Loope daneeje, keewɗe kaolin, gulol toowngol, keewɗe jalbude annoore.
 
 R₂O e RO

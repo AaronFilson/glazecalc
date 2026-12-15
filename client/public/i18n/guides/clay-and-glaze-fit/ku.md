@@ -23,7 +23,7 @@ Ji bo **qapaxên bi qepax û çaydanan**, qutra hundirîn a devê qapaxê bipîv
 
 ### Pîvandina şivika xwe ya biçûkbûnê (SHAB)
 
-Hejmara biçûkbûna tevahî ya hilberîner rêjeyeke diyarkirî ya avê, rêbazeke şikl danê û konîyekê ferz dike. Çêkirina li ser çerxê perçeyên heriyê li gorî arasteya çerxê dirêj dike; firaxên bi qalib an bi kişandinê dikarin di bilindahî û firehiyê de cuda biçûk bibin. Ji bo pîvandina biçûkbûna rastîn a atolyeya xwe:
+Hejmara biçûkbûna tevahî ya hilberîner rêjeyeke diyarkirî ya avê, rêbazeke şikl danê û konîyekê ferz dike. Çêkirina li ser çerxê perçeyên heriyê li gorî arasteya çerxê dirêj dike; firaxên bi qalib an bi ekstruderê dikarin di bilindahî û firehiyê de cuda biçûk bibin. Ji bo pîvandina biçûkbûna rastîn a atolyeya xwe:
 
 1. Şivikeke yeksan vebikin û dema ku nîvhişk (mîna çerm) an şiklgir e du nîşanên zelal tam **100 mm** dûrî hev mohr bikin.
 2. Piştî ku bi temamî hişk bû navbera nîşanan bipîvin (`drying shrinkage = (wet - dry) / wet * 100`).
@@ -75,7 +75,7 @@ Pelên daneyên heriyê li Ewropayê û hin beşên Asyayê pir caran **WAK** (k
 
 1. **Ceribandina şoka termal a Ava Kelandî ber bi Ava Qeşayî (BWIW):** Parçeyeke ceribandinê ya glazekirî 5–10 deqeyan bixin nav ava kelandî, paşê rasterast bixin nav ava qeşayî. Çend caran dubare bikin û ji bo dîtina qelşên hûr hibra nivîsandinê an çaya tîr li rûyê wê bidin.
 2. **Ceribandina Ava Qeşayî ber bi Ava Kelandî (IWCT) / otoklavê:** Ji bo dîtina zûtir a qelşên hûr ên derengmayî, çerxên sar û germ (an zexta buxarê) bi dorê bikin.
-3. **Berawirdkirina ceribandî li ser heriya xwe:** Dema ku we 3–4 glaze li ser laşekî heriyê yê diyarkirî li konîya xwe ceribandibin, Glazecalc firehbûna hesabkirî ya her glazeyeke nû bi pîvanên we yên **derbasbûyî**, **qelşdayî** û **qepaxbûyî** yên li ser heman heriyê re dide ber hev—di heman demê de glazeyên mat, boron-bilind û lîtyûmî yên ku COE ya hesabkirî kêmtir pêşbînî dike bi zelalî nîşan dide.
+3. **Berawirdkirina ceribandî li ser heriya xwe:** Dema ku we 3–4 glaze li ser laşekî heriyê yê diyarkirî li konîya xwe ceribandibin, Glazecalc firehbûna hesabkirî ya her glazeyeke nû bi pîvanên we yên **derbasbûyî**, **bi qelşên hûr** û **qepaxbûyî** yên li ser heman heriyê re dide ber hev—di heman demê de glazeyên mat, boron-bilind û lîtyûmî yên ku COE ya hesabkirî kêmtir pêşbînî dike bi zelalî nîşan dide.
 
 ## Heriyên tarî yên hesin û manganezê {#dark-clays}
 

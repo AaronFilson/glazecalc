@@ -33,6 +33,6 @@
   "body-unclassified-materials": "Tasniflanmagan materiallar ({materials}) material sinfi berilmaguncha plastik boʻlmagan deb hisoblanadi.",
   "body-porcelain-low-silica": "Taxminan {min}% dan kam qoʻshilgan kremnezemga ({silica}%) ega chinnilar sirlarda mayda yoriqlar toʻrini hosil qilishga moyil; sir va loyning mosligini sinab koʻring.",
   "body-drying-shrinkage-high": "Quritishdagi qisqarish ({shrinkage}%) {max}% dan yuqori boʻlib, bu yerda yorilish va qiyshayish xavfi ortadi.",
-  "body-casting-plastic-range": "Plastik loy ulushi ({plastic}%) quyish shlikeri uchun odatiy {low}–{high}% oraligʻidan tashqarida.",
-  "body-casting-bentonite-high": "Boʻkuvchi plastifikator ({plasticizer}%) {max}% dan oshadi, bu esa quyish shlikerini tiksotrop qilib qoʻyishi va sekin toʻkilishiga olib kelishi mumkin."
+  "body-casting-plastic-range": "Plastik loy ulushi ({plastic}%) quyma shliker uchun odatiy {low}–{high}% oraligʻidan tashqarida.",
+  "body-casting-bentonite-high": "Boʻkuvchi plastifikator ({plasticizer}%) {max}% dan oshadi, bu esa quyma shlikerni tiksotrop qilib qoʻyishi va sekin toʻkilishiga olib kelishi mumkin."
 }

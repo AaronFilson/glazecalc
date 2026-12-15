@@ -39,7 +39,79 @@
     "dryingShrinkage": "Bokɛmi ya kokauka",
     "firingShrinkage": "Bokɛmi ya kotumba",
     "totalShrinkage": "Bokɛmi mobimba",
-    "absorption": "Bomeli ya mai"
+    "absorption": "Bomeli ya mai",
+    "firedAtCone": "Etumbami na cône",
+    "waterOfPlasticity": "Mai ya plasticité",
+    "finer1um": "Biteni mike koleka 1 µm",
+    "finer2um": "Biteni mike koleka 2 µm",
+    "mesh": "Bonene ya biteni",
+    "dryStrength": "Makasi nsima ya kokauka",
+    "density": "Densité ya biloko ya makasi",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terre cuite to faïence ya motane",
+    "whiteEarthenware": "Faïence ya mpɛmbɛ",
+    "stoneware": "Grès",
+    "porcelain": "Porcelaine",
+    "flameware": "Banzungu ya mɔtɔ",
+    "sculptureOrRaku": "Bikeko to raku",
+    "paperClay": "Mabele ya lima ya papye"
+  },
+  "forming": {
+    "throwing": "Kosala na tour",
+    "handbuilding": "Kosala na mabɔkɔ",
+    "casting": "Kosopa barbotine na moule",
+    "pressing": "Kofina na moule",
+    "jiggering": "Calibrage",
+    "extruding": "Extrusion",
+    "sculpture": "Kosala bikeko"
+  },
+  "kinds": {
+    "clayBody": "Mabele ya lima (pâte céramique)",
+    "slip": "Barbotine",
+    "engobe": "Engobe",
+    "castingSlip": "Barbotine ya kosopa",
+    "terraSigillata": "Terre sigillée"
+  },
+  "waterBases": {
+    "dry": "g mpo na 100 g ya kokauka",
+    "wet": "% ya mabele ya lima oyo ezali na mai"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Argile réfractaire",
+    "stonewareClay": "Mabele ya lima ya grès",
+    "earthenwareClay": "Mabele ya lima ya faïence to ya motane",
+    "plasticizer": "Bentonite to plastifiant mosusu",
+    "feldspar": "Feldspath",
+    "nephelineSyenite": "Néphéline syénite",
+    "silica": "Silice",
+    "talc": "Talc",
+    "wollastonite": "Wollastonite",
+    "grog": "Chamotte to molochite",
+    "refractory": "Kyanite, pyrophyllite to eloko mosusu ya réfractaire",
+    "deflocculant": "Défloculant",
+    "flocculant": "Floculant",
+    "other": "Mosusu"
+  },
+  "fitTests": {
+    "iwct": "Uta na 300 °F tee na mai ya glace (IWCT)",
+    "bwiw": "Uta na mai ya kotɔka tee na mai ya glace (BWIW)",
+    "pressure": "Cocotte-minute to autoclave",
+    "gbbt": "Momekano ya kogumba ya émail na pâte (GBBT)",
+    "other": "Momekano mosusu"
+  },
+  "fitResults": {
+    "passed": "Elongi",
+    "crazed": "Esali tressaillage",
+    "shivered": "Esali écaillage"
+  },
+  "summary": {
+    "shrinkage": "bokɛmi {value}%",
+    "absorption": "bomeli ya mai {value}%"
   },
   "materialSheet": {
     "heading": "Bilembo ya nzoto (fiche technique ya mabele / minéral)",
@@ -52,7 +124,7 @@
     "firingShrinkage": "Bokɛmi ya kotumba (%)",
     "totalShrinkage": "Bokɛmi mobimba (%)",
     "absorption": "Bomeli ya mai (%)",
-    "waterOfPlasticity": "Mai ya bopɛtɛɛ (plasticité) (%)",
+    "waterOfPlasticity": "Mai ya plasticité (%)",
     "density": "Densité spécifique ya kokauka"
   },
   "picker": {
@@ -89,7 +161,8 @@
     "compareBtn": "Kokanisa",
     "comparing": "Ezali kokokanisa",
     "removeCompare": "Longola {name} na bokokanisi",
-    "catalogHeading": "Tala {count} nyɔnsɔ ya mabele ya lima na etuluku ya pâte"
+    "catalogHeading": "Tala {count} nyɔnsɔ ya mabele ya lima na etuluku ya pâte",
+    "otherClass": "Mosusu"
   },
   "info": {
     "overviewHeading": "Botali ya mobimba",
@@ -286,7 +359,8 @@
     "saveFailed": "Ekokaki kobomba mabele oyo te.",
     "trashed": "Mabele ememami na Corbeille.",
     "deleteFailed": "Ekokaki komema mabele oyo na Corbeille te.",
-    "unsavedConfirm": "Ozali na mbongwana oyo ebombami te na mabele oyo. Kobima kozanga kobomba?"
+    "unsavedConfirm": "Ozali na mbongwana oyo ebombami te na mabele oyo. Kobima kozanga kobomba?",
+    "standardClay": "{name} (standard)"
   },
   "shared": {
     "kicker": "Pâte ya mabele ya lima oyo ekabolami",

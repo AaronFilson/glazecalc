@@ -222,3 +222,33 @@ Rows marked **show English** carry `{{en: ...}}` in guides (at first use per sec
 ## 3. Never translated
 
 Formulas (`SiO₂`, `Al₂O₃`, `B₂O₃`, etc.), cone numbers (`022` to `42`), mesh numbers (`80 mesh`, `200 mesh`, `-325 mesh`), units (`°C`, `°F`, `°Bé`, `g`, `kg`, `mg`, `µg`, `mL`, `L`, `mg/m³`, `%`, `ppm`, `kWh`, `lb`, `oz`), codes (`GHS`, `H350`, `H360FD`, `CAS`, `CLP`, `JIS R 8101`, `ISO 6486`), respirator classes (`N95`, `P100`, `FFP2`, `FFP3`, `HEPA`), trade names (`Orton`, `Seger`, `SK`, `Ferro 3134`, `Gerstley Borate`, `Kiln-Sitter`, `Glazecalc`), placeholders (`{name}`), tags (`<b>`, `<settings>`), and guide marks (`{{SG 1.45}}`, `{{2232 °F; 1222 °C}}`, `{#id}`, `:::orton`, `::poison-lines`, etc.).
+
+## Clay labels (2026-12)
+
+| English                               | Wolof                                              | Note                                                                                                                        |
+| ------------------------------------- | -------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| fired at cone (data sheet)            | cone bi ñu ko lakkee                               | Data-sheet heading. Native check.                                                                                           |
+| water of plasticity                   | ndoxu plastik                                      | As `materialSheet` and `workspace.waterHeading`. Native check.                                                              |
+| particle size, finer than 1 µm        | rëyaayu pàcc yi; pàcc yu gëna sew 1 µm             | As the records. Native check.                                                                                               |
+| dry strength                          | doole bu wow                                       | _wow_ (dry) as the clay file. No source / Native check.                                                                     |
+| density of the solids                 | diisaayu mbir yu dëgër                             | _diisaay_ (density) and _mbir yu dëgër_ (solids) as the records. Native check.                                              |
+| terra cotta                           | terakota                                           | As the clay guide.                                                                                                          |
+| red earthenware, white earthenware    | ban bu xonq bu suufe, ban bu weex bu suufe         | Short for 2.3 earthenware, as the clay guide's table. Native check.                                                         |
+| red clay                              | ban bu xonq                                        | Material class. Native check.                                                                                               |
+| flameware                             | këfi safara                                        | As the records. No source / Native check.                                                                                   |
+| sculpture                             | estati; defar estati (forming)                     | As the records. Native check.                                                                                               |
+| paper clay                            | ban ak kayit                                       | No source / Native check.                                                                                                   |
+| throwing, handbuilding                | tabax ci tour, tabax ak loxo                       | _tabax_ as the clay file and the clay guide. Native check.                                                                  |
+| slip casting, pressing, extruding     | tuur slip ci muul, bës ban ci muul, tabax ci masiŋ | _tuur ci muul_ as the chemistry, _bës_ (press) as the records, "tabax ci masiŋ" (extruded) as the clay guide. Native check. |
+| casting slip                          | slip bu ñuy tuur ci muul                           | As the clay file, chemistry, records and guides (2026-12). Native check.                                                    |
+| slip, engobe                          | slip, aŋgob                                        | As `kinds.*`; the records and glazing-basics follow (2026-12). Native check.                                                |
+| jiggering, jollying, terra sigillata  | jiggering, jollying, terra sigillata               | Kept. No source.                                                                                                            |
+| fire clay                             | ban bu àttan tàngoor (fire clay)                   | _àttan tàngoor_ (refractory) as the records. No source / Native check.                                                      |
+| plasticizer                           | plastifiyan                                        | As the chemistry and the records. Native check.                                                                             |
+| refractory, kyanite, pyrophyllite     | lu àttan tàngoor; kiyanit, pirofilit               | As the records. Native check.                                                                                               |
+| grog, molochite                       | samot, molochite                                   | Samot as `fields.grog`; molochite is a trade name.                                                                          |
+| ice water, boiling water              | ndoxu galaas, ndox muy bax                         | As the clay guide. Native check.                                                                                            |
+| pressure cooker                       | kokot minit (pressure cooker)                      | No source / Native check.                                                                                                   |
+| autoclave                             | otoklaaw                                           | As the clay guide.                                                                                                          |
+| bend test                             | nattu dëng                                         | _dëng_ (bow) as `vitrification.bowMm`. No source / Native check.                                                            |
+| passed, crazed, shivered (fit result) | jàll na, am na xar yu sew, tàkkali na              | As the clay guide and `recipeFit.warnFoodCrazed`. Native check.                                                             |

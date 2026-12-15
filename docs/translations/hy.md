@@ -466,3 +466,33 @@ From [terms.md](terms.md), unchanged:
 - **Materials by trade name:** Ferro and Vibrantz frits (3110, 3124, 3134, 3195, 3249), Fusion frits (F-19 and others), Potterycrafts P3124 and P3195, Custer feldspar (Custer Spar), G-200, G-200 EU, G-200 HP, Mahavir, Minspar 200, Kona F-4, Norflux, FFF, Gerstley Borate, Gillespie Borate, Laguna Borate, Portabor, EPK, Grolleg, Eckalite, Eckaglas, TWVA, HVAR, Zircopax, Superpax, Excelopax, Ultrox, Zircosil, Darvan, Volclay, Bentone, Vansil, NYAD, Alberta Slip, Albany slip, Bayferrox, Mason stains, AMACO.
 - **Sources, agencies and suppliers:** Glazy, Digitalfire, Ceramic Arts Network, Ceramics Monthly, HSE, OSHA, NIOSH, IARC, ECHA, FDA, CDC, EPA, NHS, COSHH, NEPSI, Safe Work Australia, WorkSafe New Zealand; Laguna, Potclays, Potterycrafts, Valentine Clays, Sibelco, Imerys, Walker Ceramics; poison services in `safety/en.json`.
 - **Placeholders and tags:** `{name}`, `{count}`, `{region}` and the rest, and `<b>`, `<settings>` and other tags.
+
+## Clay labels (2026-12)
+
+| English                              | Հայերեն                                                  | Note                                                                                                    |
+| ------------------------------------ | -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| fired at cone (data sheet)           | թրծման կոնուս                                            | Data-sheet heading; the cone number follows.                                                            |
+| water of plasticity                  | պլաստիկության ջուր                                       | Data-sheet heading, as `materialSheet.waterOfPlasticity`.                                               |
+| finer than 1 µm, finer than 2 µm     | 1 µm-ից մանր; 2 µm-ից մանր                               | Data-sheet headings.                                                                                    |
+| particle size                        | մասնիկների չափ                                           | Data-sheet heading, as records/hy.json; the sheet's own words beside it stay as printed.                |
+| dry strength                         | չոր ամրություն                                           | Data-sheet heading, as records/hy.json.                                                                 |
+| density of the solids                | պինդ մասնիկների խտություն                                | Data-sheet heading, in g/cm³; as `vitrification.solidsSg` (_չոր կավի պինդ մասնիկների SG_).              |
+| terra cotta (red earthenware)        | տերակոտա; կարմիր հախճապակի                               | Body class "Terra cotta or red earthenware"; _տերակոտա_ as the clay guide's table.                      |
+| white earthenware                    | սպիտակ հախճապակի                                         | Body class, as the clay guide's table.                                                                  |
+| flameware                            | կրակադիմացկուն խեցեղեն                                   | A body for cooking over a flame; kept apart from refractory (_հրակայուն_). No source. Native check.     |
+| paper clay                           | թղթային կավ                                              | No source. Native check.                                                                                |
+| sculpture                            | քանդակ (body class); քանդակագործություն (forming method) | "Sculpture or raku" → _Քանդակ կամ ռակու_.                                                               |
+| throwing, handbuilding               | անիվի վրա ձևավորում; ձեռքով ձևավորում                    | Forming methods, as `fields.forming` (_ձևավորման եղանակ_) and the clay guide. Native check.             |
+| slip casting; casting slip           | շլիքերով ձուլում; ձուլման շլիքեր                         | _ձուլման շլիքեր_ as the clay file, records and chemistry.                                               |
+| pressing                             | մամլում                                                  | Forming method; extruding is _էքստրուզիա_, never _մամլված_.                                             |
+| jiggering, jollying                  | շաբլոնով ձևավորում                                       | One forming method: a profile tool on a spinning plaster mould. No source. Native check.                |
+| extruding                            | էքստրուզիա                                               | As records/hy.json (_էքստրուզիոն_).                                                                     |
+| terra sigillata                      | տերա սիգիլատա                                            | The Latin name in Armenian script.                                                                      |
+| fire clay                            | հրակավ                                                   | As records/hy.json and hy.wikipedia.                                                                    |
+| stoneware clay, earthenware clay     | քարախեցի կավ; հախճապակյա կավ                             | As records/hy.json. "Earthenware or red clay" → _Հախճապակյա կամ կարմիր կավ_.                            |
+| plasticizer                          | պլաստիկացնող միջոց                                       | As records/hy.json and chemistry/hy.json, never _պլաստիֆիկատոր_.                                        |
+| grog; molochite                      | շամոտ; Molochite                                         | _շամոտ_ as `fields.grog`. Molochite is a trade name, kept in Latin.                                     |
+| kyanite, pyrophyllite                | կիանիտ; պիրոֆիլիտ                                        | As records/hy.json.                                                                                     |
+| pressure cooker, autoclave           | ճնշման կաթսա; ավտոկլավ                                   | Glaze-fit test. _ավտոկլավ_ as the clay guide. No source. Native check.                                  |
+| glaze-body bend test (GBBT)          | ջնարակի և զանգվածի ծալման փորձարկում (GBBT)              | IWCT, BWIW and GBBT keep their names; _ծալման_ as "bending face" (2.10).                                |
+| fit result: passed, crazed, shivered | անցած; մազանոթային ճաքերով; շերտազատված                  | As the clay file's _անցած_ and _շերտազատված_; crazed follows the glossary (2.5), in the clay guide too. |

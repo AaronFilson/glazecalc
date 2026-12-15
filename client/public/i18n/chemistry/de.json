@@ -31,7 +31,7 @@
   "molecular-weight-low": "Das Molekulargewicht von {material} ({molecularWeight}) ist kleiner als das Gewicht seiner gebrannten Oxide ({firedWeight}) und ergibt daher keinen Glühverlust: Prüfen Sie die Formel und das Molekulargewicht.",
   "body-expansion-quartz": "Die Wärmeausdehnung ({expansion} × 10⁻⁶/°C) zählt jedes Oxid als Glas. Eine Tonmasse behält einen Teil ihrer Kieselsäure als Quarz und kann Cristobalit bilden, die sich weit stärker ausdehnen, sodass die tatsächliche Ausdehnung höher liegt: Vergleichen Sie Tonmassen damit, aber testen Sie den Glasursitz.",
   "body-unclassified-materials": "Nicht klassifizierte Rohstoffe ({materials}) zählen als nicht plastisch, bis ihnen eine Rohstoffklasse zugewiesen wird.",
-  "body-porcelain-low-silica": "Porzellanmassen mit weniger als etwa {min} % zugesetzter Kieselsäure ({silica} %) neigen bei Glasuren zu Haarrissen; testen Sie den Glasursitz.",
+  "body-porcelain-low-silica": "Porzellanmassen mit weniger als etwa {min} % zugesetztem Quarz ({silica} %) neigen bei Glasuren zu Haarrissen; testen Sie den Glasursitz.",
   "body-drying-shrinkage-high": "Die Trockenschwindung ({shrinkage} %) liegt über {max} %, wo das Risiko für Risse und Verziehen steigt.",
   "body-casting-plastic-range": "Der Anteil plastischer Tone ({plastic} %) liegt außerhalb des üblichen Gießschlicker-Bereichs von {low}–{high} %.",
   "body-casting-bentonite-high": "Quellfähiger Plastifizierer ({plasticizer} %) überschreitet {max} %, was einen Gießschlicker thixotrop machen und den Ausguss verlangsamen kann."

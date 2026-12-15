@@ -39,7 +39,79 @@
     "dryingShrinkage": "Retração de secagem",
     "firingShrinkage": "Retração de cozedura",
     "totalShrinkage": "Retração total",
-    "absorption": "Absorção de água"
+    "absorption": "Absorção de água",
+    "firedAtCone": "Cozido ao cone",
+    "waterOfPlasticity": "Água de plasticidade",
+    "finer1um": "Partículas com menos de 1 µm",
+    "finer2um": "Partículas com menos de 2 µm",
+    "mesh": "Granulometria",
+    "dryStrength": "Resistência em seco",
+    "density": "Massa volúmica dos sólidos",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terracota ou barro vermelho",
+    "whiteEarthenware": "Faiança branca",
+    "stoneware": "Grés",
+    "porcelain": "Porcelana",
+    "flameware": "Pasta para ir ao lume",
+    "sculptureOrRaku": "Escultura ou raku",
+    "paperClay": "Argila de papel"
+  },
+  "forming": {
+    "throwing": "Torneamento",
+    "handbuilding": "Modelação manual",
+    "casting": "Enchimento com barbotina",
+    "pressing": "Prensagem",
+    "jiggering": "Calibragem",
+    "extruding": "Extrusão",
+    "sculpture": "Escultura"
+  },
+  "kinds": {
+    "clayBody": "Pasta cerâmica",
+    "slip": "Barbotina",
+    "engobe": "Engobe",
+    "castingSlip": "Barbotina de enchimento",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g por 100 g em seco",
+    "wet": "% da argila húmida"
+  },
+  "materialClasses": {
+    "ballClay": "Argila inglesa (ball clay)",
+    "kaolin": "Caulino",
+    "fireClay": "Argila refratária",
+    "stonewareClay": "Argila de grés",
+    "earthenwareClay": "Argila de faiança ou barro vermelho",
+    "plasticizer": "Bentonite ou outro plastificante",
+    "feldspar": "Feldspato",
+    "nephelineSyenite": "Nefelina sienita",
+    "silica": "Sílica",
+    "talc": "Talco",
+    "wollastonite": "Wollastonite",
+    "grog": "Chamote ou molochite",
+    "refractory": "Cianite, pirofilite ou material refratário",
+    "deflocculant": "Desfloculante",
+    "flocculant": "Floculante",
+    "other": "Outra"
+  },
+  "fitTests": {
+    "iwct": "De 300 °F para água gelada (IWCT)",
+    "bwiw": "De água a ferver para água gelada (BWIW)",
+    "pressure": "Panela de pressão ou autoclave",
+    "gbbt": "Teste de flexão pasta-vidrado (GBBT)",
+    "other": "Outro teste"
+  },
+  "fitResults": {
+    "passed": "Aprovado",
+    "crazed": "Fendilhado",
+    "shivered": "Descascado"
+  },
+  "summary": {
+    "shrinkage": "retração {value}%",
+    "absorption": "absorção {value}%"
   },
   "materialSheet": {
     "heading": "Propriedades físicas (ficha técnica de argila / mineral)",
@@ -89,7 +161,8 @@
     "compareBtn": "Comparar",
     "comparing": "A comparar",
     "removeCompare": "Remover «{name}» da comparação",
-    "catalogHeading": "Explorar todas as {count} argilas por classe de pasta"
+    "catalogHeading": "Explorar todas as {count} argilas por classe de pasta",
+    "otherClass": "Outras"
   },
   "info": {
     "overviewHeading": "Resumo",
@@ -271,9 +344,9 @@
     "waterAmount": "Água (%)",
     "waterBasis": "Base de cálculo da água",
     "sgTarget": "SG pretendida",
-    "addSlipStep": "Adicionar passo de defloculação / barbotina",
+    "addSlipStep": "Adicionar passo de desfloculação / barbotina",
     "stepDate": "Data",
-    "stepDefloc": "Defloculante",
+    "stepDefloc": "Desfloculante",
     "stepWater": "Água adicionada",
     "stepSg": "SG medida",
     "shareHeading": "Ligação de partilha só de leitura",
@@ -286,7 +359,8 @@
     "saveFailed": "Não foi possível guardar esta argila.",
     "trashed": "Argila movida para o Lixo.",
     "deleteFailed": "Não foi possível mover esta argila para o Lixo.",
-    "unsavedConfirm": "Tem alterações por guardar nesta argila. Sair sem guardar?"
+    "unsavedConfirm": "Tem alterações por guardar nesta argila. Sair sem guardar?",
+    "standardClay": "{name} (padrão)"
   },
   "shared": {
     "kicker": "Pasta cerâmica partilhada",

@@ -214,3 +214,34 @@ HEPA, FFP2/FFP3, N95, GHS codes**; Glazecalc.
    report is the clean way).
 2. **ẹ (honorific) for "you"**: chosen. Confirm.
 3. **glaze, kiln, cone** as English loans with glosses: confirm.
+
+## Clay labels (2026-12)
+
+| English                               | Yorùbá                                       | Note                                                                                                                                    |
+| ------------------------------------- | -------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| shrinkage                             | ìdínkù                                       | As the clay file and the clay guide. **Native check**                                                                                   |
+| water absorption                      | fífà omi mu; in the summary line _fífà omi_  | As the clay file and the root. **Native check**                                                                                         |
+| water of plasticity                   | omi ìrọ̀rùn ìṣẹ̀dá                             | As `materialSheet.waterOfPlasticity`. **Native check**                                                                                  |
+| particle, particle size               | kúlú; ìtóbi kúlú                             | _kúlú_ as `vitrification.solidsSg`, the clay guide and the records (not _èèrún_; the dust-hazard record still has it). **Native check** |
+| finer than 1 µm                       | kúlú tí ó kéré ju 1 µm lọ                    | Particles smaller than. **Native check**                                                                                                |
+| dry strength                          | agbára gbígbẹ                                | As the records. **Native check**                                                                                                        |
+| density of the solids                 | ìkìmọ́lẹ̀ àwọn kúlú                            | _ìkìmọ́lẹ̀_ as the clay file, the root and the records (not _ìwọ̀n ìṣọ̀kan_). **Native check**                                              |
+| fired at cone                         | cone tí a sun dé                             | Data-sheet heading. **Native check**                                                                                                    |
+| standard (clay)                       | àjùmọ̀lò                                      | As _Àwọn amọ̀ àjùmọ̀lò_.                                                                                                                  |
+| clay body                             | àdàpọ̀ amọ̀                                    | As the clay file (`newClayHeading`, `import.saveAsClay`). **Native check**                                                              |
+| red, white earthenware                | earthenware pupa; earthenware funfun         | The clay guide's table: "Earthenware funfun"; "Terra cotta" stays. **Native check**                                                     |
+| flameware                             | flameware                                    | Loan, like stoneware; not _ohun èlò iná_ (low-fire ware).                                                                               |
+| sculpture                             | mímọ ère                                     | Body class "Mímọ ère tàbí raku". **Native check**                                                                                       |
+| paper clay                            | amọ̀ oníwèé                                   | **Native check**                                                                                                                        |
+| throwing; handbuilding                | mímọ lórí kẹ̀kẹ́; mímọ pẹ̀lú ọwọ́                | As the clay guide. **Native check**                                                                                                     |
+| slip casting; pressing                | dídà slip sínú mọ́ọ̀dì; títẹ̀ sínú mọ́ọ̀dì        | _mọ́ọ̀dì_ as the records' plaster moulds. **Native check**                                                                                |
+| extruding                             | fífún jáde (extruding)                       | The records' _fún (extrude)_, the clay guide's _tí a fún jáde (extruded)_; never _tẹ̀ jáde_, the app's "Print". **Native check**         |
+| jiggering, jollying                   | jiggering, jollying                          | Loans.                                                                                                                                  |
+| casting slip, engobe, terra sigillata | casting slip, engobe, terra sigillata        | Loans, as the clay file.                                                                                                                |
+| fire clay                             | fireclay                                     | Loan, as the records.                                                                                                                   |
+| plasticizer                           | ohun tí ń mú amọ̀ rọ̀                          | As the chemistry file and the records. **Native check**                                                                                 |
+| refractory (material)                 | ohun tí ó le sí iná                          | As the records' _le sí iná_ (not _kojú iná_, _kojú ooru_). **Native check**                                                             |
+| ice water; boiling water              | omi yìnyín; omi tí ń hó                      | As the clay guide.                                                                                                                      |
+| pressure cooker                       | ìkòkò ìfúnpá                                 | _ìfúnpá_ as the guide's steam pressure. **Native check**                                                                                |
+| bend test                             | ìdánwò títẹ̀                                  | _títẹ̀_ as the clay file's "bow". **Native check**                                                                                       |
+| fit result: passed, crazed, shivered  | ó yọrí sí rere; ó ṣe crazing; ó ṣe shivering | As the clay file's benchmarks and the guide.                                                                                            |

@@ -725,17 +725,17 @@
       "semi-matte": "yarımmat",
       "bright": "parlaq",
       "underfired": "az bişmiş",
-      "crazed": "çatlı"
+      "crazed": "xırda çatlamış"
     },
     "at": "Bu şir — SiO₂ {silica} və Al₂O₃ {alumina} (nisbət {ratio}) — {region} sahəsindədir.",
-    "inCrazed": "O, Stullun şirlərinin çatladığı sahədədir.",
+    "inCrazed": "O, Stullun şirlərinin xırda çatladığı sahədədir.",
     "offChart": "Bu şir — SiO₂ {silica} və Al₂O₃ {alumina} (nisbət {ratio}) — diaqramdan kənardadır.",
     "unclassified": "Bu şirin — SiO₂ {silica} və Al₂O₃ {alumina} (nisbət {ratio}) — Stullun sahələrinin heç birindən az alüminium oksidi var, buna görə diaqram səthinin necə olacağını demir.",
     "noPoint": "Həm silisium dioksid, həm də alüminium oksid olmadan qeyd ediləcək nöqtə yoxdur.",
     "keyPoint": "Nöqtə: bu şir.",
     "keyBright": "Nöqtəli xətt: Stullun şirlərinin ən parlaq olduğu yer.",
     "keyLimits": "Qırıq xətlər və kölgələmə: {name} dəstinin silisium dioksid və alüminium oksid diapazonları.",
-    "keyCrazed": "Ştrixləmə: çatların yarandığı yer.",
+    "keyCrazed": "Ştrixləmə: xırda çatların yarandığı yer.",
     "note": "Proqnoz deyil, bələdçidir. R. T. Stull (Transactions of the American Ceramic Society, 1912) təxminən 11 nömrəli konusda 0,3 K₂O və 0,7 CaO sabit əridicilərlə bişirmişdi; digər əridicilər və bişirmələr sahələri dəyişdirir və yalnız az bişdiyi üçün mat olan şir yenə də parlaq kimi düşə bilər. Sahələr Glazy-nin çəkdiyi kimidir."
   },
   "slurry": {

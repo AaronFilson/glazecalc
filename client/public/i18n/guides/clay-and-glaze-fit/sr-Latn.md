@@ -36,12 +36,12 @@ Podatak proizvođača o ukupnom skupljanju pretpostavlja određeni udeo vode, na
 Table: Uobičajeni rasponi upijanja vode po klasi keramičke mase
 Label: Uobičajeno upijanje vode po klasi gline
 
-| Klasa mase         | Uobičajeno upijanje vode | Praktično značenje za upotrebno posuđe                   |
-| ------------------ | -----------------------: | -------------------------------------------------------- |
-| Porcelan           |                  0–0,5 % | Potpuno sinterovan, gust, poluproziran kada je tanak     |
-| Kamenina           |                0,5–2,5 % | Sinterovana; ispod ~2 % je standard za svakodnevne šolje |
-| Bela zemljana masa |                   8–15 % | Porozna; potpuno zavisi od cele glazure bez pucanja      |
-| Terakota           |                   6–15 % | Porozna; saksije i keramika za niske temperature         |
+| Klasa mase             | Uobičajeno upijanje vode | Praktično značenje za upotrebno posuđe                   |
+| ---------------------- | -----------------------: | -------------------------------------------------------- |
+| Porcelan               |                  0–0,5 % | Potpuno sinterovan, gust, poluproziran kada je tanak     |
+| Kamenina               |                0,5–2,5 % | Sinterovana; ispod ~2 % je standard za svakodnevne šolje |
+| Bela zemljana keramika |                   8–15 % | Porozna; potpuno zavisi od cele glazure bez pucanja      |
+| Terakota               |                   6–15 % | Porozna; saksije i keramika za niske temperature         |
 
 ### Zamka glina za „kupu 5–10”
 

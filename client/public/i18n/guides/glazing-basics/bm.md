@@ -129,7 +129,7 @@ Gafe kɔrɔw bɛ jatebɔ nin kɛ ni bolo ye, ni **molecular girinya** (fɛn wali
 
 ## Danw ani Stull tabili {#stull-chart}
 
-**Stull tabili** {{en: Stull chart}} ye glaze-w karti ye. Sira fila b’a la, fila bɛɛ ka bɔ unity fɔrimili la: silica (SiO₂) duguma fɛ ani alumina (Al₂O₃) kɛrɛ fɛ ka taa sanfɛ. Glaze kelen-kelen bɛɛ ye yɔrɔ kelen (point) ye. Karti tilalen bɛ yɔrɔw la, i n’a fɔ manamanabali (matte), manamanalen (bright / glossy), jɛnibali (underfired) ani faralen (crazed). Glazecalc ka [glaze kɛcogo sɛbɛn](/recipe) bɛ i ka glaze ci a kan.
+**Stull tabili** {{en: Stull chart}} ye glaze-w karti ye. Sira fila b’a la, fila bɛɛ ka bɔ unity fɔrimili la: silica (SiO₂) duguma fɛ ani alumina (Al₂O₃) kɛrɛ fɛ ka taa sanfɛ. Glaze kelen-kelen bɛɛ ye yɔrɔ kelen (point) ye. Karti tilalen bɛ yɔrɔw la, i n’a fɔ manamanabali (matte), manamanalen (bright / glossy), jɛnibali (underfired) ani crazing kɛlen (crazed). Glazecalc ka [glaze kɛcogo sɛbɛn](/recipe) bɛ i ka glaze ci a kan.
 
 ::stull-chart
 
@@ -137,7 +137,7 @@ R. T. Stull ye tabili dilan ka bɔ kɔrɔbɔliw la a ye minnu bɔ san 1912. A y�
 
 I ka glaze ka teli ka danfara. Boron, flux wɛrɛw ani cone sumalenw bɛɛ bɛ yɔrɔw yɛlɛma. San 2025 Ceramics Monthly sɛbɛn dɔ ye cone 6 glaze dɔ kɔrɔbɔ min yɛlɛnna ni borate-w ye ani nɛgɛ caman b’a la. Tabili y’a bila i n’a fɔ crazed, matte ani underfired. Tiɲɛ na a yɛlɛnna ka dafa, a tun ye satin ye wa a ma craze. Sɛbɛnbagaw b’a fɔ ko glaze minnu bɛ ni borate-w ye, u tɛ ci ka ɲɛ tabili kan. O la baara kɛ ni yɔrɔw ye i n’a fɔ lasɔmini, jatebɔ sɛbɛ tɛ.
 
-**Crazed** yɔrɔ ye Stull yɛrɛ ka kɔrɔbɔliw crazed yɔrɔ ye, a yɛrɛ ka bɔgɔ kan. A t’a fɔ i ye i ka glaze bɛ bɛn i ka bɔgɔ sɛbɛ ma cogo minna. Crazing bɛ bɔ glaze ni bɔgɔ fila bɛɛ ka **funteni bonya-dɔgɔya** {{en: thermal expansion}} la. Glazecalc ka bonya-dɔgɔya nimɔrɔ b’i dɛmɛ ka glaze-w suma ɲɔgɔn na, wa kɔrɔbɔli sɛbɛ de bɛ kiti tɛgɛ: galasi-ji kɔrɔbɔli min bɛ [Glaze bɛnkan ni kɔɔw](/guides/glazing-basics#fit-and-defects) kɔnɔ.
+**Crazing kɛlen** yɔrɔ ye Stull yɛrɛ ka kɔrɔbɔliw crazed yɔrɔ ye, a yɛrɛ ka bɔgɔ kan. A t’a fɔ i ye i ka glaze bɛ bɛn i ka bɔgɔ sɛbɛ ma cogo minna. Crazing bɛ bɔ glaze ni bɔgɔ fila bɛɛ ka **funteni bonya-dɔgɔya** {{en: thermal expansion}} la. Glazecalc ka bonya-dɔgɔya nimɔrɔ b’i dɛmɛ ka glaze-w suma ɲɔgɔn na, wa kɔrɔbɔli sɛbɛ de bɛ kiti tɛgɛ: galasi-ji kɔrɔbɔli min bɛ [Glaze bɛnkan ni kɔɔw](/guides/glazing-basics#fit-and-defects) kɔnɔ.
 
 **Danfɔrimiliw (Limit formulas)** {{en: limit formula}} ye baarakɛminɛn wɛrɛ ye ɲininkali kelen kama: silica, alumina ani flux-w hakɛ yɔrɔw glaze sabatilenw kama cone dɔ la. [Dumuni lafiya](/guides/glazing-basics#food-safety) b’u ɲɛfɔ, ani mun na u tɛ fɛn si tiɲɛtigiya u kelen.
 

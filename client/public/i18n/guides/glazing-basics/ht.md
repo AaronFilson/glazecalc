@@ -32,7 +32,7 @@ Yon resèt bay lis materyèl brit yo, tankou feldspat, kalsyòm kabonat ak kaole
 
 ### Kouch ak sechaj
 
-**Barbotin** se ajil ki sispann nan dlo, pou koule nan mwazi, kole moso oswa dekore. Yon **angòb** se yon kouch ki sanble ak barbotin, souvan gen koulè, ak plis materyèl ki pa ajil. Yon **sou-emay** se dekorasyon ak barbotin koulè oswa oksid, ki anjeneral kouvri ak yon emay klè.
+**Ajil likid** se ajil ki sispann nan dlo, pou koule nan moul, kole moso oswa dekore. Yon **angòb** se yon kouch ki sanble ak ajil likid, souvan gen koulè, ak plis materyèl ki pa ajil. Yon **sou-emay** se dekorasyon ak ajil likid koulè oswa oksid, ki anjeneral kouvri ak yon emay klè.
 
 Pyès ki poko kwit se **pyès kri** {{en: greenware}} (sous yo pa dakò sou si mo a kouvri tout pyès ki poko kwit oswa sèlman pyès ki sèk). Pandan li ap seche li vin **di tankou kwi**, rèd men yon ti jan imid, etap pou taye ak mete manch; apre sa **sèk nèt**, san okenn dlo lib ki rete, trè frajil epi pare pou kwit.
 
@@ -446,8 +446,8 @@ Silis (SiO₂)
 Rapò silis sou alimin
 : Silis divize pa alimin nan fòmil inite a: pi wo gen tandans vè briyan, pi ba vè mat.
 
-Barbotin ak angòb
-: Ajil nan dlo; yon angòb se yon kouch ki sanble ak barbotin ak plis materyèl ki pa ajil.
+Ajil likid ak angòb
+: Ajil nan dlo; yon angòb se yon kouch ki sanble ak ajil likid ak plis materyèl ki pa ajil.
 
 Dansite espesifik (SG)
 : Pwa yon melanj likid konpare ak menm volim dlo a.
@@ -462,7 +462,7 @@ Tiksotropi
 : Koule lè li brase, fikse an yon jèl mou lè li trankil.
 
 Sou-emay
-: Dekorasyon ak barbotin koulè oswa oksid, anjeneral anba yon emay klè.
+: Dekorasyon ak ajil likid koulè oswa oksid, anjeneral anba yon emay klè.
 
 Fòmil molekilè inite (UMF, fòmil Seger)
 : Oksid yon emay kòm kantite molekil, ajiste pou fondan yo adisyone fè 1.

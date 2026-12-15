@@ -269,16 +269,16 @@
   "stull": {
     "title": "Stull chart: silica kumpara sa alumina sa unity formula",
     "regions": {
-      "unfused": "unfused",
+      "unfused": "hindi natunaw",
       "matte": "matte",
       "semi-matte": "semi-matte",
       "bright": "bright",
       "underfired": "underfired",
-      "crazed": "crazed"
+      "crazed": "nagka-crazing"
     },
     "keyBright": "Tuldok na linya: kung saan pinakamaliwanag ang mga glaze ni Stull.",
-    "keyCrazed": "Mga guhit: kung saan nagkaroon sila ng crazing.",
+    "keyCrazed": "Mga guhit: kung saan sila nagka-crazing.",
     "note": "Gabay, hindi hula. Si R. T. Stull (Transactions of the American Ceramic Society, 1912) ay nagpaputok sa humigit-kumulang cone 11, na may mga flux na naka-fix sa 0.3 K₂O at 0.7 CaO; ang ibang flux at iba pang pagpapaputok ay nagpapalipat ng mga rehiyon, at ang glaze na matte dahil lang sa kulang na pagpapaputok ay maaari pa ring lumabas na bright. Ang mga rehiyon ay ayon sa pagguhit ng Glazy.",
-    "inGuide": "Silica (SiO₂) sa pahalang, mula mga 1 hanggang 7, at alumina (Al₂O₃) pataas, mula 0 hanggang 1, pareho mula sa unity formula. Ang mga wedge ay lumalawak mula sa kaliwa: unfused sa itaas kaliwa, pagkatapos matte, at pagkatapos semi-matte. Ang walang guhit na bahagi sa kanan nila ay bright, at ang tuldok na linya roon ay kung saan pinakamaliwanag ang mga glaze ni Stull. Nasa kanang ibaba ang underfired, na may kaunting alumina at maraming silica. Ang mga guhit, mababa sa chart at sa kaliwang gilid nito, ay kung saan nagka-crazing ang kanyang mga test."
+    "inGuide": "Silica (SiO₂) sa pahalang, mula mga 1 hanggang 7, at alumina (Al₂O₃) pataas, mula 0 hanggang 1, pareho mula sa unity formula. Ang mga wedge ay lumalawak mula sa kaliwa: hindi natunaw sa itaas kaliwa, pagkatapos matte, at pagkatapos semi-matte. Ang walang guhit na bahagi sa kanan nila ay bright, at ang tuldok na linya roon ay kung saan pinakamaliwanag ang mga glaze ni Stull. Nasa kanang ibaba ang underfired, na may kaunting alumina at maraming silica. Ang mga guhit, mababa sa chart at sa kaliwang gilid nito, ay kung saan nagka-crazing ang kanyang mga test."
   }
 }

@@ -24,15 +24,15 @@ Recette etángaka biloko ya mobesu, lokola feldspath ({{en: feldspar}}), whiting
 
 **Nzoto ya mabele ya lima** ({{en: clay body}}) ezali mabele ya lima oyo mbɛki esalami na yango. Ezali na mitindo misato ya ntina.
 
-- **Mabele ya pɛtɛɛ (earthenware)**: nzoto ya molunge ya nse, pene na cône 06–02, oyo ezali na madusu mike na ba cônes ya nse mpe ekómaka ya kokangama koleka ntango etumbami mɔtɔ koleka. Mbala mingi ya motane to ya mwindo (buff), esɛngaka émail mpo na kokanga mai.
+- **Faïence (earthenware)**: nzoto ya molunge ya nse, pene na cône 06–02, oyo ezali na madusu mike na ba cônes ya nse mpe ekómaka ya kokangama koleka ntango etumbami mɔtɔ koleka. Mbala mingi ya motane to ya mwindo (buff), esɛngaka émail mpo na kokanga mai.
 - **Grès (stoneware)**: nzoto ya molunge ya kati tii ya likolo, pene na cône 5–10, oyo ekomaka vitrifiée to pene na yango.
 - **Porcelaine**: nzoto ya mpɛmbɛ oyo ezali na kaolin mingi, mbala mingi elekisaka mwinda. Mingi ya porcelaine ezali ya molunge ya likolo, kasi ezali mpe na ba porcelaines ya cône 6.
 
-**Vitrifiée** elingi koloba lokola talatala mpe ezangi madusu; **vitrification** ezali nzoto oyo ekomaka bongo ntango ezali kotumbama. Basali mbɛki ya UK bakataka ndelo na molunge na esika na yango: grès etumbamaka likolo ya {{2192 °F; 1200 °C}}, mabele ya pɛtɛɛ na nse. Molunge ya kati, cône 5–6, ekweaka kaka na ngambo moko to mosusu ya ndelo yango.
+**Vitrifiée** elingi koloba lokola talatala mpe ezangi madusu; **vitrification** ezali nzoto oyo ekomaka bongo ntango ezali kotumbama. Basali mbɛki ya UK bakataka ndelo na molunge na esika na yango: grès etumbamaka likolo ya {{2192 °F; 1200 °C}}, faïence na nse. Molunge ya kati, cône 5–6, ekweaka kaka na ngambo moko to mosusu ya ndelo yango.
 
 ### Mabenga mpe kokauka
 
-**Engobe ya mai (slip)** ezali mabele ya lima ekangami na mai, mpo na kosopa na moule, kokangisa to kokɛma. **Engobe** ezali libenga lokola slip, mbala mingi ya langi, na biloko mingi oyo ezali mabele ya lima te. **Engobe ya nse (underglaze)** ezali bokɛmi ya slip ya langi to ya oxyde, oyo mbala mingi ezipami na émail ya polele.
+**Barbotine (slip)** ezali mabele ya lima ekangami na mai, mpo na kosopa na moule, kokangisa to kokɛma. **Engobe** ezali libenga lokola barbotine, mbala mingi ya langi, na biloko mingi oyo ezali mabele ya lima te. **Engobe ya nse (underglaze)** ezali bokɛmi ya barbotine ya langi to ya oxyde, oyo mbala mingi ezipami na émail ya polele.
 
 Biloko oyo etumbami naino te ezali **biloko ya mobesu (greenware)** ({{en: greenware}}) (mikanda eyokani te soki liloba yango ezipaka biloko nyonso oyo etumbami te to kaka oyo ekauki). Ntango ezali kokauka ekomaka **makasi lokola poso (leather-hard)**, ya makasi kasi mwa pɔtɔpɔtɔ, etambe mpo na kopalola mpe makoko; na nsima **ekauki lokola mokuwa (bone dry)**, ezangi mai ya polele etikali, ya kobukana noki mpe elengami mpo na kotumba.
 
@@ -64,11 +64,11 @@ Ba nimero ya cône etambolaka uta na 022 kino 42. Zéro ya liboso elakisaka mol�
 Table: Bandelo ya botumbi: ba cônes ya Orton ya kotɛlɛma yango moko na {{108 °F; 60 °C}} na ngonga moko
 Label: Bandelo ya botumbi
 
-| Ndelo             | Ba cônes |        °F |        °C | Esalelamaka mpo na                   |
-| ----------------- | -------- | --------: | --------: | ------------------------------------ |
-| Molunge ya nse    | 06–04    | 1828–1945 |  998–1063 | Ba émail ya mabele ya pɛtɛɛ; biscuit |
-| Molunge ya kati   | 5–6      | 2167–2232 | 1186–1222 | Grès mpe porcelaine                  |
-| Molunge ya likolo | 9–10     | 2300–2345 | 1260–1285 | Grès mpe porcelaine                  |
+| Ndelo             | Ba cônes |        °F |        °C | Esalelamaka mpo na           |
+| ----------------- | -------- | --------: | --------: | ---------------------------- |
+| Molunge ya nse    | 06–04    | 1828–1945 |  998–1063 | Ba émail ya faïence; biscuit |
+| Molunge ya kati   | 5–6      | 2167–2232 | 1186–1222 | Grès mpe porcelaine          |
+| Molunge ya likolo | 9–10     | 2300–2345 | 1260–1285 | Grès mpe porcelaine          |
 
 > [!NOTE]
 > Pesa nkombo mpe programma ba botumbi na yo na cône, mpe talela molunge lokola pene pene. **Cône témoin** ({{en: witness cone}}) likolo ya etagɛrɛ kati na bambɛki, to **liboke ya ba cônes** ({{en: cone pack}}) ya misato (cône ya kotambwisa, ya botumbi mpe ya kokɛngɛla), elakisaka mosala ya molunge oyo bambɛki na yo ezwaki mpenza.
@@ -285,7 +285,7 @@ Putulu ya émail esangisami na mai ezali **pɔtɔpɔtɔ** ({{en: slurry}}). **De
 
 Mikano ekeseni na mokanda. Digitalfire etyaka ba émail ya kozindisa na 1,40–1,50 mpe ba émail ya kopakola na pinceau ya zando na 1,25–1,55, ntango Potclays epesaka 1,71–1,81 mpo na pinceau mpe 1,71 mpo na kopupula. Toli na biso: zindisa na pene na 1,45 na émail ekangami mwa moke gel, landa étiquette mpo na émail ya pinceau, mpe koma oyo esalaka.
 
-**Flocculant** ({{en: flocculant}}) (mungwa ya Epsom, vinaigre to chlorure ya calcium) ekangaka pɔtɔpɔtɔ mwa moke lokola gel, ekomisaka yango **thixotropique** ({{en: thixotropy}}): etambolaka ntango ebalolami mpe efandaka ntango etɛlɛmi kimya, mpo na «kozipama ya émail ya ndenge moko, kozanga matanga». **Déflocculant** ({{en: deflocculant}}) (silicate de sodium to Darvan) esalaka yango pɛtɛɛ. [Ndenge ya kosala émail](/guides/making-a-glaze) elobeli kosangisa mpe kobongisa.
+**Floculant** ({{en: flocculant}}) (mungwa ya Epsom, vinaigre to chlorure ya calcium) ekangaka pɔtɔpɔtɔ mwa moke lokola gel, ekomisaka yango **thixotropique** ({{en: thixotropy}}): etambolaka ntango ebalolami mpe efandaka ntango etɛlɛmi kimya, mpo na «kozipama ya émail ya ndenge moko, kozanga matanga». **Défloculant** ({{en: deflocculant}}) (silicate de sodium to Darvan) esalaka yango pɛtɛɛ. [Ndenge ya kosala émail](/guides/making-a-glaze) elobeli kosangisa mpe kobongisa.
 
 ### Kotia émail likolo
 
@@ -356,13 +356,13 @@ Devitrification (dévitrification)
 Dunting (kopasuka na molunge/malili)
 : Mipaso na mbɛki uta na mpasi ya kopɔla to kopesa mɔtɔ, mbala mingi na mbongwana ya quartz, {{1063 °F; 573 °C}}.
 
-Earthenware (mabele ya pɛtɛɛ)
+Earthenware (faïence)
 : Nzoto ya molunge ya nse (pene na cône 06–02), na madusu mike na ba cônes ya nse mpe ekangami makasi koleka ntango etumbami mɔtɔ koleka.
 
 Feldspar (feldspath)
 : Minéral epesaka monyangwisi ya alcali na alumine mpe silice: potasse, soude to syénite néphélinique.
 
-Flocculant and deflocculant (flocculant mpe déflocculant)
+Flocculant and deflocculant (floculant mpe défloculant)
 : Biloko ya kobakisa oyo ekangaka pɔtɔpɔtɔ lokola gel (mungwa ya Epsom, vinaigre) to esalaka yango pɛtɛɛ (silicate de sodium, Darvan).
 
 Flux (monyangwisi)
@@ -446,8 +446,8 @@ Silica (SiO₂)
 Silica to alumina ratio (rapport silice sur alumine)
 : Silice ekabolami na alumine na formule unitaire: likolo ekendaka epai ya kongɛnga, nse epai ya mat.
 
-Slip and engobe
-: Mabele ya lima na kati ya mai; engobe ezali libenga lokola slip na biloko mingi oyo ezali mabele ya lima te.
+Slip and engobe (barbotine mpe engobe)
+: Mabele ya lima na kati ya mai; engobe ezali libenga lokola barbotine na biloko mingi oyo ezali mabele ya lima te.
 
 Specific gravity (densité relative, SG)
 : Kilo ya pɔtɔpɔtɔ ekokanisami na bonene kaka moko ya mai.
@@ -462,7 +462,7 @@ Thixotropy (thixotropie)
 : Kotambola ntango ebalolami, kokangama ekoma gel ya pɛtɛɛ ntango etɛlɛmi kimya.
 
 Underglaze (engobe ya nse)
-: Bokɛmi ya slip ya langi to oxyde, mingi mingi na nse ya émail ya polele.
+: Bokɛmi ya barbotine ya langi to oxyde, mingi mingi na nse ya émail ya polele.
 
 Unity molecular formula (formule moléculaire unitaire, UMF, formule ya Seger)
 : Ba oxyde ya émail lokola mitango ya ba molécules, emekami mpo banyangwisi ebakisama tii 1.

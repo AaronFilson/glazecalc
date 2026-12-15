@@ -39,7 +39,79 @@
     "dryingShrinkage": "سُکن دا سکڑاؤ",
     "firingShrinkage": "پکائی دا سکڑاؤ",
     "totalShrinkage": "کل سکڑاؤ",
-    "absorption": "پانی دا جذب"
+    "absorption": "پانی دا جذب",
+    "firedAtCone": "پکائی دا مخروط",
+    "waterOfPlasticity": "لچک دا پانی",
+    "finer1um": "1 µm توں باریک",
+    "finer2um": "2 µm توں باریک",
+    "mesh": "ذریاں دا سائز",
+    "dryStrength": "خشک مضبوطی",
+    "density": "ٹھوس مادے دی کثافت",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "ٹیراکوٹا یا لال سفال",
+    "whiteEarthenware": "سفید سفال",
+    "stoneware": "سٹون ویئر",
+    "porcelain": "چینی مٹی",
+    "flameware": "فلیم ویئر",
+    "sculptureOrRaku": "مجسمہ سازی یا راکو",
+    "paperClay": "پیپر کلے"
+  },
+  "forming": {
+    "throwing": "چاک اتے بنانا",
+    "handbuilding": "ہتھ نال بنانا",
+    "casting": "سلپ کاسٹنگ",
+    "pressing": "سانچے وچ دبانا",
+    "jiggering": "جگرنگ یا جولیئنگ",
+    "extruding": "ایکسٹروڈ کرنا",
+    "sculpture": "مجسمہ سازی"
+  },
+  "kinds": {
+    "clayBody": "کلے باڈی",
+    "slip": "سلپ",
+    "engobe": "انگوب",
+    "castingSlip": "کاسٹنگ سلپ",
+    "terraSigillata": "ٹیرا سگیلاٹا"
+  },
+  "waterBases": {
+    "dry": "g فی 100 g خشک مٹی",
+    "wet": "گیلی مٹی دا %"
+  },
+  "materialClasses": {
+    "ballClay": "بال کلے",
+    "kaolin": "کاؤلن",
+    "fireClay": "فائر کلے",
+    "stonewareClay": "سٹون ویئر مٹی",
+    "earthenwareClay": "سفال مٹی یا لال مٹی",
+    "plasticizer": "بینٹونائٹ یا لچک دین والا ہور مٹیریل",
+    "feldspar": "فیلڈ اسپار",
+    "nephelineSyenite": "نیفیلین سائنائیٹ",
+    "silica": "سلیکا",
+    "talc": "ٹالک",
+    "wollastonite": "وولسٹونائٹ",
+    "grog": "گروگ یا Molochite",
+    "refractory": "کایانائٹ، پائروفیلائٹ یا آگ دا مقابلہ کرن والا مٹیریل",
+    "deflocculant": "ڈی فلاکولنٹ",
+    "flocculant": "فلاکولنٹ",
+    "other": "ہور"
+  },
+  "fitTests": {
+    "iwct": "300 °F توں برف دے پانی وچ (IWCT)",
+    "bwiw": "ابلدے پانی توں برف دے پانی وچ (BWIW)",
+    "pressure": "پریشر ککر یا آٹوکلیو",
+    "gbbt": "گلیز-باڈی جھکاؤ ٹیسٹ (GBBT)",
+    "other": "کوئی ہور ٹیسٹ"
+  },
+  "fitResults": {
+    "passed": "کامیاب",
+    "crazed": "کریزنگ والا",
+    "shivered": "شیورنگ والا"
+  },
+  "summary": {
+    "shrinkage": "سکڑاؤ {value}%",
+    "absorption": "جذب {value}%"
   },
   "materialSheet": {
     "heading": "طبعی خصوصیات (مٹی / معدنی ڈیٹا شیٹ)",
@@ -89,7 +161,8 @@
     "compareBtn": "موازنہ کریں",
     "comparing": "موازنہ جاری اے",
     "removeCompare": "موازنے توں {name} ہٹائیں",
-    "catalogHeading": "کلے باڈی دی قسم دے حساب نال ساریاں {count} مٹیاں ویکھیں"
+    "catalogHeading": "کلے باڈی دی قسم دے حساب نال ساریاں {count} مٹیاں ویکھیں",
+    "otherClass": "ہور"
   },
   "info": {
     "overviewHeading": "جائزہ",
@@ -271,9 +344,9 @@
     "waterAmount": "پانی (%)",
     "waterBasis": "پانی دی بنیاد",
     "sgTarget": "مطلوبہ SG",
-    "addSlipStep": "ڈی فلوکولیشن / سلپ مرحلہ شامل کریں",
+    "addSlipStep": "ڈی فلاکولیشن / سلپ مرحلہ شامل کریں",
     "stepDate": "تاریخ",
-    "stepDefloc": "ڈی فلوکولنٹ",
+    "stepDefloc": "ڈی فلاکولنٹ",
     "stepWater": "شامل کیتا پانی",
     "stepSg": "ناپیا گیا SG",
     "shareHeading": "صرف پڑھن لئی شیئر لنک",
@@ -286,7 +359,8 @@
     "saveFailed": "ایہ مٹی محفوظ نہیں ہو سکی۔",
     "trashed": "مٹی ردی وچ بھیج دتی گئی۔",
     "deleteFailed": "ایہ مٹی ردی وچ نہیں بھیجی جا سکی۔",
-    "unsavedConfirm": "اس مٹی وچ غیر محفوظ تبدیلیاں نیں۔ محفوظ کیتے بغیر باہر جانا اے؟"
+    "unsavedConfirm": "اس مٹی وچ غیر محفوظ تبدیلیاں نیں۔ محفوظ کیتے بغیر باہر جانا اے؟",
+    "standardClay": "{name} (معیاری)"
   },
   "shared": {
     "kicker": "سانجھی کیتی کلے باڈی",

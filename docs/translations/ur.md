@@ -671,3 +671,32 @@ and tags), and for Urdu: Rescue 1122 and 15 as numbers; Pakistani bodies keep th
 read (Ministry of National Health Services, Regulations and Coordination; PSQCA); Japanese names in Hepburn
 romanization; where the English gives the kanji of a Japanese grade or trade name, they follow in brackets at its first
 use (tokutō (特等), Fukushima chōseki (福島長石)), as the review settled.
+
+## Clay labels (2026-12)
+
+| English                                    | Urdu                                    | Note                                                                                                           |
+| ------------------------------------------ | --------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| shrinkage, absorption                      | سکڑاؤ; جذب (پانی کا جذب)                | As the clay file's `sheet.*`: "سکڑاؤ {value}%", "جذب {value}%" in a clay's summary line.                       |
+| fired at cone (data sheet)                 | پکائی کا مخروط                          | Data-sheet heading: the cone the sheet's figures were fired at. No "(Orton cone)" in a short label. No source. |
+| water of plasticity                        | لچک کا پانی                             | As `materialSheet.waterOfPlasticity`.                                                                          |
+| particle size                              | ذرات کا سائز                            | Data-sheet heading, as the records ("ذرات کے سائز") and `meta.materialsCompare`; not حجم (volume). No source.  |
+| dry strength                               | خشک مضبوطی                              | Data-sheet heading, as the records. No source.                                                                 |
+| density of the solids                      | ٹھوس اجزا کی کثافت                      | Data-sheet heading in g/cm³: a density (کثافت), not کثافت اضافی (SG).                                          |
+| flameware                                  | شعلہ بردار برتن                         | Body class, as the records. No source. Native check.                                                           |
+| sculpture                                  | مجسمہ سازی                              | Body class ("مجسمہ سازی یا راکو") and forming method, as the records.                                          |
+| paper clay                                 | پیپر کلے                                | Tier 1. Body class, like بال کلے. No source.                                                                   |
+| throwing                                   | چاک پر بنانا                            | Forming method, as the clay guide ("چاک پر برتن بنانے") and `workspace.sizingHeading`.                         |
+| handbuilding                               | ہاتھ سے بنانا                           | Forming method. No source.                                                                                     |
+| slip casting, casting slip                 | سلپ کاسٹنگ; کاسٹنگ سلپ                  | Tier 1. Forming method, and the kind as the clay file and the chemistry file (not "ڈھلائی کی سلپ").            |
+| pressing                                   | سانچے میں دبانا                         | Forming method (press moulding). No source. Native check.                                                      |
+| jiggering, jollying                        | جگرنگ; جولیئنگ                          | Tier 1. Forming method; not جگر (liver). No source. Native check.                                              |
+| extruding                                  | ایکسٹروڈ کرنا                           | Tier 1. Forming method, as the records and the clay guide ("ایکسٹروڈ کیے گئے").                                |
+| terra sigillata                            | ٹیرا سگیلاٹا                            | Tier 1. Kind. No source.                                                                                       |
+| fire clay                                  | فائر کلے                                | Tier 2. Material class, as the records.                                                                        |
+| stoneware clay, earthenware clay, red clay | اسٹون ویئر مٹی; ارتھن ویئر مٹی; لال مٹی | Material classes, as the records ("اسٹون ویئر مٹی") and the recipe file ("لال مٹی").                           |
+| plasticizer                                | لچک بڑھانے والا مادہ                    | From لچک (2.3), not پلاسٹک or پلاسٹکائزر; the same in chemistry and the records. Native check.                 |
+| grog, molochite                            | گروگ; Molochite                         | گروگ as `fields.grog`; Molochite is Imerys' trade name, in Latin letters.                                      |
+| kyanite, pyrophyllite                      | کائینائٹ; پائروفائلائٹ                  | As the records.                                                                                                |
+| pressure cooker, autoclave                 | پریشر ککر; آٹوکلیو                      | Fit test; آٹوکلیو as the clay guide.                                                                           |
+| glaze-body bend test (GBBT)                | گلیز اور مٹی کی خم جانچ (GBBT)          | Fit test; جانچ as the clay file's other tests. GBBT, IWCT and BWIW kept. No source. Native check.              |
+| fit result: passed, crazed, shivered       | کامیاب; کریزنگ والا; شیورنگ والا        | Agree with نتیجہ (m.) and گلیز (m.); as the clay guide's benchmarks ("کامیاب", "کریزنگ والے", "شیورنگ والے").  |

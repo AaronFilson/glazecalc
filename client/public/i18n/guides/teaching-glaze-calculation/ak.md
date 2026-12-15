@@ -350,7 +350,7 @@ Label: Mfomsoɔ
 | Crawling  | Bisque a mfuturo wɔ so, anaa coat pipim a apaapae | Popa bisque no ho; coat a ɛyɛ tratraa                |
 | Pinholes  | Mframa ahuro a ansiesie ansa                      | Hold wɔ ogya-hye atifi; coat a ɛyɛ tratraa           |
 
-[Glaze fit ne mfomsoɔ](/guides/glazing-basics#fit-and-defects) kyerɛkyerɛ biara mu, ne nsuo-aboɔ nsuo sɔhwɛ ma crazing. Mfa nkuku a ayɛ crazing anaa shivering nni aduane anaa nnom nsuo.
+[Glaze fit ne mfomsoɔ](/guides/glazing-basics#fit-and-defects) kyerɛkyerɛ biara mu, ne nsukyenee nsuo sɔhwɛ ma crazing. Mfa nkuku a ayɛ crazing anaa shivering nni aduane anaa nnom nsuo.
 
 ::food-limits
 

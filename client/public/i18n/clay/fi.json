@@ -39,7 +39,79 @@
     "dryingShrinkage": "Kuivumiskutistuma",
     "firingShrinkage": "Polttokutistuma",
     "totalShrinkage": "Kokonaiskutistuma",
-    "absorption": "Vedenimukyky"
+    "absorption": "Vedenimukyky",
+    "firedAtCone": "Poltettu keilaan",
+    "waterOfPlasticity": "Plastisuusvesi",
+    "finer1um": "Hiukkaset alle 1 µm",
+    "finer2um": "Hiukkaset alle 2 µm",
+    "mesh": "Raekoko",
+    "dryStrength": "Kuivalujuus",
+    "density": "Kiintoaineen tiheys",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terrakotta tai punasavi",
+    "whiteEarthenware": "Valkoinen savitavara",
+    "stoneware": "Kivitavara",
+    "porcelain": "Posliini",
+    "flameware": "Liekinkestävä massa",
+    "sculptureOrRaku": "Veistos- tai rakumassa",
+    "paperClay": "Paperisavi"
+  },
+  "forming": {
+    "throwing": "Dreijaus",
+    "handbuilding": "Käsinrakennus",
+    "casting": "Valaminen",
+    "pressing": "Muottiin painaminen",
+    "jiggering": "Kaavaindreijaus",
+    "extruding": "Pursottaminen",
+    "sculpture": "Kuvanveisto"
+  },
+  "kinds": {
+    "clayBody": "Savimassa",
+    "slip": "Saviliete",
+    "engobe": "Engobe",
+    "castingSlip": "Valusavi",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g/100 g kuiva-ainetta",
+    "wet": "% märästä savesta"
+  },
+  "materialClasses": {
+    "ballClay": "Pallosavi",
+    "kaolin": "Kaoliini",
+    "fireClay": "Tulenkestävä savi",
+    "stonewareClay": "Kivitavarasavi",
+    "earthenwareClay": "Matalapolttoinen savi tai punasavi",
+    "plasticizer": "Bentoniitti tai muu plastisuutta lisäävä aine",
+    "feldspar": "Maasälpä",
+    "nephelineSyenite": "Nefeliinisyeniitti",
+    "silica": "Kvartsi",
+    "talc": "Talkki",
+    "wollastonite": "Wollastoniitti",
+    "grog": "Samotti tai molokiitti",
+    "refractory": "Kyaniitti, pyrofylliitti tai tulenkestävä aine",
+    "deflocculant": "Deflokkulantti",
+    "flocculant": "Flokkulantti",
+    "other": "Muu"
+  },
+  "fitTests": {
+    "iwct": "Lämpötilasta 300 °F jääveteen (IWCT)",
+    "bwiw": "Kiehuvasta vedestä jääveteen (BWIW)",
+    "pressure": "Painekattila tai autoklaavi",
+    "gbbt": "Lasitteen ja massan taivutuskoe (GBBT)",
+    "other": "Muu koe"
+  },
+  "fitResults": {
+    "passed": "Hyväksytty",
+    "crazed": "Säröillyt",
+    "shivered": "Hilseillyt"
+  },
+  "summary": {
+    "shrinkage": "kutistuma {value} %",
+    "absorption": "vedenimukyky {value} %"
   },
   "materialSheet": {
     "heading": "Fysikaaliset ominaisuudet (saven / mineraalin tekninen tiedote)",
@@ -89,7 +161,8 @@
     "compareBtn": "Vertaa",
     "comparing": "Vertailussa",
     "removeCompare": "Poista {name} vertailusta",
-    "catalogHeading": "Selaa kaikkia {count} savea massaluokittain"
+    "catalogHeading": "Selaa kaikkia {count} savea massaluokittain",
+    "otherClass": "Muut"
   },
   "info": {
     "overviewHeading": "Yleiskatsaus",
@@ -213,7 +286,7 @@
   },
   "workspace": {
     "title": "Savet ja savimassat",
-    "lead": "Seuraa kaupallisia massoja, pajan kierrätyssavea, SHAB-koetankoja, keittokokeita sekä valinnaisia massa- tai valusavireseptejä.",
+    "lead": "Seuraa kaupallisia massoja, pajan kierrätyssavea, SHAB-koetankoja, keittokokeita sekä valinnaisia massa- tai savilietereseptejä.",
     "newClay": "Uusi pajasavi",
     "newClayHeading": "Uusi savimassa",
     "addFromStandard": "Lisää vakiosavista",
@@ -227,7 +300,7 @@
     "reclaimEstimateNote": "Painotetut arviot ovat vain lähtökohtia – tee pajan kierrätysseoksista aina kutistumatanko ja keittokoe.",
     "useReclaimMix": "Aloita uusi savi tästä seoksesta",
     "openBlends": "Koesarja- ja kolmiokokeet",
-    "openImport": "Liitä savi- / valusaviresepti",
+    "openImport": "Liitä savi- / savilieteresepti",
     "myClays": "Omat savet ({count})",
     "filterMyClays": "Suodata omia savia…",
     "noClaysYet": "Savia ei ole vielä tallennettu. Lisää savi nimellä tai kopioi vakiosavista.",
@@ -256,7 +329,7 @@
     "vitrificationSummary": "Sintraantumisyhteenveto keiloittain",
     "maturityWindow": "Tavoiteikkunassa: keilat {low}–{high}",
     "barsCount": "Tangot",
-    "tier3Heading": "Resepti, oksidikemia, vesi / valusaven ominaispaino ja jakaminen (valinnainen)",
+    "tier3Heading": "Resepti, oksidikemia, vesi / savilietteen ominaispaino ja jakaminen (valinnainen)",
     "baseClayLabel": "Pohjasavimassa (savilietteen / engoben kutistuman sovitukseen)",
     "materialsHeading": "Raaka-aineet",
     "batchGrams": "Erä (g)",
@@ -267,7 +340,7 @@
     "gramsCol": "Punnitse",
     "chemistryHeading": "Laskettu massan kemia",
     "makeupLine": "Koostumus: {plastic} % plastista · {nonPlastic} % ei-plastista · {silica} % vapaata kvartsia",
-    "waterHeading": "Muovailuvesi ja valusaven ominaispaino",
+    "waterHeading": "Muovailuvesi ja savilietteen ominaispaino",
     "waterAmount": "Vesi (%)",
     "waterBasis": "Veden laskentaperuste",
     "sgTarget": "Tavoitteena oleva ominaispaino",
@@ -286,7 +359,8 @@
     "saveFailed": "Saven tallentaminen ei onnistunut.",
     "trashed": "Savi siirrettiin roskakoriin.",
     "deleteFailed": "Saven siirtäminen roskakoriin ei onnistunut.",
-    "unsavedConfirm": "Saveen on tallentamattomia muutoksia. Poistutaanko tallentamatta?"
+    "unsavedConfirm": "Saveen on tallentamattomia muutoksia. Poistutaanko tallentamatta?",
+    "standardClay": "{name} (vakiosavi)"
   },
   "shared": {
     "kicker": "Jaettu savimassa",

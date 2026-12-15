@@ -768,10 +768,10 @@
     "drySgNeeded": "Dee SG nke ihe akọrọ ka ị hụ glaze akọrọ dị n'ime bọket na mmiri maka batch ọhụrụ.",
     "estimate": {
       "sheet": "Atụmatụ, {sg}, site na mpempe data nke ihe ọ bụla. Gbanwee ya ma ọ bụrụ na ị ma nke ka mma.",
-      "mineral": "Atụmatụ, {sg}, site n'ihe e ji mee ihe ọ bụla: njupụta a tụrụ atụ nke mineral ya. Gbanwee ya ma ọ bụrụ na ị ma nke ka mma.",
+      "mineral": "Atụmatụ, {sg}, site n'ihe e ji mee ihe ọ bụla: density a tụrụ atụ nke mineral ya. Gbanwee ya ma ọ bụrụ na ị ma nke ka mma.",
       "kind": "Atụmatụ, {sg}: feldspar na ụrọ dị arọ ihe dị ka 2.6. Gbanwee ya ma ọ bụrụ na ị ma nke ka mma.",
       "glass": "Atụmatụ, {sg}, a gụpụtara site na oxide nke frit (ha bụ iko). Gbanwee ya ma ọ bụrụ na ị ma nke ka mma.",
-      "mixed": "Atụmatụ, {sg}, site n'ihe ọ bụla: njupụta a tụrụ atụ nke mineral ya, ihe dị ka 2.6 maka feldspar na ụrọ, na frit a gụpụtara site na oxide ha. Gbanwee ya ma ọ bụrụ na ị ma nke ka mma.",
+      "mixed": "Atụmatụ, {sg}, site n'ihe ọ bụla: density a tụrụ atụ nke mineral ya, ihe dị ka 2.6 maka feldspar na ụrọ, na frit a gụpụtara site na oxide ha. Gbanwee ya ma ọ bụrụ na ị ma nke ka mma.",
       "leftOut": "A hapụrụ ha, n'ihi na a maghị SG ha: {names}.",
       "none": "Enweghị atụmatụ maka usoro a: a maghị SG nke ndị a: {names}. Dee ya ma ọ bụrụ na ị maara ya.",
       "was": "A na-eji ọnụ ọgụgụ gị. Atụmatụ ahụ bụ {sg}; hichapụ ebe ahụ ka ị laghachi na ya."

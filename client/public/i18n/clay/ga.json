@@ -39,7 +39,79 @@
     "dryingShrinkage": "Crapadh triomaithe",
     "firingShrinkage": "Crapadh bácála",
     "totalShrinkage": "Crapadh iomlán",
-    "absorption": "Ionsú uisce"
+    "absorption": "Ionsú uisce",
+    "firedAtCone": "Bácáilte go cón",
+    "waterOfPlasticity": "Uisce plaisteachta",
+    "finer1um": "Níos míne ná 1 µm",
+    "finer2um": "Níos míne ná 2 µm",
+    "mesh": "Méid na gcáithníní",
+    "dryStrength": "Neart tirim",
+    "density": "Dlús na solad",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Cré bhruite nó cré-earraí dearga",
+    "whiteEarthenware": "Cré-earraí bána",
+    "stoneware": "Cruachré",
+    "porcelain": "Poirceallán",
+    "flameware": "Earraí lasrach",
+    "sculptureOrRaku": "Dealbhóireacht nó raku",
+    "paperClay": "Cré pháipéir"
+  },
+  "forming": {
+    "throwing": "Caitheamh ar roth",
+    "handbuilding": "Tógáil de láimh",
+    "casting": "Teilgean sliopa",
+    "pressing": "Brú i múnla",
+    "jiggering": "Múnlú le jigger nó jolly",
+    "extruding": "Easbhrú",
+    "sculpture": "Dealbhóireacht"
+  },
+  "kinds": {
+    "clayBody": "Cré-ábhar",
+    "slip": "Sliopa",
+    "engobe": "Engobe",
+    "castingSlip": "Sliopa teilgin",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g in aghaidh 100 g tirim",
+    "wet": "% den chré fhliuch"
+  },
+  "materialClasses": {
+    "ballClay": "Meallchré",
+    "kaolin": "Caoilín",
+    "fireClay": "Cré thine",
+    "stonewareClay": "Cruachré",
+    "earthenwareClay": "Cré do chré-earraí nó cré dhearg",
+    "plasticizer": "Beintinít nó plaisteachóir eile",
+    "feldspar": "Iathchloch",
+    "nephelineSyenite": "Siainít neifilín",
+    "silica": "Silice",
+    "talc": "Talc",
+    "wollastonite": "Vollastainít",
+    "grog": "Grog nó molochite",
+    "refractory": "Cianít, pioróifilít nó ábhar teasfhulangach",
+    "deflocculant": "Dífhlocasach",
+    "flocculant": "Flocasach",
+    "other": "Eile"
+  },
+  "fitTests": {
+    "iwct": "Ó 300 °F go huisce oighir (IWCT)",
+    "bwiw": "Ó uisce fiuchta go huisce oighir (BWIW)",
+    "pressure": "Bruthaire brú nó uathchlábh",
+    "gbbt": "Tástáil lúbtha glónra agus cré-ábhair (GBBT)",
+    "other": "Tástáil eile"
+  },
+  "fitResults": {
+    "passed": "Rathúil",
+    "crazed": "Snáithlíonraithe",
+    "shivered": "Spallaithe"
+  },
+  "summary": {
+    "shrinkage": "crapadh {value}%",
+    "absorption": "ionsú {value}%"
   },
   "materialSheet": {
     "heading": "Airíonna fisiceacha (bileog sonraí cré / mianra)",
@@ -89,7 +161,8 @@
     "compareBtn": "Cuir i gcomparáid",
     "comparing": "Á chur i gcomparáid",
     "removeCompare": "Bain {name} ón gcomparáid",
-    "catalogHeading": "Brabhsáil na {count} cré ar fad de réir aicme chré-ábhair"
+    "catalogHeading": "Brabhsáil na {count} cré ar fad de réir aicme chré-ábhair",
+    "otherClass": "Eile"
   },
   "info": {
     "overviewHeading": "Forbhreathnú",
@@ -201,11 +274,11 @@
     "deformation": "Dífhoirmiú",
     "slipHeading": "Sainmheáchan sliopa teilgin",
     "slipHelp": "Tiontaigh idir spriocshainmheáchan sliopa teilgin agus uisce in aghaidh gach 100 g de chré thirim.",
-    "targetSg": "Spriocshainmheáchan sliopa",
+    "targetSg": "Spriocshainmheáchan sliopa teilgin",
     "solidsSg": "Sainmheáchan solad cré tirime",
     "waterPer100": "Uisce in aghaidh 100 g tirim (g)",
     "waterNeeded": "Uisce ag teastáil (thart ar)",
-    "sgFromWater": "Sainmheáchan measta sliopa",
+    "sgFromWater": "Sainmheáchan measta sliopa teilgin",
     "castingRange": "Raon tipiciúil sainmheáchain sliopa teilgin: {min}–{max}",
     "ctaText": "Sábháil an barra tástála seo chun cuar gloinithe do chré a rianú thar chóin agus bácálacha.",
     "ctaButton": "Sábháil barra tástála i mo chuid créanna",
@@ -286,7 +359,8 @@
     "saveFailed": "Níorbh fhéidir an chré seo a shábháil.",
     "trashed": "Bogadh an chré go dtí an bruscar.",
     "deleteFailed": "Níorbh fhéidir an chré seo a bhogadh go dtí an bruscar.",
-    "unsavedConfirm": "Tá athruithe neamhshábháilte agat ar an gcré seo. An bhfuil tú cinnte gur mian leat imeacht gan sábháil?"
+    "unsavedConfirm": "Tá athruithe neamhshábháilte agat ar an gcré seo. An bhfuil tú cinnte gur mian leat imeacht gan sábháil?",
+    "standardClay": "{name} (caighdeánach)"
   },
   "shared": {
     "kicker": "Cré-ábhar roinnte",

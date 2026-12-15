@@ -273,3 +273,30 @@ Never soften warnings or change modal verbs (`must` / `should` / `may` / `never`
 ## 3. Never translated
 
 Formulas (`SiO₂`, `Al₂O₃`, `B₂O₃`, `PbO`, `R₂O`, `RO`), cone numbers (`022` to `42`), mesh numbers (`80`, `325 mesh`), unit symbols (`°C`, `°F`, `°Bé`, `g`, `kg`, `mg`, `µg`, `mL`, `L`, `lb`, `oz`, `%`, `ppm`, `mg/m³`, `kWh`), codes and standards (`N95`, `P100`, `FFP2`, `FFP3`, `P2`, `P3`, `EN 149`, `HEPA`, `Class M`, `ASTM C738`, `ISO 6486`, `84/500/EEC` / `84/500/CEE`, `(EU) 2017/2398`, `H360FD`, `GHS08`), trade names (`Ferro 3134`, `Custer Spar`, `Gerstley Borate`, `Orton`, `Seger`, `Skutt`, `Dawson`, `Glazecalc`), placeholders (`{name}`, `{count}`), tags (`<settings>`, `<en>`), and guide marks (`{{SG 1.45}}`, `{{2232 °F; 1222 °C}}`, `:::orton`, `::poison-lines`).
+
+## Clay labels (2026-12)
+
+| English                                         | Lingala (`ln`)                                    | Note                                                                                 |
+| ----------------------------------------------- | ------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| water of plasticity                             | mai ya plasticité                                 | As `workspace.waterHeading` and `materialSheet.waterOfPlasticity`. **Native check**. |
+| particle size                                   | bonene ya biteni                                  | As the records. **Native check**.                                                    |
+| finer than 1 µm                                 | biteni mike koleka 1 µm                           | Data-sheet heading. **Native check**.                                                |
+| dry strength                                    | makasi nsima ya kokauka                           | Data-sheet heading. No source, **Native check**.                                     |
+| density of the solids                           | densité ya biloko ya makasi                       | _biloko ya makasi_ (solids) as the records. **Native check**.                        |
+| terra cotta, red earthenware, white earthenware | terre cuite, faïence ya motane, faïence ya mpɛmbɛ | Terre cuite and faïence ya mpɛmbɛ as the clay guide. **Native check**.               |
+| flameware                                       | banzungu ya mɔtɔ                                  | As the records. No source, **Native check**.                                         |
+| sculpture                                       | bikeko; kosala bikeko (forming)                   | As the records. **Native check**.                                                    |
+| paper clay                                      | mabele ya lima ya papye                           | No source, **Native check**.                                                         |
+| throwing, handbuilding                          | kosala na tour, kosala na mabɔkɔ                  | Throwing as the clay guide. **Native check**.                                        |
+| slip casting, pressing                          | kosopa barbotine na moule, kofina na moule        | _moule_ as the clay guide, _kofina_ (press) as the records. **Native check**.        |
+| jiggering, jollying                             | calibrage                                         | DRC French bridge; covers both. **Native check**.                                    |
+| extruding                                       | extrusion                                         | DRC French; the clay guide and the records say "extrusion" too. **Native check**.    |
+| terra sigillata                                 | terre sigillée                                    | DRC French bridge. **Native check**.                                                 |
+| fire clay                                       | argile réfractaire                                | As the records.                                                                      |
+| plasticizer                                     | plastifiant                                       | As the chemistry and the records.                                                    |
+| grog                                            | chamotte                                          | As `fields.grog` ("Chamotte (grog)").                                                |
+| kyanite, molochite, pyrophyllite                | kyanite, molochite, pyrophyllite                  | Mineral and trade names, as the records.                                             |
+| ice water, boiling water                        | mai ya glace, mai ya kotɔka                       | As the clay guide. **Native check**.                                                 |
+| pressure cooker                                 | cocotte-minute                                    | DRC French. **Native check**.                                                        |
+| bend test                                       | momekano ya kogumba                               | _kogumba_ (bend) as the clay guide. **Native check**.                                |
+| passed, crazed, shivered (fit result)           | elongi, esali tressaillage, esali écaillage       | As the clay guide and `recipeFit.warnFoodCrazed`. **Native check**.                  |

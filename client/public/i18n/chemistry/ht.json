@@ -33,6 +33,6 @@
   "body-unclassified-materials": "Materyèl ki pa klase yo ({materials}) konte kòm materyèl ki pa plastik jiskaske yo resevwa yon klas materyèl.",
   "body-porcelain-low-silica": "Pòslèn ki gen mwens pase anviwon {min}% silis ajoute ({silica}%) gen tandans fè emay yo fann fen; teste adaptasyon emay la.",
   "body-drying-shrinkage-high": "Retresisman nan seche a ({shrinkage}%) pi wo pase {max}%, kote risk pou fann ak tòde a ogmante.",
-  "body-casting-plastic-range": "Pòsyon ajil plastik la ({plastic}%) deyò entèval abityèl {low}–{high}% pou barbotin koule a.",
-  "body-casting-bentonite-high": "Plastifyan ki gonfle a ({plasticizer}%) depase {max}%, sa ki ka fè yon barbotin koule vin tiksotropik epi dousman pou vide."
+  "body-casting-plastic-range": "Pòsyon ajil plastik la ({plastic}%) deyò entèval abityèl {low}–{high}% pou ajil likid pou koule a.",
+  "body-casting-bentonite-high": "Plastifyan ki gonfle a ({plasticizer}%) depase {max}%, sa ki ka fè yon ajil likid pou koule vin tiksotropik epi dousman pou vide."
 }

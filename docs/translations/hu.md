@@ -706,3 +706,32 @@ Added for Hungarian:
   őrlemény super ff, Bayferox 130, Giessfix, Dolaflux, Optapix, Lapkence.
 - **English loanwords Hungarian potters use as they are:** ball clay, China clay, Cornish stone, raku, tenmoku,
   Kiln-Sitter, mesh, LOI, HEPA.
+
+## Clay labels (2026-12)
+
+| English                                             | Magyar                                     | Note                                                                                              |
+| --------------------------------------------------- | ------------------------------------------ | ------------------------------------------------------------------------------------------------- |
+| water of plasticity                                 | képlékenységi víz                          | As the clay file's other fields (`materialSheet`, `workspace`).                                   |
+| finer than 1 µm (2 µm)                              | 1 µm-nél (2 µm-nél) finomabb               | A data sheet's heading: the share of particles that fine.                                         |
+| particle size                                       | szemcseméret                               |                                                                                                   |
+| dry strength                                        | száraz szilárdság                          | No source checked.                                                                                |
+| density of the solids                               | szilárdanyag-sűrűség                       | In g/cm³; formed like the clay file's „szilárdanyag-fajsúly” (the SG).                            |
+| terra cotta or red earthenware                      | terrakotta vagy vörös fazekasáru           | „Terrakotta” as the clay guide.                                                                   |
+| white earthenware                                   | fehér fazekasáru                           | As the clay guide; never „kőedény” (Pitfalls).                                                    |
+| flameware                                           | lángálló massza                            | A body for cooking on a flame. No source found: check.                                            |
+| sculpture or raku (body class); sculpture (forming) | szobrász- vagy rakumassza; szobrászat      |                                                                                                   |
+| paper clay                                          | papíragyag                                 |                                                                                                   |
+| throwing; handbuilding                              | korongozás; kézi építés                    |                                                                                                   |
+| slip casting                                        | iszapöntés                                 | The clay guide calls cast ware „öntött”.                                                          |
+| pressing; extruding                                 | préselés; extrudálás                       | Two options side by side, so two words that cannot be confused; the clay guide too („extrudált”). |
+| jiggering or jollying                               | sablonozás                                 | One word for both (flatware and hollowware, 2.3); no gloss, as it shows as a badge.               |
+| fire clay                                           | tűzálló agyag                              |                                                                                                   |
+| stoneware clay; earthenware clay                    | kőagyaghoz való agyag; fazekasagyag        | Formed like „agyagmázhoz való agyag” (2.2); BP sells „Fazekas agyagok”.                           |
+| plasticizer                                         | képlékenyítő                               |                                                                                                   |
+| grog                                                | samott                                     | As the clay file („Samott / szemcsézet”); BP „Molochit samottliszt”.                              |
+| kyanite, pyrophyllite                               | kianit, pirofillit                         | Hungarian mineralogy also calls kyanite „disztén”.                                                |
+| pressure cooker                                     | kukta                                      |                                                                                                   |
+| glaze-body bend test (GBBT)                         | máz–cserép hajlítási próba (GBBT)          | „cserép” as in glaze fit (2.5).                                                                   |
+| passed, crazed, shivered (a fit result)             | megfelelt; hajszálrepedezett; lepattogzott | One form for all three, after „Illeszkedési eredmény”.                                            |
+| shrinkage                                           | zsugorodás                                 | As the clay file.                                                                                 |
+| ice water; boiling water                            | jeges víz; forrásban lévő víz              | As the clay guide.                                                                                |

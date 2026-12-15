@@ -39,7 +39,79 @@
     "dryingShrinkage": "Kuruma küçülmesi",
     "firingShrinkage": "Pişirim küçülmesi",
     "totalShrinkage": "Toplam küçülme",
-    "absorption": "Su emme"
+    "absorption": "Su emme",
+    "firedAtCone": "Pişirildiği piramit",
+    "waterOfPlasticity": "Plastisite suyu",
+    "finer1um": "1 µm’den ince",
+    "finer2um": "2 µm’den ince",
+    "mesh": "Tane boyutu",
+    "dryStrength": "Kuru mukavemet",
+    "density": "Katıların yoğunluğu",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Pişmiş toprak veya kırmızı toprak seramik",
+    "whiteEarthenware": "Beyaz toprak seramik",
+    "stoneware": "Stoneware",
+    "porcelain": "Porselen",
+    "flameware": "Ateşe dayanıklı kap",
+    "sculptureOrRaku": "Heykel veya raku",
+    "paperClay": "Kâğıt kili"
+  },
+  "forming": {
+    "throwing": "Tornada çekme",
+    "handbuilding": "Elle şekillendirme",
+    "casting": "Kalıba döküm",
+    "pressing": "Kalıba basma",
+    "jiggering": "Jigger veya jolly ile şekillendirme",
+    "extruding": "Ekstrüzyon",
+    "sculpture": "Heykel"
+  },
+  "kinds": {
+    "clayBody": "Çamur bünyesi",
+    "slip": "Sıvı çamur",
+    "engobe": "Astar",
+    "castingSlip": "Döküm çamuru",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g (100 g kuru kil başına)",
+    "wet": "Yaş çamurun %’si"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay (plastik kil)",
+    "kaolin": "Kaolen",
+    "fireClay": "Ateş kili",
+    "stonewareClay": "Stoneware kili",
+    "earthenwareClay": "Toprak seramik kili veya kırmızı kil",
+    "plasticizer": "Bentonit veya başka bir plastikleştirici",
+    "feldspar": "Feldspat",
+    "nephelineSyenite": "Nefelin siyenit",
+    "silica": "Silis",
+    "talc": "Talk",
+    "wollastonite": "Volastonit",
+    "grog": "Şamot veya molokit",
+    "refractory": "Kiyanit, pirofillit veya refrakter hammadde",
+    "deflocculant": "Deflokülan (akışkanlaştırıcı)",
+    "flocculant": "Flokülan (koyulaştırıcı)",
+    "other": "Diğer"
+  },
+  "fitTests": {
+    "iwct": "300 °F sıcaklıktan buzlu suya (IWCT)",
+    "bwiw": "Kaynar sudan buzlu suya (BWIW)",
+    "pressure": "Düdüklü tencere veya otoklav",
+    "gbbt": "Sır-bünye eğilme testi (GBBT)",
+    "other": "Başka bir test"
+  },
+  "fitResults": {
+    "passed": "Başarılı",
+    "crazed": "Çatlamış",
+    "shivered": "Kavlamış"
+  },
+  "summary": {
+    "shrinkage": "küçülme %{value}",
+    "absorption": "su emme %{value}"
   },
   "materialSheet": {
     "heading": "Fiziksel özellikler (kil / mineral teknik veri formu)",
@@ -89,7 +161,8 @@
     "compareBtn": "Karşılaştır",
     "comparing": "Karşılaştırılıyor",
     "removeCompare": "{name} çamurunu karşılaştırmadan kaldır",
-    "catalogHeading": "Bünye sınıfına göre tüm {count} çamura göz atın"
+    "catalogHeading": "Bünye sınıfına göre tüm {count} çamura göz atın",
+    "otherClass": "Diğer"
   },
   "info": {
     "overviewHeading": "Genel bakış",
@@ -213,7 +286,7 @@
   },
   "workspace": {
     "title": "Çamurlar ve çamur bünyeleri",
-    "lead": "Ticari bünyeleri, atölye geri dönüşüm çamurlarını, SHAB test çubuklarını, kaynatma testlerini ve isteğe bağlı bünye ya da döküm çamuru reçetelerini takip edin.",
+    "lead": "Ticari bünyeleri, atölye geri dönüşüm çamurlarını, SHAB test çubuklarını, kaynatma testlerini ve isteğe bağlı bünye ya da sıvı çamur reçetelerini takip edin.",
     "newClay": "Yeni atölye çamuru",
     "newClayHeading": "Yeni çamur bünyesi",
     "addFromStandard": "Standart Çamurlardan ekle",
@@ -227,7 +300,7 @@
     "reclaimEstimateNote": "Ağırlıklı tahminler yalnızca başlangıç noktasıdır; atölye geri dönüşüm karışımlarında her zaman küçülme çubuğu ve kaynatma testi yapın.",
     "useReclaimMix": "Bu karışımdan yeni çamur başlat",
     "openBlends": "Doğrusal / üçgen karışımlar",
-    "openImport": "Çamur / döküm çamuru reçetesi yapıştır",
+    "openImport": "Çamur / sıvı çamur reçetesi yapıştır",
     "myClays": "Çamurlarım ({count})",
     "filterMyClays": "Çamurlarımı filtrele...",
     "noClaysYet": "Henüz kaydedilmiş çamur yok. Adıyla bir çamur ekleyin ya da Standart Çamurlardan kopyalayın.",
@@ -256,7 +329,7 @@
     "vitrificationSummary": "Piramide göre camlaşma özeti",
     "maturityWindow": "Hedef aralık içinde: {low}–{high} numaralı piramit",
     "barsCount": "Çubuk sayısı",
-    "tier3Heading": "Reçete, oksit kimyası, su / döküm çamuru özgül ağırlığı ve paylaşım (isteğe bağlı)",
+    "tier3Heading": "Reçete, oksit kimyası, su / sıvı çamur özgül ağırlığı ve paylaşım (isteğe bağlı)",
     "baseClayLabel": "Ana çamur bünyesi (sıvı çamur / astar küçülme uyumu için)",
     "materialsHeading": "Hammaddeler",
     "batchGrams": "Tartım (g)",
@@ -267,7 +340,7 @@
     "gramsCol": "Tartılacak",
     "chemistryHeading": "Hesaplanan bünye kimyası",
     "makeupLine": "Bileşim: %{plastic} plastik · %{nonPlastic} plastik olmayan · %{silica} serbest silis",
-    "waterHeading": "Plastik su ve döküm çamuru özgül ağırlığı",
+    "waterHeading": "Plastik su ve sıvı çamur özgül ağırlığı",
     "waterAmount": "Su (%)",
     "waterBasis": "Su temeli",
     "sgTarget": "Hedef özgül ağırlık",
@@ -286,7 +359,8 @@
     "saveFailed": "Bu çamur kaydedilemedi.",
     "trashed": "Çamur Çöp kutusuna taşındı.",
     "deleteFailed": "Bu çamur Çöp kutusuna taşınamadı.",
-    "unsavedConfirm": "Bu çamurda kaydedilmemiş değişiklikler var. Kaydetmeden ayrılmak istiyor musunuz?"
+    "unsavedConfirm": "Bu çamurda kaydedilmemiş değişiklikler var. Kaydetmeden ayrılmak istiyor musunuz?",
+    "standardClay": "{name} (standart)"
   },
   "shared": {
     "kicker": "Paylaşılan çamur bünyesi",
@@ -326,18 +400,18 @@
   "blends": {
     "modeLabel": "Ne karıştırılacak",
     "modeGlazes": "Sırlar",
-    "modeClays": "Çamurlar ve döküm çamurları",
+    "modeClays": "Çamurlar ve sıvı çamurlar",
     "backToClays": "Çamurlara dön",
-    "needTwoClays": "Doğrusal, iki eksenli veya üçgen karışım oluşturmak için hammadde reçeteli en az iki çamur veya döküm çamuru kaydedin.",
+    "needTwoClays": "Doğrusal, iki eksenli veya üçgen karışım oluşturmak için hammadde reçeteli en az iki çamur veya sıvı çamur kaydedin.",
     "openClays": "Çamurlarıma git",
-    "chooseClay": "Bir çamur veya döküm çamuru seçin",
+    "chooseClay": "Bir çamur veya sıvı çamur seçin",
     "chemistryHeading": "Karo başına bünye kimyası",
     "plasticCol": "Plastik"
   },
   "import": {
     "saveAsLabel": "Yapıştırılan reçeteleri şunun olarak kaydet",
     "saveAsGlaze": "Sır reçetesi",
-    "saveAsClay": "Çamur bünyesi / döküm çamuru"
+    "saveAsClay": "Çamur bünyesi / sıvı çamur"
   },
   "firing": {
     "claysHeading": "Bu pişirimdeki çamurlar ve test çubukları"

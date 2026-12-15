@@ -39,7 +39,79 @@
     "dryingShrinkage": "ការរួញពេលសម្ងួត",
     "firingShrinkage": "ការរួញពេលដុត",
     "totalShrinkage": "ការរួញសរុប",
-    "absorption": "ការស្រូបទឹក"
+    "absorption": "ការស្រូបទឹក",
+    "firedAtCone": "ដុតនៅកោណ",
+    "waterOfPlasticity": "ទឹកសម្រាប់ភាពទន់ស្មូន",
+    "finer1um": "ល្អិតជាង 1 µm",
+    "finer2um": "ល្អិតជាង 2 µm",
+    "mesh": "ទំហំភាគល្អិត",
+    "dryStrength": "ភាពរឹងពេលស្ងួត",
+    "density": "ដង់ស៊ីតេនៃសារធាតុរឹង",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "ដីដុតក្រហម ឬកុលាលភាជន៍ដុតកម្ដៅទាបពណ៌ក្រហម",
+    "whiteEarthenware": "កុលាលភាជន៍ដុតកម្ដៅទាបពណ៌ស",
+    "stoneware": "កុលាលភាជន៍សាច់រឹង",
+    "porcelain": "ប៉សឺឡែន",
+    "flameware": "ឆ្នាំងដុតភ្លើងផ្ទាល់",
+    "sculptureOrRaku": "ចម្លាក់ ឬរ៉ាគុ",
+    "paperClay": "ដីឥដ្ឋលាយក្រដាស"
+  },
+  "forming": {
+    "throwing": "ការស្មូនលើកង់បង្វិល",
+    "handbuilding": "ការស្មូនដោយដៃ",
+    "casting": "ការចាក់ពុម្ពដោយទឹកដី",
+    "pressing": "ការសង្កត់ពុម្ព",
+    "jiggering": "ការស្មូនលើពុម្ពបង្វិល",
+    "extruding": "ការច្របាច់ចេញ",
+    "sculpture": "ចម្លាក់"
+  },
+  "kinds": {
+    "clayBody": "សាច់ដីឥដ្ឋ",
+    "slip": "ទឹកដី",
+    "engobe": "Engobe",
+    "castingSlip": "ទឹកដីចាក់ពុម្ព",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g ក្នុងដីស្ងួត 100 g",
+    "wet": "% នៃដីឥដ្ឋសើម"
+  },
+  "materialClasses": {
+    "ballClay": "ដីឥដ្ឋបាល់ក្លេ",
+    "kaolin": "កៅឡាំង",
+    "fireClay": "ដីឥដ្ឋធន់ភ្លើង",
+    "stonewareClay": "ដីឥដ្ឋសម្រាប់កុលាលភាជន៍សាច់រឹង",
+    "earthenwareClay": "ដីឥដ្ឋសម្រាប់កុលាលភាជន៍ដុតកម្ដៅទាប ឬដីឥដ្ឋក្រហម",
+    "plasticizer": "បេនតូនីត ឬសារធាតុបង្កើនភាពទន់ស្មូនផ្សេងទៀត",
+    "feldspar": "ហ្វែលស្ប៉ា",
+    "nephelineSyenite": "ណេហ្វេលីនស៊ីយ៉េនីត",
+    "silica": "ស៊ីលីកា",
+    "talc": "Talc",
+    "wollastonite": "Wollastonite",
+    "grog": "គ្រាប់ដីគ្រើម ឬ molochite",
+    "refractory": "គីយ៉ានីត ពីរ៉ូហ្វីលីត ឬសារធាតុធន់កម្ដៅ",
+    "deflocculant": "សារធាតុធ្វើឱ្យរាវ",
+    "flocculant": "សារធាតុធ្វើឱ្យខាប់",
+    "other": "ផ្សេងទៀត"
+  },
+  "fitTests": {
+    "iwct": "ពី 300 °F ទៅទឹកលាយទឹកកក (IWCT)",
+    "bwiw": "ពីទឹកពុះទៅទឹកលាយទឹកកក (BWIW)",
+    "pressure": "ឆ្នាំងសម្ពាធ ឬ autoclave",
+    "gbbt": "តេស្តការកោងនៃស្រទាប់រលោង និងសាច់ដី (GBBT)",
+    "other": "តេស្តផ្សេងទៀត"
+  },
+  "fitResults": {
+    "passed": "ជាប់",
+    "crazed": "ប្រេះសរសៃល្អិត",
+    "shivered": "របកដាច់ជាបន្ទះមុត"
+  },
+  "summary": {
+    "shrinkage": "ការរួញ {value}%",
+    "absorption": "ការស្រូបទឹក {value}%"
   },
   "materialSheet": {
     "heading": "លក្ខណៈរូបវន្ត (តារាងទិន្នន័យដីឥដ្ឋ / រ៉ែ)",
@@ -89,7 +161,8 @@
     "compareBtn": "ប្រៀបធៀប",
     "comparing": "កំពុងប្រៀបធៀប",
     "removeCompare": "ដក {name} ចេញពីការប្រៀបធៀប",
-    "catalogHeading": "រកមើលដីឥដ្ឋទាំង {count} តាមថ្នាក់សាច់ដី"
+    "catalogHeading": "រកមើលដីឥដ្ឋទាំង {count} តាមថ្នាក់សាច់ដី",
+    "otherClass": "ផ្សេងទៀត"
   },
   "info": {
     "overviewHeading": "ទិដ្ឋភាពទូទៅ",
@@ -236,7 +309,7 @@
     "coneHigh": "កោណខ្ពស់",
     "targetAbsMax": "ការស្រូបទឹកអតិបរមាគោលដៅ",
     "highIronLabel": "សាច់ដីមានដែក ឬម៉ង់ហ្គាណែសខ្ពស់ (ការប្រុងប្រយ័ត្នដីខ្មៅ / អុចៗ)",
-    "sizingHeading": "ការស្មូន និងទំហំគម្រប",
+    "sizingHeading": "ការស្មូនលើកង់បង្វិល និងទំហំគម្រប",
     "shrinkFromBars": "កំពុងប្រើដុំសាកល្បងដែលអ្នកវាស់ (ការរួញសរុបមធ្យម {rate}%)",
     "shrinkFromSheet": "កំពុងប្រើការរួញសរុបដែលបានបោះពុម្ពផ្សាយ / តារាងទិន្នន័យ ({rate}%)",
     "lidFiredCm": "គែមមាត់ក្រោយដុតគោលដៅ (cm)",
@@ -286,7 +359,8 @@
     "saveFailed": "មិនអាចរក្សាទុកដីឥដ្ឋនេះបានទេ។",
     "trashed": "បានផ្លាស់ទីដីឥដ្ឋទៅធុងសម្រាមហើយ។",
     "deleteFailed": "មិនអាចផ្លាស់ទីដីឥដ្ឋនេះទៅធុងសម្រាមបានទេ។",
-    "unsavedConfirm": "អ្នកមានការផ្លាស់ប្តូរដែលមិនទាន់រក្សាទុកលើដីឥដ្ឋនេះ។ ចាកចេញដោយមិនរក្សាទុកឬ?"
+    "unsavedConfirm": "អ្នកមានការផ្លាស់ប្តូរដែលមិនទាន់រក្សាទុកលើដីឥដ្ឋនេះ។ ចាកចេញដោយមិនរក្សាទុកឬ?",
+    "standardClay": "{name} (ស្តង់ដារ)"
   },
   "shared": {
     "kicker": "សាច់ដីឥដ្ឋដែលបានចែករំលែក",

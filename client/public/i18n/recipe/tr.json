@@ -725,7 +725,7 @@
       "semi-matte": "yarı mat",
       "bright": "parlak",
       "underfired": "az pişmiş",
-      "crazed": "sır çatlaklı"
+      "crazed": "çatlamış"
     },
     "at": "Bu sır, SiO₂ {silica} ve Al₂O₃ {alumina} (oran {ratio}), {region} bölgesindedir.",
     "inCrazed": "Stull’un sırlarının çatladığı alandadır.",

@@ -201,7 +201,7 @@ Nouns note gender (`en`, `et`) where helpful. Terms marked **show English** take
 | bentonite                                         | bentonitt (en)                                      |                                                                            |
 | slip clay                                         | glasurleire (selvsmeltende leire)                   | No source. Native check.                                                   |
 | whiting                                           | kritt (et) (kalsiumkarbonat)                        | **show English**. Scan-Form / Cerama.                                      |
-| dolomite, talc                                    | dolomitt (en); talk (en) / talkum                   |                                                                            |
+| dolomite, talc                                    | dolomitt (en); talk (en)                            | Not _talkum_: every nb file says _talk_.                                   |
 | wollastonite                                      | wollastonitt (en)                                   |                                                                            |
 | flint                                             | flint (en)                                          | **show English**.                                                          |
 | quartz (free quartz, free silica)                 | kvarts (en) (fri kvarts, fri silika)                | Arbeidstilsynet.                                                           |
@@ -538,3 +538,31 @@ From [terms.md](terms.md), unchanged:
 - **Materials by trade name:** Ferro and Vibrantz frits (3110, 3124, 3134, 3195, 3249), Fusion frits (F-19 and others), Potterycrafts P3124 and P3195, Custer feldspar (Custer Spar), G-200, G-200 EU, G-200 HP, Mahavir, Minspar 200, Kona F-4, Norflux, FFF, Gerstley Borate, Gillespie Borate, Laguna Borate, Portabor, EPK, Grolleg, Eckalite, Eckaglas, TWVA, HVAR, Zircopax, Superpax, Excelopax, Ultrox, Zircosil, Darvan, Volclay, Bentone, Vansil, NYAD, Alberta Slip, Albany slip, Bayferrox, Mason stains, AMACO.
 - **Sources, agencies and suppliers:** Glazy, Digitalfire, Ceramic Arts Network, Ceramics Monthly, HSE, OSHA, NIOSH, IARC, ECHA, FDA, CDC, EPA, NHS, COSHH, NEPSI, Safe Work Australia, WorkSafe New Zealand; Laguna, Potclays, Potterycrafts, Valentine Clays, Sibelco, Imerys, Walker Ceramics; poison services in `safety/en.json`.
 - **Placeholders and tags:** `{name}`, `{count}`, `{region}` and the rest, and `<b>`, `<settings>` and other tags.
+
+## Clay labels (2026-12)
+
+Terms of the clay labels (`clay/nb.json`: data-sheet headings, body classes, forming methods, material classes, fit
+tests and results). No Norwegian source was checked for these: they follow the clay file's other labels, potters' usage
+or plain descriptive Bokmål. Native check.
+
+| English                                     | Norwegian Bokmål                                         | Note                                                                                                                                |
+| ------------------------------------------- | -------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| water of plasticity                         | plastisitetsvann (et)                                    | Data-sheet heading, as `materialSheet.waterOfPlasticity`.                                                                           |
+| particle size                               | kornstørrelse (en)                                       | Data-sheet heading; the sheet's own words beside it stay as printed.                                                                |
+| dry strength                                | tørrstyrke (en)                                          | Data-sheet heading: the strength of the dried, unfired clay.                                                                        |
+| density of the solids                       | tørrstoffenes egenvekt                                   | Data-sheet heading, in g/cm³; as "dry SG" (2.10).                                                                                   |
+| terra cotta or red earthenware (body class) | terrakotta eller rødt leirgods                           |                                                                                                                                     |
+| white earthenware                           | hvitt leirgods                                           | Body class.                                                                                                                         |
+| flameware                                   | flammebestandig gods                                     | A body for cooking over an open flame. Not _ildfast_ alone, which in the kitchen means ovenproof.                                   |
+| paper clay                                  | papirleire (en)                                          |                                                                                                                                     |
+| throwing, handbuilding, pressing, extruding | dreiing; håndbygging; pressing; ekstrudering             | Forming methods.                                                                                                                    |
+| slip casting                                | støping med støpemasse                                   | Forming method; _støpemasse_ as 2.11.                                                                                               |
+| jiggering or jollying                       | sjablongdreiing (en)                                     | Forming with a plaster mould and a profile; one word covers both. A badge: no gloss in brackets.                                    |
+| sculpture                                   | skulptur (en)                                            | Body class "Sculpture or raku" → _Skulptur eller raku_; forming method "Sculpture" → _Skulptur_.                                    |
+| stoneware clay, earthenware clay            | steingodsleire; leirgodsleire                            | Material classes; "Earthenware or red clay" → _Leirgodsleire eller rød leire_.                                                      |
+| plasticizer                                 | plastiseringsmiddel (et)                                 | Material class "Bentonite or other plasticizer" → _Bentonitt eller annet plastiseringsmiddel_.                                      |
+| grog                                        | chamotte (en)                                            | As `fields.grog` (_Chamotte / struktur_); "Grog or molochite" → _Chamotte eller Molochite_ (trade name, kept).                      |
+| kyanite, pyrophyllite                       | kyanitt; pyrofyllitt                                     | "Kyanite, pyrophyllite or refractory" → _Kyanitt, pyrofyllitt eller ildfast materiale_.                                             |
+| IWCT, BWIW, pressure cooker, autoclave      | 300 °F til isvann (IWCT); kokende vann til isvann (BWIW) | Glaze-fit tests, as the clay guide's _Kokende vann til isvann (BWIW)_; "Pressure cooker or autoclave" → _Trykkoker eller autoklav_. |
+| glaze-body bend test (GBBT)                 | bøyetest for glasur og leirmasse (GBBT)                  | IWCT, BWIW and GBBT keep their names.                                                                                               |
+| fit result: passed, crazed, shivered        | godkjent; krakelert; avskallet                           | Agree with _resultat_ (et); as the clay guide's _godkjente, krakelerte og avskallede_.                                              |

@@ -6,9 +6,9 @@
     "delete": "移入回收站"
   },
   "bands": {
-    "low": "低温（06～02）",
-    "mid": "中温（5～6）",
-    "high": "高温（9～10）"
+    "low": "低温（Orton 测温锥 06～02 号）",
+    "mid": "中温（Orton 测温锥 5～6 号）",
+    "high": "高温（Orton 测温锥 9～10 号）"
   },
   "nav": {
     "shrinkage": "收缩率计算器",
@@ -39,7 +39,79 @@
     "dryingShrinkage": "干燥收缩率",
     "firingShrinkage": "烧成收缩率",
     "totalShrinkage": "总收缩率",
-    "absorption": "吸水率"
+    "absorption": "吸水率",
+    "firedAtCone": "烧成锥号",
+    "waterOfPlasticity": "可塑含水率",
+    "finer1um": "小于 1 µm 的颗粒",
+    "finer2um": "小于 2 µm 的颗粒",
+    "mesh": "粒度",
+    "dryStrength": "干坯强度",
+    "density": "固体密度",
+    "coneAt": "{cone}（{temperature}）",
+    "withUnit": "{label}（{unit}）"
+  },
+  "bodyClasses": {
+    "terraCotta": "赤陶或红陶",
+    "whiteEarthenware": "白色陶器",
+    "stoneware": "炻器",
+    "porcelain": "瓷器",
+    "flameware": "明火耐热器皿",
+    "sculptureOrRaku": "雕塑泥或乐烧泥",
+    "paperClay": "纸浆泥"
+  },
+  "forming": {
+    "throwing": "拉坯",
+    "handbuilding": "手工成形",
+    "casting": "注浆成形",
+    "pressing": "压模成形",
+    "jiggering": "阳模或阴模旋压成形",
+    "extruding": "挤出成形",
+    "sculpture": "雕塑"
+  },
+  "kinds": {
+    "clayBody": "坯体",
+    "slip": "泥浆",
+    "engobe": "化妆土",
+    "castingSlip": "注浆泥浆",
+    "terraSigillata": "精细泥浆（terra sigillata）"
+  },
+  "waterBases": {
+    "dry": "g / 100 g 干土",
+    "wet": "占湿泥的 %"
+  },
+  "materialClasses": {
+    "ballClay": "球土",
+    "kaolin": "高岭土",
+    "fireClay": "耐火黏土",
+    "stonewareClay": "炻器黏土",
+    "earthenwareClay": "陶器黏土或红黏土",
+    "plasticizer": "膨润土或其他增塑剂",
+    "feldspar": "长石",
+    "nephelineSyenite": "霞石正长岩",
+    "silica": "二氧化硅",
+    "talc": "滑石",
+    "wollastonite": "硅灰石",
+    "grog": "熟料或 Molochite",
+    "refractory": "蓝晶石、叶蜡石或耐火材料",
+    "deflocculant": "解凝剂",
+    "flocculant": "絮凝剂",
+    "other": "其他"
+  },
+  "fitTests": {
+    "iwct": "300 °F 至冰水（IWCT）",
+    "bwiw": "沸水至冰水（BWIW）",
+    "pressure": "高压锅或高压釜",
+    "gbbt": "坯釉弯曲测试（GBBT）",
+    "other": "其他测试"
+  },
+  "fitResults": {
+    "passed": "通过",
+    "crazed": "釉裂",
+    "shivered": "剥釉"
+  },
+  "summary": {
+    "shrinkage": "收缩率 {value}%",
+    "absorption": "吸水率 {value}%"
   },
   "materialSheet": {
     "heading": "物理性能（黏土 / 矿物技术数据表）",
@@ -89,7 +161,8 @@
     "compareBtn": "比较",
     "comparing": "比较中",
     "removeCompare": "从比较中移除“{name}”",
-    "catalogHeading": "按坯体类别浏览全部 {count} 种黏土"
+    "catalogHeading": "按坯体类别浏览全部 {count} 种黏土",
+    "otherClass": "其他"
   },
   "info": {
     "overviewHeading": "概览",
@@ -201,11 +274,11 @@
     "deformation": "变形",
     "slipHeading": "注浆泥浆比重",
     "slipHelp": "在目标注浆泥浆比重与每 100 g 干土用水量之间相互换算。",
-    "targetSg": "目标泥浆比重",
+    "targetSg": "目标注浆泥浆比重",
     "solidsSg": "干土固体比重",
     "waterPer100": "每 100 g 干土用水量（g）",
     "waterNeeded": "约需水量",
-    "sgFromWater": "预计泥浆比重",
+    "sgFromWater": "预计注浆泥浆比重",
     "castingRange": "典型注浆泥浆比重范围：{min}～{max}",
     "ctaText": "保存此试条，记录您的黏土在不同锥号与烧次下的玻化曲线。",
     "ctaButton": "将试条保存到我的黏土",
@@ -271,9 +344,9 @@
     "waterAmount": "水量（%）",
     "waterBasis": "水量基准",
     "sgTarget": "目标比重",
-    "addSlipStep": "添加稀释 / 泥浆步骤",
+    "addSlipStep": "添加解凝 / 泥浆步骤",
     "stepDate": "日期",
-    "stepDefloc": "稀释剂（解胶剂）",
+    "stepDefloc": "解凝剂",
     "stepWater": "加水量",
     "stepSg": "实测比重",
     "shareHeading": "只读分享链接",
@@ -286,7 +359,8 @@
     "saveFailed": "无法保存该黏土。",
     "trashed": "黏土已移入回收站。",
     "deleteFailed": "无法将该黏土移入回收站。",
-    "unsavedConfirm": "此黏土有未保存的更改。要不保存直接离开吗？"
+    "unsavedConfirm": "此黏土有未保存的更改。要不保存直接离开吗？",
+    "standardClay": "{name}（标准）"
   },
   "shared": {
     "kicker": "分享的坯体",

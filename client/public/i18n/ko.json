@@ -44,7 +44,7 @@
     "clayInfo": "{name}: 점토 소지 수축률, 흡수율 및 기술 자료 - Glazecalc",
     "clay": "점토와 소지 - Glazecalc",
     "shrinkage": "점토 수축률 및 뚜껑 치수 계산기 - Glazecalc",
-    "vitrification": "점토 소결, 끓임 흡수율 및 슬립 비중 계산기 - Glazecalc",
+    "vitrification": "점토 소결, 끓임 흡수율 및 주입용 슬립 비중 계산기 - Glazecalc",
     "materialsCompare": "도자기 원료와 점토 나란히 비교 - Glazecalc",
     "clayAndGlazeFit": "점토 소지, 유리화(소결), 유약과 소지의 적합 - Glazecalc"
   },

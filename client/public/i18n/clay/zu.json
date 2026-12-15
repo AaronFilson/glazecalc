@@ -39,7 +39,79 @@
     "dryingShrinkage": "Ukuncipha kokoma",
     "firingShrinkage": "Ukuncipha kokushisa",
     "totalShrinkage": "Ukuncipha sekukonke",
-    "absorption": "Ukumunca amanzi"
+    "absorption": "Ukumunca amanzi",
+    "firedAtCone": "Kushiswe ku-cone",
+    "waterOfPlasticity": "Amanzi okuthamba",
+    "finer1um": "Izinhlayiya ezingaphansi kuka-1 µm",
+    "finer2um": "Izinhlayiya ezingaphansi kuka-2 µm",
+    "mesh": "Ubukhulu bezinhlayiya",
+    "dryStrength": "Amandla obumba olomile",
+    "density": "Ukuminyana kwezinhlayiya",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "I-terra cotta noma i-earthenware ebomvu",
+    "whiteEarthenware": "I-earthenware emhlophe",
+    "stoneware": "I-stoneware",
+    "porcelain": "I-porcelain",
+    "flameware": "I-flameware",
+    "sculptureOrRaku": "Ukubaza izithombe noma i-raku",
+    "paperClay": "Ubumba lwephepha"
+  },
+  "forming": {
+    "throwing": "Ukubumba esondweni",
+    "handbuilding": "Ukubumba ngezandla",
+    "casting": "Ukuthela i-slip ku-mold",
+    "pressing": "Ukucindezela ku-mold",
+    "jiggering": "I-jiggering noma i-jollying",
+    "extruding": "Ukukhama (extruding)",
+    "sculpture": "Ukubaza izithombe"
+  },
+  "kinds": {
+    "clayBody": "Uhlobo lobumba",
+    "slip": "I-slip",
+    "engobe": "I-engobe",
+    "castingSlip": "I-casting slip",
+    "terraSigillata": "I-terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g ngo-100 g womile",
+    "wet": "% yobumba olumanzi"
+  },
+  "materialClasses": {
+    "ballClay": "I-ball clay",
+    "kaolin": "I-kaolin",
+    "fireClay": "I-fireclay",
+    "stonewareClay": "Ubumba lwe-stoneware",
+    "earthenwareClay": "Ubumba lwe-earthenware noma ubumba olubomvu",
+    "plasticizer": "I-bentonite noma okunye okokuthambisa",
+    "feldspar": "I-feldspar",
+    "nephelineSyenite": "I-nepheline syenite",
+    "silica": "I-silica",
+    "talc": "I-talc",
+    "wollastonite": "I-wollastonite",
+    "grog": "I-grog noma i-molochite",
+    "refractory": "I-kyanite, i-pyrophyllite noma okumelana nokushisa",
+    "deflocculant": "I-deflocculant",
+    "flocculant": "I-flocculant",
+    "other": "Okunye"
+  },
+  "fitTests": {
+    "iwct": "Kusuka ku-300 °F kuya emanzini eqhwa (IWCT)",
+    "bwiw": "Amanzi abilayo kuya emanzini eqhwa (BWIW)",
+    "pressure": "Ibhodwe lomfutho noma i-autoclave",
+    "gbbt": "Ukuhlolwa kokugoba kwe-glaze nobumba (GBBT)",
+    "other": "Okunye ukuhlolwa"
+  },
+  "fitResults": {
+    "passed": "Iphumelele",
+    "crazed": "Ibe ne-crazing",
+    "shivered": "Ibe ne-shivering"
+  },
+  "summary": {
+    "shrinkage": "ukuncipha {value}%",
+    "absorption": "ukumunca amanzi {value}%"
   },
   "materialSheet": {
     "heading": "Izici zomzimba (ishidi ledatha yobumba / yeminerali)",
@@ -89,7 +161,8 @@
     "compareBtn": "Qhathanisa",
     "comparing": "Kuyaqhathaniswa",
     "removeCompare": "Khipha u-{name} ekuqhathaniseni",
-    "catalogHeading": "Bheka lonke ubumba olungu-{count} ngesigaba sobumba"
+    "catalogHeading": "Bheka lonke ubumba olungu-{count} ngesigaba sobumba",
+    "otherClass": "Okunye"
   },
   "info": {
     "overviewHeading": "Uhlolojikelele",
@@ -201,11 +274,11 @@
     "deformation": "Ukushintsha kwesimo",
     "slipHeading": "I-SG ye-casting slip",
     "slipHelp": "Guqula phakathi kwe-SG ye-casting slip ehlosiwe namanzi ngo-100 g ngamunye wobumba olomile.",
-    "targetSg": "I-SG ye-slip ehlosiwe",
+    "targetSg": "I-SG ye-casting slip ehlosiwe",
     "solidsSg": "I-SG yezinhlayiya zobumba olomile",
     "waterPer100": "Amanzi ngo-100 g womile (g)",
     "waterNeeded": "Cishe amanzi adingekayo",
-    "sgFromWater": "I-SG ye-slip elinganisiwe",
+    "sgFromWater": "I-SG ye-casting slip elinganisiwe",
     "castingRange": "Ibanga elijwayelekile le-SG ye-casting slip: {min}–{max}",
     "ctaText": "Londoloza le bha yokuhlola ukuze ulandelele ijika le-vitrification lobumba lwakho kuma-cone nasekushiseni okuhlukahlukene.",
     "ctaButton": "Londoloza ibha yokuhlola obumbeni lwami",
@@ -286,7 +359,8 @@
     "saveFailed": "Lobu bumba alukwazanga ukulondolozwa.",
     "trashed": "Ubumba luyiswe kuDoti.",
     "deleteFailed": "Lobu bumba alukwazanga ukuyiswa kuDoti.",
-    "unsavedConfirm": "Unezinguquko ezingalondoloziwe kulobu bumba. Phuma ngaphandle kokulondoloza?"
+    "unsavedConfirm": "Unezinguquko ezingalondoloziwe kulobu bumba. Phuma ngaphandle kokulondoloza?",
+    "standardClay": "{name} (olujwayelekile)"
   },
   "shared": {
     "kicker": "Uhlobo lobumba olwabiwe",

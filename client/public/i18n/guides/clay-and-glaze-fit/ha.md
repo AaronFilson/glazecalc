@@ -23,7 +23,7 @@ Don **tukwane masu murfi da tukwanen shayi**, auna faɗin ciki na bakin tukunya 
 
 ### Auna taku sandar raguwar girma (SHAB)
 
-Lambar jimillar raguwar girma ta kamfani tana ɗauka cewa akwai wani takamaiman yawan ruwa, hanyar ginawa da cone. Ginawa a kan keken tukwane yana miƙa ƙwayoyin yumɓu zuwa wajen juyawar keken; kayan da aka matse ko aka zuba (cast) na iya raguwa daban a tsayi da faɗi. Don auna ainihin raguwar girman ɗakin aikinku:
+Lambar jimillar raguwar girma ta kamfani tana ɗauka cewa akwai wani takamaiman yawan ruwa, hanyar ginawa da cone. Ginawa a kan keken tukwane yana miƙa ƙwayoyin yumɓu zuwa wajen juyawar keken; kayan da aka matsa (extruded) ko aka zuba (cast) na iya raguwa daban a tsayi da faɗi. Don auna ainihin raguwar girman ɗakin aikinku:
 
 1. Naɗe sanda mai daidaiton kauri kuma ku buga alama biyu bayyanannu a tazarar **100 mm** daidai yayin da yake ɗan tauri kamar fata ko ɗanye.
 2. Auna tsakanin alamomin da zarar ya bushe ƙaf (`drying shrinkage = (wet - dry) / wet * 100`).
@@ -40,7 +40,7 @@ Label: Matsakaicin shanye ruwa ta ajin yumɓu
 | ----------------- | ----------------------: | ----------------------------------------------------------------- |
 | Porcelain         |                  0–0.5% | Cikakken vitrification, mai nauyi, yana nuna haske idan siriri    |
 | Stoneware         |                0.5–2.5% | Ya yi vitrification; ƙasa da ~2% ya dace da kofunan yau da kullum |
-| White earthenware |                   8–15% | Mai ramuka; ya dogara gaba ɗaya ga glaze lafiyayye marar crazing  |
+| Farin earthenware |                   8–15% | Mai ramuka; ya dogara gaba ɗaya ga glaze lafiyayye marar crazing  |
 | Terra cotta       |                   6–15% | Mai ramuka; tukwanen shuka da kayan ƙarancin zafi                 |
 
 ### Tarkon yumɓun cone 5–10

@@ -23,7 +23,7 @@ Toýun iki gezek kiçelýär: ilki bölejikleriň arasyndan suw çykanda (**gura
 
 ### Öz kiçelme synag çybygyňyzy ölçemek (SHAB)
 
-Öndürijiniň umumy kiçelme sany belli bir çyglylygy, şekil beriş usulyny we konusa esaslanýar. Küýzegär tigirinde ýasamak toýun bölejiklerini aýlanma ugruna süýndürýär; ekstruziýa ýa-da guýma usuly bilen ýasalan önümler beýiklik we in boýunça dürli kiçelip biler. Öz ussahana kiçelmäňizi ölçemek üçin:
+Öndürijiniň umumy kiçelme sany belli bir çyglylygy, şekil beriş usulyny we konusa esaslanýar. Küýzegär çarhynda ýasamak toýun bölejiklerini aýlanma ugruna süýndürýär; ekstruziýa ýa-da guýma usuly bilen ýasalan önümler beýiklik we in boýunça dürli kiçelip biler. Öz ussahana kiçelmäňizi ölçemek üçin:
 
 1. Deň galyňlykda çybyk ýaýyň we toýun maýyşgak ýa-da deri gatylygyndaka arasy edil **100 mm** bolan iki sany aýdyň bellik basyň.
 2. Çybyk doly gurandan soň bellikleriň arasyny ölçäň (`drying shrinkage = (wet - dry) / wet * 100`).
@@ -75,7 +75,7 @@ Islendik toýny öz konusuňyzda iýmit ýa-da içgi gap-gaçlary üçin ynam bi
 
 1. **Gaýnag suwdan buzly suwa (BWIW) termiki zarba synagy:** Syrçalanan synag bölegini 5–10 minut gaýnap duran suwa salyň, soňra göni buzly suwa batyryň. Birnäçe tapgyr gaýtalaň we inçe jaýryklary görmek üçin üstüne syýa ýa-da goýy çaý çalyň.
 2. **Buzly suwdan gaýnag suwa (IWCT) / awtoklaw synagy:** Giçki jaýryklary öňünden ýüze çykarmak üçin sowuk we gyzgyn tapgyrlary (ýa-da basyşly bugy) gezekleşdiriň.
-3. **Öz toýnuňyzda tejribe deňeşdirmesi:** Belli bir keramiki massada öz konusuňyzda 3–4 syrçany synanyňyzdan soň, Glazecalc islendik täze syrçanyň hasaplanan giňelmesini şol bir toýundaky **üstünlikli**, **jaýryk atan** we **gyralardan gopan** synaglaryňyz bilen deňeşdirýär — şol bir wagtda hasaplanan COE bahasynyň has az ygtybarly bolan ýalpyldysyz, ýokary borly we litili syrçalary aýratyn belleýär.
+3. **Öz toýnuňyzda tejribe deňeşdirmesi:** Belli bir keramiki massada öz konusuňyzda 3–4 syrçany synanyňyzdan soň, Glazecalc islendik täze syrçanyň hasaplanan giňelmesini şol bir toýundaky **synagdan geçen**, **jaýryk atan** we **gyralardan gopan** syrçalaryňyz bilen deňeşdirýär — şol bir wagtda hasaplanan COE bahasynyň has az ygtybarly bolan ýalpyldysyz, ýokary borly we litili syrçalary aýratyn belleýär.
 
 ## Garaňky demirli we marganesli toýunlar {#dark-clays}
 
@@ -91,7 +91,7 @@ Glazecalc programmasynyň toýun gurallaryny ulanmak üçin çig mal resepti ger
 
 - [Standart toýunlar katalogynda](/clays) çap edilen tehniki maglumatlary gözden geçiriň ýa-da [Materiallary deňeşdir](/materials/compare) sahypasynda çig toýun minerallaryny ýanaşyk deňeşdiriň.
 - Standart söwda massasyndan başlaň ýa-da öz ussahana/gaýtadan işlenen toýnuňyzy diňe ady bilen goşuň, SHAB synag çybyklaryny we gaýnatma synaglaryny ýazyň we synalan syrçalary göni bişirilen keramiki massasyna baglaň.
-- Öz keramiki massalaryňyzy, guýma suwuk toýunlaryňyzy ýa-da angoblaryňyzy çig mallardan düzýän bolsaňyz, oksid himiýasyny, maýyşgak / maýyşgak däl deňagramlylygy we maksat udel agramyny hasaplamak üçin hökmany däl resept we suwuk toýun suw dolandyryşlaryny açyň.
+- Öz keramiki massalaryňyzy, guýma üçin suwuk toýunlaryňyzy ýa-da angoblaryňyzy çig mallardan düzýän bolsaňyz, oksid himiýasyny, maýyşgak / maýyşgak däl deňagramlylygy we maksat udel agramyny hasaplamak üçin hökmany däl resept we suwuk toýun suw dolandyryşlaryny açyň.
 
 ## Çeşmeler {#sources}
 

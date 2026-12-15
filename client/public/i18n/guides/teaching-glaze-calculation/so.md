@@ -34,7 +34,7 @@ Label: Lixda casho
 ## Casho 1: Walxaha iyo tile-yada triaxial {#materials}
 
 > [!WARNING]
-> Si tartiib ah u miisaan walxaha qalalan, ku nadiifi qoyaan, oo xidh respirator ku habboon inta budada qallalan tahay. Marka hore akhri [Khatarta ugu weyn: boodhka](/guides/safe-mixing#the-main-hazard) iyo [Respirator-ada](/guides/safe-mixing#respirators).
+> Si tartiib ah u miisaan walxaha qalalan, ku nadiifi qoyaan, oo xidh respirator ku habboon inta budada qalalan tahay. Marka hore akhri [Khatarta ugu weyn: boodhka](/guides/safe-mixing#the-main-hazard) iyo [Respirator-ada](/guides/safe-mixing#respirators).
 
 ### Ujeeddooyin
 

@@ -277,7 +277,7 @@ FDA ivuga ko ibikoresho byo gupima mu rugo bishobora kwerekana isasu rishobora g
 > [!WARNING]
 > \"Food safe\" bisobanura iyi koti, ku bumba bwayo, yatwitswe kuri iyi cone muri iyi itanura kandi yashyizwe uko byashyizwemo, isohora munsi y’imipaka yemewe n’amategeko. Glazecalc ishobora kugufasha gukora ikoti ihamye, kandi **Replace lead** ishobora kongera gukora resiperi ishaje y’isasu idafite isasu, ariko nta calculator ishobora kwemeza inkono. Ikizamini cy’igikoresho cyatwitswe ni cyo gishobora.
 
-## Ubucucike n’uburyo bwo gushyira ikoti {#application}
+## Specific gravity n’uburyo bwo gushyira ikoti {#application}
 
 ### Specific gravity
 

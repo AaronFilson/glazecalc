@@ -39,7 +39,79 @@
     "dryingShrinkage": "انقباض خشک‌شدن",
     "firingShrinkage": "انقباض پخت",
     "totalShrinkage": "انقباض کل",
-    "absorption": "جذب آب"
+    "absorption": "جذب آب",
+    "firedAtCone": "پخته‌شده در مخروط",
+    "waterOfPlasticity": "آب شکل‌پذیری",
+    "finer1um": "ریزتر از 1 µm",
+    "finer2um": "ریزتر از 2 µm",
+    "mesh": "اندازه ذرات",
+    "dryStrength": "استحکام خشک",
+    "density": "چگالی جامدات",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "تراکوتا یا سفال سرخ",
+    "whiteEarthenware": "سفال کم‌حرارت سفید",
+    "stoneware": "استون‌ور",
+    "porcelain": "چینی (پرسلن)",
+    "flameware": "ظروف مقاوم در برابر شعله",
+    "sculptureOrRaku": "مجسمه‌سازی یا راکو",
+    "paperClay": "رس کاغذی"
+  },
+  "forming": {
+    "throwing": "چرخ‌کاری",
+    "handbuilding": "شکل‌دهی دستی",
+    "casting": "ریخته‌گری دوغابی",
+    "pressing": "پرس‌کاری",
+    "jiggering": "شکل‌دهی با جیگر یا جولی",
+    "extruding": "اکستروژن",
+    "sculpture": "مجسمه‌سازی"
+  },
+  "kinds": {
+    "clayBody": "بدنه رسی",
+    "slip": "دوغاب رس",
+    "engobe": "انگوب",
+    "castingSlip": "دوغاب ریخته‌گری",
+    "terraSigillata": "ترا سیگیلاتا"
+  },
+  "waterBases": {
+    "dry": "g به ازای هر 100 g خشک",
+    "wet": "% از رس خیس"
+  },
+  "materialClasses": {
+    "ballClay": "بال کلی (رس توپی)",
+    "kaolin": "کائولن",
+    "fireClay": "رس نسوز",
+    "stonewareClay": "رس استون‌ور",
+    "earthenwareClay": "رس سفالی یا رس سرخ",
+    "plasticizer": "بنتونیت یا شکل‌پذیرکننده دیگر",
+    "feldspar": "فلدسپار",
+    "nephelineSyenite": "نفلین سینیت",
+    "silica": "سیلیس",
+    "talc": "تالک",
+    "wollastonite": "ولاستونیت",
+    "grog": "شاموت یا مولوکیت",
+    "refractory": "کیانیت، پیروفیلیت یا ماده نسوز",
+    "deflocculant": "پراکنده‌ساز",
+    "flocculant": "لخته‌ساز",
+    "other": "سایر"
+  },
+  "fitTests": {
+    "iwct": "از 300 °F به آب یخ (IWCT)",
+    "bwiw": "از آب جوش به آب یخ (BWIW)",
+    "pressure": "دیگ بخار (زودپز) یا اتوکلاو",
+    "gbbt": "آزمایش خمش لعاب و بدنه (GBBT)",
+    "other": "آزمایش دیگر"
+  },
+  "fitResults": {
+    "passed": "موفق",
+    "crazed": "ترک‌خورده",
+    "shivered": "لب‌پریده"
+  },
+  "summary": {
+    "shrinkage": "انقباض {value}%",
+    "absorption": "جذب آب {value}%"
   },
   "materialSheet": {
     "heading": "ویژگی‌های فیزیکی (برگه معلومات رس / کانی)",
@@ -89,7 +161,8 @@
     "compareBtn": "مقایسه",
     "comparing": "در حال مقایسه",
     "removeCompare": "حذف {name} از مقایسه",
-    "catalogHeading": "مرور همه {count} رس بر اساس رده بدنه"
+    "catalogHeading": "مرور همه {count} رس بر اساس رده بدنه",
+    "otherClass": "سایر"
   },
   "info": {
     "overviewHeading": "نمای کلی",
@@ -201,11 +274,11 @@
     "deformation": "تغییر شکل",
     "slipHeading": "وزن مخصوص (SG) دوغاب ریخته‌گری",
     "slipHelp": "بین وزن مخصوص (SG) هدف دوغاب ریخته‌گری و مقدار آب به ازای هر 100 g رس خشک تبدیل کنید.",
-    "targetSg": "SG هدف دوغاب",
+    "targetSg": "SG هدف دوغاب ریخته‌گری",
     "solidsSg": "SG جامدات رس خشک",
     "waterPer100": "آب به ازای هر 100 g رس خشک (g)",
     "waterNeeded": "آب تقریبی مورد نیاز",
-    "sgFromWater": "SG برآوردی دوغاب",
+    "sgFromWater": "SG برآوردی دوغاب ریخته‌گری",
     "castingRange": "بازه معمول SG دوغاب ریخته‌گری: {min}–{max}",
     "ctaText": "این میله آزمایشی را ذخیره کنید تا منحنی شیشه‌ای‌شدن رس خود را در مخروط‌ها و پخت‌های گوناگون پیگیری نمایید.",
     "ctaButton": "ذخیره میله آزمایشی در رس‌های من",
@@ -286,7 +359,8 @@
     "saveFailed": "ذخیره این رس ممکن نشد.",
     "trashed": "رس به سطل زباله منتقل شد.",
     "deleteFailed": "انتقال این رس به سطل زباله ممکن نشد.",
-    "unsavedConfirm": "تغییرات ذخیره‌نشده‌ای در این رس دارید. بدون ذخیره خارج می‌شوید؟"
+    "unsavedConfirm": "تغییرات ذخیره‌نشده‌ای در این رس دارید. بدون ذخیره خارج می‌شوید؟",
+    "standardClay": "{name} (استاندارد)"
   },
   "shared": {
     "kicker": "بدنه رسی اشتراک‌گذاری‌شده",

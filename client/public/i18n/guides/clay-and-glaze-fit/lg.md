@@ -23,7 +23,7 @@ Ku **nsuwa ezirina ebisaanikira ne bbulaaza z’ecaayi**, pima obuwanvu obw’om
 
 ### Okupima akabaawo ko ak’okufunyira (SHAB)
 
-Omuwendo gw’omukola ogw’okufunyira kwonna gusinziira ku bungi bw’amazzi obugere, engeri y’okubumba ne cone. Okubumba ku nnamuziga kusika obuweke bw’ebbumba mu kkubo ly’ennamuziga; ebibumbe ebikubiddwa n’ekyuma oba ebifukiddwa mu moolodi biyinza okufunyira mu ngeri ya njawulo mu buwanvu ne mu bugazi. Okupima okufunyira kw’omu kkolero lyo:
+Omuwendo gw’omukola ogw’okufunyira kwonna gusinziira ku bungi bw’amazzi obugere, engeri y’okubumba ne cone. Okubumba ku nnamuziga kusika obuweke bw’ebbumba mu kkubo ly’ennamuziga; ebibumbe ebifulumiziddwa n’ekyuma oba ebifukiddwa mu moolodi biyinza okufunyira mu ngeri ya njawulo mu buwanvu ne mu bugazi. Okupima okufunyira kw’omu kkolero lyo:
 
 1. Kola akabaawo akenkanankana obugumu oteekeko obubonero bubiri obulabika obulungi nga bwaawukana **100 mm** ddala nga kakyagumye katono (leather-hard) oba nga kabisi.
 2. Pima wakati w’obubonero nga kamaze okukala ddala (`drying shrinkage = (wet - dry) / wet * 100`).

@@ -39,7 +39,79 @@
     "dryingShrinkage": "Smrštění sušením",
     "firingShrinkage": "Smrštění výpalem",
     "totalShrinkage": "Celkové smrštění",
-    "absorption": "Nasákavost"
+    "absorption": "Nasákavost",
+    "firedAtCone": "Vypáleno na žároměrku",
+    "waterOfPlasticity": "Záměsová voda",
+    "finer1um": "Podíl částic pod 1 µm",
+    "finer2um": "Podíl částic pod 2 µm",
+    "mesh": "Velikost částic",
+    "dryStrength": "Pevnost za sucha",
+    "density": "Měrná hmotnost pevných částic",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terakota nebo červená hrnčina",
+    "whiteEarthenware": "Pórovina",
+    "stoneware": "Kamenina",
+    "porcelain": "Porcelán",
+    "flameware": "Keramika na přímý oheň",
+    "sculptureOrRaku": "Sochařská nebo raku hmota",
+    "paperClay": "Papírová hlína"
+  },
+  "forming": {
+    "throwing": "Točení na kruhu",
+    "handbuilding": "Ruční modelování",
+    "casting": "Lití do forem",
+    "pressing": "Vtlačování do forem",
+    "jiggering": "Vytáčení šablonou",
+    "extruding": "Protlačování",
+    "sculpture": "Sochařská tvorba"
+  },
+  "kinds": {
+    "clayBody": "Keramická hmota",
+    "slip": "Šlikr",
+    "engobe": "Engoba",
+    "castingSlip": "Licí hmota",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g na 100 g sušiny",
+    "wet": "% z vlhké hlíny"
+  },
+  "materialClasses": {
+    "ballClay": "Ball Clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Žáruvzdorný jíl",
+    "stonewareClay": "Kameninový jíl",
+    "earthenwareClay": "Hrnčířský nebo červený jíl",
+    "plasticizer": "Bentonit nebo jiný plastifikátor",
+    "feldspar": "Živec",
+    "nephelineSyenite": "Nefelinický syenit",
+    "silica": "Křemen",
+    "talc": "Mastek",
+    "wollastonite": "Wollastonit",
+    "grog": "Šamot nebo molochite",
+    "refractory": "Kyanit, pyrofylit nebo jiná žáruvzdorná surovina",
+    "deflocculant": "Ztekucovadlo",
+    "flocculant": "Flokulant",
+    "other": "Ostatní"
+  },
+  "fitTests": {
+    "iwct": "Z 300 °F do ledové vody (IWCT)",
+    "bwiw": "Z vroucí do ledové vody (BWIW)",
+    "pressure": "Tlakový hrnec nebo autokláv",
+    "gbbt": "Ohybová zkouška glazury na střepu (GBBT)",
+    "other": "Jiná zkouška"
+  },
+  "fitResults": {
+    "passed": "Vyhovuje",
+    "crazed": "Trhlinkuje",
+    "shivered": "Odprýskává"
+  },
+  "summary": {
+    "shrinkage": "smrštění {value} %",
+    "absorption": "nasákavost {value} %"
   },
   "materialSheet": {
     "heading": "Fyzikální vlastnosti (technický list jílu / minerálu)",
@@ -89,7 +161,8 @@
     "compareBtn": "Porovnat",
     "comparing": "V porovnání",
     "removeCompare": "Odebrat {name} z porovnání",
-    "catalogHeading": "Projít všech {count} hlín podle třídy hmoty"
+    "catalogHeading": "Projít všech {count} hlín podle třídy hmoty",
+    "otherClass": "Ostatní"
   },
   "info": {
     "overviewHeading": "Přehled",
@@ -213,7 +286,7 @@
   },
   "workspace": {
     "title": "Hlíny a keramické hmoty",
-    "lead": "Sledujte komerční hmoty, dílenskou recyklovanou hlínu, zkušební tyčinky SHAB, zkoušky varem a volitelně receptury hmot nebo licích hmot.",
+    "lead": "Sledujte komerční hmoty, dílenskou recyklovanou hlínu, zkušební tyčinky SHAB, zkoušky varem a volitelně receptury hmot nebo šlikrů.",
     "newClay": "Nová dílenská hlína",
     "newClayHeading": "Nová keramická hmota",
     "addFromStandard": "Přidat ze standardních hlín",
@@ -227,7 +300,7 @@
     "reclaimEstimateNote": "Vážené odhady jsou jen výchozím bodem – u dílenských recyklovaných směsí vždy udělejte smršťovací tyčinku a zkoušku varem.",
     "useReclaimMix": "Založit novou hlínu z této směsi",
     "openBlends": "Lineární / trojúhelníkové zkušební řady",
-    "openImport": "Vložit recepturu hlíny / licí hmoty",
+    "openImport": "Vložit recepturu hlíny / šlikru",
     "myClays": "Moje hlíny ({count})",
     "filterMyClays": "Filtrovat moje hlíny…",
     "noClaysYet": "Zatím nejsou uložené žádné hlíny. Přidejte hlínu podle názvu nebo zkopírujte ze standardních hlín.",
@@ -256,7 +329,7 @@
     "vitrificationSummary": "Přehled slinování podle žároměrky",
     "maturityWindow": "V cílovém rozmezí: žároměrka {low}–{high}",
     "barsCount": "Tyčinky",
-    "tier3Heading": "Receptura, oxidová chemie, voda / měrná hmotnost licí hmoty a sdílení (volitelné)",
+    "tier3Heading": "Receptura, oxidová chemie, voda / měrná hmotnost šlikru a sdílení (volitelné)",
     "baseClayLabel": "Základní keramická hmota (pro sladění smrštění šlikru / engoby)",
     "materialsHeading": "Suroviny",
     "batchGrams": "Dávka (g)",
@@ -267,7 +340,7 @@
     "gramsCol": "Navážit",
     "chemistryHeading": "Vypočtená chemie hmoty",
     "makeupLine": "Složení: {plastic} % plastické · {nonPlastic} % neplastické · {silica} % volný křemen",
-    "waterHeading": "Záměsová voda a měrná hmotnost licí hmoty",
+    "waterHeading": "Záměsová voda a měrná hmotnost šlikru",
     "waterAmount": "Voda (%)",
     "waterBasis": "Základ vody",
     "sgTarget": "Cílová měrná hmotnost",
@@ -286,7 +359,8 @@
     "saveFailed": "Tuto hlínu se nepodařilo uložit.",
     "trashed": "Hlína byla přesunuta do koše.",
     "deleteFailed": "Tuto hlínu se nepodařilo přesunout do koše.",
-    "unsavedConfirm": "U této hlíny máte neuložené změny. Odejít bez uložení?"
+    "unsavedConfirm": "U této hlíny máte neuložené změny. Odejít bez uložení?",
+    "standardClay": "{name} (standardní)"
   },
   "shared": {
     "kicker": "Sdílená keramická hmota",
@@ -337,7 +411,7 @@
   "import": {
     "saveAsLabel": "Uložit vložené recepty jako",
     "saveAsGlaze": "Recept glazury",
-    "saveAsClay": "Keramická hmota / licí hmota"
+    "saveAsClay": "Keramická hmota / šlikr"
   },
   "firing": {
     "claysHeading": "Hlíny a zkušební tyčinky v tomto výpalu"

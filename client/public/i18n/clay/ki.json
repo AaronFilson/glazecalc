@@ -39,7 +39,79 @@
     "dryingShrinkage": "Kũnyiiha gũkĩũma",
     "firingShrinkage": "Kũnyiiha gũgĩcinwo",
     "totalShrinkage": "Kũnyiiha guothe",
-    "absorption": "Kũnyua maaĩ"
+    "absorption": "Kũnyua maaĩ",
+    "firedAtCone": "Gũcinwo harĩ cone",
+    "waterOfPlasticity": "Maaĩ ma plasticity",
+    "finer1um": "Tũcunjĩ tũnini gũkĩra 1 µm",
+    "finer2um": "Tũcunjĩ tũnini gũkĩra 2 µm",
+    "mesh": "Ũnene wa tũcunjĩ",
+    "dryStrength": "Hinya thutha wa kũũma",
+    "density": "Ũritũ wa indo njũmũ",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terra cotta kana earthenware ndune",
+    "whiteEarthenware": "Earthenware njerũ",
+    "stoneware": "Stoneware",
+    "porcelain": "Porcelain",
+    "flameware": "Flameware",
+    "sculptureOrRaku": "Mĩhianano kana raku",
+    "paperClay": "Rĩũmba rĩa karatacĩ"
+  },
+  "forming": {
+    "throwing": "Kũũmba harĩ gĩtĩ gĩa kũthiũrũrũka",
+    "handbuilding": "Kũũmba na moko",
+    "casting": "Gũita slip mĩũmbĩre-inĩ",
+    "pressing": "Kũhihinya mũũmbĩre-inĩ",
+    "jiggering": "Jiggering kana jollying",
+    "extruding": "Gũtindĩkĩria na extruder",
+    "sculpture": "Gũthondeka mĩhianano"
+  },
+  "kinds": {
+    "clayBody": "Rĩũmba rĩa gũthondeka nyũngũ (clay body)",
+    "slip": "Slip",
+    "engobe": "Engobe",
+    "castingSlip": "Casting slip",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g harĩ o 100 g njũmũ",
+    "wet": "% ya rĩũmba rĩũgũ"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Fire clay",
+    "stonewareClay": "Rĩũmba rĩa stoneware",
+    "earthenwareClay": "Rĩũmba rĩa earthenware kana rĩũmba rĩtune",
+    "plasticizer": "Bentonite kana kĩũmĩkia kĩngĩ (plasticizer)",
+    "feldspar": "Feldspar",
+    "nephelineSyenite": "Nepheline syenite",
+    "silica": "Silica",
+    "talc": "Talc",
+    "wollastonite": "Wollastonite",
+    "grog": "Grog kana molochite",
+    "refractory": "Kyanite, pyrophyllite kana indo cia refractory",
+    "deflocculant": "Deflocculant",
+    "flocculant": "Flocculant",
+    "other": "Ingĩ"
+  },
+  "fitTests": {
+    "iwct": "Kuuma 300 °F nginya maaĩ ma barafu (IWCT)",
+    "bwiw": "Kuuma maaĩ maratherũka nginya maaĩ ma barafu (BWIW)",
+    "pressure": "Pressure cooker kana autoclave",
+    "gbbt": "Kĩgeria gĩa kũinama kwa glaze na rĩũmba (GBBT)",
+    "other": "Kĩgeria kĩngĩ"
+  },
+  "fitResults": {
+    "passed": "Nĩyahĩtũkire",
+    "crazed": "Nĩyatũkire (crazed)",
+    "shivered": "Nĩyatemũkire (shivered)"
+  },
+  "summary": {
+    "shrinkage": "kũnyiiha {value}%",
+    "absorption": "kũnyua maaĩ {value}%"
   },
   "materialSheet": {
     "heading": "Ngumo cia mwĩrĩ (karatacĩ ka ũhoro wa rĩũmba / ihiga)",
@@ -52,7 +124,7 @@
     "firingShrinkage": "Kũnyiiha gũgĩcinwo (%)",
     "totalShrinkage": "Kũnyiiha guothe (%)",
     "absorption": "Kũnyua maaĩ (%)",
-    "waterOfPlasticity": "Maaĩ ma ũhoro (plasticity) (%)",
+    "waterOfPlasticity": "Maaĩ ma plasticity (%)",
     "density": "Dry specific gravity"
   },
   "picker": {
@@ -89,7 +161,8 @@
     "compareBtn": "Ringithania",
     "comparing": "Nĩĩraringithania",
     "removeCompare": "Eheria {name} ũringithania-inĩ",
-    "catalogHeading": "Rora marĩũmba mothe {count} kũringana na gĩkundi kĩa rĩũmba"
+    "catalogHeading": "Rora marĩũmba mothe {count} kũringana na gĩkundi kĩa rĩũmba",
+    "otherClass": "Mangĩ"
   },
   "info": {
     "overviewHeading": "Ũhoro mũkuhĩ",
@@ -200,9 +273,9 @@
     "bulkDensity": "Bulk density",
     "deformation": "Kũgarũrũka mũũmbĩre",
     "slipHeading": "Specific gravity ya casting slip",
-    "slipHelp": "Garũra gatagatĩ ka SG ya mũoroto ya casting slip na maaĩ harĩ o 100 g ya rĩũmba rũũmũ.",
+    "slipHelp": "Garũra gatagatĩ ka SG ya mũoroto ya casting slip na maaĩ harĩ o 100 g ya rĩũmba rĩũmũ.",
     "targetSg": "SG ya mũoroto ya slip",
-    "solidsSg": "SG ya rĩũmba rũũmũ",
+    "solidsSg": "SG ya rĩũmba rĩũmũ",
     "waterPer100": "Maaĩ harĩ 100 g njũmũ (g)",
     "waterNeeded": "Maaĩ marĩa marabatara hakuhĩ",
     "sgFromWater": "SG ya slip ĩrĩa ĩrĩgĩrĩirwo",
@@ -267,7 +340,7 @@
     "gramsCol": "Thima",
     "chemistryHeading": "Chemistry ya rĩũmba ĩrĩa ĩtarĩtwo",
     "makeupLine": "Mũũmbĩre: {plastic}% plastic · {nonPlastic}% non-plastic · {silica}% free silica",
-    "waterHeading": "Maaĩ ma plastic na specific gravity ya slip",
+    "waterHeading": "Maaĩ ma plasticity na specific gravity ya slip",
     "waterAmount": "Maaĩ (%)",
     "waterBasis": "Mũthingi wa maaĩ",
     "sgTarget": "SG ya mũoroto",
@@ -286,7 +359,8 @@
     "saveFailed": "Rĩũmba rĩrĩ rĩtiaigĩkire.",
     "trashed": "Rĩũmba nĩrĩatwarwo Gĩtara-inĩ kĩa gĩko.",
     "deleteFailed": "Rĩũmba rĩrĩ rĩtiatwarĩkire Gĩtara-inĩ kĩa gĩko.",
-    "unsavedConfirm": "Ũrĩ na mogarũrũku matarĩ maigwo harĩ rĩũmba rĩrĩ. Uma ũtaigĩte?"
+    "unsavedConfirm": "Ũrĩ na mogarũrũku matarĩ maigwo harĩ rĩũmba rĩrĩ. Uma ũtaigĩte?",
+    "standardClay": "{name} (rĩa gĩthimi)"
   },
   "shared": {
     "kicker": "Rĩũmba rĩgayanĩtio",

@@ -193,7 +193,7 @@ Para suriin sa mata ang dipping glaze, sumasawsaw ang AMACO nang 5 segundo at ti
 
 ### Tubig para sa target na SG: aming estimate
 
-Ang talahanayan sa ibaba ay sarili naming kuwenta, hindi galing sa sanggunian. Ipinapalagay nito na ang densidad ng mga particle ng pulbos ay 2.6 g bawat cm³, na isang palagay lamang at hindi sukat. Binabago ng luwad{{en: clay}}, mga soluble na materyal at gelling ang isang totoong glaze, kaya gamitin ito para magsimula, saka sukatin. Bilang pagsusuri, hinuhulaan nito ang {{SG 1.44}} para sa magkapantay na timbang ng pulbos at tubig, malapit sa nasukat ng Digitalfire na {{SG 1.46}}. Ipinapakita rin nito na ang 70 hanggang 80 mL bawat 100 g ay nagsisimula sa itaas ng {{SG 1.50}}, mas makapal kaysa kailangan mo.
+Ang talahanayan sa ibaba ay sarili naming kuwenta, hindi galing sa sanggunian. Ipinapalagay nito na ang density ng mga particle ng pulbos ay 2.6 g bawat cm³, na isang palagay lamang at hindi sukat. Binabago ng luwad{{en: clay}}, mga soluble na materyal at gelling ang isang totoong glaze, kaya gamitin ito para magsimula, saka sukatin. Bilang pagsusuri, hinuhulaan nito ang {{SG 1.44}} para sa magkapantay na timbang ng pulbos at tubig, malapit sa nasukat ng Digitalfire na {{SG 1.46}}. Ipinapakita rin nito na ang 70 hanggang 80 mL bawat 100 g ay nagsisimula sa itaas ng {{SG 1.50}}, mas makapal kaysa kailangan mo.
 
 Table: Tubig para sa target na specific gravity (aming estimate)
 Label: Tubig para sa target na specific gravity
@@ -207,7 +207,7 @@ Label: Tubig para sa target na specific gravity
 
 ### Hanapin ang sarili mong dry SG habang naghahalo
 
-Ang 2.6 sa itaas ay hula lamang. Ang sarili mong bilang ng glaze, ang densidad ng tuyong pulbos nito, ay maaaring kuwentahin mula sa tatlong numerong makukuha mo habang naghahalo. Gamit ito, maaari mong kuwentahin mula sa SG kung gaano karaming pulbos ang nasa anumang balde ng glaze na iyon sa hinaharap, at ang tubig para sa susunod na batch. Ito ay aming kuwenta, hindi galing sa sanggunian:
+Ang 2.6 sa itaas ay hula lamang. Ang sarili mong bilang ng glaze, ang density ng tuyong pulbos nito, ay maaaring kuwentahin mula sa tatlong numerong makukuha mo habang naghahalo. Gamit ito, maaari mong kuwentahin mula sa SG kung gaano karaming pulbos ang nasa anumang balde ng glaze na iyon sa hinaharap, at ang tubig para sa susunod na batch. Ito ay aming kuwenta, hindi galing sa sanggunian:
 
 1. Isulat ang timbang ng tuyong pulbos sa batch: ang kabuuan ng recipe.
 2. Timbangin ang walang lamang balde bago ka magsimula, o isulat ang timbang nito sa balde.

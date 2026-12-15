@@ -41,7 +41,7 @@ Label: Çamur sınıfına göre tipik su emme
 | Porselen             |        %0–0,5 | Tam camlaşmış, yoğun, ince çalışıldığında yarı saydam     |
 | Stoneware            |      %0,5–2,5 | Camlaşmış; ~%2 altı günlük kupalar için standarttır       |
 | Beyaz toprak seramik |         %8–15 | Gözenekli; tamamen sağlam ve çatlaksız bir sırra bağlıdır |
-| Terakota             |         %6–15 | Gözenekli; saksılar ve düşük ısı ürünleri                 |
+| Pişmiş toprak        |         %6–15 | Gözenekli; saksılar ve düşük ısı ürünleri                 |
 
 ### 5–10 numaralı Orton piramidi çamur tuzağı
 
@@ -91,7 +91,7 @@ Glazecalc’ın çamur araçlarını kullanmak için hammadde reçetesine ihtiya
 
 - Yayımlanan teknik verileri [Standart Çamurlar Dizini](/clays) sayfasında inceleyin veya ham kil minerallerini [Hammaddeleri Karşılaştır](/materials/compare) aracında yan yana karşılaştırın.
 - Standart bir ticari bünyeden başlayın ya da kendi atölye/geri dönüşüm çamurunuzu yalnızca adıyla ekleyin; SHAB test çubuklarını ve kaynatma testlerini kaydedin ve test edilen sırları doğrudan pişirildikleri çamur bünyesine bağlayın.
-- Kendi çamur bünyelerinizi, döküm çamurlarınızı veya astarlarınızı hammaddelerden hazırlıyorsanız, oksit kimyasını, plastik/plastik olmayan dengesini ve özgül ağırlık hedeflerini hesaplamak için isteğe bağlı reçete ve döküm çamuru su denetimlerini açın.
+- Kendi çamur bünyelerinizi, döküm çamurlarınızı veya astarlarınızı hammaddelerden hazırlıyorsanız, oksit kimyasını, plastik/plastik olmayan dengesini ve özgül ağırlık hedeflerini hesaplamak için isteğe bağlı reçete ve sıvı çamur su denetimlerini açın.
 
 ## Kaynaklar {#sources}
 

@@ -700,3 +700,32 @@ Added for Croatian:
   Carl Jäger, Rohde, Nabertherm, Bentrup and their product names.
 - **The English loanwords Croatian potters use as they are:** ball clay, China clay, Cornish stone, flint, raku,
   tenmoku, Kiln-Sitter, mesh, krakle, HEPA, PAPR, LOI (after „gubitak žarenjem”).
+
+## Clay labels (2026-12)
+
+| English                                                 | Hrvatski                                                       | Note                                                                                                       |
+| ------------------------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| fired at cone (data sheet)                              | pečeno na stošcu                                               | Data-sheet heading; the cone number follows. "Fired to cone" stays „Pečeno na stožac” (2.8).               |
+| water of plasticity                                     | voda plastičnosti (f)                                          | Data-sheet heading, as `materialSheet.waterOfPlasticity` already writes it.                                |
+| finer than 1 µm, finer than 2 µm                        | čestice sitnije od 1 µm, od 2 µm                               | Data-sheet headings: the % of particles finer than that size.                                              |
+| particle size                                           | veličina čestica                                               | Data-sheet heading, as records/hr.json; the sheet's own words beside it stay as printed.                   |
+| dry strength                                            | čvrstoća u suhom stanju                                        | The strength of the dry, unfired clay, as records/hr.json.                                                 |
+| density of the solids (g/cm³)                           | gustoća suhe tvari                                             | As `materialSheet.density` („Relativna gustoća suhe tvari”).                                               |
+| shrinkage, absorption (a clay's summary line)           | skupljanje; upijanje                                           | As the clay pages: "shrinkage 12%" → „skupljanje 12 %”, "absorption 1%" → „upijanje 1 %”.                  |
+| flameware                                               | vatrostalno posuđe (n)                                         | Body class: a body for cooking over a flame. As records/hr.json; no Croatian potter source.                |
+| sculpture (body class, forming)                         | kiparstvo (n)                                                  | "Sculpture or raku" → „Kiparstvo ili raku”, as records/hr.json („mase za kiparstvo, raku”).                |
+| paper clay                                              | papirna glina                                                  | No Croatian source found.                                                                                  |
+| throwing, handbuilding                                  | oblikovanje na kolu; ručno oblikovanje                         | As the clay file's „Oblikovanje na kolu i dimenzioniranje poklopaca”.                                      |
+| slip casting, pressing, extruding                       | lijevanje u kalupe; prešanje; istiskivanje                     | „lijevanje” as „masa za lijevanje” (2.3); „istiskivanje” as the clay guide („istiskivani predmeti”).       |
+| jiggering, jollying                                     | oblikovanje kalupom i šablonom                                 | Both shape clay between a turning plaster mould and a profile (šablona). No Croatian source found.         |
+| terra sigillata                                         | terra sigillata (f)                                            | The Latin name, as Croatian archaeology writes it.                                                         |
+| fire clay                                               | vatrostalna glina                                              | As records/hr.json.                                                                                        |
+| stoneware clay, earthenware clay                        | glina za kameninu; glina za zemljanu keramiku                  | As records/hr.json. "Earthenware or red clay" → „Glina za zemljanu keramiku ili crvena glina”.             |
+| plasticizer                                             | plastifikator (m)                                              | As records/hr.json and chemistry/hr.json.                                                                  |
+| grog, molochite                                         | šamot (m); molochite                                           | „šamot” as `fields.grog`; Molochite is a trade name and stays.                                             |
+| kyanite, pyrophyllite                                   | kijanit (m); pirofilit (m)                                     | As records/hr.json.                                                                                        |
+| pressure cooker, autoclave                              | lonac pod tlakom; autoklav (m)                                 | No potter source.                                                                                          |
+| glaze-body bend test (GBBT)                             | test savijanja glazure i mase (GBBT)                           | The tests' short names (IWCT, BWIW, GBBT) stay.                                                            |
+| 300 °F to ice water (IWCT); boiling to ice water (BWIW) | sa 300 °F u ledenu vodu (IWCT); iz kipuće u ledenu vodu (BWIW) | Select options; „sa” before a figure.                                                                      |
+| fit result: passed, crazed, shivered                    | uspješan; pucanje glazure; ljuštenje glazure                   | Each reads after „Rezultat usklađenosti”: „uspješan” agrees with „rezultat”; crazing and shivering as 2.5. |
+| water basis: g per 100 g dry; % of the wet clay         | g na 100 g suhe gline; % vlažne gline                          | As `vitrification.waterPer100` („Voda na 100 g suhe gline”).                                               |

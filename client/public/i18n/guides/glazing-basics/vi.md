@@ -32,7 +32,7 @@ Một công thức men liệt kê các nguyên liệu thô, như trường thạ
 
 ### Lớp phủ và sự khô
 
-**Hồ đất**{{en: slip}} là đất sét lơ lửng trong nước, dùng để đúc, nối hoặc trang trí. **Engobe** là lớp phủ giống hồ đất, thường có màu, với nhiều vật liệu không phải đất sét hơn. **Màu dưới men** là hồ đất màu hoặc trang trí bằng oxit, thường được phủ bằng men trong.
+**Hồ đất**{{en: slip}} là đất sét lơ lửng trong nước, dùng để rót khuôn, nối hoặc trang trí. **Engobe** là lớp phủ giống hồ đất, thường có màu, với nhiều vật liệu không phải đất sét hơn. **Màu dưới men** là hồ đất màu hoặc trang trí bằng oxit, thường được phủ bằng men trong.
 
 Sản phẩm chưa nung là **phôi chưa nung**{{en: greenware}} (các nguồn không thống nhất liệu từ này gồm mọi sản phẩm chưa nung hay chỉ sản phẩm khô). Khi khô, nó thành **phôi se**{{en: leather-hard}}, cứng nhưng hơi ẩm, giai đoạn để gọt và làm quai; rồi **phôi khô hoàn toàn**, không còn nước tự do, rất dễ vỡ và sẵn sàng để nung.
 

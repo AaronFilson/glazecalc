@@ -23,7 +23,7 @@ Para **boiões com tampa e bules**, meça o diâmetro interno do encaixe e acres
 
 ### Medir a sua própria barra de retração (SHAB)
 
-O valor de retração total de um fabricante pressupõe um teor de água, método de conformação e cone específicos. O torneamento estica as partículas de argila na direção da roda; peças extrudidas ou vazadas podem retrair de forma diferente em altura e largura. Para medir a retração real do seu atelier:
+O valor de retração total de um fabricante pressupõe um teor de água, método de conformação e cone específicos. O torneamento estica as partículas de argila na direção da roda; peças extrudidas ou feitas por enchimento podem retrair de forma diferente em altura e largura. Para medir a retração real do seu atelier:
 
 1. Estenda uma barra uniforme e imprima duas marcas nítidas exatamente a **100 mm** de distância em consistência de couro ou no estado plástico.
 2. Meça a distância entre as marcas quando estiver completamente seca (`retração de secagem = (cru - seco) / cru * 100`).

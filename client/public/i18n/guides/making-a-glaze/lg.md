@@ -183,11 +183,11 @@ Ensibuko z’amawulire tezikkaanya, okusingira ddala ku kusiiga ne bbulasi n’o
 Table: Ebigendererwa by’obuzito bw’ekikulukuto, ensibuko gye zitaanya
 Label: Ebigendererwa by’obuzito bw’ekikulukuto
 
-| Enkozesa         | Digitalfire ne Glazy                                                                                                            | Potclays (UK)                                      | Entandikwa ey’obukuumi                                               |
-| ---------------- | ------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- | -------------------------------------------------------------------- |
-| Okunnyika        | {{SG 1.40}} (okunnyika kwa sikonda 5) okutuuka ku {{SG 1.50}} (sikonda 1); ez’awaka ezifunye obuswa zisinga ku {{SG 1.43–1.45}} | Etangala {{SG 1.46–1.48}}; eriko langi {{SG 1.61}} | {{SG 1.45}}; nafuya okutuuka ku {{SG 1.43}} okwase obuswa bw’etonnya |
-| Okusiiga bbulasi | {{SG 1.25}} (etangala ennafu) okutuuka ku {{SG 1.55}} (ebikoleddwa ebiddugavu)                                                  | {{SG 1.71–1.81}}                                   | Gobera ekikozesebwa; kozesa `CMC gum` oba ekigatta ky’okusiiga       |
-| Okufuuyira       | Tewali nnamba; Hopper, ng’awandiikira Ceramic Arts Network, agamba nnafu nnyo, nga erina `deflocculant` (ekigifuula ekulukuta)  | {{SG 1.71}}                                        | Tewali nnamba eyeesigika; fuuyira mu kifo kyokka ekifulumya empewo   |
+| Enkozesa         | Digitalfire ne Glazy                                                                                                                             | Potclays (UK)                                      | Entandikwa ey’obukuumi                                               |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------- | -------------------------------------------------------------------- |
+| Okunnyika        | {{SG 1.40}} (okunnyika kwa sikonda 5) okutuuka ku {{SG 1.50}} (sikonda 1); ez’awaka ezifunye obuswa zisinga ku {{SG 1.43–1.45}}                  | Etangala {{SG 1.46–1.48}}; eriko langi {{SG 1.61}} | {{SG 1.45}}; nafuya okutuuka ku {{SG 1.43}} okwase obuswa bw’etonnya |
+| Okusiiga bbulasi | {{SG 1.25}} (etangala ennafu) okutuuka ku {{SG 1.55}} (ebikoleddwa ebiddugavu)                                                                   | {{SG 1.71–1.81}}                                   | Gobera ekikozesebwa; kozesa `CMC gum` oba ekigatta ky’okusiiga       |
+| Okufuuyira       | Tewali nnamba; Hopper, ng’awandiikira Ceramic Arts Network, agamba nnafu nnyo, nga erina ekirongosa amazzi (`deflocculant`) ekigifuula ekulukuta | {{SG 1.71}}                                        | Tewali nnamba eyeesigika; fuuyira mu kifo kyokka ekifulumya empewo   |
 
 Okukebera glaze y’okunnyika n’amaaso, AMACO ennyika sikonda 5 n’enoonya olubiri olwenkana obunene bwa siringi ya US dime. Digitalfire eyokya ebipande ebinnyikiddwa sikonda 5 okukebera.
 

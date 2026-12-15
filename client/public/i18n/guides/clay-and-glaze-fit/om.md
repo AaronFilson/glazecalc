@@ -40,7 +40,7 @@ Label: Xuuxinsa bishaanii idilee gosa supheetiin
 | ----------------- | ------------------------: | ------------------------------------------------------------------------- |
 | Porcelain         |                    0–0.5% | Guutummaatti vitrified, rukkoo qabu, yeroo qal’atu ifa dabarsu            |
 | Stoneware         |                  0.5–2.5% | Vitrified; ~2% gadi kubbaayyaawwan guyyaa guyyaaf idileedha               |
-| White earthenware |                     8–15% | Qaawwa qaba; guutummaatti glaze fayyaa crazing hin qabne irratti hundaa’a |
+| Earthenware adii  |                     8–15% | Qaawwa qaba; guutummaatti glaze fayyaa crazing hin qabne irratti hundaa’a |
 | Terra cotta       |                     6–15% | Qaawwa qaba; qodaa biqiltootaa fi mi’a gubinsa gadi aanaa                 |
 
 ### Kiyyoo suphee Cone 5–10
@@ -68,14 +68,14 @@ Cone keessan irratti mi’a nyaataa ykn dhugaatii tajaajilaaf suphee kamiyyuu os
 Waraqaaleen odeeffannoo suphee Awurooppaa fi kutaalee Eeshiyaa keessatti yeroo baay’ee **WAK** (kofishantii babal’ina hoo’aa, yeroo baay’ee `×10⁻⁶ / °C` 20–400 °C ykn 20–500 °C irratti) maxxansu, herregawwan glaze immoo safartuuwwan oksaayidii irraa COE glaze walitti ida’amaa shallagu. Lakkoofsota lamaan wal irraa hir’isanii glaziin “ni walsima” jechuun nama hawwisiisa. **Hir’isa sana qofa irratti hin hirkatinaa.**
 
 - Foormulaawwan COE oksaayidii walitti ida’amaa (Appen, English & Turner) tilmaamoota fuullee qulqulluu salphaaf safaraman malee, glaze matte kiristaalaa, glaze boron guddaa ykn glaze lithium guddaaf miti.
-- Qaamoleen suphee **quartz** kiristaalaa bilisaa of keessaa qabu, kunis 573 °C (1063 °F) irratti **jijjiirama alpha gara beta quartz** qaraa fi deebi’uu danda’u keessa darba, dabalataan yoo silikaan yeroo gubinsaa jijjiirame naannoo 220 °C irratti jijjiirama cristobalite qaba. Dhiibbaan tarkaanfii sun lakkoofsa WAK 20–400 °C keessatti qulqullinaan hin mul’atu.
+- Qaamoleen suphee **quartz** kiristaalaa bilisaa of keessaa qabu, kunis 573 °C (1063 °F) irratti **jijjiirama alpha gara beta quartz** qaraa fi deebi’uu danda’u keessa darba, dabalataan yoo silica’n yeroo gubinsaa jijjiirame naannoo 220 °C irratti jijjiirama cristobalite qaba. Dhiibbaan tarkaanfii sun lakkoofsa WAK 20–400 °C keessatti qulqullinaan hin mul’atu.
 - Saffisni gubinsaa, furdinni glaze fi bulbulaan walqunnamtii qaama suphee-glaze hundi haala dhiibbaa dhugaa ni jijjiiru.
 
 ### Karaalee amansiisoo walsimannaa glaze itti qoratan
 
 1. **Qorannoo rukuttaa hoo’aa Bishaan Danfaa-gara-Bishaan Cabbii (BWIW):** Kutaan qorannoo glaze qabu bishaan danfu keessa daqiiqaa 5–10f cuuphaa, sana booda kallattiin bishaan cabbii keessa lixaa. Marsaa hedduuf irra deebi’aatii dhoohinsa akka rifeensaa mul’isuuf qalama ykn shaayii cimaa irra rirriitaa.
 2. **Qorannoo Bishaan Cabbii-gara-Bishaan Danfaa (IWCT) / autoclave:** Crazing duubatti hafe dursanii qabachuuf marsaa qorraa fi hoo’aa wal jijjiiraa (ykn dhiibbaa hurkaa) fayyadamaa.
-3. **Madaallii qabatamaa suphee keessan ofii irratti:** Erga cone keessan irratti qaama suphee murtaa’aa tokko irratti glaze 3–4 qorattanii booda, Glazecalc babal’ina shallagame glaze haaraa kamiyyuu madaallii **milkaa’e**, **crazed** fi **shivered** keessan ofii suphee sana irraa waliin walbira qaba—yeroo sanatti glaze matte, boron guddaa fi lithium bakka COE shallagame tilmaamni isaa xiqqaatu ifatti akeekkachiisa.
+3. **Madaallii qabatamaa suphee keessan ofii irratti:** Erga cone keessan irratti qaama suphee murtaa’aa tokko irratti glaze 3–4 qorattanii booda, Glazecalc babal’ina shallagame glaze haaraa kamiyyuu madaallii **milkaa’e**, **crazing uume** fi **shivering uume** keessan ofii suphee sana irraa waliin walbira qaba—yeroo sanatti glaze matte, boron guddaa fi lithium bakka COE shallagame tilmaamni isaa xiqqaatu ifatti akeekkachiisa.
 
 ## Supheewwan gurraacha iron fi manganese {#dark-clays}
 

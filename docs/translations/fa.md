@@ -488,3 +488,34 @@ From [terms.md](terms.md), unchanged:
 - **Materials by trade name:** Ferro and Vibrantz frits (3110, 3124, 3134, 3195, 3249), Fusion frits (F-19 and others), Potterycrafts P3124 and P3195, Custer feldspar (Custer Spar), G-200, G-200 EU, G-200 HP, Mahavir, Minspar 200, Kona F-4, Norflux, FFF, Gerstley Borate, Gillespie Borate, Laguna Borate, Portabor, EPK, Grolleg, Eckalite, Eckaglas, TWVA, HVAR, Zircopax, Superpax, Excelopax, Ultrox, Zircosil, Darvan, Volclay, Bentone, Vansil, NYAD, Alberta Slip, Albany slip, Bayferrox, Mason stains, AMACO.
 - **Sources, agencies and suppliers:** Glazy, Digitalfire, Ceramic Arts Network, Ceramics Monthly, HSE, OSHA, NIOSH, IARC, ECHA, FDA, CDC, EPA, NHS, COSHH, NEPSI, Safe Work Australia, WorkSafe New Zealand; Laguna, Potclays, Potterycrafts, Valentine Clays, Sibelco, Imerys, Walker Ceramics; poison services in `safety/en.json`.
 - **Placeholders and tags:** `{name}`, `{count}`, `{region}` and the rest, and `<b>`, `<settings>` and other tags.
+
+## Clay labels (2026-12)
+
+| English                                    | Persian                          | Note                                                          |
+| ------------------------------------------ | -------------------------------- | ------------------------------------------------------------- |
+| fired at cone (data sheet)                 | پخته‌شده در مخروط                | Not مخروط پخت (the firing cone of a cone pack).               |
+| water of plasticity                        | آب شکل‌پذیری                     | As the clay file already writes it.                           |
+| finer than 1 µm                            | ریزتر از 1 µm                    | Particle-size heading.                                        |
+| particle size                              | اندازه ذرات                      | As the records.                                               |
+| dry strength                               | استحکام خشک                      | As the records.                                               |
+| density of the solids                      | چگالی ذرات جامد                  | In g/cm³; not وزن مخصوص (SG).                                 |
+| terra cotta, red earthenware               | تراکوتا؛ سفال قرمز               | The clay guide writes تراکوتا. Native check.                  |
+| white earthenware                          | سفال سفید                        | As the clay guide.                                            |
+| flameware                                  | ظروف شعله‌پز                     | As the records. Native check.                                 |
+| paper clay                                 | رس کاغذی                         | Native check (studios may say پیپرکلی).                       |
+| throwing                                   | چرخ‌کاری                         | As the clay file and guide.                                   |
+| handbuilding                               | شکل‌دهی دستی                     | Native check.                                                 |
+| slip casting                               | ریخته‌گری دوغابی                 | Casting slip is دوغاب ریخته‌گری.                              |
+| pressing                                   | پرس‌کاری                         | Native check.                                                 |
+| jiggering, jollying                        | شکل‌دهی با جیگر؛ شکل‌دهی با جولی | Native check.                                                 |
+| extruding (extrusion)                      | اکستروژن                         | As the records; the guide writes اکسترودشده.                  |
+| sculpture                                  | مجسمه‌سازی                       | As the records.                                               |
+| terra sigillata                            | ترا سیگیلاتا                     | Native check.                                                 |
+| fire clay                                  | رس نسوز                          | Records: رس نسوز (فایرکلی).                                   |
+| stoneware clay, earthenware clay, red clay | رس استون‌ور؛ رس سفالی؛ رس قرمز   | Native check.                                                 |
+| plasticizer                                | شکل‌پذیرکننده                    | From شکل‌پذیری; not نرم‌کننده or پلاستیک‌کننده. Native check. |
+| grog, molochite                            | شاموت؛ مولوکیت                   | The clay file writes شاموت.                                   |
+| kyanite, pyrophyllite                      | کیانیت؛ پیروفیلیت                | As the records.                                               |
+| pressure cooker, autoclave                 | زودپز؛ اتوکلاو                   | The clay guide writes اتوکلاو.                                |
+| glaze-body bend test (GBBT)                | آزمون خمش لعاب و بدنه (GBBT)     | Keep GBBT. Native check.                                      |
+| passed, crazed, shivered (fit results)     | موفق؛ ترک‌خورده؛ لب‌پریده        | As the clay guide's benchmarks.                               |

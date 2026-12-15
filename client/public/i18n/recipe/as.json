@@ -728,14 +728,14 @@
       "crazed": "crazed"
     },
     "at": "এই glaze, SiO₂ {silica} আৰু Al₂O₃ {alumina} (ratio {ratio}), {region} অঞ্চলত আছে।",
-    "inCrazed": "ই সেই অঞ্চলত আছে, য'ত Stull ৰ glaze সমূহ crazed হৈছিল।",
+    "inCrazed": "ই সেই অঞ্চলত আছে, য'ত Stull ৰ glaze সমূহত crazing হৈছিল।",
     "offChart": "এই glaze, SiO₂ {silica} আৰু Al₂O₃ {alumina} (ratio {ratio}), chart ৰ বাহিৰত।",
     "unclassified": "এই glaze, SiO₂ {silica} আৰু Al₂O₃ {alumina} (ratio {ratio}), Stull ৰ যিকোনো অঞ্চলতকৈ কম alumina আছে, গতিকে chart ত ইয়াৰ পৃষ্ঠ কি হ'ব সেয়া কোৱা নহয়।",
     "noPoint": "silica আৰু alumina দুয়োটা নথকাকৈ plot কৰিবলৈ কোনো বিন্দু নাই।",
     "keyPoint": "বিন্দু: এই glaze।",
     "keyBright": "বিন্দুযুক্ত ৰেখা: য'ত Stull ৰ glaze সমূহ আটাইতকৈ উজ্জ্বল আছিল।",
     "keyLimits": "খণ্ডিত ৰেখা আৰু ছাঁ: {name} ৰ silica আৰু alumina range।",
-    "keyCrazed": "হেচিং: য'ত সিহঁত crazed হৈছিল।",
+    "keyCrazed": "হেচিং: য'ত সিহঁতৰ crazing হৈছিল।",
     "note": "এটা পথপ্ৰদৰ্শক, পূৰ্বানুমান নহয়। R. T. Stull (Transactions of the American Ceramic Society, 1912) প্ৰায় cone 11 ত fire কৰিছিল, fluxes 0.3 K₂O আৰু 0.7 CaO ত স্থিৰ কৰি; আন fluxes আৰু firings য়ে অঞ্চলবোৰ সলনি কৰে, আৰু কেৱল underfired হোৱাৰ বাবে matte হোৱা glaze এ এতিয়াও bright হিচাপে plot হ'ব পাৰে। অঞ্চলবোৰ Glazy য়ে আঁকে তেনেকৈ।"
   },
   "slurry": {

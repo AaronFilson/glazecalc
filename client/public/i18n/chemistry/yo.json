@@ -33,6 +33,6 @@
   "body-unclassified-materials": "Àwọn ohun èlò tí a kò pín sí ìsọ̀rí ({materials}) jẹ́ kíkà bí èyí tí kò rọ̀ (non-plastic) títí a ó fi fún wọn ní ìsọ̀rí ohun èlò.",
   "body-porcelain-low-silica": "Àwọn porcelain tí ó ní silica tí a fi kún un tí ó kéré ju nǹkan bí {min}% lọ ({silica}%) máa ń fa crazing (ìfọ́ wẹ́wẹ́) sí glaze; ẹ dán ìbámu glaze wò.",
   "body-drying-shrinkage-high": "Ìsúnkì nígbà gbígbe ({shrinkage}%) ju {max}% lọ, níbi tí ewu ìsán àti ìwọ́ ti ń pọ̀ sí i.",
-  "body-casting-plastic-range": "Ìpín amọ̀ tí ó rọ̀ ({plastic}%) wà lóde ààlà {low}–{high}% tí a máa ń lò fún casting-slip.",
-  "body-casting-bentonite-high": "Ohun tí ń mú amọ̀ rọ̀ tí ó ń wú ({plasticizer}%) ju {max}% lọ, èyí tí ó lè sọ casting-slip di thixotropic kí ó sì lọ́ra láti rọ̀ jáde."
+  "body-casting-plastic-range": "Ìpín amọ̀ tí ó rọ̀ ({plastic}%) wà lóde ààlà {low}–{high}% tí a máa ń lò fún casting slip.",
+  "body-casting-bentonite-high": "Ohun tí ń mú amọ̀ rọ̀ tí ó ń wú ({plasticizer}%) ju {max}% lọ, èyí tí ó lè sọ casting slip di thixotropic kí ó sì lọ́ra láti rọ̀ jáde."
 }

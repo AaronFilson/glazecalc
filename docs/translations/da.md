@@ -632,3 +632,32 @@ Added for Danish:
   BEK 613/2026 and BEK 681/2020 by their titles; KOL, RCS, SDS.
 - **The English loanwords Danish potters use as they are:** Cornish Stone, China Clay, raku, tenmoku, Kiln-Sitter,
   mesh, HEPA, fit-test, CMC.
+
+## Clay labels (2026-12)
+
+Terms of the clay labels (`clay/da.json`: data-sheet headings, body classes, forming methods, material classes, fit
+tests and results). No Danish source was checked for these: they follow the clay file's other labels, potters' usage or
+plain descriptive Danish, for a Danish potter to check.
+
+| English                                     | Danish                                                   | Note                                                                                                                                 |
+| ------------------------------------------- | -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| water of plasticity                         | plasticitetsvand (et)                                    | Data-sheet heading, as `materialSheet.waterOfPlasticity`.                                                                            |
+| particle size                               | kornstørrelse (en)                                       | Data-sheet heading; the sheet's own words beside it stay as printed.                                                                 |
+| dry strength                                | tørstyrke (en)                                           | Data-sheet heading: the strength of the dried, unfired clay.                                                                         |
+| density of the solids                       | tørstoffets massefylde                                   | Data-sheet heading, in g/cm³; the same »massefylde« as the slip's specific gravity (2.6).                                            |
+| terra cotta or red earthenware (body class) | terrakotta eller rødt lertøj                             |                                                                                                                                      |
+| white earthenware                           | hvidt lertøj                                             | Body class. Not »flintegods« or »fajance« (Pitfalls).                                                                                |
+| flameware                                   | flammefast gods                                          | A body for cooking over an open flame. Not »ildfast« alone, which in the kitchen means ovenproof.                                    |
+| paper clay                                  | papirler (et)                                            |                                                                                                                                      |
+| throwing, handbuilding, pressing, extruding | drejning; håndopbygning; presning; ekstrudering          | Forming methods.                                                                                                                     |
+| slip casting                                | støbning med støbeler                                    | Forming method; »støbeler« as 2.3.                                                                                                   |
+| jiggering or jollying                       | skabelondrejning (en)                                    | Forming with a plaster mould and a profile; one word covers both. A badge: no gloss in brackets.                                     |
+| sculpture                                   | skulptur (en)                                            | Body class "Sculpture or raku" → »Skulptur eller raku«; forming method "Sculpture" → »Skulptur«.                                     |
+| fire clay                                   | ildfast ler (et)                                         | Material class.                                                                                                                      |
+| stoneware clay, earthenware clay            | stentøjsler; lertøjsler                                  | Material classes; "Earthenware or red clay" → »Lertøjsler eller rødt ler«.                                                           |
+| plasticizer                                 | plastificeringsmiddel (et)                               | Material class "Bentonite or other plasticizer" → »Bentonit eller andet plastificeringsmiddel«.                                      |
+| grog                                        | chamotte (en)                                            | As `fields.grog` (»Chamotte / struktur«); "Grog or molochite" → »Chamotte eller Molochite« (Molochite, section 3).                   |
+| kyanite, pyrophyllite                       | kyanit; pyrofyllit                                       | "Kyanite, pyrophyllite or refractory" → »Kyanit, pyrofyllit eller ildfast materiale«.                                                |
+| IWCT, BWIW, pressure cooker, autoclave      | 300 °F til isvand (IWCT); kogende vand til isvand (BWIW) | Glaze-fit tests, as the clay guide's »Kogende vand til isvand (BWIW)«; "Pressure cooker or autoclave" → »Trykkoger eller autoklave«. |
+| glaze-body bend test (GBBT)                 | bøjningstest af glasur og skærv (GBBT)                   | IWCT, BWIW and GBBT keep their names.                                                                                                |
+| fit result: passed, crazed, shivered        | godkendt; krakeleret; afskallet                          | Agree with »resultat« (et); as the clay guide's »godkendte, krakelerede og afskallede« and the clay file's »godkendte«.              |

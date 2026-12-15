@@ -33,6 +33,6 @@
   "body-unclassified-materials": "Madeyên nedabeşkirî ({materials}) heta ku poleke madeyê ji wan re neyê dayîn wekî ne-plastîk tên hesibandin.",
   "body-porcelain-low-silica": "Porselenên ku ji qasî {min}% kêmtir sîlîkaya lêzêdekirî ({silica}%) tê de hene, meyldar in ku di glazeyan de qelşên hûr çêbikin; lihevkirina glaze û heriyê biceribînin.",
   "body-drying-shrinkage-high": "Kêmbûna mezinahiyê ya di zuwabûnê de ({shrinkage}%) li ser {max}% e, li wir metirsiya qelişîn û xwarbûnê zêde dibe.",
-  "body-casting-plastic-range": "Para heriya plastîk ({plastic}%) li derveyî navbera asayî ya {low}–{high}% ya heriya avî ya rijandinê ye.",
-  "body-casting-bentonite-high": "Plastîkkera werimîner ({plasticizer}%) ji {max}% derbas dibe, ku dikare heriya avî ya rijandinê bike tîksotropîk û valakirina wê hêdî bike."
+  "body-casting-plastic-range": "Para heriya plastîk ({plastic}%) li derveyî navbera asayî ya {low}–{high}% ya heriya avî ya qalibê ye.",
+  "body-casting-bentonite-high": "Plastîkkera werimîner ({plasticizer}%) ji {max}% derbas dibe, ku dikare heriya avî ya qalibê bike tîksotropîk û valakirina wê hêdî bike."
 }

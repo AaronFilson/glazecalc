@@ -32,7 +32,7 @@ Nkyerɛkyerɛmu bobɔ nneɛma mono din, te sɛ feldspar, whiting ne kaolin. Wɔ 
 
 ### Nsɔano ne awoɔ
 
-**Slip** yɛ dɔteɛ a wɔafra wɔ nsuo mu, ma casting, de-bɔ-ho anaa ahosiesie. **Engobe** yɛ adeɛ a ɛte sɛ slip, mpɛn pii no wɔde ahosuo ka ho, a nneɛma a ɛnyɛ dɔteɛ pii wɔ mu. **Underglaze** yɛ slip a ahosuo wɔ mu anaa oxide ahosiesie, a mpɛn pii no wɔde glaze fitaa kata so.
+**Slip** yɛ dɔteɛ a wɔafra wɔ nsuo mu, ma casting, de-bɔ-ho anaa ahosiesie. **Engobe** yɛ adeɛ a ɛte sɛ slip, mpɛn pii no wɔde ahosuo ka ho, a nneɛma a ɛnyɛ dɔteɛ pii wɔ mu. **Underglaze** yɛ slip a ahosuo wɔ mu anaa oxide ahosiesie, a mpɛn pii no wɔde clear glaze kata so.
 
 Nneɛma a wɔnhyee yɛ **greenware** (nsɛm-bea nnye ntom sɛ asɛmfua no fa nneɛma a wɔnhyee nyinaa ho anaa deɛ awo nko ara). Bere a ɛrewo no ɛbɛyɛ **leather-hard**, ɛyɛ den nanso ɛfɔw kakra, berɛ a wɔtwa ho na wɔde nsa tare ho; afei **bone dry**, a nsuo biara nni mu bio, ɛyɛ mmerɛ paa na ayɛ krado sɛ wɔhye.
 
@@ -129,15 +129,15 @@ Nwoma dada de nsa yɛ saa nkontabuo yi, fa **molecular weight** (adeɛ anaa oxid
 
 ## Nhyɛsoɔ ne Stull chart {#stull-chart}
 
-**Stull chart** yɛ glaze mfonini (map). Ɛwɔ afã mmienu, mmienu no nyinaa firi unity formula mu: silica (SiO₂) wɔ aseɛ ne alumina (Al₂O₃) wɔ nkyɛn kɔ soro. Glaze biara yɛ pɔnt baako. Wɔakyekyɛ mfonini no mu ayɛ mmeaeɛ, te sɛ matte, hyerɛn (glossy), wɔanhye no ansi so ne crazed. Glazecalc [nkyerɛkyerɛmu krataafa](/recipe) twa wo glaze wɔ so.
+**Stull chart** yɛ glaze mfonini (map). Ɛwɔ afã mmienu, mmienu no nyinaa firi unity formula mu: silica (SiO₂) wɔ aseɛ ne alumina (Al₂O₃) wɔ nkyɛn kɔ soro. Glaze biara yɛ pɔnt baako. Wɔakyekyɛ mfonini no mu ayɛ mmeaeɛ, te sɛ matte, hyerɛn (glossy), wɔanhye no ansi so ne ɛnyaa crazing. Glazecalc [nkyerɛkyerɛmu krataafa](/recipe) twa wo glaze wɔ so.
 
 ::stull-chart
 
 R. T. Stull yɛɛ mfonini no firii sɔhwɛ a ɔtintimiiɛ wɔ 1912 mu. Ɔhyee wɔn wɔ bɛyɛ cone 11, na sɔhwɛ biara nyaa fluxes korɔ no ara: 0.3 potash (K₂O) ne 0.7 calcium oxide (CaO). Silica ne alumina nko ara na ɛsesaeɛ. Enti mfonini no yɛ nokorɛ ma saa glaze ahodoɔ no wɔ saa hyew no mu.
 
-Wo glaze bɛyɛ soronko ebia. Boron, fluxes afoforɔ ne cones a ɛwɔ aseɛ nyinaa pia mmeaeɛ no. Wɔ 2025 mu no, Ceramics Monthly asɛm bi sɔɔ cone 6 glaze a wɔde borates yɛɛ no flux a iron pii wɔ mu hwɛɛ. Mfonini no de too hɔ sɛ crazed, matte ne wɔanhye no ansi so. Nokorɛm no, na anan koraa, ɛyɛ satin na ɛnni crazing. Akyerɛwfoɔ no ka sɛ glaze a borates wɔ mu ntwa yie wɔ mfonini no so. Enti fa mmeaeɛ no di dwuma sɛ akwankyerɛ, ɛnyɛ nkɔmhyɛ.
+Wo glaze bɛyɛ soronko ebia. Boron, fluxes afoforɔ ne cones a ɛwɔ aseɛ nyinaa pia mmeaeɛ no. Wɔ 2025 mu no, Ceramics Monthly asɛm bi sɔɔ cone 6 glaze a wɔde borates yɛɛ no flux a iron pii wɔ mu hwɛɛ. Mfonini no de too hɔ sɛ ɛnyaa crazing, matte ne wɔanhye no ansi so. Nokorɛm no, na anan koraa, ɛyɛ satin na ɛnni crazing. Akyerɛwfoɔ no ka sɛ glaze a borates wɔ mu ntwa yie wɔ mfonini no so. Enti fa mmeaeɛ no di dwuma sɛ akwankyerɛ, ɛnyɛ nkɔmhyɛ.
 
-**Crazed** fã no ne baabi a Stull ankasa sɔhwɛ yɛɛ crazing, wɔ ne dɔteɛ so. Ɛnkyerɛ wo sɛdeɛ wo glaze hyia wo dɔteɛ nipadua. Crazing gyina glaze ne dɔteɛ nyinaa thermal expansion so. Glazecalc trɛw nɔma boa ma wototo glazes ho, na sɔhwɛ paara na ɛsi gyinaeɛ: nsuo-nwunu sɔhwɛ a ɛwɔ [Glaze fit ne mfomsoɔ](/guides/glazing-basics#fit-and-defects) mu.
+**Ɛnyaa crazing** fã no ne baabi a Stull ankasa sɔhwɛ yɛɛ crazing, wɔ ne dɔteɛ so. Ɛnkyerɛ wo sɛdeɛ wo glaze hyia wo dɔteɛ nipadua. Crazing gyina glaze ne dɔteɛ nyinaa thermal expansion so. Glazecalc trɛw nɔma boa ma wototo glazes ho, na sɔhwɛ paara na ɛsi gyinaeɛ: nsukyenee nsuo sɔhwɛ a ɛwɔ [Glaze fit ne mfomsoɔ](/guides/glazing-basics#fit-and-defects) mu.
 
 **Limit formulas** yɛ adwinnadeɛ foforɔ ma asɛmmisa korɔ no ara: silica, alumina ne fluxes ntam ma glazes a ɛgyina yie wɔ cone bi mu. [Aduane ahobammɔ](/guides/glazing-basics#food-safety) kyerɛkyerɛ wɔn mu, ne deɛ nti a wɔn nko ara nkyerɛ hwee.
 

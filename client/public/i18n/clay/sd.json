@@ -39,7 +39,79 @@
     "dryingShrinkage": "سڪڻ دوران سڪڙجڻ",
     "firingShrinkage": "پچڻ دوران سڪڙجڻ",
     "totalShrinkage": "ڪل سڪڙجڻ",
-    "absorption": "پاڻي جذب ڪرڻ"
+    "absorption": "پاڻي جذب ڪرڻ",
+    "firedAtCone": "شنڪي تي پچايل",
+    "waterOfPlasticity": "لچڪ جو پاڻي",
+    "finer1um": "1 µm کان باريڪ",
+    "finer2um": "2 µm کان باريڪ",
+    "mesh": "ذرڙن جو سائيز",
+    "dryStrength": "خشڪ مضبوطي",
+    "density": "ٺوس ذرڙن جي گھنائي",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "ٽيراڪوٽا يا ڳاڙها مٽيءَ جا برتن",
+    "whiteEarthenware": "اڇا مٽيءَ جا برتن",
+    "stoneware": "اسٽون ويئر",
+    "porcelain": "چيني",
+    "flameware": "باھ سهندڙ برتن",
+    "sculptureOrRaku": "مجسمه سازي يا راڪو",
+    "paperClay": "پيپر ڪلي"
+  },
+  "forming": {
+    "throwing": "چڪ تي ٺاهڻ",
+    "handbuilding": "هٿ سان ٺاهڻ",
+    "casting": "سلپ ڪاسٽنگ",
+    "pressing": "دٻائي ٺاهڻ",
+    "jiggering": "جگرنگ يا جولينگ",
+    "extruding": "ايڪسٽروڊ ڪرڻ",
+    "sculpture": "مجسمه سازي"
+  },
+  "kinds": {
+    "clayBody": "مٽيءَ جو جسم",
+    "slip": "سلپ",
+    "engobe": "انگوب",
+    "castingSlip": "ڪاسٽنگ سلپ",
+    "terraSigillata": "ٽيرا سگلاٽا"
+  },
+  "waterBases": {
+    "dry": "g في 100 g خشڪ",
+    "wet": "گيلي مٽيءَ جو %"
+  },
+  "materialClasses": {
+    "ballClay": "بال ڪلي",
+    "kaolin": "ڪائولن",
+    "fireClay": "فائر ڪلي",
+    "stonewareClay": "اسٽون ويئر مٽي",
+    "earthenwareClay": "مٽيءَ جي برتنن واري مٽي يا ڳاڙهي مٽي",
+    "plasticizer": "بينٽونائٽ يا ٻيو پلاسٽيسائزر",
+    "feldspar": "فيلڊ اسپار",
+    "nephelineSyenite": "نيفيلين سائنائيٽ",
+    "silica": "سليڪا",
+    "talc": "ٽالڪ",
+    "wollastonite": "والسٽونائٽ",
+    "grog": "گروگ يا Molochite",
+    "refractory": "ڪايانائٽ، پائروفائلائيٽ يا حرارت پروف مواد",
+    "deflocculant": "ڊي فلاڪيولنٽ",
+    "flocculant": "فلاڪيولنٽ",
+    "other": "ٻيو"
+  },
+  "fitTests": {
+    "iwct": "300 °F کان برف واري پاڻيءَ ۾ (IWCT)",
+    "bwiw": "اُبلندڙ پاڻيءَ کان برف واري پاڻيءَ ۾ (BWIW)",
+    "pressure": "پريشر ڪڪر يا آٽوڪليو",
+    "gbbt": "گلیز-جسم موڙ ٽيسٽ (GBBT)",
+    "other": "ٻيو ٽيسٽ"
+  },
+  "fitResults": {
+    "passed": "پاس ٿيل",
+    "crazed": "باريڪ درار پيل",
+    "shivered": "ڇِرڪيل"
+  },
+  "summary": {
+    "shrinkage": "سڪڙجڻ {value}%",
+    "absorption": "جذب {value}%"
   },
   "materialSheet": {
     "heading": "طبعي خاصيتون (مٽي / معدني ڊيٽا شيٽ)",
@@ -89,7 +161,8 @@
     "compareBtn": "مقابلو ڪريو",
     "comparing": "مقابلو ٿي رهيو آهي",
     "removeCompare": "مقابلي مان {name} هٽايو",
-    "catalogHeading": "جسم جي درجي موجب سڀ {count} مٽيون ڏسو"
+    "catalogHeading": "جسم جي درجي موجب سڀ {count} مٽيون ڏسو",
+    "otherClass": "ٻيون"
   },
   "info": {
     "overviewHeading": "مختصر جائزو",
@@ -286,7 +359,8 @@
     "saveFailed": "هيءَ مٽي محفوظ نه ٿي سگهي۔",
     "trashed": "مٽي ڪچري ۾ منتقل ڪئي وئي۔",
     "deleteFailed": "هيءَ مٽي ڪچري ۾ منتقل نه ٿي سگهي۔",
-    "unsavedConfirm": "هن مٽيءَ ۾ اڻ محفوظ تبديليون آهن۔ محفوظ ڪرڻ کان سواءِ ڇڏي وڃجي؟"
+    "unsavedConfirm": "هن مٽيءَ ۾ اڻ محفوظ تبديليون آهن۔ محفوظ ڪرڻ کان سواءِ ڇڏي وڃجي؟",
+    "standardClay": "{name} (معياري)"
   },
   "shared": {
     "kicker": "شيئر ڪيل مٽيءَ جو جسم",

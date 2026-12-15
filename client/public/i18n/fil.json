@@ -224,9 +224,9 @@
     "famousGlaze": "Glaze na {name} ({native}): tradisyonal na recipe o makasaysayang analysis, pagpapaputok, UMF (pormula ng Seger), mga sanggunian at bersyon mula sa lokal na materyal.",
     "clays": "Mga komersyal na luwad at slip sa buong mundo: pagliit, pagsipsip ng tubig, saklaw ng pagpapaputok, paglawak sa init at pangunahing datos ng TDS.",
     "clayInfo": "{name}: pagliit mula sa pangunahing TDS, pagsipsip ng tubig, saklaw ng pagpapaputok at mga tala sa luwad sa aklatan ng karaniwang luwad ng Glazecalc.",
-    "shrinkage": "Libreng kalkulador ng pagliit ng luwad para sa magpapalayok: kalkulahin ang basa hanggang pinaputok na sukat, sukat sa paghubog at puwang ng takip.",
-    "vitrification": "Bitripikasyon ng luwad at mga tasang nagpapawis: pagsipsip sa pagpapakulo, pagliit na SHAB, pagkabutas na ASTM C373, bulk density at SG ng slip.",
-    "materialsCompare": "Ihambing ang hilaw na materyales sa seramika at luwad: pagliit sa TDS, pagsipsip, plastisidad, laki ng butil, densidad, mga oxide at hilaw na LOI.",
+    "shrinkage": "Libreng kalkulador ng pagliit ng luwad para sa magpapalayok: kalkulahin ang basa hanggang pinaputok na sukat, sukat sa paghubog sa gulong at puwang ng takip.",
+    "vitrification": "Bitripikasyon ng luwad at mga tasang nagpapawis: pagsipsip sa pagpapakulo, pagliit na SHAB, pagkabutas na ASTM C373, bulk density at SG ng casting slip.",
+    "materialsCompare": "Ihambing ang hilaw na materyales sa seramika at luwad: pagliit sa TDS, pagsipsip, plastisidad, laki ng butil, density, mga oxide at hilaw na LOI.",
     "clayAndGlazeFit": "Gabay sa pagliit ng luwad, bitripikasyon, tasang nagpapawis, bitak (BWIW at IWCT) at pagpapaputok ng maitim na luwad na may bakal o manganese.",
     "imageAlt": "Ang logo ng Glazecalc at ang heading nito, libreng kimika ng glaze para sa mga magpapalayok, katabi ng larawan ng mga nasunog na cone pack."
   },

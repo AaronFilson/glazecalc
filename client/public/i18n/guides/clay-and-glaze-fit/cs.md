@@ -23,7 +23,7 @@ U **dózy s víčkem a konvic** změřte vnitřní průměr osazení a přičtě
 
 ### Měření vlastní smršťovací tyčinky (SHAB)
 
-Hodnota celkového smrštění od výrobce předpokládá určitý obsah vody, způsob tvarování a žároměrku. Točení na kruhu vyrovnává částice hlíny podél směru tahu; tažené nebo lité výrobky se mohou smršťovat různě na výšku a na šířku. Chcete-li změřit skutečné dílenské smrštění:
+Hodnota celkového smrštění od výrobce předpokládá určitý obsah vody, způsob tvarování a žároměrku. Točení na kruhu vyrovnává částice hlíny podél směru tahu; protlačované nebo lité výrobky se mohou smršťovat různě na výšku a na šířku. Chcete-li změřit skutečné dílenské smrštění:
 
 1. Vyválejte rovnoměrnou tyčinku a v plastickém nebo kožovitě tvrdém stavu vyražte dvě ostré značky přesně **100 mm** od sebe.
 2. Po úplném vyschnutí změřte vzdálenost mezi značkami (`drying shrinkage = (wet - dry) / wet * 100`).
@@ -91,7 +91,7 @@ K používání nástrojů pro hlíny v Glazecalc nepotřebujete surovinovou rec
 
 - Procházejte publikované technické údaje v [Katalogu standardních hlín](/clays) nebo porovnávejte surové jílové minerály vedle sebe v [Porovnání surovin](/materials/compare).
 - Začněte ze standardní komerční hmoty nebo přidejte vlastní dílenskou/recyklovanou hlínu jen podle názvu, zapisujte zkušební tyčinky SHAB a zkoušky varem a připojujte vyzkoušené glazury přímo ke keramické hmotě, na níž byly vypáleny.
-- Pokud si sami sestavujete keramické hmoty, licí hmoty nebo engoby ze surovin, rozbalte volitelné ovládací prvky pro recepturu a vodu pro licí hmotu a spočítejte si oxidovou chemii, poměr plastických a neplastických složek i cílovou měrnou hmotnost.
+- Pokud si sami sestavujete keramické hmoty, licí hmoty nebo engoby ze surovin, rozbalte volitelné ovládací prvky pro recepturu a vodu pro šlikr a spočítejte si oxidovou chemii, poměr plastických a neplastických složek i cílovou měrnou hmotnost.
 
 ## Zdroje {#sources}
 

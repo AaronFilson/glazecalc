@@ -36,12 +36,12 @@ Namba ya jumla ya kusinyaa ya mtengenezaji inadhania kiwango maalum cha maji, mb
 Table: Viwango vya kawaida vya ufyonzaji wa maji kwa kundi la udongo
 Label: Ufyonzaji wa kawaida wa maji kwa kundi la udongo
 
-| Kundi la udongo   | Ufyonzaji wa kawaida wa maji | Maana ya vitendo kwa vyombo vya matumizi                          |
-| ----------------- | ---------------------------: | ----------------------------------------------------------------- |
-| Porcelaini        |                       0–0.5% | Imegeuka kioo kikamilifu, nzito, hupitisha mwanga ikiwa nyembamba |
-| Stoneware         |                     0.5–2.5% | Imegeuka kioo; chini ya ~2% ni kiwango cha vikombe vya kila siku  |
-| White earthenware |                        8–15% | Ina vinyweleo; hutegemea kabisa glaze nzima isiyo na nyufa ndogo  |
-| Terra cotta       |                        6–15% | Ina vinyweleo; vyungu vya mimea na vyombo vya joto la chini       |
+| Kundi la udongo    | Ufyonzaji wa kawaida wa maji | Maana ya vitendo kwa vyombo vya matumizi                          |
+| ------------------ | ---------------------------: | ----------------------------------------------------------------- |
+| Porcelaini         |                       0–0.5% | Imegeuka kioo kikamilifu, nzito, hupitisha mwanga ikiwa nyembamba |
+| Stoneware          |                     0.5–2.5% | Imegeuka kioo; chini ya ~2% ni kiwango cha vikombe vya kila siku  |
+| Earthenware nyeupe |                        8–15% | Ina vinyweleo; hutegemea kabisa glaze nzima isiyo na nyufa ndogo  |
+| Terra cotta        |                        6–15% | Ina vinyweleo; vyungu vya mimea na vyombo vya joto la chini       |
 
 ### Mtego wa udongo wa koni 5–10
 

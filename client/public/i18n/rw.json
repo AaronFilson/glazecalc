@@ -225,8 +225,8 @@
     "clays": "Amabumba acuruzwa na slips biva ku nganda zo ku isi: kwiyegeranya, kunywa amazi, interuro z’itwikwa, thermal expansion n’amakuru y’ibanze ya TDS.",
     "clayInfo": "{name}: kwiyegeranya kw’ibanze kwa TDS, kunywa amazi, interuro y’itwikwa n’inyandiko z’ibumba mu isomero ry’amabumba asanzwe rya Glazecalc.",
     "shrinkage": "Mubazi y’ubuntu yo kwiyegeranya kw’ibumba: hindura ibipimo bitose mu byatwitswe, upime ibyo ubumbiraho n’umwanya w’umupfundikizo bitakugoye.",
-    "vitrification": "Suzuma vitrification y’ibumba n’ibikombe biva amazi: bara kunywa amazi, kwiyegeranya kwa SHAB, ASTM C373 porosity, bulk density na slip SG.",
-    "materialsCompare": "Gereranya ibikoresho fatizo by’ububumbyi n’amabumba: kwiyegeranya, kunywa amazi, koroha, ingano y’uduce, ubucucike, okisidi na LOI mbisi.",
+    "vitrification": "Suzuma vitrification y’ibumba n’ibikombe biva amazi: bara kunywa amazi, kwiyegeranya kwa SHAB, ASTM C373 porosity, bulk density na casting slip SG.",
+    "materialsCompare": "Gereranya ibikoresho fatizo by’ububumbyi n’amabumba: kwiyegeranya, kunywa amazi, koroha, ingano y’uduce, density, okisidi na LOI mbisi.",
     "clayAndGlazeFit": "Ubuyobozi ku kwiyegeranya kw’ibumba, vitrification, ibikombe biva amazi, BWIW na IWCT no gutwika ibumba ryirabura ririmo ubutare/manganese.",
     "imageAlt": "Ikirango cya Glazecalc n’umutwe wacyo, calculator y’ikoti y’ibirahure yubusa ku babumbyi, iruhande rw’ifoto ya cone packs zatwitswe."
   },

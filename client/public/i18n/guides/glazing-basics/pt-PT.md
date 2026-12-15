@@ -32,7 +32,7 @@ A **pasta**{{en: clay body}} é a argila de que uma peça é feita. Há três ti
 
 ### Revestimentos e secagem
 
-A **barbotina** é argila em suspensão na água, para vazamento, colagem ou decoração. Um **engobe** é um revestimento semelhante à barbotina, muitas vezes colorido, com mais matérias-primas não argilosas. O **baixo-vidrado** é uma decoração com barbotina colorida ou com óxidos, normalmente coberta por um vidrado transparente.
+A **barbotina** é argila em suspensão na água, para enchimento de moldes, colagem ou decoração. Um **engobe** é um revestimento semelhante à barbotina, muitas vezes colorido, com mais matérias-primas não argilosas. O **baixo-vidrado** é uma decoração com barbotina colorida ou com óxidos, normalmente coberta por um vidrado transparente.
 
 As peças por cozer são **peças cruas**{{en: greenware}} (as fontes não concordam sobre se o termo abrange todas as peças por cozer ou só as secas). Ao secar, a peça passa à **consistência de couro**, firme mas ainda um pouco húmida, a fase de tornear e de pôr asas; depois fica **completamente seca**, sem água livre, muito frágil e pronta para cozer.
 

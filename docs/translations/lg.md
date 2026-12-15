@@ -296,3 +296,38 @@ Never softened or inverted: every `must`, `never`, `do not`, and `should` matche
 ## 3. Never translated
 
 Oxide and compound formulas (`SiO₂`, `Al₂O₃`, `B₂O₃`, `PbO`, `BaCO₃`), cone numbers (`06`, `04`, `6`, `022`), mesh numbers (`80 mesh`, `325 mesh`), units (`°C`, `°F`, `°Bé`, `g`, `kg`, `mg`, `µg`, `mL`, `ml`, `L`, `lb`, `oz`, `mm`, `cm`, `µm`, `m³`, `ppm`, `kWh`), product and trade names (`Ferro 3134`, `Gerstley Borate`, `Gillespie Borate`, `Custer`, `Orton`, `Seger`, `Skutt`, `L&L`), the name `Glazecalc`, web addresses, `UMF`, `LOI`, `SG`, `HEPA`, `FFP2/FFP3`, `N95`, `P2/P3`, `P100`, GHS codes (`H350`, `H360FD`), and EU/US regulations (`Directive 84/500/EEC`, `29 CFR 1910.1053`).
+
+## Clay labels (2026-12)
+
+| English                                 | Luganda (`lg`)                                                        | Note                                                                                         |
+| --------------------------------------- | --------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| shrinkage; water absorption             | okufunyira; okuyingiza amazzi                                         | As the clay file and the clay guide. Summary line: "okufunyira 12%", "okuyingiza amazzi 1%". |
+| standard (clay)                         | ery’omutindo                                                          | As the clay file's "Amabumba ag’omutindo": "{name} (ery’omutindo)".                          |
+| fired at cone                           | kyokeddwa ku cone                                                     | Data-sheet heading, as the clay file's "Ekyokeddwa (mm)" and "Ku cone". **Native check**.    |
+| water of plasticity                     | amazzi g’obugonvu                                                     | As the clay file's materialSheet.                                                            |
+| particle size                           | obunene bw’obuweke                                                    | As the root file's meta text and the clay guide's _obuweke_.                                 |
+| finer than 1 µm                         | wansi wa 1 µm                                                         | Data-sheet heading. **Native check**.                                                        |
+| dry strength                            | amaanyi g’ebbumba ekkalu                                              | Data-sheet heading. **No source**, **Native check**.                                         |
+| density of the solids                   | obukwafu bw’ebikalu                                                   | _obukwafu_ (density) as the clay file's "Obukwafu bwonna (Bulk density)". **Native check**.  |
+| terra cotta, red earthenware            | terra cotta; earthenware emmyufu                                      | Class names in English, as the clay guide's table.                                           |
+| white earthenware                       | earthenware enjeru                                                    | As the clay guide's table.                                                                   |
+| flameware                               | flameware                                                             | English kept, in the records too.                                                            |
+| sculpture                               | okubumba ebifaananyi                                                  | Body class and forming method; the records too. **Native check**.                            |
+| paper clay                              | ebbumba ery’empapula                                                  | **Native check**.                                                                            |
+| throwing                                | okubumba ku nnamuziga                                                 | As the clay guide.                                                                           |
+| handbuilding                            | okubumba n’emikono                                                    | **Native check**.                                                                            |
+| slip casting                            | okufuka slip mu moolodi                                               | As the clay guide's _ebifukiddwa mu moolodi_. **Native check**.                              |
+| pressing                                | okunyiga mu moolodi                                                   | Forming method. **Native check**.                                                            |
+| jiggering, jollying                     | jiggering, jollying                                                   | English kept.                                                                                |
+| extruding                               | okufulumya n’ekyuma                                                   | Extruded ware is _ebifulumiziddwa n’ekyuma_ (the clay guide). **Native check**.              |
+| casting slip                            | casting slip                                                          | As the clay file, in the chemistry file and the records too.                                 |
+| terra sigillata                         | terra sigillata                                                       | English kept.                                                                                |
+| fire clay                               | fire clay                                                             | English kept, two words, in every file.                                                      |
+| stoneware clay; earthenware or red clay | ebbumba lya stoneware; ebbumba lya earthenware oba erya langi emmyufu | Material classes, as the records' _Ebbumba lya earthenware_. **Native check**.               |
+| plasticizer                             | ekigonza                                                              | As the chemistry file's _Ekigonza_: "Bentonite oba ekigonza ekirala".                        |
+| grog, molochite                         | grog; molochite                                                       | Grog as the clay file; Molochite a trade name.                                               |
+| kyanite, pyrophyllite                   | kyanite; pyrophyllite                                                 | English kept, as the records.                                                                |
+| ice water; boiling water                | amazzi g’omuzira; amazzi ageesera                                     | As the clay guide.                                                                           |
+| pressure cooker; autoclave              | pressure cooker; autoclave                                            | English kept.                                                                                |
+| bend test                               | okugezesa okw’okuweta                                                 | _okuweta_ as the clay file's "Okuweta (mm)". **Native check**.                               |
+| fit result: passed, crazed, shivered    | yayita; yafuna crazing; yafuna shivering                              | The glaze is the subject, as recipeFit.                                                      |

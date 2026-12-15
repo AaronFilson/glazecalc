@@ -75,7 +75,7 @@ Kleidatabladsye in Europa en dele van Asië publiseer dikwels 'n **WAK** (termie
 
 1. **Kookwater-na-yswater (BWIW) termiese skoktoets:** Dompel 'n geglasuurde toetsstuk 5–10 minute lank in kookwater en doop dit dan reguit in yswater. Herhaal vir etlike siklusse en vryf ink of sterk tee oor die oppervlak om haarlynbarsies sigbaar te maak.
 2. **Yswater-na-kookwater (IWCT) / outoklaaftoets:** Wissel koue en warm siklusse (of stoomdruk) af om vertraagde haarlynbarsies vroeër op te spoor.
-3. **Empiriese maatstaf op jou eie klei:** Sodra jy 3–4 glasure op 'n spesifieke kleiliggaam by jou kegel getoets het, vergelyk Glazecalc enige nuwe glasuur se berekende uitsetting teen jou eie **geslaagde**, **gebarsde (crazed)** en **afgeskilferde (shivered)** maatstawwe op daardie selfde klei — terwyl dit uitdruklik mat-, hoë-boor- en litiumglasure merk waar berekende COE minder voorspellend is.
+3. **Empiriese maatstaf op jou eie klei:** Sodra jy 3–4 glasure op 'n spesifieke kleiliggaam by jou kegel getoets het, vergelyk Glazecalc enige nuwe glasuur se berekende uitsetting teen jou eie maatstawwe op daardie selfde klei wat **geslaag**, **haarlynbarsies gekry** (crazed) of **afgeskilfer** (shivered) het — terwyl dit uitdruklik mat-, hoë-boor- en litiumglasure merk waar berekende COE minder voorspellend is.
 
 ## Donker yster- en mangaankleie {#dark-clays}
 

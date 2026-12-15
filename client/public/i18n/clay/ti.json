@@ -39,7 +39,79 @@
     "dryingShrinkage": "ምጭባጥ ምንቃጽ",
     "firingShrinkage": "ምጭባጥ ምቅጻል",
     "totalShrinkage": "ጠቕላላ ምጭባጥ",
-    "absorption": "ምምጣጥ ማይ"
+    "absorption": "ምምጣጥ ማይ",
+    "firedAtCone": "ዝተቓጸለሉ ኮን",
+    "waterOfPlasticity": "ማይ ፕላስቲሲቲ",
+    "finer1um": "ካብ 1 µm ዝረቐቑ ቅንጣባት",
+    "finer2um": "ካብ 2 µm ዝረቐቑ ቅንጣባት",
+    "mesh": "ዓቐን ቅንጣብ",
+    "dryStrength": "ጽንዓት ንቑጽ",
+    "density": "ጽቕጥነት ቅንጣባት",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "ቴራ ኮታ ወይ ቀይሕ ኣርዝንዌር",
+    "whiteEarthenware": "ጻዕዳ ኣርዝንዌር",
+    "stoneware": "ስቶንዌር",
+    "porcelain": "ፖርሲሊን",
+    "flameware": "ተጻዋሪ-ሃልሃልታ ኣቕሑ",
+    "sculptureOrRaku": "ቅርጻቅርጺ ወይ ራኩ",
+    "paperClay": "ናይ ወረቐት ካይላ"
+  },
+  "forming": {
+    "throwing": "ብመንኮርኮር ምስራሕ",
+    "handbuilding": "ብኢድ ምስራሕ",
+    "casting": "ስሊፕ ብምፍሳስ ምስራሕ",
+    "pressing": "ብምጽቃጥ ምስራሕ",
+    "jiggering": "Jiggering ወይ jollying",
+    "extruding": "ብምድፋእ ምስራሕ",
+    "sculpture": "ቅርጻቅርጺ"
+  },
+  "kinds": {
+    "clayBody": "ኣካል ካይላ",
+    "slip": "ስሊፕ",
+    "engobe": "ኢንጎብ",
+    "castingSlip": "ካስቲንግ ስሊፕ",
+    "terraSigillata": "ቴራ ሲጊላታ"
+  },
+  "waterBases": {
+    "dry": "g ንነፍሲ ወከፍ 100 g ንቑጽ",
+    "wet": "% ካብ ርሑስ ካይላ"
+  },
+  "materialClasses": {
+    "ballClay": "ቦል ክለይ (ball clay)",
+    "kaolin": "ካኦሊን",
+    "fireClay": "ፋየር ክለይ (fire clay)",
+    "stonewareClay": "ካይላ ስቶንዌር",
+    "earthenwareClay": "ካይላ ኣርዝንዌር ወይ ቀይሕ ካይላ",
+    "plasticizer": "ቤንቶናይት ወይ ካልእ መፕላስቲኪ",
+    "feldspar": "ፌልድስፓር",
+    "nephelineSyenite": "ኔፈሊን ሳየናይት",
+    "silica": "ሲሊካ",
+    "talc": "ታልክ",
+    "wollastonite": "ዎላስቶናይት",
+    "grog": "ግሮግ ወይ molochite",
+    "refractory": "ካያናይት፣ ፓይሮፊላይት ወይ ተጻዋሪ ሙቐት ነገር",
+    "deflocculant": "ዲፍሎኩላንት",
+    "flocculant": "ፍሎኩላንት",
+    "other": "ካልእ"
+  },
+  "fitTests": {
+    "iwct": "ካብ 300 °F ናብ ማይ በረድ (IWCT)",
+    "bwiw": "ካብ ዝፈልሕ ማይ ናብ ማይ በረድ (BWIW)",
+    "pressure": "ድስቲ ጸቕጢ ወይ ኣውቶክሌቭ",
+    "gbbt": "ፈተና ምጥዋይ ግለይዝን ኣካልን (GBBT)",
+    "other": "ካልእ ፈተና"
+  },
+  "fitResults": {
+    "passed": "ሓሊፉ",
+    "crazed": "ደቀቕቲ ነቓዓት ኣውጺኡ",
+    "shivered": "ተቐርፊፉ"
+  },
+  "summary": {
+    "shrinkage": "ምጭባጥ {value}%",
+    "absorption": "ምምጣጥ ማይ {value}%"
   },
   "materialSheet": {
     "heading": "ኣካላዊ ባህርያት (ወረቐት ሓበሬታ ካይላ / ማዕድን)",
@@ -89,7 +161,8 @@
     "compareBtn": "ኣወዳድሩ",
     "comparing": "ይወዳደር ኣሎ",
     "removeCompare": "ን {name} ካብ ምውድዳር ኣልግሱ",
-    "catalogHeading": "ኩሎም {count} ካይላታት ብምድብ ኣካል ካይላ ርኣዩ"
+    "catalogHeading": "ኩሎም {count} ካይላታት ብምድብ ኣካል ካይላ ርኣዩ",
+    "otherClass": "ካልእ"
   },
   "info": {
     "overviewHeading": "ሓፈሻዊ ትርኢት",
@@ -201,11 +274,11 @@
     "deformation": "ምብልሻው ቅርጺ",
     "slipHeading": "ፍሉይ ጽቕጥነት ካስቲንግ ስሊፕ",
     "slipHelp": "ኣብ መንጎ ዕላማ SG ካስቲንግ ስሊፕን ንነፍሲ ወከፍ 100 g ንቑጽ ካይላ ዘድሊ ማይን ቀይሩ።",
-    "targetSg": "ዕላማ SG ስሊፕ",
+    "targetSg": "ዕላማ SG ካስቲንግ ስሊፕ",
     "solidsSg": "SG ንቑጽ ካይላ",
     "waterPer100": "ማይ ንነፍሲ ወከፍ 100 g ንቑጽ (g)",
     "waterNeeded": "ግምታዊ ዘድሊ ማይ",
-    "sgFromWater": "ዝተገመተ SG ስሊፕ",
+    "sgFromWater": "ዝተገመተ SG ካስቲንግ ስሊፕ",
     "castingRange": "ልሙድ ደረጃ SG ካስቲንግ ስሊፕ፥ {min}–{max}",
     "ctaText": "ናይ ካይላኹም ከይዲ ቪትሪፊኬሽን ኣብ ዝተፈላለዩ ኮናትን ምቅጻላትን ንምክትታል ነዚ ናይ ፈተና ባር ዓቅቡ።",
     "ctaButton": "ናይ ፈተና ባር ኣብ ካይላታተይ ዓቅቡ",
@@ -236,7 +309,7 @@
     "coneHigh": "ልዑል ኮን",
     "targetAbsMax": "ዝበዝሐ ዕላማ ምምጣጥ ማይ",
     "highIronLabel": "ልዑል ሓጺን ወይ ማንጋኒዝ ዘለዎ ኣካል ካይላ (ጥንቃቐታት ጸሊም / ነጠብጣብ ዘለዎ ካይላ)",
-    "sizingHeading": "ዓቐን ምስራሕን ክዳንን",
+    "sizingHeading": "ዓቐን ብመንኮርኮር ምስራሕን ክዳንን",
     "shrinkFromBars": "ዝተዓቀኑ ናይ ፈተና ባራትኩም ይጥቀም ኣሎ ({rate}% ማእከላይ ጠቕላላ ምጭባጥ)",
     "shrinkFromSheet": "ዝተሓትመ / ወረቐት ሓበሬታ ጠቕላላ ምጭባጥ ({rate}%) ይጥቀም ኣሎ",
     "lidFiredCm": "ዕላማ ድሕሪ ምቅጻል ጋላሪ (cm)",
@@ -286,7 +359,8 @@
     "saveFailed": "ነዚ ካይላ ምዕቃብ ኣይተኻእለን።",
     "trashed": "ካይላ ናብ ጎሓፍ ተወሲዱ።",
     "deleteFailed": "ነዚ ካይላ ናብ ጎሓፍ ምውሳድ ኣይተኻእለን።",
-    "unsavedConfirm": "ኣብዚ ካይላ ዘይተዓቀቡ ለውጥታት ኣለዉኹም። ከይዓቀብኩም ክትወጹ ዲኹም?"
+    "unsavedConfirm": "ኣብዚ ካይላ ዘይተዓቀቡ ለውጥታት ኣለዉኹም። ከይዓቀብኩም ክትወጹ ዲኹም?",
+    "standardClay": "{name} (ስሩዕ)"
   },
   "shared": {
     "kicker": "ዝተኻፈለ ኣካል ካይላ",

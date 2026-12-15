@@ -23,7 +23,7 @@ Ngir **ndaa yu am ubukaay ak baraada yi**, nattal yaatuwaayu biir galeri bi te y
 
 ### Natt sa baaru wàññeeku bopp (SHAB)
 
-Limu wàññeeku bu mat bu defarkat dafa sukkandiku ci dayoo ndox, anamu tabax ak cone bu ñu wax. Tabax ci rukk dafay xëcc peppi ban ci yoonu wër gi; këf yu ñu sotti walla yu ñu tabax ci masiŋ mën nañu wàññeeku ci anam yu wuute ci kow ak ci yaatuwaay. Ngir natt wàññeeku sa istuudiyoo:
+Limu wàññeeku bu mat bu defarkat dafa sukkandiku ci dayoo ndox, anamu tabax ak cone bu ñu wax. Tabax ci tour dafay xëcc peppi ban ci yoonu wër gi; këf yu ñu tuur ci muul walla yu ñu tabax ci masiŋ mën nañu wàññeeku ci anam yu wuute ci kow ak ci yaatuwaay. Ngir natt wàññeeku sa istuudiyoo:
 
 1. Defaral ab baar bu yam te rëdd ñaari màndarga yu leer diggante **100 mm** ci mat bi ban bi dëgëree ni der walla plastik.
 2. Nattal diggante màndarga yi saa mu wowee ba mat (`wàññeeku ci wowal = (tooy - wow) / tooy * 100`).
@@ -91,7 +91,7 @@ Soxlawuloo rësetu jumtukaay yu bees ngir jëfandikoo jumtukaayi ban yu Glazecal
 
 - Xoolal xibaar yu teknik yu ñu siiwal ci [Limu ban yu ñu xam](/clays) walla méngaleel minereli ban yu bees ci wetu kenn ka ci [Méngale jumtukaay yi](/materials/compare).
 - Tàmbali ak yaramu ban bu ñuy jaay bu ñu xam walla yokkal sa banu istuudiyoo/reclaim ci turam rekk, bindal baari nattu SHAB ak nattu baxal, te lëkkaleel emay yu ñu nattu ak yaramu ban bi ñu ko lakkee.
-- Soo defaree sa bopp yaramu ban, slip walla aŋgob jóge ci jumtukaay yu bees, ubbil tëralini rëset ak ndoxu slip yu tànneef yi ngir xayma simi oksid, yemoo plastik/du-plastik ak jubluwaay diisaay bu xam.
+- Soo defaree sa bopp yaramu ban, slip bu ñuy tuur ci muul walla aŋgob jóge ci jumtukaay yu bees, ubbil tëralini rëset ak ndoxu slip yu tànneef yi ngir xayma simi oksid, yemoo plastik/du-plastik ak jubluwaay diisaay bu xam.
 
 ## Fu ñu jóge {#sources}
 

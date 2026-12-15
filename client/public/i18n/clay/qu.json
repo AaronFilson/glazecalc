@@ -39,7 +39,79 @@
     "dryingShrinkage": "Ch'akiy ch'intiy",
     "firingShrinkage": "Ruphachiy ch'intiy",
     "totalShrinkage": "Llapan ch'intiy",
-    "absorption": "Unu ch'unqay"
+    "absorption": "Unu ch'unqay",
+    "firedAtCone": "Conopi ruphachisqa",
+    "waterOfPlasticity": "Plasticidad unu",
+    "finer1um": "1 µm-manta aswan huch'uy partículakuna",
+    "finer2um": "2 µm-manta aswan huch'uy partículakuna",
+    "mesh": "Partícula sayay",
+    "dryStrength": "Ch'aki kallpa",
+    "density": "Sólidokunapa densidadnin",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terracota utaq puka loza de barro",
+    "whiteEarthenware": "Yuraq loza de barro",
+    "stoneware": "Gres",
+    "porcelain": "Porcelana",
+    "flameware": "Chiqan ninapaq mitu pasta",
+    "sculptureOrRaku": "Escultura utaq raku",
+    "paperClay": "Papelniyuq mitu"
+  },
+  "forming": {
+    "throwing": "Tornopi ruray",
+    "handbuilding": "Makiwan ruray",
+    "casting": "Moldepi hich'ay",
+    "pressing": "Moldepi ñit'iy",
+    "jiggering": "Calibrado",
+    "extruding": "Extrusión",
+    "sculpture": "Escultura"
+  },
+  "kinds": {
+    "clayBody": "Mitu pasta",
+    "slip": "Barbotina",
+    "engobe": "Engobe",
+    "castingSlip": "Molde barbotina",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g sapa 100 g ch'akipaq",
+    "wet": "Huq'u mitupa %-nin"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Caolín",
+    "fireClay": "Refractario mitu",
+    "stonewareClay": "Gres mitu",
+    "earthenwareClay": "Loza de barro mitu utaq puka mitu",
+    "plasticizer": "Bentonita utaq huk plastificante",
+    "feldspar": "Feldespato",
+    "nephelineSyenite": "Nefelina sienita",
+    "silica": "Sílice",
+    "talc": "Talco",
+    "wollastonite": "Wollastonita",
+    "grog": "Chamota utaq molochite",
+    "refractory": "Cianita, pirofilita utaq refractario",
+    "deflocculant": "Defloculante",
+    "flocculant": "Floculante",
+    "other": "Huk kaq"
+  },
+  "fitTests": {
+    "iwct": "300 °F-manta chullunku unuman (IWCT)",
+    "bwiw": "T'impuchkaq unumanta chullunku unuman (BWIW)",
+    "pressure": "Presión manka utaq autoclave",
+    "gbbt": "Esmalte-pasta q'iwiy prueba (GBBT)",
+    "other": "Huk prueba"
+  },
+  "fitResults": {
+    "passed": "Allin lluqsiq",
+    "crazed": "Cuarteasqa",
+    "shivered": "Descascarillasqa"
+  },
+  "summary": {
+    "shrinkage": "ch'intiy {value}%",
+    "absorption": "unu ch'unqay {value}%"
   },
   "materialSheet": {
     "heading": "Física kayninkuna (mitu / mineral ficha técnica)",
@@ -89,7 +161,8 @@
     "compareBtn": "Tupachiy",
     "comparing": "Tupachichkan",
     "removeCompare": "Tupachiymanta qichuy: {name}",
-    "catalogHeading": "Mitu t'aqaman hina llapan {count} mituta qhawariy"
+    "catalogHeading": "Mitu t'aqaman hina llapan {count} mituta qhawariy",
+    "otherClass": "Hukkuna"
   },
   "info": {
     "overviewHeading": "Qhawariy",
@@ -172,7 +245,7 @@
   },
   "vitrification": {
     "title": "Vitrificación, unu ch'unqay, SHAB prueba barra calculadora",
-    "lead": "Ruphasqa mitu pasta ukyana sañakunapaq allin vitrificasqachus qhaway 2-weight t'impuchiy pruebawan, llapan ASTM C373 prueba barra yupaywan, barbotina SG-wan.",
+    "lead": "Ruphasqa mitu pasta ukyana sañakunapaq allin vitrificasqachus qhaway 2-weight t'impuchiy pruebawan, llapan ASTM C373 prueba barra yupaywan, molde barbotina SG-wan.",
     "boilHeading": "Utqaylla 2-weight t'impuchiy prueba",
     "boilHelp": "Mana esmaltasqa ch'aki ruphasqa sañata pesay, 2 horata t'impuchiy (utaq 1 horata t'impuchispa unupi chiriyachiy), hawanpi unuta pichay, yapamanta pesay.",
     "dryWeight": "Ruphasqa ch'aki llasaynin (g)",
@@ -199,14 +272,14 @@
     "porosity": "Rikukuq porosidad",
     "bulkDensity": "Densidad aparente",
     "deformation": "Q'iwiy",
-    "slipHeading": "Barbotina gravedad específica (SG)",
-    "slipHelp": "Munasqa barbotina SG-ta sapa 100 g ch'aki mitupaq unuman t'ikray.",
+    "slipHeading": "Molde barbotina gravedad específica (SG)",
+    "slipHelp": "Munasqa molde barbotina SG-ta sapa 100 g ch'aki mitupaq unuman t'ikray.",
     "targetSg": "Munasqa barbotina SG",
     "solidsSg": "Ch'aki mitu SG",
     "waterPer100": "Sapa 100 g ch'akipaq unu (g)",
     "waterNeeded": "Yaqa munasqa unu",
     "sgFromWater": "Yaqa barbotina SG",
-    "castingRange": "Sapsilla barbotina SG rango: {min}–{max}",
+    "castingRange": "Sapsilla molde barbotina SG rango: {min}–{max}",
     "ctaText": "Kay prueba barrata waqaychay mituykipa vitrificación curvanta conokunapi ruphachiykunapipas qatinaykipaq.",
     "ctaButton": "Prueba barrata mituykunapi waqaychay",
     "defaultClayName": "Taller prueba mitu"
@@ -286,7 +359,8 @@
     "saveFailed": "Kay mituqa mana waqaychayta atikurqanchu.",
     "trashed": "Mituqa Q'upaman apasqañam.",
     "deleteFailed": "Kay mituqa mana Q'upaman apayta atikurqanchu.",
-    "unsavedConfirm": "Kay mitupi mana waqaychasqa t'ikrayniykikuna kan. ¿Mana waqaychaspa lluqsinkichu?"
+    "unsavedConfirm": "Kay mitupi mana waqaychasqa t'ikrayniykikuna kan. ¿Mana waqaychaspa lluqsinkichu?",
+    "standardClay": "{name} (estándar)"
   },
   "shared": {
     "kicker": "Rakisqa mitu pasta",

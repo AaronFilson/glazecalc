@@ -73,7 +73,7 @@ Lerdatablad i Europa och delar av Asien anger ofta **WAK** (värmeutvidgningskoe
 
 ### Tillförlitliga sätt att testa glasyrpassning
 
-1. **Värmechockstest från kokande till isigt vatten (BWIW):** Sänk ned en glaserad provbit i kokande vatten i 5–10 minuter och lägg den sedan direkt i isvatten. Upprepa flera omgångar och gnid bläck eller starkt te över ytan för att synliggöra fina krackeleringar.
+1. **Värmechockstest från kokande vatten till isvatten (BWIW):** Sänk ned en glaserad provbit i kokande vatten i 5–10 minuter och lägg den sedan direkt i isvatten. Upprepa flera omgångar och gnid bläck eller starkt te över ytan för att synliggöra fina krackeleringar.
 2. **Test från isigt till kokande vatten (IWCT) / autoklav:** Växla mellan kalla och varma cykler (eller ångtryck) för att upptäcka fördröjd krackelering tidigare.
 3. **Empirisk jämförelse på den egna leran:** När 3–4 glasyrer har testats på en bestämd lermassa vid den egna käglan jämför Glazecalc varje ny glasyrs beräknade utvidgning med dina egna **godkända**, **krackelerade** och **avskalade** referenser på samma lera – samtidigt som matta, borrika och litiumhaltiga glasyrer flaggas där beräknad COE är mindre tillförlitlig.
 

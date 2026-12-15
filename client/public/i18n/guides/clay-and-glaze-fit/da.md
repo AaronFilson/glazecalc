@@ -73,7 +73,7 @@ Datablade for ler i Europa og dele af Asien oplyser ofte et **WAK** (termisk udv
 
 ### Pålidelige måder at teste glasurtilpasning på
 
-1. **Kogende vand til isvand (BWIW) termisk choktest:** Læg en glaseret prøve i kogende vand i 5–10 minutter, og dyp den straks i isvand. Gentag i flere omgange, og gnid blæk eller stærk te over overfladen for at afsløre hår fine krakeleringer.
+1. **Kogende vand til isvand (BWIW) termisk choktest:** Læg en glaseret prøve i kogende vand i 5–10 minutter, og dyp den straks i isvand. Gentag i flere omgange, og gnid blæk eller stærk te over overfladen for at afsløre hårfine krakeleringer.
 2. **Isvand til kogende vand (IWCT) / autoklavetest:** Skift mellem kolde og varme cyklusser (eller damptryk) for at opdage forsinket krakelering tidligere.
 3. **Empirisk sammenligning på eget ler:** Når der er testet 3–4 glasurer på en bestemt lermasse ved din kegle, sammenligner Glazecalc enhver ny glasurs beregnede udvidelse med dine egne **godkendte**, **krakelerede** og **afskallede** referencer på samme ler – og markerer samtidig udtrykkeligt matte, borrige og lithiumholdige glasurer, hvor beregnet udvidelseskoefficient er mindre forudsigelig.
 
@@ -91,7 +91,7 @@ Der kræves ingen råvareopskrift for at bruge Glazecalcs lerværktøjer:
 
 - Gennemse offentliggjorte tekniske data i [Oversigt over standardler](/clays), eller sammenlign rå lermineraler side om side i [Sammenlign råvarer](/materials/compare).
 - Tag udgangspunkt i en standard kommerciel lermasse, eller tilføj eget værksteds-/genbrugsler blot ved navn, log SHAB-teststave og kogetests, og knyt testede glasurer direkte til den lermasse, de blev brændt på.
-- Hvis egne lermasser, støbeler eller engobier sammensættes af råvarer, foldes de valgfri opskrifts- og støbeler-kontroller ud for at beregne oxidkemi, balance mellem plastiske og ikke-plastiske råvarer samt mål for massefylde.
+- Hvis egne lermasser, støbeler eller engober sammensættes af råvarer, foldes de valgfri opskrifts- og støbeler-kontroller ud for at beregne oxidkemi, balance mellem plastiske og ikke-plastiske råvarer samt mål for massefylde.
 
 ## Kilder {#sources}
 

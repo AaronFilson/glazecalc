@@ -510,3 +510,34 @@ From [terms.md](terms.md), unchanged:
 - **Materials by trade name:** Ferro and Vibrantz frits (3110, 3124, 3134, 3195, 3249), Fusion frits (F-19 and others), Potterycrafts P3124 and P3195, Custer feldspar (Custer Spar), G-200, G-200 EU, G-200 HP, Mahavir, Minspar 200, Kona F-4, Norflux, FFF, Gerstley Borate, Gillespie Borate, Laguna Borate, Portabor, EPK, Grolleg, Eckalite, Eckaglas, TWVA, HVAR, Zircopax, Superpax, Excelopax, Ultrox, Zircosil, Darvan, Volclay, Bentone, Vansil, NYAD, Alberta Slip, Albany slip, Bayferrox, Mason stains, AMACO.
 - **Sources, agencies and suppliers:** Glazy, Digitalfire, Ceramic Arts Network, Ceramics Monthly, HSE, OSHA, NIOSH, IARC, ECHA, FDA, CDC, EPA, NHS, COSHH, NEPSI, Safe Work Australia, WorkSafe New Zealand; Laguna, Potclays, Potterycrafts, Valentine Clays, Sibelco, Imerys, Walker Ceramics; poison services in `safety/en.json`.
 - **Placeholders and tags:** `{name}`, `{count}`, `{region}` and the rest, and `<b>`, `<settings>` and other tags.
+
+## Clay labels (2026-12)
+
+| English                              | ქართული                                   | Note                                                                                                  |
+| ------------------------------------ | ----------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| fired at cone (data sheet)           | გამოწვის კონუსი                           | Data-sheet heading; the cone number follows.                                                          |
+| water of plasticity                  | პლასტიკურობის წყალი                       | Data-sheet heading, as `materialSheet.waterOfPlasticity`.                                             |
+| finer than 1 µm, finer than 2 µm     | 1 µm-ზე წვრილი; 2 µm-ზე წვრილი            | Data-sheet headings.                                                                                  |
+| particle size                        | ნაწილაკების ზომა                          | Data-sheet heading; the sheet's own words beside it stay as printed.                                  |
+| dry strength                         | მშრალი სიმტკიცე                           | Data-sheet heading, as records/ka.json (_მშრალ სიმტკიცეს_).                                           |
+| density of the solids                | მყარი ნაწილის სიმკვრივე                   | Data-sheet heading, in g/cm³; as `vitrification.solidsSg` (_მშრალი თიხის მყარი ნაწილის SG_).          |
+| terra cotta (red earthenware)        | ტერაკოტა; წითელი დაბალი გამოწვის კერამიკა | Body class "Terra cotta or red earthenware"; _ტერაკოტა_ as the clay guide's table. Native check.      |
+| white earthenware                    | თეთრი ფაიანსი                             | Body class, as the clay guide's table.                                                                |
+| flameware                            | ცეცხლზე დასადგმელი კერამიკა               | A body for cooking over a flame; kept apart from refractory (_ცეცხლგამძლე_). No source. Native check. |
+| paper clay                           | ქაღალდიანი თიხა                           | No source. Native check.                                                                              |
+| sculpture (body class, forming)      | სკულპტურა                                 | "Sculpture or raku" → _სკულპტურა ან რაკუ_.                                                            |
+| throwing                             | ჩარხზე ამოყვანა                           | As the clay guide; _ამოყვანა_ alone in "throwing sizes".                                              |
+| handbuilding                         | ხელით ძერწვა                              | No source. Native check.                                                                              |
+| slip casting; casting slip           | შლიკერით ჩამოსხმა; საყალიბე შლიკერი       | _საყალიბე შლიკერი_ as the clay file, the records and chemistry.                                       |
+| pressing                             | დაწნეხვა                                  | Forming method.                                                                                       |
+| jiggering, jollying                  | შაბლონით ფორმირება                        | One forming method: a profile tool on a spinning plaster mould. No source. Native check.              |
+| extruding                            | ექსტრუზია                                 | As records (_ექსტრუზიის_) and the clay guide (_ექსტრუდირებული_).                                      |
+| terra sigillata                      | ტერა სიგილატა                             | The Latin name in Georgian script.                                                                    |
+| fire clay                            | ცეცხლგამძლე თიხა                          | As records/ka.json.                                                                                   |
+| stoneware clay, earthenware clay     | ქვის კერამიკის თიხა; დაბალი გამოწვის თიხა | As records/ka.json. "Earthenware or red clay" → _დაბალი გამოწვის ან წითელი თიხა_.                     |
+| plasticizer                          | პლასტიფიკატორი                            | As records/ka.json and chemistry/ka.json.                                                             |
+| grog; molochite                      | შამოტი; Molochite                         | _შამოტი_ as `fields.grog`. Molochite is a trade name, kept in Latin (never _მალაქიტი_, malachite).    |
+| kyanite, pyrophyllite                | კიანიტი; პიროფილიტი                       | As records/ka.json.                                                                                   |
+| pressure cooker, autoclave           | სწრაფსახარში ქვაბი; ავტოკლავი             | Glaze-fit test. _ავტოკლავი_ as the clay guide.                                                        |
+| glaze-body bend test (GBBT)          | ჭიქურისა და მასის მოხრის ტესტი (GBBT)     | IWCT, BWIW and GBBT keep their names. No source. Native check.                                        |
+| fit result: passed, crazed, shivered | წარმატებული; დაბზარული; აშრევებული        | As the clay guide's _წარმატებულ, დაბზარულ და აშრევებულ ნიმუშებს_.                                     |

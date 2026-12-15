@@ -185,3 +185,32 @@ Verified in `docs/round-17-regions.md` (Section 5):
 ## 3. Never translated
 
 Oxide formulas (`SiO₂`, `Al₂O₃`, `B₂O₃`, etc.), cone numbers (`022` to `42`, `06`, `04`, `6`, `SK 6a`), mesh numbers (`80`, `100`, `120`, `325`), international units (`g`, `kg`, `mg`, `µg`, `mL`, `L`, `°C`, `°F`, `°Bé`, `mg/m³`, `%`, `ppm`, `kWh`), product/trade names (`Orton`, `Seger`, `SK`, `Ferro 3134`, `Custer Spar`, `Gerstley Borate`, `N95`, `P100`, `FFP2`, `FFP3`, `P2`, `P3`), `Glazecalc`, `UMF`, `LOI`, `SG`, `HEPA`, `GHS` codes (`H302`, `H360FD`, etc.), `{{SG 1.45}}`, `{{2232 °F; 1222 °C}}`, `{placeholders}`, and `{#id}` anchors.
+
+## Clay labels (2026-12)
+
+| English                                    | ភាសាខ្មែរ                                                     | Note                                                                                               |
+| ------------------------------------------ | ------------------------------------------------------------ | -------------------------------------------------------------------------------------------------- |
+| terra cotta, red earthenware               | ដីដុតក្រហម; កុលាលភាជន៍ដុតកម្ដៅទាបពណ៌ក្រហម                             | Body class; terra cotta as the clay guide's table. Native check.                                   |
+| white earthenware                          | កុលាលភាជន៍ដុតកម្ដៅទាបពណ៌ស                                         | Body class, as the clay guide's table.                                                             |
+| flameware                                  | ឆ្នាំងដុតភ្លើងផ្ទាល់                                               | Body class, as records/km.json. Native check.                                                      |
+| sculpture, raku                            | ចម្លាក់; រ៉ាគុ                                                   | As records/km.json ("Sculpture or raku" → ចម្លាក់ ឬរ៉ាគុ). Native check.                               |
+| paper clay                                 | ដីឥដ្ឋលាយក្រដាស                                                 | Body class. No source.                                                                             |
+| throwing, handbuilding                     | ការស្មូនលើកង់បង្វិល; ការស្មូនដោយដៃ                                  | Forming methods; throwing as the clay guide. Native check.                                         |
+| slip casting, casting slip                 | ការចាក់ពុម្ពដោយទឹកដី; ទឹកដីចាក់ពុម្ព                                   | "ចាក់ពុម្ព" and slip "ទឹកដី" as the clay file and guide.                                                |
+| pressing                                   | ការសង្កត់ពុម្ព                                                   | Forming method (press-moulding). No source.                                                        |
+| jiggering, jollying                        | ការស្មូនលើពុម្ពបង្វិល                                              | Forming on a turning mould; one term for both, no English gloss (it shows as a badge). No source.  |
+| extruding                                  | ការច្របាច់ចេញ                                                  | As the clay guide and records. Native check.                                                       |
+| engobe, terra sigillata                    | Engobe; Terra sigillata                                      | Kept in Latin, as the clay file writes engobe. No source.                                          |
+| fire clay                                  | ដីឥដ្ឋធន់ភ្លើង                                                   | As records/km.json.                                                                                |
+| stoneware clay, earthenware clay, red clay | ដីឥដ្ឋសម្រាប់កុលាលភាជន៍សាច់រឹង; ដីឥដ្ឋសម្រាប់កុលាលភាជន៍ដុតកម្ដៅទាប; ដីឥដ្ឋក្រហម | Material classes. Native check.                                                                    |
+| plasticizer                                | សារធាតុបង្កើនភាពទន់ស្មូន                                          | ភាពទន់ស្មូន (plasticity) as the clay file; chemistry and records too. Native check.                   |
+| grog, molochite                            | គ្រាប់ដីគ្រើម; molochite                                         | Grog as `fields.grog`; molochite is a trade name.                                                  |
+| kyanite, pyrophyllite, refractory          | គីយ៉ានីត; ពីរ៉ូហ្វីលីត; សារធាតុធន់កម្ដៅ                                  | As records/km.json.                                                                                |
+| talc, wollastonite                         | Talc; Wollastonite                                           | Kept in Latin, as records/km.json.                                                                 |
+| particle size, finer than 1 µm             | ទំហំភាគល្អិត; ល្អិតជាង 1 µm                                        | Data-sheet headings. Native check.                                                                 |
+| dry strength                               | ភាពរឹងពេលស្ងួត                                                  | As records/km.json.                                                                                |
+| density of the solids                      | ដង់ស៊ីតេនៃសារធាតុរឹង                                              | Data-sheet heading (g/cm³); ដង់ស៊ីតេ as the root file, សារធាតុរឹង as `vitrification.solidsSg`.          |
+| boiling water, ice water                   | ទឹកពុះ; ទឹកលាយទឹកកក                                              | Fit tests: "ពី 300 °F ទៅទឹកលាយទឹកកក (IWCT)". ទឹកកក alone is ice, not ice water. IWCT, BWIW, GBBT kept. |
+| pressure cooker, autoclave                 | ឆ្នាំងសម្ពាធ; autoclave                                         | Native check.                                                                                      |
+| glaze-body bend test (GBBT)                | តេស្តការកោងនៃស្រទាប់រលោង និងសាច់ដី (GBBT)                          | ការកោង as the clay file's Bow.                                                                     |
+| fit result: passed, crazed, shivered       | ជាប់; ប្រេះសរសៃល្អិត; របកដាច់ជាបន្ទះមុត                             | As the clay guide and the clay file's notes.                                                       |

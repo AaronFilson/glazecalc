@@ -39,7 +39,79 @@
     "dryingShrinkage": "Yaraanta qallajinta",
     "firingShrinkage": "Yaraanta gubidda",
     "totalShrinkage": "Wadarta yaraanta",
-    "absorption": "Nuugista biyaha"
+    "absorption": "Nuugista biyaha",
+    "firedAtCone": "Cone-ka lagu gubay",
+    "waterOfPlasticity": "Biyaha plasticity",
+    "finer1um": "Ka yar 1 µm",
+    "finer2um": "Ka yar 2 µm",
+    "mesh": "Cabbirka qaybaha",
+    "dryStrength": "Xoogga qalalan",
+    "density": "Cufnaanta walxaha adag",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terra cotta ama earthenware cas",
+    "whiteEarthenware": "Earthenware cad",
+    "stoneware": "Stoneware",
+    "porcelain": "Porcelain",
+    "flameware": "Flameware",
+    "sculptureOrRaku": "Farshaxan ama raku",
+    "paperClay": "Dhoobo warqadeed"
+  },
+  "forming": {
+    "throwing": "Ku-samaynta giraangirta",
+    "handbuilding": "Ku-samaynta gacanta",
+    "casting": "Shubidda slip-ka",
+    "pressing": "Ku-riixidda qaabka",
+    "jiggering": "Jiggering ama jollying",
+    "extruding": "Tuujinta (extruding)",
+    "sculpture": "Farshaxan"
+  },
+  "kinds": {
+    "clayBody": "Nooc dhoobo",
+    "slip": "Slip",
+    "engobe": "Engobe",
+    "castingSlip": "Casting slip",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g 100 g kasta oo dhoobo qalalan ah",
+    "wet": "% dhoobada qoyan"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Fireclay",
+    "stonewareClay": "Dhoobo stoneware",
+    "earthenwareClay": "Dhoobo earthenware ama dhoobo cas",
+    "plasticizer": "Bentonite ama plasticizer kale",
+    "feldspar": "Feldspar",
+    "nephelineSyenite": "Nepheline syenite",
+    "silica": "Silica",
+    "talc": "Talc",
+    "wollastonite": "Wollastonite",
+    "grog": "Grog ama molochite",
+    "refractory": "Kyanite, pyrophyllite ama walax kulaylka u adkaysta",
+    "deflocculant": "Deflocculant",
+    "flocculant": "Flocculant",
+    "other": "Kale"
+  },
+  "fitTests": {
+    "iwct": "300 °F ilaa biyo baraf leh (IWCT)",
+    "bwiw": "Biyo karkaraya ilaa biyo baraf leh (BWIW)",
+    "pressure": "Digsiga cadaadiska ama autoclave",
+    "gbbt": "Tijaabada qalloocinta glaze-dhoobo (GBBT)",
+    "other": "Tijaabo kale"
+  },
+  "fitResults": {
+    "passed": "Guulaystay",
+    "crazed": "Crazing yeeshay",
+    "shivered": "Shivering yeeshay"
+  },
+  "summary": {
+    "shrinkage": "yaraanta {value}%",
+    "absorption": "nuugista {value}%"
   },
   "materialSheet": {
     "heading": "Astaamaha jirka (xaashida xogta dhoobada / macdanta)",
@@ -89,7 +161,8 @@
     "compareBtn": "Isbarbardhig",
     "comparing": "Waa la isbarbardhigayaa",
     "removeCompare": "Ka saar {name} isbarbardhigga",
-    "catalogHeading": "Baadh dhammaan {count} dhoobo heerka dhoobada ahaan"
+    "catalogHeading": "Baadh dhammaan {count} dhoobo heerka dhoobada ahaan",
+    "otherClass": "Kale"
   },
   "info": {
     "overviewHeading": "Guudmar",
@@ -286,7 +359,8 @@
     "saveFailed": "Dhoobadan lama kaydin karin.",
     "trashed": "Dhoobada waxaa loo raray Qashinka.",
     "deleteFailed": "Dhoobadan looma rari karin Qashinka.",
-    "unsavedConfirm": "Waxaad ku leedahay isbeddello aan la kaydin dhoobadan. Ma ka tagtaa adigoon kaydin?"
+    "unsavedConfirm": "Waxaad ku leedahay isbeddello aan la kaydin dhoobadan. Ma ka tagtaa adigoon kaydin?",
+    "standardClay": "{name} (caadi)"
   },
   "shared": {
     "kicker": "Dhoobo la wadaagay",

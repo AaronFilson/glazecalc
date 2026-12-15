@@ -39,7 +39,79 @@
     "dryingShrinkage": "Nwo ntwetweɛ",
     "firingShrinkage": "Ogya-hye ntwetweɛ",
     "totalShrinkage": "Ntwetweɛ nyinaa",
-    "absorption": "Nsuo-twe"
+    "absorption": "Nsuo-twe",
+    "firedAtCone": "Cone a wɔhyee no",
+    "waterOfPlasticity": "Nsuo ma mmerɛyɛ",
+    "finer1um": "Particles a ɛsua kyɛn 1 µm",
+    "finer2um": "Particles a ɛsua kyɛn 2 µm",
+    "mesh": "Particle kɛseɛ",
+    "dryStrength": "Wesee ahoɔden",
+    "density": "Solids no density",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terra cotta anaa earthenware kɔkɔɔ",
+    "whiteEarthenware": "Earthenware fitaa",
+    "stoneware": "Stoneware",
+    "porcelain": "Porcelain",
+    "flameware": "Flameware",
+    "sculptureOrRaku": "Ohoni anaa raku",
+    "paperClay": "Paper clay"
+  },
+  "forming": {
+    "throwing": "Wheel so nwene",
+    "handbuilding": "Nsa nwene",
+    "casting": "Slip-hwie wɔ mold mu",
+    "pressing": "Dɔteɛ-mia wɔ mold mu",
+    "jiggering": "Jiggering anaa jollying",
+    "extruding": "Dɔteɛ-pia fa extruder mu",
+    "sculpture": "Ohoni-yɛ"
+  },
+  "kinds": {
+    "clayBody": "Dɔteɛ (clay body)",
+    "slip": "Slip",
+    "engobe": "Engobe",
+    "castingSlip": "Casting slip",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g ma wesee 100 g",
+    "wet": "% wɔ dɔteɛ mono no mu"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Fire clay",
+    "stonewareClay": "Stoneware dɔteɛ",
+    "earthenwareClay": "Earthenware dɔteɛ anaa dɔteɛ kɔkɔɔ",
+    "plasticizer": "Bentonite anaa plasticizer foforɔ",
+    "feldspar": "Feldspar",
+    "nephelineSyenite": "Nepheline syenite",
+    "silica": "Silica",
+    "talc": "Talc",
+    "wollastonite": "Wollastonite",
+    "grog": "Grog anaa molochite",
+    "refractory": "Kyanite, pyrophyllite anaa refractory foforɔ",
+    "deflocculant": "Deflocculant",
+    "flocculant": "Flocculant",
+    "other": "Foforɔ"
+  },
+  "fitTests": {
+    "iwct": "300 °F kɔ nsukyenee nsuo mu (IWCT)",
+    "bwiw": "Nsuo a ɛrehuruhuru kɔ nsukyenee nsuo mu (BWIW)",
+    "pressure": "Pressure cooker anaa autoclave",
+    "gbbt": "Glaze ne dɔteɛ nkyea sɔhwɛ (GBBT)",
+    "other": "Sɔhwɛ foforɔ"
+  },
+  "fitResults": {
+    "passed": "Ɛtwaa mu",
+    "crazed": "Ɛnyaa crazing",
+    "shivered": "Ɛnyaa shivering"
+  },
+  "summary": {
+    "shrinkage": "ntwetweɛ {value}%",
+    "absorption": "nsuo-twe {value}%"
   },
   "materialSheet": {
     "heading": "Nipadua su ahodoɔ (dɔteɛ / mineral data sheet)",
@@ -89,7 +161,8 @@
     "compareBtn": "Toto ho",
     "comparing": "Ɛretoto ho",
     "removeCompare": "Yi {name} firi ntotoho mu",
-    "catalogHeading": "Hwɛ dɔteɛ ahodoɔ {count} nyinaa nam dɔteɛ kuw so"
+    "catalogHeading": "Hwɛ dɔteɛ ahodoɔ {count} nyinaa nam dɔteɛ kuw so",
+    "otherClass": "Foforɔ"
   },
   "info": {
     "overviewHeading": "Nsɛm mua",
@@ -267,7 +340,7 @@
     "gramsCol": "Kari",
     "chemistryHeading": "Dɔteɛ chemistry a wɔabu",
     "makeupLine": "Nhyehyɛeɛ: {plastic}% plastic · {nonPlastic}% non-plastic · {silica}% free silica",
-    "waterHeading": "Plastic nsuo ne slip specific gravity",
+    "waterHeading": "Nsuo ma mmerɛyɛ ne slip specific gravity",
     "waterAmount": "Nsuo (%)",
     "waterBasis": "Nsuo fapem",
     "sgTarget": "Botaeɛ SG",
@@ -286,7 +359,8 @@
     "saveFailed": "Antumi ansie dɔteɛ yi.",
     "trashed": "Wɔde dɔteɛ no akɔ Bola so.",
     "deleteFailed": "Antumi amfa dɔteɛ yi ankɔ Bola so.",
-    "unsavedConfirm": "Wowɔ nsakraeɛ a wɔnnsieeɛ wɔ dɔteɛ yi ho. Firi hɔ a wonnsie?"
+    "unsavedConfirm": "Wowɔ nsakraeɛ a wɔnnsieeɛ wɔ dɔteɛ yi ho. Firi hɔ a wonnsie?",
+    "standardClay": "{name} (standard)"
   },
   "shared": {
     "kicker": "Dɔteɛ a wɔakyɛ",

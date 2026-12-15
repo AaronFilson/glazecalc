@@ -12,7 +12,7 @@ Oġġett lest mhuwiex glejż qiegħed passivament fuq brikksa. Waqt il-ħami, il
 
 ## Tiċkin, tnixxif u daqs tal-għotjien {#shrinkage-and-sizing}
 
-It-tafal jiċkien darbtejn: l-ewwel hekk kif l-ilma joħroġ minn bejn il-partikoli (**tiċkin fit-tnixxif**), u għal darb’oħra hekk kif il-flussi jdubu u jiġbdu l-partikoli flimkien fil-forn (**tiċkin fil-ħami**). It-**tiċkin totali** huwa l-bidla perċentwali diretta minn imxarrab għal moħmi:
+It-tafal jiċkien darbtejn: l-ewwel hekk kif l-ilma joħroġ minn bejn il-partiċelli (**tiċkin fit-tnixxif**), u għal darb’oħra hekk kif il-flussi jdubu u jiġbdu l-partiċelli flimkien fil-forn (**tiċkin fil-ħami**). It-**tiċkin totali** huwa l-bidla perċentwali diretta minn imxarrab għal moħmi:
 
 - **Daqs imxarrab mid-daqs mixtieq wara l-ħami:** `imxarrab = moħmi / (1 - tiċkinTotali / 100)`
 - **Daqs wara l-ħami mid-daqs imkejjel imxarrab:** `moħmi = imxarrab * (1 - tiċkinTotali / 100)`
@@ -23,7 +23,7 @@ Għal **vażetti bl-għatu u teapots**, kejjel id-dijametru ta’ ġewwa tar-rim
 
 ### Kif tkejjel il-virga tat-tiċkin tiegħek (SHAB)
 
-Iċ-ċifra tat-tiċkin totali ta’ produttur tassumi kontenut speċifiku ta’ ilma, metodu ta’ iffurmar u kon. It-torn iġebbed il-partikoli tat-tafal fid-direzzjoni tar-rota; oġġetti estrużi jew mitfugħa f’forom jistgħu jiċkienu b’mod differenti fl-għoli milli fil-wisa’. Biex tkejjel it-tiċkin tal-istudjo tiegħek:
+Iċ-ċifra tat-tiċkin totali ta’ produttur tassumi kontenut speċifiku ta’ ilma, metodu ta’ iffurmar u kon. It-torn iġebbed il-partiċelli tat-tafal fid-direzzjoni tar-rota; oġġetti estrużi jew mitfugħa f’forom jistgħu jiċkienu b’mod differenti fl-għoli milli fil-wisa’. Biex tkejjel it-tiċkin tal-istudjo tiegħek:
 
 1. Iftaħ virga uniformi u ttimbra żewġ marki ċari eżattament **100 mm** ’il bogħod minn xulxin waqt li tkun leather-hard jew plastika.
 2. Kejjel bejn il-marki meta tkun niexfa għal kollox (`tiċkin fit-tnixxif = (imxarrab - niexef) / imxarrab * 100`).
@@ -45,7 +45,7 @@ Label: Assorbiment tipiku tal-ilma skont il-klassi tat-tafal
 
 ### In-nasba tat-tafal tal-koni 5–10
 
-Ħafna taħlitiet kummerċjali ta’ stoneware jiġu rreklamati bħala **“kon 5–10”** jew **“ħami medju sa għoli”**, iżda jippubblikaw l-assorbiment fil-kon 10 biss (pereżempju, 1.0% fil-kon 10). Meta jinħema sal-kon 6, l-istess tafal jista’ jibqa’ f’**4–6% assorbiment**. Tazza magħmula minn tafal mhux vitrifikat biżżejjed tista’ **tqatta’** l-umdità mill-qiegħ bla glejż, tħalli tbajja’ fil-magna tal-ħasil tal-platti, tkabbar moffa fix-xegħir fin jew tinqasam b’xokk termiku fil-microwave.
+Ħafna tipi ta’ tafal kummerċjali tal-istoneware jiġu rreklamati bħala **“kon 5–10”** jew **“ħami medju sa għoli”**, iżda jippubblikaw l-assorbiment fil-kon 10 biss (pereżempju, 1.0% fil-kon 10). Meta jinħema sal-kon 6, l-istess tafal jista’ jibqa’ f’**4–6% assorbiment**. Tazza magħmula minn tafal mhux vitrifikat biżżejjed tista’ **tqatta’** l-umdità mill-qiegħ bla glejż, tħalli tbajja’ fil-magna tal-ħasil tal-platti, tkabbar moffa fix-xegħir fin jew tinqasam b’xokk termiku fil-microwave.
 
 Qabel tafda kwalunkwe tafal għal oġġetti tal-ikel jew tax-xorb fil-kon tiegħek, agħmel **test tat-tgħolija b’2 użinijiet** fuq virga jew ċirku moħmi u bla glejż:
 
@@ -53,7 +53,7 @@ Qabel tafda kwalunkwe tafal għal oġġetti tal-ikel jew tax-xorb fil-kon tiegħ
 2. Għaddasha f’ilma jagħli għal 2 sigħat (jew għalliha għal 1 siegħa u ħalliha tiksaħ fl-ilma matul il-lejl), ixxotta l-ilma tal-wiċċ b’xugaman niedi u erġa’ iżen (`piżImxarrab`).
 3. Ikkalkula `assorbiment % = ((piżImxarrab - piżMoħmi) / piżMoħmi) * 100`.
 
-Tista’ tagħmel kemm it-test mgħaġġel tat-tgħolija b’2 użinijiet kif ukoll il-kalkoli sħaħ ASTM C373 tal-porożità apparenti u d-densità tal-massa fil-[Kalkulatur tal-Vitrifikazzjoni u l-Assorbiment](/vitrification), u tqabbel iċ-ċifri ppubblikati ta’ taħlitiet kummerċjali fid-[Direttorju tat-Tafal Standard](/clays).
+Tista’ tagħmel kemm it-test mgħaġġel tat-tgħolija b’2 użinijiet kif ukoll il-kalkoli sħaħ ASTM C373 tal-porożità apparenti u d-densità tal-massa fil-[Kalkulatur tal-Vitrifikazzjoni u l-Assorbiment](/vitrification), u tqabbel iċ-ċifri ppubblikati tat-tafal kummerċjali fid-[Direttorju tat-Tafal Standard](/clays).
 
 ## Il-qbil tal-glejż, l-inverżjoni tal-kwarz u l-espansjoni termika {#glaze-fit}
 
@@ -75,7 +75,7 @@ L-iskedi tekniċi tat-tafal fl-Ewropa u f’partijiet mill-Asja spiss jippubblik
 
 1. **Test ta’ xokk termiku b’ilma jagħli u ilma bis-silġ (BWIW):** għaddas biċċa tat-test igglejżjata f’ilma jagħli għal 5–10 minuti, imbagħad tefgħha dritt f’ilma bis-silġ. Irrepeti għal diversi ċikli u għorok linka jew te qawwi fuq il-wiċċ biex jidher ix-xegħir fin.
 2. **Test ilma bis-silġ u ilma jagħli (IWCT) / awtoklavi:** alterna ċikli kesħin u sħan (jew pressjoni tal-fwar) biex taqbad ix-xegħir ittardjat aktar kmieni.
-3. **Tqabbil empiriku fuq it-tafal tiegħek:** ladarba tkun ittestjajt 3–4 glejżijiet fuq taħlita speċifika tat-tafal fil-kon tiegħek, Glazecalc iqabbel l-espansjoni kkalkulata ta’ kull glejż ġdid mal-punti ta’ referenza tiegħek li **għaddew**, li **għamlu xegħir** u li **tqaxxru** fuq dak l-istess tafal — filwaqt li jimmarka b’mod ċar glejżijiet matti, b’ħafna boru u bil-litju fejn is-COE kkalkulat huwa inqas preċiż.
+3. **Tqabbil empiriku fuq it-tafal tiegħek:** ladarba tkun ittestjajt 3–4 glejżijiet fuq tafal speċifiku fil-kon tiegħek, Glazecalc iqabbel l-espansjoni kkalkulata ta’ kull glejż ġdid mal-punti ta’ referenza tiegħek li **għaddew**, li **għamlu xegħir** u li **tqaxxru** fuq dak l-istess tafal — filwaqt li jimmarka b’mod ċar glejżijiet matti, b’ħafna boru u bil-litju fejn is-COE kkalkulat huwa inqas preċiż.
 
 ## Tafal skur bil-ħadid u bil-manganiż {#dark-clays}
 
@@ -91,7 +91,7 @@ M’għandekx bżonn riċetta ta’ materji primi biex tuża l-għodod tat-tafal
 
 - Fittex data teknika ppubblikata fid-[Direttorju tat-Tafal Standard](/clays) jew qabbel minerali tat-tafal mhux maħdum ħdejn xulxin f’[Qabbel il-Materjali](/materials/compare).
 - Ibda minn taħlita kummerċjali standard jew żid it-tafal tal-istudjo/riċiklat tiegħek bl-isem biss, irreġistra l-vireg tat-test SHAB u t-testijiet tat-tgħolija, u orbot il-glejżijiet ittestjati direttament mat-tafal li nħmew fuqu.
-- Jekk tifformula t-taħlitiet tat-tafal, is-slip għall-forom jew l-engobes tiegħek stess minn materji primi, iftaħ il-kontrolli fakultattivi tar-riċetta u tal-ilma tas-slip biex tikkalkula l-kimika tal-ossidi, il-bilanċ plastiku/mhux plastiku u l-miri tal-gravità speċifika.
+- Jekk tifformula t-tafal, is-slip għall-forom jew l-engobes tiegħek stess minn materji primi, iftaħ il-kontrolli fakultattivi tar-riċetta u tal-ilma tas-slip biex tikkalkula l-kimika tal-ossidi, il-bilanċ plastiku/mhux plastiku u l-miri tal-gravità speċifika.
 
 ## Sorsi {#sources}
 

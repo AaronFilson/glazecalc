@@ -36,12 +36,12 @@ Palo ya moetsi ya ho honyela kaofela e nahana ka bongata bo itseng ba metsi, mok
 Table: Dikgahla tse tlwaelehileng tsa ho monya metsi ka sehlopha sa letsopa
 Label: Ho monya metsi ho tlwaelehileng ka sehlopha sa letsopa
 
-| Sehlopha sa letsopa | Ho monya metsi ho tlwaelehileng | Seo se se bolelang bakeng sa dipitsa tsa dijo le dino                       |
-| ------------------- | ------------------------------: | --------------------------------------------------------------------------- |
-| Porcelain           |                          0–0.5% | E fetohile vitrified ka botlalo, e teteane, e bontsha lesedi ha e le tshese |
-| Stoneware           |                        0.5–2.5% | E fetohile vitrified; ka tlase ho ~2% ke tekanyo ya dikopi                  |
-| White earthenware   |                           8–15% | E na le masoba; e itshetlehile ka glaze e se nang crazing                   |
-| Terra cotta         |                           6–15% | E na le masoba; dipitsa tsa dimela le tsa motjheso o tlase                  |
+| Sehlopha sa letsopa  | Ho monya metsi ho tlwaelehileng | Seo se se bolelang bakeng sa dipitsa tsa dijo le dino                       |
+| -------------------- | ------------------------------: | --------------------------------------------------------------------------- |
+| Porcelain            |                          0–0.5% | E fetohile vitrified ka botlalo, e teteane, e bontsha lesedi ha e le tshese |
+| Stoneware            |                        0.5–2.5% | E fetohile vitrified; ka tlase ho ~2% ke tekanyo ya dikopi                  |
+| Earthenware e tshweu |                           8–15% | E na le masoba; e itshetlehile ka glaze e se nang crazing                   |
+| Terra cotta          |                           6–15% | E na le masoba; dipitsa tsa dimela le tsa motjheso o tlase                  |
 
 ### Leraba la letsopa la Cone 5–10
 

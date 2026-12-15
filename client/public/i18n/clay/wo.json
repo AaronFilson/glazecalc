@@ -39,7 +39,79 @@
     "dryingShrinkage": "Wàññeeku ci wowal",
     "firingShrinkage": "Wàññeeku ci lakk",
     "totalShrinkage": "Wàññeeku bu mat",
-    "absorption": "Nàmp ndox"
+    "absorption": "Nàmp ndox",
+    "firedAtCone": "Cone bi ñu ko lakkee",
+    "waterOfPlasticity": "Ndoxu plastik",
+    "finer1um": "Pàcc yu gëna sew 1 µm",
+    "finer2um": "Pàcc yu gëna sew 2 µm",
+    "mesh": "Rëyaayu pàcc yi",
+    "dryStrength": "Doole bu wow",
+    "density": "Diisaayu mbir yu dëgër",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terakota walla ban bu xonq bu suufe",
+    "whiteEarthenware": "Ban bu weex bu suufe",
+    "stoneware": "Grè",
+    "porcelain": "Porselen",
+    "flameware": "Këfi safara",
+    "sculptureOrRaku": "Estati walla raku",
+    "paperClay": "Ban ak kayit"
+  },
+  "forming": {
+    "throwing": "Tabax ci tour",
+    "handbuilding": "Tabax ak loxo",
+    "casting": "Tuur slip ci muul",
+    "pressing": "Bës ban ci muul",
+    "jiggering": "Jiggering walla jollying",
+    "extruding": "Tabax ci masiŋ",
+    "sculpture": "Defar estati"
+  },
+  "kinds": {
+    "clayBody": "Yaramu ban",
+    "slip": "Slip",
+    "engobe": "Aŋgob",
+    "castingSlip": "Slip bu ñuy tuur ci muul",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g ngir 100 g bu wow",
+    "wet": "% ci ban bu tooy bi"
+  },
+  "materialClasses": {
+    "ballClay": "Ban bu mëna dëpp (ball clay)",
+    "kaolin": "Kew (kaolin)",
+    "fireClay": "Ban bu àttan tàngoor (fire clay)",
+    "stonewareClay": "Banu grè",
+    "earthenwareClay": "Ban bu tàngoor bu suufe walla ban bu xonq",
+    "plasticizer": "Bentonit walla yeneen plastifiyan",
+    "feldspar": "Feldspar",
+    "nephelineSyenite": "Nefelin siyenit",
+    "silica": "Silis",
+    "talc": "Talk",
+    "wollastonite": "Wolastonit",
+    "grog": "Samot walla molochite",
+    "refractory": "Kiyanit, pirofilit walla yeneen lu àttan tàngoor",
+    "deflocculant": "Deflokilan",
+    "flocculant": "Flokilan",
+    "other": "Yeneen"
+  },
+  "fitTests": {
+    "iwct": "300 °F jëm ndoxu galaas (IWCT)",
+    "bwiw": "Ndox muy bax jëm ndoxu galaas (BWIW)",
+    "pressure": "Kokot minit (pressure cooker) walla otoklaaw",
+    "gbbt": "Nattu dëng ci emay ak ban (GBBT)",
+    "other": "Beneen nattu"
+  },
+  "fitResults": {
+    "passed": "Jàll na",
+    "crazed": "Am na xar yu sew",
+    "shivered": "Tàkkali na"
+  },
+  "summary": {
+    "shrinkage": "wàññeeku {value}%",
+    "absorption": "nàmp ndox {value}%"
   },
   "materialSheet": {
     "heading": "Jikko yu fisik (kayitu xibaaru ban / minerel)",
@@ -89,7 +161,8 @@
     "compareBtn": "Méngale",
     "comparing": "Mi ngi méngale",
     "removeCompare": "Dindi {name} ci méngale gi",
-    "catalogHeading": "Xool {count} ban yépp ci kalaasu yaramu ban"
+    "catalogHeading": "Xool {count} ban yépp ci kalaasu yaramu ban",
+    "otherClass": "Yeneen"
   },
   "info": {
     "overviewHeading": "Xooltu bu yaatu",
@@ -172,7 +245,7 @@
   },
   "vitrification": {
     "title": "Xaymaatu witrifikasiyoŋ, nàmp ndox ak baaru nattu SHAB",
-    "lead": "Seetal ndax ab yaramu ban bu lakk witrifie na ngir kaas yu ñuy naanee ak nattu baxal bu 2 peese, xayma ASTM C373 bu mat ak SG bu slip.",
+    "lead": "Seetal ndax ab yaramu ban bu lakk witrifie na ngir kaas yu ñuy naanee ak nattu baxal bu 2 peese, xayma ASTM C373 bu mat ak SG bu slip bu ñuy tuur ci muul.",
     "boilHeading": "Nattu baxal bu gaaw bu 2 peese",
     "boilHelp": "Peeseel ab këf bu lakk bu wow bu amul emay, baxal ko 2 waxtu (walla baxal 1 waxtu te bàyyi ko mu sedd ci ndox mi), fomp kow gi ak sër bu tooy, te peesewaat ko.",
     "dryWeight": "Diisaay bu wow bu lakk (g)",
@@ -199,14 +272,14 @@
     "porosity": "Porosit bu feeñ",
     "bulkDensity": "Diisaay bu rëy",
     "deformation": "Soppiku mbindu",
-    "slipHeading": "Diisaay bu xam bu slip (ban bu ndox)",
-    "slipHelp": "Soppi ci diggante SG bu slip bi nga bëgg ak ndox ngir 100 g ban bu wow.",
+    "slipHeading": "Diisaay bu xam bu slip bu ñuy tuur ci muul",
+    "slipHelp": "Soppi ci diggante SG bi nga bëgg ci slip bu ñuy tuur ci muul ak ndox ngir 100 g ban bu wow.",
     "targetSg": "SG bu slip bi nga bëgg",
     "solidsSg": "SG bu ban bu wow",
     "waterPer100": "Ndox ngir 100 g bu wow (g)",
     "waterNeeded": "Ndox mi soxlawu lu jege",
     "sgFromWater": "SG bu slip bi ñu natt",
-    "castingRange": "Diiwaan SG bu slip bu tam: {min}–{max}",
+    "castingRange": "Diiwaan SG bu tam ci slip bu ñuy tuur ci muul: {min}–{max}",
     "ctaText": "Dencal baaru nattu bii ngir topp rëddu witrifikasiyoŋ sa ban ci cone yi ak lakk yi.",
     "ctaButton": "Denc baaru nattu bi ci sama ban yi",
     "defaultClayName": "Banu nattu istuudiyoo"
@@ -286,7 +359,8 @@
     "saveFailed": "Mënul denc ban bii.",
     "trashed": "Ban bi yóbbu nañu ko ci Mbalit mi.",
     "deleteFailed": "Mënul yóbbu ban bii ci Mbalit mi.",
-    "unsavedConfirm": "Am nga coppite yu dencuwul ci ban bii. Génn te denculoo?"
+    "unsavedConfirm": "Am nga coppite yu dencuwul ci ban bii. Génn te denculoo?",
+    "standardClay": "{name} (bu ñu xam)"
   },
   "shared": {
     "kicker": "Yaramu ban bu ñu séddoo",

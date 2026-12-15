@@ -296,7 +296,7 @@ SK konuslari — Yaponiyaning JIS R 8101 standartiga muvofiq ishlab chiqariladig
 
 ### Katta konuslar
 
-Standartda ikkita oʻlcham bor. Katta konuslar (大型コーン) «asosan pishish darajasini oʻlchash uchun ishlatiladi» (焼度測定) — kulolga aynan shu kerak. Kichik konuslar (diapazon yuqorisidagi SK 26 dan SK 42 gacha) «asosan oʻtga chidamlilik sinovlari uchun ishlatiladi» va bu yerda yoritilmaydi. Quyidagi jadval SK 022 dan SK 20 gacha boʻlgan katta konuslarni beradi.
+Standartda ikkita oʻlcham bor. Katta konuslar (大型コーン) «asosan pishish darajasini oʻlchash uchun ishlatiladi» (焼度測定) — kulolga aynan shu kerak. Kichik konuslar (diapazon yuqorisidagi SK 26 dan SK 42 gacha) «asosan olovbardoshlik sinovlari uchun ishlatiladi» va bu yerda yoritilmaydi. Quyidagi jadval SK 022 dan SK 20 gacha boʻlgan katta konuslarni beradi.
 
 Bu yerda raqamlar eng salqin SK 022 dan SK 20 gacha boradi. SK 015 va SK 6 orasida bosma raqamlar «a» harfini oladi (SK 015a, SK 6a); uni bosilganidek yozing.
 
@@ -304,7 +304,7 @@ Bu yerda raqamlar eng salqin SK 022 dan SK 20 gacha boradi. SK 015 va SK 6 orasi
 
 Har bir katta konusni tayyor taglikka yoki gil boʻlagiga egilish tomoniga qiya qilib oʻrnating. Har qanday konus bilan boʻlgani kabi, pishirishdan pishirishga balandlik va qiyalikni bir xil saqlang, chunki ikkalasidagi farq uning qanchalik egilishini oʻzgartiradi. Toʻplamning uchta konusini (quyida) birga, xumdon ichkarisiga, yuklamaning oʻrtasiga yaqin joyga — buyumlar oladigan issiqlikni oladigan, ammo kuzatish teshigidan koʻra oladigan joyga qoʻying; xumdonni yopishdan oldin uchalasini ham koʻra olayotganingizni tekshiring.
 
-Biz SK konuslarni qanchalik chuqur yoki qanday burchak ostida oʻrnatish boʻyicha ishlab chiqaruvchi yoki sotuvchining yoʻriqnomasini topmadik. Eng yaqini — Yaponiyaning oʻtga chidamli material qancha issiqlikka chidashini tekshiradigan laboratoriya standarti JIS R 2204: unda har bir SK konusi belgilangan tomoni tekis taglikka nisbatan 80° burchak ostida va tagi uning ichiga taxminan 4 mm kirgizilgan holda oʻrnatiladi. Bu idishlarni pishirish qoidasi emas, oʻtga chidamli materiallar uchun sinov boʻlib, biz uni standartning oʻzida emas, uning koʻchirma matnida oʻqiganmiz.
+Biz SK konuslarni qanchalik chuqur yoki qanday burchak ostida oʻrnatish boʻyicha ishlab chiqaruvchi yoki sotuvchining yoʻriqnomasini topmadik. Eng yaqini — Yaponiyaning olovbardosh material qancha issiqlikka chidashini tekshiradigan laboratoriya standarti JIS R 2204: unda har bir SK konusi belgilangan tomoni tekis taglikka nisbatan 80° burchak ostida va tagi uning ichiga taxminan 4 mm kirgizilgan holda oʻrnatiladi. Bu idishlarni pishirish qoidasi emas, olovbardosh materiallar uchun sinov boʻlib, biz uni standartning oʻzida emas, uning koʻchirma matnida oʻqiganmiz.
 
 ### Yoʻnaltiruvchi, pishirish va himoya konuslari
 

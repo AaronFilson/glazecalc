@@ -325,7 +325,7 @@ Label: 5-nji iş kagyzy
 
 ### Maksatlar
 
-- Keramiki massanyň{{en: clay body}} kiçelmesini we suw siňdirijiligini ölçemek.
+- Keramiki massanyň{{en: clay body}} kiçelmesini we suw siňdirişini ölçemek.
 - Adaty kemçilikleri, olaryň adaty sebäplerini we ilkinji düzedişi atlandyrmak.
 - Haýsy kemçilikleriň önümleri howpsuz däl edýändigini bilmek.
 
@@ -337,7 +337,7 @@ Label: 5-nji iş kagyzy
 ### Işlenip çykarylan mysal
 
 - **Kiçelme**: (bellenen uzynlyk − bişirilenden soňky uzynlyk) ÷ bellenen uzynlyk × 100. Biri-birinden 100 mm aralykdaky bellikler bişirilenden soň 88 mm görkezse: 12 % kiçelme.
-- **Suw siňdirijilik**: (suwda saklanandan soňky agram − gury agram) ÷ gury agram × 100. 50,0 g gelýän bişirilen zolajyk suwda saklanandan soň 50,6 g gelse: 1,2 %.
+- **Suw siňdiriş**: (suwda saklanandan soňky agram − gury agram) ÷ gury agram × 100. 50,0 g gelýän bişirilen zolajyk suwda saklanandan soň 50,6 g gelse: 1,2 %.
 
 Table: Kemçilikler, sebäpler we Zeger formulasynda ilkinji düzediş
 Label: Kemçilikler
@@ -364,10 +364,10 @@ Label: Kemçilikler
 Table: 6-njy iş kagyzy: keramiki massa
 Label: 6-njy iş kagyzy
 
-| Zolajyk | Bellenen uzynlyk (mm) | Bişirilenden soňky uzynlyk (mm) | Kiçelme (%) | Gury agram (g) | Suwda saklanandan soňky agram (g) | Siňdirijilik (%) |
-| ------- | --------------------- | ------------------------------- | ----------- | -------------- | --------------------------------- | ---------------- |
-| 1       | 100                   |                                 |             |                |                                   |                  |
-| 2       | 100                   |                                 |             |                |                                   |                  |
+| Zolajyk | Bellenen uzynlyk (mm) | Bişirilenden soňky uzynlyk (mm) | Kiçelme (%) | Gury agram (g) | Suwda saklanandan soňky agram (g) | Siňdiriş (%) |
+| ------- | --------------------- | ------------------------------- | ----------- | -------------- | --------------------------------- | ------------ |
+| 1       | 100                   |                                 |             |                |                                   |              |
+| 2       | 100                   |                                 |             |                |                                   |              |
 
 ### Barlag
 

@@ -350,7 +350,7 @@ Label: Mahĩtia
 | Crawling            | Bisque ĩrĩ na rũkũngũ, kana rũbũra rũritũ rũrĩa rwatũrĩkire | Theria bisque; rũbũra rũceke makĩria                          |
 | Pinholes            | Mũbũbũ wa gasi ũrĩa ũtahonire igũrũ                         | Hold igũrũ wa gũcina; rũbũra rũceke makĩria                   |
 
-[Kũigana kwa glaze na mathĩna](/guides/glazing-basics#fit-and-defects) ĩtaaragĩria o kĩmwe, hamwe na kĩgerio kĩa maĩ ma mbarafu kũrĩ crazing. Ndũkahũthĩre indo irĩ na crazing kana shivering kũrĩ irio kana kũnyua.
+[Kũigana kwa glaze na mathĩna](/guides/glazing-basics#fit-and-defects) ĩtaaragĩria o kĩmwe, hamwe na kĩgerio kĩa maaĩ ma barafu kũrĩ crazing. Ndũkahũthĩre indo irĩ na crazing kana shivering kũrĩ irio kana kũnyua.
 
 ::food-limits
 

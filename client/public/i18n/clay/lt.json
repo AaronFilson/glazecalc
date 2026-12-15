@@ -39,7 +39,79 @@
     "dryingShrinkage": "Džiūvimo susitraukimas",
     "firingShrinkage": "Degimo susitraukimas",
     "totalShrinkage": "Bendras susitraukimas",
-    "absorption": "Vandens įgeriamumas"
+    "absorption": "Vandens įgeriamumas",
+    "firedAtCone": "Išdegta iki piroskopo",
+    "waterOfPlasticity": "Plastiškumo vanduo",
+    "finer1um": "Dalelės, smulkesnės nei 1 µm",
+    "finer2um": "Dalelės, smulkesnės nei 2 µm",
+    "mesh": "Dalelių dydis",
+    "dryStrength": "Stipris išdžiūvus",
+    "density": "Kietųjų dalelių tankis",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terakota arba raudonoji žemo degimo keramika",
+    "whiteEarthenware": "Baltoji žemo degimo keramika",
+    "stoneware": "Akmens masė",
+    "porcelain": "Porcelianas",
+    "flameware": "Tiesioginei ugniai atspari keramika",
+    "sculptureOrRaku": "Skulptūrinė arba raku masė",
+    "paperClay": "Popierinis molis"
+  },
+  "forming": {
+    "throwing": "Žiedimas",
+    "handbuilding": "Lipdymas rankomis",
+    "casting": "Liejimas į formas",
+    "pressing": "Įspaudimas į formas",
+    "jiggering": "Formavimas šablonu",
+    "extruding": "Ekstrudavimas",
+    "sculpture": "Skulptūra"
+  },
+  "kinds": {
+    "clayBody": "Molio masė",
+    "slip": "Šlikeris",
+    "engobe": "Angobas",
+    "castingSlip": "Liejimo masė",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g/100 g sauso molio",
+    "wet": "% drėgno molio"
+  },
+  "materialClasses": {
+    "ballClay": "Plastiškas molis",
+    "kaolin": "Kaolinas",
+    "fireClay": "Ugniai atsparus molis",
+    "stonewareClay": "Akmens masės molis",
+    "earthenwareClay": "Žemo degimo arba raudonas molis",
+    "plasticizer": "Bentonitas arba kitas plastifikatorius",
+    "feldspar": "Lauko špatas",
+    "nephelineSyenite": "Nefelino sienitas",
+    "silica": "Silicio dioksidas",
+    "talc": "Talkas",
+    "wollastonite": "Volastonitas",
+    "grog": "Šamotas arba molochite",
+    "refractory": "Kianitas, pirofilitas arba kita ugniai atspari žaliava",
+    "deflocculant": "Deflokuliantas",
+    "flocculant": "Flokuliantas",
+    "other": "Kita"
+  },
+  "fitTests": {
+    "iwct": "Iš 300 °F į ledinį vandenį (IWCT)",
+    "bwiw": "Iš verdančio į ledinį vandenį (BWIW)",
+    "pressure": "Greitpuodis arba autoklavas",
+    "gbbt": "Glazūros ir šukės lenkimo bandymas (GBBT)",
+    "other": "Kitas bandymas"
+  },
+  "fitResults": {
+    "passed": "Išlaikė bandymą",
+    "crazed": "Sutrūkinėjo",
+    "shivered": "Atšoko"
+  },
+  "summary": {
+    "shrinkage": "susitraukimas {value} %",
+    "absorption": "įgeriamumas {value} %"
   },
   "materialSheet": {
     "heading": "Fizinės savybės (molio / mineralo techninių duomenų lapas)",
@@ -89,7 +161,8 @@
     "compareBtn": "Palyginti",
     "comparing": "Lyginama",
     "removeCompare": "Pašalinti {name} iš palyginimo",
-    "catalogHeading": "Naršyti visus ({count}) molius pagal masės klasę"
+    "catalogHeading": "Naršyti visus ({count}) molius pagal masės klasę",
+    "otherClass": "Kita"
   },
   "info": {
     "overviewHeading": "Apžvalga",
@@ -201,11 +274,11 @@
     "deformation": "Deformacija",
     "slipHeading": "Liejimo masės santykinis tankis",
     "slipHelp": "Perskaičiuokite tarp tikslinio liejimo masės santykinio tankio ir vandens kiekio 100 g sauso molio.",
-    "targetSg": "Tikslinis šlikerio santykinis tankis",
+    "targetSg": "Tikslinis liejimo masės santykinis tankis",
     "solidsSg": "Sauso molio kietųjų dalelių santykinis tankis",
     "waterPer100": "Vanduo 100 g sauso molio (g)",
     "waterNeeded": "Apytikslis reikiamas vanduo",
-    "sgFromWater": "Apskaičiuotas šlikerio santykinis tankis",
+    "sgFromWater": "Apskaičiuotas liejimo masės santykinis tankis",
     "castingRange": "Tipinis liejimo masės santykinio tankio intervalas: {min}–{max}",
     "ctaText": "Įrašykite šią bandymo juostelę, kad sektumėte molio sukepimo kreivę ties skirtingais piroskopais ir degimais.",
     "ctaButton": "Įrašyti juostelę į mano molius",
@@ -271,7 +344,7 @@
     "waterAmount": "Vanduo (%)",
     "waterBasis": "Vandens skaičiavimo bazė",
     "sgTarget": "Tikslinis sant. tankis",
-    "addSlipStep": "Pridėti deflokuliacijos / šlikerio žingsnį",
+    "addSlipStep": "Pridėti deflokuliacijos / liejimo masės žingsnį",
     "stepDate": "Data",
     "stepDefloc": "Deflokuliantas",
     "stepWater": "Įpilta vandens",
@@ -286,7 +359,8 @@
     "saveFailed": "Šio molio įrašyti nepavyko.",
     "trashed": "Molis perkeltas į šiukšlinę.",
     "deleteFailed": "Šio molio perkelti į šiukšlinę nepavyko.",
-    "unsavedConfirm": "Šiame molyje yra neįrašytų pakeitimų. Išeiti neįrašius?"
+    "unsavedConfirm": "Šiame molyje yra neįrašytų pakeitimų. Išeiti neįrašius?",
+    "standardClay": "{name} (standartinis)"
   },
   "shared": {
     "kicker": "Bendrinama molio masė",
@@ -312,10 +386,10 @@
     "warnHighIron": "Tamsus geležies/mangano molis: biskvitinį degimą atlikite lėtai su gera ventiliacija ir patikrinkite, ar nėra adatinių skylučių, išsipūtimų ar spalvos pokyčių.",
     "benchmark": {
       "above-crazed": "Empirinė suderinamumo pastaba ({peers} išbandytos palyginamosios glazūros ant šio molio): šios glazūros plėtimasis toks pat ar didesnis nei glazūros, kuri čia sutrūkinėjo.",
-      "within-passed": "Empirinė suderinamumo pastaba ({peers} išbandytos palyginamosios glazūros ant šio molio): šios glazūros plėtimasis patenka į jūsų patikrintą tinkamą intervalą ant šio molio.",
+      "within-passed": "Empirinė suderinamumo pastaba ({peers} išbandytos palyginamosios glazūros ant šio molio): šios glazūros plėtimasis patenka į jūsų bandymą išlaikiusių glazūrų intervalą ant šio molio.",
       "below-shivered": "Empirinė suderinamumo pastaba ({peers} išbandytos palyginamosios glazūros ant šio molio): šios glazūros plėtimasis toks pat ar mažesnis nei glazūros, kuri čia atšoko.",
-      "between": "Empirinė suderinamumo pastaba ({peers} išbandytos palyginamosios glazūros ant šio molio): šios glazūros plėtimasis yra tarp sėkmingų ir nesėkmingų bandinių – atlikite BWIW bandymą.",
-      "mixed": "Empirinė suderinamumo pastaba ({peers} išbandytos palyginamosios glazūros ant šio molio): sėkmingų ir nesėkmingų bandinių plėtimasis persidengia – išbandykite tiesiogiai ant šio molio."
+      "between": "Empirinė suderinamumo pastaba ({peers} išbandytos palyginamosios glazūros ant šio molio): šios glazūros plėtimasis yra tarp bandymą išlaikiusių ir neišlaikiusių glazūrų – atlikite BWIW bandymą.",
+      "mixed": "Empirinė suderinamumo pastaba ({peers} išbandytos palyginamosios glazūros ant šio molio): bandymą išlaikiusių ir neišlaikiusių glazūrų plėtimasis persidengia – išbandykite tiesiogiai ant šio molio."
     },
     "caveats": {
       "matte-crystalline": "Pastaba: matinėse ir kristalinėse glazūrose išsiskiria kristalai, kurių tikrasis plėtimasis skiriasi nuo apskaičiuoto oksidų COE.",

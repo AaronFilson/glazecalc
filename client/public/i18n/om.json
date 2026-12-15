@@ -44,7 +44,7 @@
     "clayInfo": "{name}: shuntuura, xuuxinsa fi TDS qaama suphee - Glazecalc",
     "clay": "Supheewwanii fi qaamolee suphee - Glazecalc",
     "shrinkage": "Herregaa shuntuura suphee fi safara qadaadaa - Glazecalc",
-    "vitrification": "Herregaa vitrification suphee, xuuxinsa danfisuu fi SG slip - Glazecalc",
+    "vitrification": "Herregaa vitrification suphee, xuuxinsa danfisuu fi SG casting slip - Glazecalc",
     "materialsCompare": "Meeshaalee seraamikii fi supheewwan cinaa cinaatti walbira qabaa - Glazecalc",
     "clayAndGlazeFit": "Qaamolee suphee, vitrification fi walsimannaa glaze - Glazecalc"
   },
@@ -225,7 +225,7 @@
     "clays": "Qaamolee suphee daldalaa fi slips oomishtoota addunyaa irraa: shuntuura, xuuxinsa bishaanii, daangaa gubinsaa, babal’ina hoo’aa fi daataa TDS.",
     "clayInfo": "{name}: shuntuura TDS jalqabaa, xuuxinsa bishaanii, daangaa gubinsaa fi yaadannoo qaama suphee kuusaa suphee idilee Glazecalc keessatti.",
     "shrinkage": "Herregaa shuntuura suphee bilisaa oogeeyyii supheetiif: safara jiidhaa gara gubameetti jijjiiraa, safara dhaanuu fi qadaadaa salphaatti shallagaa.",
-    "vitrification": "Vitrification suphee fi kubbaayyaa cobsu mirkaneessaa: xuuxinsa bishaanii danfisuu, shuntuura SHAB, qaawwa ASTM C373, rukkoo fi SG slip shallagaa.",
+    "vitrification": "Vitrification suphee fi kubbaayyaa cobsu mirkaneessaa: xuuxinsa bishaanii danfisuu, shuntuura SHAB, qaawwa ASTM C373, rukkoo fi SG casting slip shallagaa.",
     "materialsCompare": "Meeshaalee dheedhii seraamikii fi supheewwan cinaa cinaatti walbira qabaa: shuntuura, xuuxinsa, laafina, guddina suudoo, rukkoo, oksaayidii fi LOI.",
     "clayAndGlazeFit": "Qajeelfama salphaa shuntuura suphee, vitrification, kubbaayyaa cobsuu, qorannoo BWIW fi IWCT fi gubinsa suphee gurraacha iron ykn manganese.",
     "imageAlt": "Asxaa Glazecalc fi mata duree isaa, herrega keemistirii glaze bilisaa oogeeyyii supheetiif, suuraa cone pack gubamanii biratti."

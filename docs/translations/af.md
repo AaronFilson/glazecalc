@@ -269,3 +269,40 @@ Orton, Seger, HEPA, FFP2/FFP3, N95, GHS codes (H350)**; Glazecalc.
 1. **_jy_ or _u_**: _jy_ chosen (current software use). Confirm.
 2. **kegel vs keël** for a pyrometric cone: _kegel_ chosen. A South African potter to confirm.
 3. Most South African potters read English: Afrikaans is offered for those who prefer it, not as ZA's default.
+
+## Clay labels (2026-12)
+
+| English                                    | Afrikaans                                  | Note                                                                                 |
+| ------------------------------------------ | ------------------------------------------ | ------------------------------------------------------------------------------------ |
+| shrinkage; water absorption                | krimping; waterabsorpsie (absorpsie)       | As the clay file and the clay guide. Summary line: "krimping 12%", "absorpsie 1%".   |
+| fired at cone                              | gebak by kegel                             | Data-sheet heading, as recipeFit's "By kegel".                                       |
+| water of plasticity                        | plastisiteitswater                         | As the clay file's materialSheet.                                                    |
+| particle size                              | deeltjiegrootte                            | As the root file's meta text.                                                        |
+| finer than 1 µm                            | fyner as 1 µm                              | Data-sheet heading.                                                                  |
+| dry strength                               | droogsterkte                               | As the records.                                                                      |
+| density of the solids                      | digtheid van die vastestowwe               | _vastestowwe_ as the records and the clay file's "kleivastestowwe".                  |
+| terra cotta                                | terrakotta                                 | As the clay guide. "Terra cotta or red earthenware" → "Terrakotta of rooi erdewerk". |
+| white earthenware                          | wit erdewerk                               | As the clay guide's table.                                                           |
+| flameware                                  | vlamvaste ware                             | Body for cooking over a flame. **Native check**.                                     |
+| sculpture                                  | beeldhouwerk                               | Body class and forming method. **Native check**.                                     |
+| paper clay                                 | papierklei                                 | **Native check**.                                                                    |
+| throwing                                   | draai op die wiel                          | As the clay guide; the clay file's _draai_.                                          |
+| handbuilding                               | handbou                                    | **Native check**.                                                                    |
+| slip casting                               | glipkleigiet                               | Forming method, from _glipklei_ (slip) and _giet_ (as _gietklei_). **Native check**. |
+| pressing                                   | persvorming                                | Forming method. **Native check**.                                                    |
+| jiggering, jollying                        | jiggering, jollying                        | English kept: no Afrikaans term found. **Native check**.                             |
+| extruding                                  | ekstrusie                                  | As the records' _ekstrusie-_ and the guide's _geëkstrudeerde_.                       |
+| casting slip                               | gietklei                                   | As the clay file.                                                                    |
+| terra sigillata                            | terra sigillata                            |                                                                                      |
+| fire clay                                  | vuurklei                                   | As the records.                                                                      |
+| stoneware clay, earthenware clay           | steengoedklei; erdewerkklei                | As the records. "Earthenware or red clay" → "Erdewerk- of rooi klei".                |
+| plasticizer                                | plastiseerder                              | As the chemistry and the records.                                                    |
+| nepheline syenite                          | nefeliensiëniet                            | As the records and the guides.                                                       |
+| talc, wollastonite                         | talk; wollastoniet                         | As the guides and the records.                                                       |
+| grog, molochite                            | grog; molochite                            | Grog as the clay file; Molochite a trade name.                                       |
+| kyanite, pyrophyllite; refractory material | kianiet; pirofilliet; vuurvaste materiaal  | As the records and the firing guide.                                                 |
+| deflocculant, flocculant                   | deflokkuleermiddel; flokkuleermiddel       | As the guides, the records and the clay file.                                        |
+| ice water; boiling water                   | yswater; kookwater                         | As the clay guide: "Kookwater na yswater (BWIW)".                                    |
+| pressure cooker; autoclave                 | drukkoker; outoklaaf                       | _outoklaaf_ as the clay guide.                                                       |
+| bend test                                  | buigtoets                                  | "Glaze-body bend test (GBBT)" → "Glasuur-liggaam-buigtoets (GBBT)".                  |
+| fit result: passed, crazed, shivered       | geslaag; haarlynbarsies gekry; afgeskilfer | As the clay file's recipeFit messages.                                               |

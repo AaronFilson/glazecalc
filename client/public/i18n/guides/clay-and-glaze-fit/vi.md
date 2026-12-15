@@ -23,7 +23,7 @@ Với **hũ và ấm trà có nắp**, hãy đo đường kính trong của gờ
 
 ### Tự đo thanh thử độ co của bạn (SHAB)
 
-Con số độ co tổng của nhà sản xuất giả định một độ ẩm, phương pháp tạo hình và côn cụ thể. Vuốt bàn xoay kéo giãn các hạt đất dọc theo chiều xoay; sản phẩm đùn hoặc rót khuôn có thể co khác nhau giữa chiều cao và chiều rộng. Để đo độ co thực tế tại xưởng của bạn:
+Con số độ co tổng của nhà sản xuất giả định một độ ẩm, phương pháp tạo hình và côn cụ thể. Vuốt bàn xoay kéo giãn các hạt đất dọc theo chiều xoay; sản phẩm ép đùn hoặc rót khuôn có thể co khác nhau giữa chiều cao và chiều rộng. Để đo độ co thực tế tại xưởng của bạn:
 
 1. Cán một thanh đất đều và in hai vạch dấu sắc nét cách nhau đúng **100 mm** khi phôi se hoặc còn dẻo.
 2. Đo khoảng cách giữa hai vạch khi phôi khô hoàn toàn (`drying shrinkage = (wet - dry) / wet * 100`).
@@ -47,7 +47,7 @@ Label: Độ hút nước điển hình theo nhóm đất sét
 
 Nhiều loại xương gốm sành thương mại được quảng bá là **“Côn 5–10”** hoặc **“nung nhiệt độ trung bình đến cao”**, nhưng chỉ công bố độ hút nước ở Côn 10 (ví dụ 1,0% ở Côn 10). Khi nung ở Côn 6, chính xương gốm đó có thể ở mức **4–6% độ hút nước**. Một chiếc cốc làm từ đất sét chưa đủ thiêu kết có thể **rỉ nước** qua chân đế không tráng men, để lại vết ố trong máy rửa bát, mọc mốc bên trong vết rạn nhỏ hoặc nứt do sốc nhiệt trong lò vi sóng.
 
-Trước khi tin dùng bất kỳ loại đất sét nào cho đồ ăn uống dùng với thực phẩm ở côn của bạn, hãy thực hiện **thử đun sôi 2 lần cân** trên một thanh hoặc vòng đất nung không tráng men:
+Trước khi tin dùng bất kỳ loại đất sét nào cho đồ ăn uống dùng với thực phẩm ở côn của bạn, hãy thực hiện **thử đun sôi 2 lần cân** trên một thanh hoặc vòng đất đã nung không tráng men:
 
 1. Cân mẫu nung khô (`firedWeight`).
 2. Ngâm chìm trong nước sôi suốt 2 giờ (hoặc đun sôi 1 giờ và để nguội trong nước qua đêm), thấm nước bề mặt bằng khăn ẩm rồi cân lại (`soakedWeight`).
@@ -75,7 +75,7 @@ Phiếu dữ liệu đất sét ở châu Âu và một phần châu Á thườn
 
 1. **Thử nghiệm sốc nhiệt Nước sôi sang Nước đá (BWIW):** Ngâm mẫu thử tráng men trong nước sôi 5–10 phút, rồi nhúng thẳng vào nước đá. Lặp lại vài chu kỳ và xoa mực hoặc trà đặc lên bề mặt để lộ vết rạn nhỏ.
 2. **Thử nghiệm Nước đá sang Nước sôi (IWCT) / nồi hấp áp suất:** Luân phiên chu kỳ lạnh và nóng (hoặc hơi nước có áp) để phát hiện sớm rạn nứt chậm.
-3. **Đối chiếu thực nghiệm trên chính đất sét của bạn:** Khi bạn đã thử 3–4 men trên một xương gốm cụ thể ở côn của mình, Glazecalc so sánh độ giãn nở tính toán của mọi men mới với các mốc **đạt**, **rạn nứt** và **bong tróc** của chính bạn trên cùng đất sét đó—đồng thời đánh dấu rõ men mờ, giàu bo và chứa liti nơi COE tính toán kém khả năng dự báo hơn.
+3. **Đối chiếu thực nghiệm trên chính đất sét của bạn:** Khi bạn đã thử 3–4 men trên một xương gốm cụ thể ở côn của mình, Glazecalc so sánh độ giãn nở tính toán của mọi men mới với các mốc **đạt**, **rạn nứt men** và **bong tróc men** của chính bạn trên cùng đất sét đó—đồng thời đánh dấu rõ men mờ, giàu bo và chứa liti nơi COE tính toán kém khả năng dự báo hơn.
 
 ## Đất sét sẫm giàu sắt và mangan {#dark-clays}
 
@@ -91,7 +91,7 @@ Bạn không cần công thức phối trộn nguyên liệu thô để dùng c�
 
 - Duyệt dữ liệu kỹ thuật công bố trong [Danh mục Đất sét Tiêu chuẩn](/clays) hoặc so sánh các khoáng vật đất sét thô song song trong [So sánh Nguyên liệu](/materials/compare).
 - Bắt đầu từ một xương gốm thương mại tiêu chuẩn hoặc thêm đất sét xưởng/tái chế của bạn chỉ bằng tên, ghi lại thanh thử SHAB và thử nghiệm đun sôi, rồi liên kết trực tiếp các men đã thử với xương gốm nơi chúng được nung.
-- Nếu bạn tự lập công thức xương gốm, hồ đất rót khuôn hoặc engobe từ nguyên liệu thô, hãy mở phần tùy chọn công thức và nước hồ để tính hóa học oxit, cân bằng dẻo/không dẻo và mục tiêu tỷ trọng.
+- Nếu bạn tự lập công thức xương gốm, hồ đất rót khuôn hoặc engobe từ nguyên liệu thô, hãy mở phần tùy chọn công thức và nước hồ đất để tính hóa học oxit, cân bằng dẻo/không dẻo và mục tiêu tỷ trọng.
 
 ## Nguồn {#sources}
 

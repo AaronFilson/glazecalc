@@ -581,3 +581,33 @@ Added for French:
   in French text, with « (IARC) » once where an English source is cited. (2) EU acts have official French citations:
   « directive 84/500/CEE », « directive (UE) 2017/2398 ». Proposed: the French form, which is what EUR-Lex shows in
   French; the numbers are unchanged, so the checks pass.
+
+## Clay labels (2026-12)
+
+| English                                        | Français                                      | Note                                                                                    |
+| ---------------------------------------------- | --------------------------------------------- | --------------------------------------------------------------------------------------- |
+| water of plasticity                            | l’eau de plasticité (f.)                      | Data-sheet heading, as `materialSheet.waterOfPlasticity` already says.                  |
+| finer than 1 µm, finer than 2 µm               | particules de moins de 1 µm, de moins de 2 µm | Data-sheet headings: the % of particles finer than that size.                           |
+| particle size                                  | la granulométrie                              | Data-sheet heading; the sheet's own words beside it stay as printed.                    |
+| dry strength                                   | la résistance à sec                           | The strength of the dry, unfired clay.                                                  |
+| density of the solids                          | la densité des matières sèches                | As `vitrification.solidsSg`, the same quantity.                                         |
+| terra cotta, red earthenware                   | la terre cuite; la faïence rouge              | Body class « Terre cuite ou faïence rouge ».                                            |
+| flameware                                      | la terre culinaire allant au feu              | A body that stands a flame or a stove top; « allant au feu » as on cookware. **Check**. |
+| paper clay                                     | la terre papier                               | French potters also write « paperclay ». **Check**.                                     |
+| throwing                                       | le tournage                                   | A forming method.                                                                       |
+| handbuilding                                   | le modelage                                   | Pinching, coils, slabs: the « tournage et modelage » of French courses.                 |
+| slip casting (casting slip)                    | le coulage (la barbotine de coulage)          |                                                                                         |
+| pressing (press moulding)                      | l’estampage (m.)                              |                                                                                         |
+| jiggering, jollying                            | le calibrage                                  | One French word for both.                                                               |
+| extruding                                      | l’extrusion (f.)                              |                                                                                         |
+| terra sigillata                                | la terre sigillée                             |                                                                                         |
+| fire clay                                      | l’argile réfractaire (f.)                     | A material class.                                                                       |
+| stoneware clay                                 | l’argile à grès (f.)                          | A material class.                                                                       |
+| earthenware clay, red clay                     | l’argile à faïence, l’argile rouge (f.)       | A material class.                                                                       |
+| plasticizer                                    | le plastifiant                                | « Bentonite ou autre plastifiant ».                                                     |
+| grog                                           | la chamotte                                   | As `fields.grog`. Molochite keeps its name.                                             |
+| kyanite, pyrophyllite                          | la cyanite, la pyrophyllite                   | As in `records`.                                                                        |
+| wet clay (water basis)                         | la terre humide                               | "% of the wet clay" → « % de la terre humide »; « crue » would read as unfired.         |
+| pressure cooker                                | l’autocuiseur (m.)                            | A glaze-fit test.                                                                       |
+| glaze-body bend test (GBBT)                    | le test de courbure émail-terre (GBBT)        | The glazed bar curves as it cools; GBBT stays.                                          |
+| passed, crazed, shivered (a fit test's result) | Réussi, Tressaillé, Écaillé                   | Masculine singular, agreeing with « résultat », the same everywhere.                    |

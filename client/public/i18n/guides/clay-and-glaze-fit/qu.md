@@ -36,12 +36,12 @@ Ruraq empresapa llapan ch'intiy yupayninqa huk sapalla unu hayk'a kayninman, rur
 Table: Mitu t'aqaman hina sapsilla unu ch'unqay rangokuna
 Label: Mitu t'aqaman hina sapsilla unu ch'unqay
 
-| Mitu t'aqa    | Sapsilla unu ch'unqay | Mikhuna sañakunapaq chiqaq ninan                        |
-| ------------- | --------------------: | ------------------------------------------------------- |
-| Porcelana     |                0–0.5% | Llapan vitrificasqa, sinchi, ñañu kaptin k'anchay pasaq |
-| Gres          |              0.5–2.5% | Vitrificasqa; ~2%-manta pisi sapa p'unchaw tazakunapaq  |
-| Loza de barro |                 8–15% | T'uquyuq; mana cuarteado hunt'a esmaltellapi sayan      |
-| Terracota     |                 6–15% | T'uquyuq; macetakunapaq, pisi ruphay sañakunapaqpas     |
+| Mitu t'aqa          | Sapsilla unu ch'unqay | Mikhuna sañakunapaq chiqaq ninan                        |
+| ------------------- | --------------------: | ------------------------------------------------------- |
+| Porcelana           |                0–0.5% | Llapan vitrificasqa, sinchi, ñañu kaptin k'anchay pasaq |
+| Gres                |              0.5–2.5% | Vitrificasqa; ~2%-manta pisi sapa p'unchaw tazakunapaq  |
+| Yuraq loza de barro |                 8–15% | T'uquyuq; mana cuarteado hunt'a esmaltellapi sayan      |
+| Terracota           |                 6–15% | T'uquyuq; macetakunapaq, pisi ruphay sañakunapaqpas     |
 
 ### Cono 5–10 mitupa pantachiynin
 
@@ -91,7 +91,7 @@ Manam material lote rurana necesitasqachu Glazecalcpa mitu herramientankunata ll
 
 - [Estándar Mitukuna Listapi](/clays) qillqasqa ficha técnicakunata qhawariy utaq mitu mineralkunata kinranpi tupachiy [Materialkunata Tupachiy](/materials/compare) p'anqapi.
 - Estándar qhatuna mitu pastamanta qallariy utaq kikiykipa taller/reciclado mituykita sutillanwan yapay, SHAB prueba barrakunata t'impuchiy pruebakunatawan qillqay, pruebasqa esmaltekunatapas chiqalla mayqin mitu pastapi ruphachisqa karqanku chaywan tinkiy.
-- Kikiykipa mitu pastaykikunata, barbotinaykikunata utaq engobeykikunata materialkunamanta ruraspaqa, munaspaqa rurana, barbotina unu kamachiykunata kichay óxido químicata, plástico/mana plástico kuskan kayta, gravedad específica metakunatapas yupanaykipaq.
+- Kikiykipa mitu pastaykikunata, molde barbotinaykikunata utaq engobeykikunata materialkunamanta ruraspaqa, munaspaqa rurana, barbotina unu kamachiykunata kichay óxido químicata, plástico/mana plástico kuskan kayta, gravedad específica metakunatapas yupanaykipaq.
 
 ## Fuentekuna {#sources}
 

@@ -725,7 +725,7 @@
       "semi-matte": "polumat",
       "bright": "sjajno",
       "underfired": "nedovoljno pečeno",
-      "crazed": "napuknuto"
+      "crazed": "popucalo"
     },
     "at": "Ova glazura, SiO₂ {silica} i Al₂O₃ {alumina} (omjer {ratio}), nalazi se u području „{region}”.",
     "inCrazed": "Nalazi se u području u kojem su Stullove glazure pucale.",

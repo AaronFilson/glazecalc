@@ -33,6 +33,6 @@
   "body-unclassified-materials": "Neklasificētās izejvielas ({materials}) tiek skaitītas kā neplastiskas, līdz tām tiek piešķirta izejvielas klase.",
   "body-porcelain-low-silica": "Porcelānam ar mazāk nekā apmēram {min}% pievienotā silīcija dioksīda ({silica}%) mēdz rasties glazūras matplaisas; pārbaudiet glazūras atbilstību.",
   "body-drying-shrinkage-high": "Saraušanās žūstot ({shrinkage}%) pārsniedz {max}%, kur pieaug plaisāšanas un deformēšanās risks.",
-  "body-casting-plastic-range": "Plastiskā māla daļa ({plastic}%) ir ārpus ierastā {low}–{high}% liešanas masas diapazona.",
-  "body-casting-bentonite-high": "Uzbriestošais plastifikators ({plasticizer}%) pārsniedz {max}%, kas var padarīt liešanas masu tiksotropu un palēnināt notecēšanu."
+  "body-casting-plastic-range": "Plastiskā māla daļa ({plastic}%) ir ārpus ierastā {low}–{high}% liešanas šlikera diapazona.",
+  "body-casting-bentonite-high": "Uzbriestošais plastifikators ({plasticizer}%) pārsniedz {max}%, kas var padarīt liešanas šlikeri tiksotropu un palēnināt notecēšanu."
 }

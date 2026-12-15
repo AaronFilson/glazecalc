@@ -219,3 +219,35 @@ HEPA, FFP2/FFP3, N95, GHS codes**; Glazecalc.
 2. **so-SO's 12-hour time** ("8:05 GD"): the app prints what Intl gives for the reader's region; translations write
    the English's 24-hour figures.
 3. No Somali region yet besides Kenya: Somalia, Djibouti and Ethiopia need their own (emergency numbers unverified).
+
+## Clay labels (2026-12)
+
+| English                               | Soomaali                                        | Note                                                                                                                |
+| ------------------------------------- | ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| shrinkage                             | yaraan (yaraanta)                               | As the clay file and the clay guide; chemistry and records too (not _isku-soo-urur_, _yaraansho_). **Native check** |
+| water absorption                      | nuugista biyaha; in the summary line _nuugista_ | As the clay file. **Native check**                                                                                  |
+| water of plasticity                   | biyaha plasticity                               | As `materialSheet.waterOfPlasticity`. **Native check**                                                              |
+| particle size                         | cabbirka qaybaha                                | As the root `meta.materialsCompare` and the records. **Native check**                                               |
+| dry strength                          | xoogga qalalan                                  | _qalalan_ in every file (never _qallalan_; the verb stays _qallal-_). **Native check**                              |
+| density of the solids                 | cufnaanta walxaha adag                          | _cufnaan_ as the root and records; _walxo adag_ as the records' "solids". **Native check**                          |
+| finer than 1 µm                       | ka yar 1 µm                                     | Smaller than. **Native check**                                                                                      |
+| fired at cone                         | cone-ka lagu gubay                              | Data-sheet heading. **Native check**                                                                                |
+| standard (clay)                       | caadi                                           | As _dhoobooyinka caadiga ah_.                                                                                       |
+| clay body                             | nooc dhoobo                                     | As the clay file (`newClayHeading`, `findHeading`). **Native check**                                                |
+| red, white earthenware                | earthenware cas; earthenware cad                | The clay guide's table: "Earthenware cad"; "Terra cotta" stays. **Native check**                                    |
+| flameware                             | flameware                                       | Loan, like stoneware. Never _dabka u adkaysta_ (refractory).                                                        |
+| sculpture                             | farshaxan                                       | Body class "Farshaxan ama raku". **Native check**                                                                   |
+| paper clay                            | dhoobo warqadeed                                | **Native check**                                                                                                    |
+| throwing; handbuilding                | ku-samaynta giraangirta; ku-samaynta gacanta    | The clay guide's _ku-samaynta giraangirtu_. **Native check**                                                        |
+| slip casting                          | shubidda slip-ka                                | The guide's _la shubay_. **Native check**                                                                           |
+| pressing                              | ku-riixidda qaabka                              | Pressing into a mould (_qaab_, as the records' plaster moulds). **Native check**                                    |
+| extruding                             | tuujinta (extruding)                            | The guide's _la tuujiyay_, the records' _tuujin (extrude)_. **Native check**                                        |
+| jiggering, jollying                   | jiggering, jollying                             | Loans.                                                                                                              |
+| casting slip, engobe, terra sigillata | casting slip, engobe, terra sigillata           | Loans, as the clay file.                                                                                            |
+| fire clay                             | fireclay                                        | Loan, as the records.                                                                                               |
+| plasticizer                           | plasticizer                                     | Loan, in every file; plastic, non-plastic also loans. **Native check**                                              |
+| refractory (material)                 | walax kulaylka u adkaysta                       | As the records' _kulaylka u adkaysta_; not _dab-celis_. **Native check**                                            |
+| ice water; boiling water              | biyo baraf leh; biyo karkaraya                  | As the clay guide.                                                                                                  |
+| pressure cooker                       | digsiga cadaadiska                              | **Native check**                                                                                                    |
+| bend test                             | tijaabada qalloocinta                           | _qallooc_ as the clay file's warpage. **Native check**                                                              |
+| fit result: passed, crazed, shivered  | guulaystay; crazing yeeshay; shivering yeeshay  | As the clay guide's benchmarks.                                                                                     |

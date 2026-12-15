@@ -39,7 +39,79 @@
     "dryingShrinkage": "වියළීමේ හැකිළීම",
     "firingShrinkage": "පිළිස්සීමේ හැකිළීම",
     "totalShrinkage": "මුළු හැකිළීම",
-    "absorption": "ජල අවශෝෂණය"
+    "absorption": "ජල අවශෝෂණය",
+    "firedAtCone": "පිළිස්සූ කෝන් අංකය",
+    "waterOfPlasticity": "සුනම්‍යතා ජල ප්‍රමාණය",
+    "finer1um": "1 µm ට වඩා සියුම්",
+    "finer2um": "2 µm ට වඩා සියුම්",
+    "mesh": "අංශු ප්‍රමාණය",
+    "dryStrength": "වියළි ශක්තිය",
+    "density": "ඝන ද්‍රව්‍යවල ඝනත්වය",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "ටෙරාකොටා හෝ රතු අර්තන්වෙයාර්",
+    "whiteEarthenware": "සුදු අර්තන්වෙයාර්",
+    "stoneware": "ස්ටෝන්වෙයාර්",
+    "porcelain": "පෝසිලේන්",
+    "flameware": "ෆ්ලේම්වෙයාර්",
+    "sculptureOrRaku": "මූර්ති හෝ රකු",
+    "paperClay": "කඩදාසි මැටි"
+  },
+  "forming": {
+    "throwing": "සකපෝරුවේ හැඩ ගැන්වීම",
+    "handbuilding": "අතින් හැඩ ගැන්වීම",
+    "casting": "ස්ලිප් වාත්තු කිරීම",
+    "pressing": "ඔබා හැඩ ගැන්වීම",
+    "jiggering": "ජිගරිං හෝ ජොලියිං",
+    "extruding": "එක්ස්ට්‍රූඩ් කිරීම",
+    "sculpture": "මූර්ති නිර්මාණය"
+  },
+  "kinds": {
+    "clayBody": "මැටි බොඩිය",
+    "slip": "ස්ලිප්",
+    "engobe": "එන්ගෝබ්",
+    "castingSlip": "වාත්තු ස්ලිප්",
+    "terraSigillata": "ටෙරා සිගිලාටා"
+  },
+  "waterBases": {
+    "dry": "වියළි 100 g කට g",
+    "wet": "තෙත් මැටියේ %"
+  },
+  "materialClasses": {
+    "ballClay": "බෝල මැටි",
+    "kaolin": "කෙයොලින්",
+    "fireClay": "ෆයර් ක්ලේ",
+    "stonewareClay": "ස්ටෝන්වෙයාර් මැටි",
+    "earthenwareClay": "අර්තන්වෙයාර් මැටි හෝ රතු මැටි",
+    "plasticizer": "බෙන්ටොනයිට් හෝ වෙනත් සුනම්‍යකාරකයක්",
+    "feldspar": "ෆෙල්ඩ්ස්පාර්",
+    "nephelineSyenite": "නෙෆලීන් සයනයිට්",
+    "silica": "සිලිකා",
+    "talc": "ටැල්ක්",
+    "wollastonite": "වොලස්ටනයිට්",
+    "grog": "ග්‍රොග් හෝ Molochite",
+    "refractory": "කයනයිට්, පයිරොෆිලයිට් හෝ රිෆ්‍රැක්ටරි ද්‍රව්‍ය",
+    "deflocculant": "ඩිෆ්ලොකියුලන්ට්",
+    "flocculant": "ෆ්ලොකියුලන්ට්",
+    "other": "වෙනත්"
+  },
+  "fitTests": {
+    "iwct": "300 °F සිට අයිස් ජලයට (IWCT)",
+    "bwiw": "නටන ජලයේ සිට අයිස් ජලයට (BWIW)",
+    "pressure": "ප්‍රෙෂර් කුකර් හෝ ඔටෝක්ලේව්",
+    "gbbt": "ග්ලේස්-බොඩි නැමීමේ පරීක්ෂාව (GBBT)",
+    "other": "වෙනත් පරීක්ෂාවක්"
+  },
+  "fitResults": {
+    "passed": "සමත් විය",
+    "crazed": "ක්‍රේසිං විය",
+    "shivered": "ෂිවරිං විය"
+  },
+  "summary": {
+    "shrinkage": "හැකිළීම {value}%",
+    "absorption": "අවශෝෂණය {value}%"
   },
   "materialSheet": {
     "heading": "භෞතික ගුණාංග (මැටි / ඛනිජ දත්ත පත්‍රිකාව)",
@@ -89,7 +161,8 @@
     "compareBtn": "සසඳන්න",
     "comparing": "සසඳමින්",
     "removeCompare": "{name} සැසඳීමෙන් ඉවත් කරන්න",
-    "catalogHeading": "සියලුම මැටි {count} බොඩි පන්තිය අනුව බලන්න"
+    "catalogHeading": "සියලුම මැටි {count} බොඩි පන්තිය අනුව බලන්න",
+    "otherClass": "වෙනත්"
   },
   "info": {
     "overviewHeading": "සමස්ත විස්තරය",
@@ -286,7 +359,8 @@
     "saveFailed": "මෙම මැටිය සුරැකිය නොහැකි විය.",
     "trashed": "මැටිය කුණු කූඩයට ගෙන යන ලදී.",
     "deleteFailed": "මෙම මැටිය කුණු කූඩයට ගෙන යා නොහැකි විය.",
-    "unsavedConfirm": "මෙම මැටියේ නොසුරැකි වෙනස්කම් ඇත. සුරැකීමකින් තොරව පිටවන්නද?"
+    "unsavedConfirm": "මෙම මැටියේ නොසුරැකි වෙනස්කම් ඇත. සුරැකීමකින් තොරව පිටවන්නද?",
+    "standardClay": "{name} (සම්මත)"
   },
   "shared": {
     "kicker": "බෙදා ගත් මැටි බොඩිය",

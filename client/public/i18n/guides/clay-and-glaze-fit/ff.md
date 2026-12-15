@@ -31,7 +31,7 @@ Limoore retrait kuuɓal baɗoowo ina tuugnii e keewal ndiyam, mbaadi golle e cô
 
 ## Vitrification, absorption e koppuuji ilooji {#vitrification}
 
-**Vitrification** ko fotde no wer hebbinirta guli pamari pâte loopal e hoore golle nguleeki. Ɓetirde gollorde ɓurnde hoyde ngam vitrification ko **absorption ndiyam** — ɓeydagol teddeendi e teemedere so barre loopal wulaaɗo mo alaa émail ɓuuɓnaama e ndiyam (laawol ASTM C373) walla muttinaama caggal feewgol.
+**Vitrification** ko fotde no wer hebbinirta guli pamari pâte loopal e hoore golle nguleeki. Ɓetirde gollorde ɓurnde hoyde ngam vitrification ko **absorption ndiyam** — ɓeydagol teddeendi e teemedere so barre loopal wulaaɗo mo alaa émail muttinaama e ndiyam wulɗam (laawol ASTM C373) walla muttinaama caggal feewgol.
 
 Table: Keeri absorption ndiyam heewɗi e feccere pâte
 Label: Absorption ndiyam heewnde e feccere loopal
@@ -47,13 +47,13 @@ Label: Absorption ndiyam heewnde e feccere loopal
 
 Pâtes grès yeeyeteeɗe keewɗe ina njeeyee hono **“cône 5–10”** walla **“nguleeki hakkunde haa mawndi”**, kono ɗe mbayyinta absorption ko e cône 10 tan (yeru, 1,0% e cône 10). So wulaama e cône 6, ndeen pâte goote ina waawi jogaade **4–6% absorption**. Koppu mahaaɗo e loopal ngal vitrifié no fotaani ina waawi **ilde** ɓuuɓol rewrude e koyngal mum ngal alaa émail, tuunude masiŋ lootirɗo, mawninde moisi e nder diidi pamari walla feccaade e choc thermique e micro-ondes.
 
-Ko adii nde koolotooɗaa e kala loopal ngam looɗe ñaamdu walla njaram e cône maa, waɗ **ƴeewndo ɓuuɓol teddeendeeji 2** e barre walla fegguru wulaandu nde alaa émail:
+Ko adii nde koolotooɗaa e kala loopal ngam looɗe ñaamdu walla njaram e cône maa, waɗ **ƴeewndo ndiyam wulɗam teddeendeeji 2** e barre walla fegguru wulaandu nde alaa émail:
 
 1. Pees huunde wulaande yoornde ndee (`teddeendiWulaandi`).
-2. Muttin nde e ndiyam ɓuuɓɗam waktuuji 2 (walla ɓuuɓnu waktu 1 ndeen woppaa nde feewa e ndiyam jamma fof), momtu ndiyam dow e bagi ɓuuɓɗo, ndeen peesaa kadi (`teddeendiMuttinaandi`).
+2. Muttin nde e ndiyam wulɗam (eau bouillante) waktuuji 2 (walla waktu 1 ndeen woppaa nde feewa e ndiyam jamma fof), momtu ndiyam dow e bagi ɓuuɓɗo, ndeen peesaa kadi (`teddeendiMuttinaandi`).
 3. Hiiso `absorption % = ((teddeendiMuttinaandi - teddeendiWulaandi) / teddeendiWulaandi) * 100`.
 
-Aɗa waawi waɗde ƴeewndo ɓuuɓol yaawngo teddeendeeji 2 e hiisa timmuɗo porosité apparente e densité apparente ASTM C373 e [Kuutorɗo hiisa vitrification e absorption](/vitrification), kadi yerondir limooje bayyinaaɗe pâtes yeeyeteeɗe e [Doggol loope standard](/clays).
+Aɗa waawi waɗde ƴeewndo ndiyam wulɗam yaawngo teddeendeeji 2 e hiisa timmuɗo porosité apparente e densité apparente ASTM C373 e [Kuutorɗo hiisa vitrification e absorption](/vitrification), kadi yerondir limooje bayyinaaɗe pâtes yeeyeteeɗe e [Doggol loope standard](/clays).
 
 ## Fotondiral émail, inversion du quartz e dilatation thermique {#glaze-fit}
 
@@ -73,7 +73,7 @@ Fiches loope to Orop e pecce Aasi ina keewi bayyinde **WAK** (coefficient dilata
 
 ### Laabi koolniiɗi ngam ƴeewtaade fotondiral émail
 
-1. **Ƴeewndo choc thermique Ndiyam ɓuuɓɗam haa Ndiyam glaas (BWIW):** Muttin tuile ƴeewndo jogiinde émail e ndiyam ɓuuɓɗam hojomaaji 5–10, ndeen muttinaa nde e oon sahaa e ndiyam glaas. Rewtin laabi keewɗi ndeen moomtaa daa walla ataya tiiɗɗo dow mayre ngam hollirde diidi pamari.
+1. **Ƴeewndo choc thermique Ndiyam wulɗam haa Ndiyam glaas (BWIW):** Muttin tuile ƴeewndo jogiinde émail e ndiyam wulɗam (eau bouillante) hojomaaji 5–10, ndeen muttinaa nde e oon sahaa e ndiyam glaas. Rewtin laabi keewɗi ndeen moomtaa daa walla ataya tiiɗɗo dow mayre ngam hollirde diidi pamari.
 2. **Ƴeewndo Ndiyam glaas haa Ndiyam ɓuuɓɗam (IWCT) / autoclave:** Waylondir feewol e nguleeki (walla cuurki tiiɗki) ngam yiytude tressaillage leelɗo ko yaawi.
 3. **Tuugnorde ƴeewndo e loopal maa:** Nde ƴeewtiɗaa émaux 3–4 e pâte loopal keeriiɗo e cône maa, Glazecalc ina yerondira dilatation hiisaande kala émail keso e ƴeewndorɗe maa **moƴƴuɗe**, **tressaillage** e **écaillage** e ngal loopal gootal — tawa ina maanda laaɓtuɗo émaux mats, bore keewɗo e lithium ɗo COE hiisaaɗo ɓuri famɗude koolagol.
 
@@ -90,8 +90,8 @@ Pâtes loopal ɓaleeje, ɓaleeje-boɗeeje e toɓɓitaaɗe keɓata noone mum en k
 A soklaani resoo kuutorɗe keccuɗe ngam huutoraade kuutorɗe loopal Glazecalc:
 
 - Yiy dokke techniques bayyinaaɗe e [Doggol loope standard](/clays) walla yerondir minéraux loopal keccuɗi sara-sara e [Yerondir kuutorɗe](/materials/compare).
-- Fuɗɗoro pâte standard yeeyeteende walla ɓeydu loopal maa atelie/recyclé e innde tan, winndu barres ƴeewndo SHAB e ƴeewndorɗe ɓuuɓol, kadi jokkondir émaux ƴeewtaaɗi e pâte loopal ɗo ɗi ngulaa.
-- So aɗa mahira hoore maa pâtes loopal, barbotines walla engobes gila e kuutorɗe keccuɗe, uddit teelte resoo e ndiyam barbotine suɓngooje ɗee ngam hiisaade chimie oxydes, fotondiral plastique/non-plastique e faandaare densité spécifique.
+- Fuɗɗoro pâte standard yeeyeteende walla ɓeydu loopal maa atelie/recyclé e innde tan, winndu barres ƴeewndo SHAB e ƴeewndorɗe ndiyam wulɗam, kadi jokkondir émaux ƴeewtaaɗi e pâte loopal ɗo ɗi ngulaa.
+- So aɗa mahira hoore maa pâtes loopal, barbotines de coulage walla engobes gila e kuutorɗe keccuɗe, uddit teelte resoo e ndiyam barbotine suɓngooje ɗee ngam hiisaade chimie oxydes, fotondiral plastique/non-plastique e faandaare densité spécifique.
 
 ## Iwdiiji {#sources}
 

@@ -244,7 +244,7 @@ Derek Au wuxuu kor ugu kacaa saddex tallaabo: tijaabo 50 ama 100 g ah, tijaabo 1
 
 Glaze aad buu ugu kala duwanaan karaa dhoobo kale ama kiln kale: Clay Art Center waxay tijaabisay glaze kasta oo ay dib u habaysay afar nooc oo dhoobo ah, cone 6 iyo cone 10. Hagaha Potclays ee bilowga tijaabada glaze-ka wuxuu soo jeedinayaa:
 
-- 6 ilaa 10 **test tile** (gabal yaryar oo glaze lagu tijaabiyo) oo ah dhoobada aad dhab ahaan isticmaali doonto, adigoo qoraya in bisque lagu gubay ama ay gebi ahaanba qallalan yihiin
+- 6 ilaa 10 **test tile** (gabal yaryar oo glaze lagu tijaabiyo) oo ah dhoobada aad dhab ahaan isticmaali doonto, adigoo qoraya in bisque lagu gubay ama ay gebi ahaanba qalalan yihiin
 - hal isbeddel mar kasta
 - hal quusin iyo laba quusin, si aad u aragto glaze khafiif iyo qaro weyn
 - tile kasta isla raridda kiln-ka

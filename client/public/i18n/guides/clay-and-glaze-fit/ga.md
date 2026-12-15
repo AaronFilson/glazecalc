@@ -75,7 +75,7 @@ Foilsíonn bileoga sonraí cré san Eoraip agus i gcodanna den Áise **WAK** go 
 
 1. **Tástáil turrainge teirmí Uisce Fiuchta go hUisce Oighir (BWIW):** Tum píosa tástála glónraithe in uisce fiuchta ar feadh 5–10 nóiméad, ansin tum go díreach in uisce oighir é. Déan arís é ar feadh roinnt timthriallta agus cuimil dúch nó tae láidir thar an dromchla chun snáithscoilteanna a nochtadh.
 2. **Tástáil Uisce Oighir go hUisce Fiuchta (IWCT) / uathchlábh:** Malartaigh timthriallta fuara agus teo (nó brú gaile) chun snáithlíonrú moillithe a ghabháil níos luaithe.
-3. **Tagarmharcáil eimpíreach ar do chré féin:** Nuair a bheidh 3–4 ghlónra tástáilte agat ar chré-ábhar ar leith ag do chón, cuireann Glazecalc forbairt ríofa aon ghlónra nua i gcomparáid le do thagarmharcanna féin a **d’éirigh leo**, a **shnáithlíonraigh** agus a **spallaigh** ar an gcré chéanna – agus tugann sé aird shonrach ar ghlónraí neamhlonracha, ard-bhóróin agus litiam nuair is lú an tuar a thugann COE ríofa.
+3. **Tagarmharcáil eimpíreach ar do chré féin:** Nuair a bheidh 3–4 ghlónra tástáilte agat ar chré-ábhar ar leith ag do chón, cuireann Glazecalc forbairt ríofa aon ghlónra nua i gcomparáid le do thagarmharcanna **rathúla**, **snáithlíonraithe** agus **spallaithe** féin ar an gcré chéanna – agus tugann sé aird shonrach ar ghlónraí neamhlonracha, ard-bhóróin agus litiam nuair is lú an tuar a thugann COE ríofa.
 
 ## Créanna dorcha iarainn agus mangainéise {#dark-clays}
 

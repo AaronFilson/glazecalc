@@ -728,14 +728,14 @@
       "crazed": "crazed"
     },
     "at": "Le glaze, SiO₂ {silica} kunye Al₂O₃ {alumina} (ratio {ratio}), ikwi {region} region.",
-    "inCrazed": "Ikwindawo apho iglazes ze-Stull zaye zaba crazed.",
+    "inCrazed": "Ikwindawo apho iglazes ze-Stull zaba ne-crazing khona.",
     "offChart": "Le glaze, SiO₂ {silica} kunye Al₂O₃ {alumina} (ratio {ratio}), ingaphandle kwe chart.",
     "unclassified": "Le glaze, SiO₂ {silica} kunye Al₂O₃ {alumina} (ratio {ratio}), ine-alumina encinci kunazo zonke iindawo ze-Stull, ngoko i-chart ayithethi ukuba umphezulu wayo uya kuba njani.",
     "noPoint": "Akukho ndawo yokubeka ngaphandle kwe-silica ne-alumina zombini.",
     "keyPoint": "Ichaphaza: le glaze.",
     "keyBright": "Umgca wamachaphaza: apho iglazes ze-Stull zaye zaba bright kakhulu.",
     "keyLimits": "Imigca yedashi kunye noshading: uluhlu lwe-silica ne-alumina ye {name}.",
-    "keyCrazed": "Hatching: apho zaye zaba crazed.",
+    "keyCrazed": "Imitya: apho zaba ne-crazing khona.",
     "note": "Sisikhokelo, hayi isiprofeto. R. T. Stull (Transactions of the American Ceramic Society, 1912) watshisa malunga ne-cone 11 nee-fluxes zimiselwe ku-0.3 K₂O kunye ne-0.7 CaO; ezinye ii-fluxes kunye nezitshiso ziyatshintsha iindawo, kwaye iglaze ethe matte kuphela ngenxa yokuba yayi-underfired ingasoloko ibonakale njenge-bright. Iindawo zifana nendlela uGlazy azidweba ngayo."
   },
   "slurry": {

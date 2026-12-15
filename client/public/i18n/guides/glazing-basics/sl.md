@@ -129,7 +129,7 @@ Starejše knjige to računajo ročno, z **molsko maso**{{en: molecular weight}} 
 
 ## Meje in Stullov diagram {#stull-chart}
 
-**Stullov diagram**{{en: Stull chart}} je zemljevid glazur. Ima dve osi, obe iz Segerjeve formule: kremenico (SiO₂) vodoravno spodaj in glinico (Al₂O₃) navpično ob strani. Vsaka glazura je ena točka. Zemljevid je razdeljen na območja, na primer mat, sijajno, premalo žgano in z lasastimi razpokami. [Stran z receptom](/recipe) v aplikaciji Glazecalc nanj nariše vašo glazuro.
+**Stullov diagram**{{en: Stull chart}} je zemljevid glazur. Ima dve osi, obe iz Segerjeve formule: kremenico (SiO₂) vodoravno spodaj in glinico (Al₂O₃) navpično ob strani. Vsaka glazura je ena točka. Zemljevid je razdeljen na območja, na primer mat, sijajno, premalo žgano in razpokano. [Stran z receptom](/recipe) v aplikaciji Glazecalc nanj nariše vašo glazuro.
 
 ::stull-chart
 

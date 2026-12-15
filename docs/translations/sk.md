@@ -701,3 +701,36 @@ Added for Slovak:
   Z. z., NV 121/2024 Z. z., NV 395/2006 Z. z., STN EN 1388, STN EN 149; and the abbreviations NPEL, KBÚ, CHOCHP, PbB.
 - **The English loanwords Slovak potters use as they are:** ball clay, China clay, Cornish stone, craquelé, raku,
   tenmoku, Kiln-Sitter, mesh, offset, HEPA, fit test (after the Slovak words, 2.7).
+
+## Clay labels (2026-12)
+
+| English                                 | Slovak                                 | Note                                                                                          |
+| --------------------------------------- | -------------------------------------- | --------------------------------------------------------------------------------------------- |
+| flameware                               | keramika na priamy oheň                | No Slovak source found; descriptive.                                                          |
+| paper clay                              | papierová hlina                        |                                                                                               |
+| sculpture or raku (body class)          | sochárska alebo raku hmota             |                                                                                               |
+| throwing                                | točenie na kruhu                       | A forming method.                                                                             |
+| handbuilding                            | ručné modelovanie                      |                                                                                               |
+| slip casting                            | liatie do foriem                       | The slip itself is „liaca hmota“ (2.3).                                                       |
+| pressing (press moulding)               | vtláčanie do foriem                    |                                                                                               |
+| jiggering or jollying                   | vytáčanie šablónou                     | No source checked. Not „obtáčanie“, which is trimming.                                        |
+| extruding                               | vytláčanie                             | The records and the clay guide too („mazivo pri vytláčaní“, „vytláčané alebo liate výrobky“). |
+| sculpture (a forming method)            | sochárska tvorba                       |                                                                                               |
+| white earthenware                       | biela pórovina (f)                     | Body class, as the clay guide's table. _belnina_ (pitfalls) is too rare for a label.          |
+| terra sigillata                         | terra sigillata (f, uninflected)       |                                                                                               |
+| fire clay                               | žiaruvzdorný íl                        | As the records.                                                                               |
+| stoneware clay                          | kameninový íl                          |                                                                                               |
+| earthenware clay                        | hrnčiarsky íl                          | "Earthenware or red clay" → „Hrnčiarsky alebo červený íl“.                                    |
+| plasticizer                             | plastifikátor (m)                      | As the records.                                                                               |
+| grog                                    | šamot (m)                              | As the clay file („Šamot / štruktúra“). Molochite keeps its trade name.                       |
+| kyanite, pyrophyllite                   | kyanit, pyrofylit                      | "Kyanite, pyrophyllite or refractory" → „Kyanit, pyrofylit alebo iná žiaruvzdorná surovina“.  |
+| shrinkage                               | zmrštenie (n)                          | As the clay file.                                                                             |
+| water of plasticity                     | zámesová voda                          | As the clay file.                                                                             |
+| particle size                           | veľkosť častíc                         | A data sheet's heading.                                                                       |
+| finer than 1 µm                         | podiel častíc pod 1 µm                 |                                                                                               |
+| dry strength                            | pevnosť za sucha                       |                                                                                               |
+| density of the solids                   | hustota pevných častíc                 | In g/cm³, so „hustota“, not „relatívna hustota“ (2.6).                                        |
+| g per 100 g dry                         | g na 100 g suchej hliny                | As the clay file's „na 100 g suchej hliny“.                                                   |
+| pressure cooker, autoclave              | tlakový hrniec, autokláv               |                                                                                               |
+| glaze-body bend test (GBBT)             | ohybová skúška glazúry na črepe (GBBT) |                                                                                               |
+| Passed, Crazed, Shivered (a fit result) | Vyhovuje, Trhlinkuje, Odlupuje sa      | Present-tense verbs: free of gender, and the same form for all three.                         |

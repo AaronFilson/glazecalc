@@ -32,7 +32,7 @@ Resett dafay lim matéryel yu ñu xamewul (raw materials), niki feldspar, kalsiy
 
 ### Taqal yi ak wowal gi
 
-**Engob bu ndox (slip)**{{en: slip}} mooy ban bu ñu jaxase ak ndox, ngir wàll ci muul, taqale walla rafetal. **Engob**{{en: engobe}} dafay mel ni slip, bu ñu kuluure ci lu bari, bu am matéryel yu dul ban yu gëna bari. **Sous-emay (underglaze)**{{en: underglaze}} mooy rafetal bu slip bu am kuluur walla oksid, bu ñuy muur ci ab emay bu leer ci lu bari.
+**Slip**{{en: slip}} mooy ban bu ñu jaxase ak ndox, ngir tuur ci muul, taqale walla rafetal. **Aŋgob**{{en: engobe}} dafay mel ni slip, bu ñu kuluure ci lu bari, bu am matéryel yu dul ban yu gëna bari. **Sous-emay (underglaze)**{{en: underglaze}} mooy rafetal bu slip bu am kuluur walla oksid, bu ñuy muur ci ab emay bu leer ci lu bari.
 
 Këf yu ban yu ñu lakkagul ñoo di **greenware**{{en: greenware}} (source yi dañuy wuute ci ndax baat bi dafay ëmb lépp lu ñu lakkagul walla lu wow rekk). Bu muy wow dafay nekk **dëgër ni der (leather-hard)**{{en: leather-hard}}, dëgër waaye tooy tuuti, mooy jamono juy liggéey ci yàgg ak nopp; gannaaw gi mu **wow jépp (bone dry)**{{en: bone dry}}, amatul benn ndox bu nekk ci biir, dafay yomb a damm te pare na ngir lakk.
 
@@ -446,8 +446,8 @@ Silis (SiO₂)
 Dayoob silis ci alimin (Silica to alumina ratio)
 : Silis séddale ci alimin ci formil bu benn: bu kawe dafay jëm ci melax, bu suufe ci mat.
 
-Engob bu ndox ak engob (Slip and engobe)
-: Ban ci ndox; engob dafay doon taq bu mel ni slip bu am matéryel yu dul ban yu gëna bari.
+Slip ak aŋgob (Slip and engobe)
+: Ban ci ndox; aŋgob dafay doon taq bu mel ni slip bu am matéryel yu dul ban yu gëna bari.
 
 Diisaay bu xam (Specific gravity, SG)
 : Diisaayu njaxase mengalee ak benn dayoo ndox.

@@ -32,7 +32,7 @@ Huk rurana materialkunatam sutinchan, feldespato, whiting, caolín hina. Hornopi
 
 ### Llut'anakuna, ch'akichiypas
 
-**Slip** (barbotina) unupi tuytuq mitum, moldepi hich'anapaq, huñunapaq utaq sumaqchanapaq. **Engobe** slip hina llut'anam, sapa kuti llimp'iyuq, aswan mana mitu materialniyuq. **Underglaze** llimp'iyuq slip utaq óxido sumaqchaymi, sapa kuti ch'uya esmaltewan p'istusqa.
+**Barbotina** unupi tuytuq mitum, moldepi hich'anapaq, huñunapaq utaq sumaqchanapaq. **Engobe** barbotina hina llut'anam, sapa kuti llimp'iyuq, aswan mana mitu materialniyuq. **Underglaze** llimp'iyuq barbotina utaq óxido sumaqchaymi, sapa kuti ch'uya esmaltewan p'istusqa.
 
 Mana ruphachisqa mankaqa **greenware**-mi (qillqakunaqa manam huk yuyayllachu chay simi llapan mana ruphachisqa mankakunata utaq ch'akisqallata nisqanmanta). Ch'akichkaspa **leather-hard**-man tukun, sinchi ichaqa pisi hump'i, kuchunapaq hap'inakunata churanapaqpas pacham; chaymanta **bone dry**, mana sapan unu puchuspa, ancha p'akikuq, ruphachinapaq listo.
 
@@ -137,7 +137,7 @@ R. T. Stull gráficota 1912-pi qillqasqan pruebakunamanta rurarqan. Yaqa cono 11
 
 Esmalteykiqa hukniraqchá. Boro, huk fundentekuna, aswan uray conokunapas suyukunata kuyuchinku. 2025-pi huk Ceramics Monthly qillqa boratokunawan achka fierrowan fundentesqa cono 6 esmalteta pruebarqan. Gráfico cuarteadoyuq, mana lliphiq, mana allin ruphachisqa hina churarqan. Chiqaqpiqa tukuy chullusqam, satin, mana cuarteadoyuqmi karqan. Qillqaqkunaqa ninku boratoyuq esmaltekunaqa gráficopi mana allintachu rikhurinku. Chayrayku suyukunata pusaq hina llamk'achiy, manam ñawpaqmanta willay hinachu.
 
-**Cuarteado** suyuqa Stullpa kikin pruebankuna paypa mitunpi cuarteadota tarisqanmi. Manam willasunkichu esmalteyki mituykiwan imayna tupasqanta. Cuarteadoqa esmaltep mitup ruphay mast'arikuyninmanmi hap'ikun. Glazecalcpa mast'arikuy yupaynin esmaltekunata tupachinaykipaq yanapasunki, chiqaq pruebataq akllan: [Esmalte tupay, pantaykunapas](/guides/glazing-basics#fit-and-defects) nisqapi chiri rit'i unu prueba.
+**Cuarteasqa** suyuqa Stullpa kikin pruebankuna paypa mitunpi cuarteadota tarisqanmi. Manam willasunkichu esmalteyki mituykiwan imayna tupasqanta. Cuarteadoqa esmaltep mitup ruphay mast'arikuyninmanmi hap'ikun. Glazecalcpa mast'arikuy yupaynin esmaltekunata tupachinaykipaq yanapasunki, chiqaq pruebataq akllan: [Esmalte tupay, pantaykunapas](/guides/glazing-basics#fit-and-defects) nisqapi chiri rit'i unu prueba.
 
 **Limite fórmulakuna** kaqlla tapukuypaq huk herramientam: huk conopi takyasqa esmaltekunapaq sílicep, alúminap, fundentekunap t'aqankuna. [Mikhunapaq mana manchakuy](/guides/glazing-basics#food-safety) paykunata sut'inchan, imarayku sapallanku mana imatapas chiqanchanchu chaytapas.
 
@@ -285,7 +285,7 @@ Unuwan chaqrusqa esmalte ñut'uqa **slurry**-m. Paypa **SG**-n (**gravedad espec
 
 Maskasqakunaqa qillqamanta qillqamanmi hukniraq. Digitalfire challpuna esmaltekunata 1.40–1.50-pi, qhatup brocha esmaltenkunatataq 1.25–1.55-pi churan, Potclaystaq brochapaq 1.71–1.81-ta, phuspuypaqtaq 1.71-ta qun. Yuyaychayniyku: esmalte pisita q'apasqa kaptin yaqa 1.45-pi challpuy, brocha esmaltepaqtaq etiquetata qatiy, ima llamk'asqantataq qillqay.
 
-**Flocculant** (Epsom kachi, vinagre utaq cloruro de calcio) slurryta pisita q'apachin, **thixotropic**-ta ruraspa: qaywisqa kaptin purin, sayasqa kaptintaq q'apakun, "kaqlla, mana sut'uq esmalte p'istunapaq". **Deflocculant** (silicato de sodio utaq Darvan) llamp'uyachin. [Imaynatataq esmalteta ruranki](/guides/making-a-glaze) chaqruyta allichaytapas willan.
+**Floculante** (Epsom kachi, vinagre utaq cloruro de calcio) slurryta pisita q'apachin, **thixotropic**-ta ruraspa: qaywisqa kaptin purin, sayasqa kaptintaq q'apakun, "kaqlla, mana sut'uq esmalte p'istunapaq". **Defloculante** (silicato de sodio utaq Darvan) llamp'uyachin. [Imaynatataq esmalteta ruranki](/guides/making-a-glaze) chaqruyta allichaytapas willan.
 
 ### Esmalteta llut'ay
 
@@ -362,7 +362,7 @@ Loza de barro (earthenware)
 Feldespato
 : Alúminawan sílicewan álcali fundenteta quq mineral: potasa, soda utaq nefelina sienita.
 
-Flocculant, deflocculantpas
+Floculante, defloculantepas
 : Slurryta q'apachiq (Epsom kachi, vinagre) utaq llamp'uyachiq (silicato de sodio, Darvan) yapanakuna.
 
 Fundente (flux)
@@ -446,8 +446,8 @@ Sílice (SiO₂)
 Sílice alúminawan tupachiy
 : UMF-pi sílice alúminawan rakisqa: aswan hanaq lliphiyman, aswan uray mana lliphiyman.
 
-Slip, engobepas
-: Unupi mitu; engobe aswan mana mitu materialniyuq slip hina llut'anam.
+Barbotina, engobepas
+: Unupi mitu; engobe aswan mana mitu materialniyuq barbotina hina llut'anam.
 
 SG (gravedad específica)
 : Slurryp llasaynin kaqlla hunt'ay unuwan tupachisqa.
@@ -462,7 +462,7 @@ Thixotropy
 : Qaywisqa kaptin puriy, sayasqa kaptin llamp'u gelman q'apakuy.
 
 Underglaze
-: Llimp'iyuq slip utaq óxido sumaqchay, sapa kuti ch'uya esmaltep urayninpi.
+: Llimp'iyuq barbotina utaq óxido sumaqchay, sapa kuti ch'uya esmaltep urayninpi.
 
 Unity molecular formula (UMF, Seger fórmula)
 : Esmaltep óxidonkuna molécula yupaykuna hina, fundentekuna 1-man chayanankupaq tupusqa.

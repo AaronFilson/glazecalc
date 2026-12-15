@@ -163,7 +163,7 @@ Terms marked **show English** carry `<en>…</en>` in rich messages (when Englis
 | pot, ware, piece                 | vilany tany; zavatra tanimanga / bakoly; singa    | Attested `vilany tany`, `bakoly`.               |
 | earthenware **show English**     | bakoly tanimanga (earthenware)                    | **Native check**                                |
 | stoneware **show English**       | grès (stoneware)                                  | French bridge. **Native check**                 |
-| porcelain                        | bakoly (porcelaine)                               | Attested `bakoly`.                              |
+| porcelain                        | bakoly (porcelaine)                               | Attested `bakoly`. Plain _bakoly_ in labels.    |
 | greenware **show English**       | tanimanga mbola tsy nodorana (greenware)          | **No source**                                   |
 | leather-hard, bone dry           | mafy toy ny hoditra; maina tanteraka              | **Native check**                                |
 | bisque **show English**          | fandoroana voalohany (biscuit / bisque)           | French bridge `biscuit`. **Native check**       |
@@ -264,3 +264,30 @@ Oxide formulas (`SiO₂`, `Al₂O₃`, `B₂O₃`, `PbO`, `BaCO₃`, etc.), cone
 1. **`émail` vs `glaçure`:** Used `émail` (glossed `émail (glaçure)` at first use) as the primary studio term in Madagascar, avoiding `bakolinify` (tooth enamel). Native potter review welcomed.
 2. **Chemical/oxide names:** Used Malagasy science-adapted forms (`ôksida`, `kalsiôma`, `pôtasiôma`, `sôdiôma`, `maneziôma`, `bariôma`) paired with French/English mineral names (`feldspath`, `fritte`, `silice`, `kaolin`) and traditional attested Malagasy words (`tanimanga`, `tanimanga fotsy`, `vilany tany`, `bakoly`, `taila`, `lafaoro`, `mpanefy tanimanga`, `afovato`, `firaka`).
 3. **`=1` plural forms:** Applied everywhere English `one` omits `#` (e.g., `account`, `recipe`), because `Intl.PluralRules('mg')` assigns `0` and `1` to `one`.
+
+## Clay labels (2026-12)
+
+| English                    | Malagasy                                        | Note                                                                                                              |
+| -------------------------- | ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| terra cotta                | tany mena                                       | Body class "Tany mena na bakoly tanimanga mena", as the clay guide's table. **Native check**                      |
+| flameware                  | vilany mahazaka afo                             | Body class, as records/mg.json. **Native check**                                                                  |
+| sculpture                  | sary sokitra                                    | As records/mg.json; forming method and "Sary sokitra na raku".                                                    |
+| paper clay                 | tanimanga misy taratasy                         | Body class. **No source**                                                                                         |
+| throwing, handbuilding     | fanefena amin’ny kodia; fanefena amin’ny tanana | Forming methods; throwing as the clay guide ("fanefena eo amin’ny kodia"). **Native check**                       |
+| slip casting, casting slip | fandrarahana barbotine; barbotine fandrarahana  | As the clay file, guide, chemistry and records (2026-12). **Native check**                                        |
+| pressing                   | fanerena anaty lasitra                          | _lasitra_ = mould, as records' "lasitra platra" (plaster mould). **Native check**                                 |
+| jiggering, jollying        | fanefena amin’ny jigger na jolly                | Machine names kept. **No source**                                                                                 |
+| extruding                  | fanosehana amin’ny extrudeuse                   | French _extrudeuse_ (extruder); the clay guide and records follow (2026-12). **Native check**                     |
+| terra sigillata            | terra sigillata                                 | The Latin name.                                                                                                   |
+| fire clay                  | tanimanga mahatanty afo                         | As records/mg.json. **Native check**                                                                              |
+| refractory                 | akora mahatanty afo                             | As records' "mahatanty afo". **Native check**                                                                     |
+| plasticizer                | mpanamora famolavolana                          | As chemistry and records. **Native check**                                                                        |
+| grog, molochite            | chamotte; molochite                             | Chamotte as the clay file's `fields.grog`; molochite a trade name.                                                |
+| water of plasticity        | rano fanalefahana                               | As the clay file's `materialSheet`. **Native check**                                                              |
+| particle size, finer than  | haben’ny poti; poti madinika noho ny            | As the root file's `meta.materialsCompare`; records also write "haben’ny sombiny". **Native check**               |
+| dry strength               | tanjaka rehefa maina                            | As records/mg.json. **Native check**                                                                              |
+| density of the solids      | hakitroky ny akora maina                        | Data-sheet heading (g/cm³); _akora maina_ as `vitrification.solidsSg`. **Native check**                           |
+| ice water, boiling water   | rano ranomandry; rano mangotraka                | Fit tests, as the clay guide. IWCT, BWIW, GBBT kept.                                                              |
+| pressure cooker, autoclave | vilany an-tsindry (cocotte-minute); autoclave   | **No source**                                                                                                     |
+| glaze-body bend test       | fitsapana fiolahan’ny émail sy tanimanga        | _Fiolahana_ as the clay file's "Bow". **No source**                                                               |
+| fit result: passed         | nandalo                                         | As the clay guide and `recipeFit.benchmark`; crazed, shivered "nisy vakivaky madinika", "nisy fikepohana sisiny". |

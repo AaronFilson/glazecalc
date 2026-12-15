@@ -392,19 +392,19 @@
       "help": "Kugeza uhisemo, ibi bikurikira akarere kawe: cones za Orton muri US, UK, Irilande, Ositaraliya na Nouvelle-Zélande, cones za SK mu Buyapani, ubushyuhe ahandi mu Burayi."
     },
     "density": {
-      "legend": "Ubucucike bw’ikoti",
+      "legend": "Density y’ikoti",
       "sg": {
         "label": "Specific gravity",
-        "saved": "Byabitswe: ubucucike bw’ikoti nka specific gravity.",
+        "saved": "Byabitswe: density y’ikoti nka specific gravity.",
         "example": "1,45"
       },
       "baume": {
         "label": "Degrees Baumé, uhereye ku hydrometer",
-        "saved": "Byabitswe: ubucucike bw’ikoti muri degrees Baumé."
+        "saved": "Byabitswe: density y’ikoti muri degrees Baumé."
       },
       "pint": {
         "label": "Pint weight, ounces zo muri pint y’Ubwongereza",
-        "saved": "Byabitswe: ubucucike bw’ikoti nka pint weight."
+        "saved": "Byabitswe: density y’ikoti nka pint weight."
       },
       "help": "Uko ubuyobozi buvuga ubunini bw’ikoti. Kugeza uhisemo, ibi bikurikira akarere kawe: degrees Baumé mu Butaliyani no mu Buyapani, specific gravity ahandi."
     },

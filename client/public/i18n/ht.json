@@ -44,7 +44,7 @@
     "clayInfo": "{name}: retresisman, absòpsyon ak TDS kò ajil - Glazecalc",
     "clay": "Ajil ak kò ajil - Glazecalc",
     "shrinkage": "Kalkilatè retresisman ajil ak dimansyon kouvèti - Glazecalc",
-    "vitrification": "Kalkilatè vitrifikasyon ajil, absòpsyon bouyi ak SG slip - Glazecalc",
+    "vitrification": "Kalkilatè vitrifikasyon ajil, absòpsyon bouyi ak SG ajil likid - Glazecalc",
     "materialsCompare": "Konpare materyèl seramik ak ajil kòt a kòt - Glazecalc",
     "clayAndGlazeFit": "Kò ajil, vitrifikasyon ak adaptasyon emay - Glazecalc"
   },
@@ -225,8 +225,8 @@
     "clays": "Kò ajil komèsyal ak ajil likid soti nan fabrikan toupatou: retresisman, absòpsyon dlo, entèval kwison, ekspansyon tèmik ak done TDS.",
     "clayInfo": "{name}: done TDS prensipal pou retresisman, absòpsyon dlo, entèval kwison ak nòt kò ajil nan bibliyotèk ajil estanda Glazecalc la.",
     "shrinkage": "Kalkilatè retresisman ajil gratis pou potye: konvèti mezi mouye an kwit, kalkile dimansyon tou ak kouvèti ak espas lib.",
-    "vitrification": "Verifye vitrifikasyon ajil ak tas ki swinte: kalkile absòpsyon bouyi, retresisman SHAB, powozite ASTM C373, dansite ak SG ajil likid.",
-    "materialsCompare": "Konpare matyè premyè seramik ak ajil kòt a kòt: retresisman, absòpsyon, plastisite, gwosè grenn, dansite, oksid ak pèt nan dife (LOI).",
+    "vitrification": "Verifye vitrifikasyon ajil ak tas ki swinte: kalkile absòpsyon bouyi, retresisman SHAB, powozite ASTM C373, dansite ak SG ajil likid pou koule.",
+    "materialsCompare": "Konpare matyè premyè seramik ak ajil kòt a kòt: retresisman, absòpsyon, plastisite, gwosè patikil, dansite, oksid ak pèt nan dife (LOI).",
     "clayAndGlazeFit": "Gid senp sou retresisman ajil, vitrifikasyon, tas ki swinte, tès chòk tèmik (BWIW ak IWCT) ak kwit ajil fonse ki gen fè oswa manganèz.",
     "imageAlt": "Logo Glazecalc la ak tit li, chimi emay gratis pou potye, bò kote yon foto gwoup kòn ki kwit."
   },

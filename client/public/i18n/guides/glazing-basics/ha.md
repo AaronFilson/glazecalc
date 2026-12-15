@@ -32,7 +32,7 @@ Tsarin glaze yana lissafa kaya, kamar feldspar, whiting da kaolin. A cikin kiln,
 
 ### Shafi da busarwa
 
-**Slip** (yumɓu mai ruwa) yumɓu ne da ke yawo a cikin ruwa, don zubawa a cikin gyambo, haɗawa ko ado. **Engobe** shafi ne mai kama da slip, sau da yawa mai launi, da ƙarin kayan da ba yumɓu ba. **Underglaze** slip ne mai launi ko adon oxide, yawanci an rufe shi da glaze mai haske.
+**Slip** (yumɓu mai ruwa) yumɓu ne da ke yawo a cikin ruwa, don zubawa (casting), haɗawa ko ado. **Engobe** shafi ne mai kama da slip, sau da yawa mai launi, da ƙarin kayan da ba yumɓu ba. **Underglaze** slip ne mai launi ko adon oxide, yawanci an rufe shi da glaze mai haske.
 
 Kayan da ba a gasa ba **greenware** ne (majiyoyi ba su yarda ba ko kalmar ta ƙunshi duk kayan da ba a gasa ba ko busassu kawai). Yayin da yake bushewa yana zama **leather-hard**, mai tauri amma ɗan jiƙaƙƙe, matakin gyarawa da saka hannu; sannan **bone dry**, babu ruwa mai 'yanci da ya rage, mai rauni sosai kuma a shirye don gasa.
 

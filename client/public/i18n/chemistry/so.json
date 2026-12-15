@@ -30,9 +30,9 @@
   "loi-molecular-weight": "LOI-ga walaxda {material} ({loi}%) kuma habboona miisaankeeda molecular-ka, oo bixiya {implied}%; LOI-ga ayaa la isticmaalay.",
   "molecular-weight-low": "Miisaanka molecular-ka ee walaxda {material} ({molecularWeight}) wuu ka yar yahay inta oksaydhyadeeda la gubay miisaamaan ({firedWeight}), sidaas darteed ma bixiyo LOI: hubi formula-da iyo miisaanka molecular-ka.",
   "body-expansion-quartz": "Ballaarashadu ({expansion} × 10⁻⁶/°C) waxay oksaydh kasta u xisaabisaa muraayad ahaan. Jirku (body) wuxuu qayb ka mid ah silica-diisa u hayaa sidii quartz, wuxuuna samayn karaa cristobalite, kuwaas oo aad uga ballaarasho badan, sidaas darteed ballaarashadiisa dhabta ahi way ka sarraysaa: ku barbardhig jirarka, laakiin tijaabi ku-habboonaanta glaze-ka.",
-  "body-unclassified-materials": "Walxaha aan la kala saarin ({materials}) waxaa loo tiriyaa kuwo aan jilicsanayn (non-plastic) ilaa la siiyo qayb walxeed.",
+  "body-unclassified-materials": "Walxaha aan la kala saarin ({materials}) waxaa loo tiriyaa kuwo non-plastic ah ilaa la siiyo qayb walxeed.",
   "body-porcelain-low-silica": "Porcelain-yada leh wax ka yar qiyaastii {min}% oo silica lagu daray ({silica}%) waxay u janjeeraan inay glaze-yada crazing ku sameeyaan; tijaabi ku-habboonaanta glaze-ka.",
-  "body-drying-shrinkage-high": "Isku-soo-ururka qallajinta ({shrinkage}%) wuu ka sarreeyaa {max}%, halkaas oo khatarta dillaaca iyo qalloocu ku korodho.",
-  "body-casting-plastic-range": "Saamiga dhoobada jilicsan ({plastic}%) wuxuu ka baxsan yahay daaqadda caadiga ah ee {low}–{high}% ee casting slip.",
-  "body-casting-bentonite-high": "Jilciyaha barara ({plasticizer}%) wuxuu dhaafaa {max}%, taas oo casting slip ka dhigi karta mid thixotropic ah oo si tartiib ah u daadata."
+  "body-drying-shrinkage-high": "Yaraanta qallajinta ({shrinkage}%) wuu ka sarreeyaa {max}%, halkaas oo khatarta dillaaca iyo qalloocu ku korodho.",
+  "body-casting-plastic-range": "Saamiga dhoobada plastic-ga ah ({plastic}%) wuxuu ka baxsan yahay daaqadda caadiga ah ee {low}–{high}% ee casting slip.",
+  "body-casting-bentonite-high": "Plasticizer-ka barara ({plasticizer}%) wuxuu dhaafaa {max}%, taas oo casting slip ka dhigi karta mid thixotropic ah oo si tartiib ah u daadata."
 }

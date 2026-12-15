@@ -33,6 +33,6 @@
   "body-unclassified-materials": "Các nguyên liệu chưa phân loại ({materials}) được tính là không dẻo cho đến khi được gán một loại nguyên liệu.",
   "body-porcelain-low-silica": "Sứ có ít hơn khoảng {min}% silica thêm vào ({silica}%) có xu hướng làm rạn nứt men; hãy thử độ khớp men–xương.",
   "body-drying-shrinkage-high": "Độ co khi khô ({shrinkage}%) vượt quá {max}%, mức mà nguy cơ nứt và cong vênh tăng lên.",
-  "body-casting-plastic-range": "Tỷ lệ đất sét dẻo ({plastic}%) nằm ngoài khoảng thông thường {low}–{high}% của hồ đúc.",
-  "body-casting-bentonite-high": "Chất hóa dẻo trương nở ({plasticizer}%) vượt quá {max}%, điều này có thể làm hồ đúc có tính xúc biến và rót thoát chậm."
+  "body-casting-plastic-range": "Tỷ lệ đất sét dẻo ({plastic}%) nằm ngoài khoảng thông thường {low}–{high}% của hồ đất rót khuôn.",
+  "body-casting-bentonite-high": "Chất hóa dẻo trương nở ({plasticizer}%) vượt quá {max}%, điều này có thể làm hồ đất rót khuôn có tính xúc biến và rót thoát chậm."
 }

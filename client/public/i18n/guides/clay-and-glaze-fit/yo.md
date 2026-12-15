@@ -23,7 +23,7 @@ Fún **àwọn ìkòkò onídérí àti àgé tíì**, ẹ wọ̀n ìfẹ̀ inú
 
 ### Wíwọ̀n ọ̀pá ìdínkù ìwọ̀n tiyín (SHAB)
 
-Nọ́ńbà àpapọ̀ ìdínkù ti olùpèsè gbà pé ìwọ̀n omi kan, ọ̀nà ìṣẹ̀dá kan àti cone kan ni a lò. Mímọ lórí kẹ̀kẹ́ ń na àwọn kúlú amọ̀ tẹ̀lé ìyípo kẹ̀kẹ́; àwọn ohun èlò tí a tẹ̀ jáde tàbí dà (cast) lè dín kù lọ́nà ọ̀tọ̀ ní gíga àti ní ìfẹ̀. Láti wọ̀n ìdínkù ibi iṣẹ́ tiyín:
+Nọ́ńbà àpapọ̀ ìdínkù ti olùpèsè gbà pé ìwọ̀n omi kan, ọ̀nà ìṣẹ̀dá kan àti cone kan ni a lò. Mímọ lórí kẹ̀kẹ́ ń na àwọn kúlú amọ̀ tẹ̀lé ìyípo kẹ̀kẹ́; àwọn ohun èlò tí a fún jáde (extruded) tàbí dà (cast) lè dín kù lọ́nà ọ̀tọ̀ ní gíga àti ní ìfẹ̀. Láti wọ̀n ìdínkù ibi iṣẹ́ tiyín:
 
 1. Ẹ yí ọ̀pá dọ́gba kan kí ẹ sì tẹ àmì méjì tí ó hàn gbangba ní ìjìnnà **100 mm** gẹ́lẹ́ nígbà tí ó le díẹ̀ bí awọ tàbí tí ó ṣì tútù.
 2. Ẹ wọ̀n láàárín àwọn àmì náà ní kété tí ó bá gbẹ pátápátá (`drying shrinkage = (wet - dry) / wet * 100`).
@@ -36,12 +36,12 @@ Nọ́ńbà àpapọ̀ ìdínkù ti olùpèsè gbà pé ìwọ̀n omi kan, ọ̀
 Table: Ààlà fífà omi mu déédéé nípa ìsọ̀rí amọ̀
 Label: Fífà omi mu déédéé nípa ìsọ̀rí amọ̀
 
-| Ìsọ̀rí amọ̀         | Fífà omi mu déédéé | Ìtumọ̀ nínú iṣẹ́ fún ohun èlò ilé                           |
-| ----------------- | -----------------: | --------------------------------------------------------- |
-| Porcelain         |             0–0.5% | Vitrification kíkún, kíki, ń jẹ́ kí ìmọ́lẹ̀ kọjá nígbà fẹ́lẹ́  |
-| Stoneware         |           0.5–2.5% | Ó ṣe vitrification; lábẹ́ ~2% wọ́pọ̀ fún ife ojoojúmọ́        |
-| White earthenware |              8–15% | Ó ní ihò; ó sinmi pátápátá lórí glaze pípé aláìní crazing |
-| Terra cotta       |              6–15% | Ó ní ihò; ìkòkò ọ̀gbìn àti ohun èlò iná kékeré             |
+| Ìsọ̀rí amọ̀          | Fífà omi mu déédéé | Ìtumọ̀ nínú iṣẹ́ fún ohun èlò ilé                           |
+| ------------------ | -----------------: | --------------------------------------------------------- |
+| Porcelain          |             0–0.5% | Vitrification kíkún, kíki, ń jẹ́ kí ìmọ́lẹ̀ kọjá nígbà fẹ́lẹ́  |
+| Stoneware          |           0.5–2.5% | Ó ṣe vitrification; lábẹ́ ~2% wọ́pọ̀ fún ife ojoojúmọ́        |
+| Earthenware funfun |              8–15% | Ó ní ihò; ó sinmi pátápátá lórí glaze pípé aláìní crazing |
+| Terra cotta        |              6–15% | Ó ní ihò; ìkòkò ọ̀gbìn àti ohun èlò iná kékeré             |
 
 ### Ìdẹkùn amọ̀ cone 5–10
 

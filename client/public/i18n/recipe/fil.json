@@ -278,7 +278,7 @@
       "analysis": "Ang <b>Analysis and limits</b>, sa ilalim ng recipe, ay nagpapakita ng moles, mole % at fired weight % ng bawat oxide, ang loss on ignition at ang kinalkulang thermal expansion, isang tinatayang halaga para maikumpara ang mga glaze.",
       "limits": "Inihahambing ng <b>Limits</b> ang unity formula sa isang set ng limitasyon: ang stable glaze limits nina Hesselberth at Roy, maliban kung pipiliin mo ang sa Glazecalc (naka-save ang pagpili kasama ng iyong settings). Sinusuri nito ang firing band na ibinibigay ng <b>Firing</b> ng recipe: ang cone nito, o ang saklaw nito. Ang saklaw na tumatawid sa mga band, gaya ng cone 6 hanggang 10, ay nagpapakita ng checks ng parehong band sa tabi-tabi. Para suriin ang isang band lamang, piliin ito sa sariling kahon na <b>Mga limitasyon para sa</b> ng limits, na pumapalit sa firing ng recipe at naka-save kasama ng recipe. Ang mga figure nina Hesselberth at Roy ay para sa cone 6 at cone 10, kaya sa low fire ay sinasabi nitong hindi ito naaangkop. Ang mga ito ay gabay, hindi pasado o bagsak. Sa itaas, isang linya ang naghahambing sa boron, silica at alumina ng glaze sa firing nito, ayon sa boron rule ni Katz at sa mga figure nina Hesselberth at Roy anuman ang set ng limitasyong pipiliin mo: nagbibigay ito ng tala lamang kapag sumasang-ayon silang mukhang ibang firing ang glaze, sinasabi kung hindi ito makahusga (lead, lithium, raku at katulad), at gabay ito, hindi pagsusuri.",
       "stull": "Itinatala ng <b>Stull chart</b> ang silica ng glaze laban sa alumina nito, kasama ang matte, semi-matte at bright na rehiyon ni Stull at ang mga saklaw ng set ng limitasyon. Gabay ito sa ibabaw, hindi hula.",
-      "slurry": "Ginagamit ng <b>Specific gravity and water</b> ang formula ni Brongniart: timbangin ang sinukat na dami ng glaze, saka makikita ang tuyong glaze sa balde, ang tubig na magdadala nito sa SG na gusto mo, o ang tubig para sa bagong batch. Sumusunod ang densidad sa itinakdang specific gravity, Baumé o pint weight mo."
+      "slurry": "Ginagamit ng <b>Specific gravity and water</b> ang formula ni Brongniart: timbangin ang sinukat na dami ng glaze, saka makikita ang tuyong glaze sa balde, ang tubig na magdadala nito sa SG na gusto mo, o ang tubig para sa bagong batch. Sumusunod ang density sa itinakdang specific gravity, Baumé o pint weight mo."
     },
     "print": {
       "heading": "I-print para sa glaze room",
@@ -725,17 +725,17 @@
       "semi-matte": "semi-matte",
       "bright": "bright",
       "underfired": "underfired",
-      "crazed": "crazed"
+      "crazed": "nagka-crazing"
     },
     "at": "Ang glaze na ito, SiO₂ {silica} at Al₂O₃ {alumina} (ratio {ratio}), ay nasa rehiyon ng {region}.",
-    "inCrazed": "Nasa lugar ito kung saan nag-craze ang mga glaze ni Stull.",
+    "inCrazed": "Nasa lugar ito kung saan nagka-crazing ang mga glaze ni Stull.",
     "offChart": "Ang glaze na ito, SiO₂ {silica} at Al₂O₃ {alumina} (ratio {ratio}), ay wala sa chart.",
     "unclassified": "Ang glaze na ito, SiO₂ {silica} at Al₂O₃ {alumina} (ratio {ratio}), ay may mas kaunting alumina kaysa sa alinmang rehiyon ni Stull, kaya hindi sinasabi ng chart kung ano ang magiging ibabaw nito.",
     "noPoint": "Walang puntong mai-plot kung walang silica at alumina.",
     "keyPoint": "Tuldok: ang glaze na ito.",
     "keyBright": "Tuldok-tuldok na linya: kung saan pinakamaliwanag ang mga glaze ni Stull.",
     "keyLimits": "Mga putol na linya at shading: ang mga saklaw ng silica at alumina ng {name}.",
-    "keyCrazed": "Hatching: kung saan sila nag-craze.",
+    "keyCrazed": "Mga guhit: kung saan sila nagka-crazing.",
     "note": "Gabay, hindi hula. Si R. T. Stull (Transactions of the American Ceramic Society, 1912) ay nagpaputok sa humigit-kumulang cone 11, na nakapirmi ang mga flux sa 0.3 K₂O at 0.7 CaO; ang ibang flux at firing ay naglilipat ng mga rehiyon, at ang glaze na matte lamang dahil underfired ay maaari pa ring lumabas na bright sa plot. Ang mga rehiyon ay ayon sa pagguhit ng Glazy."
   },
   "slurry": {
@@ -755,12 +755,12 @@
     },
     "measured": {
       "sg": "Ang SG nito ngayon",
-      "baume": "Ang densidad nito ngayon, °Bé",
+      "baume": "Ang density nito ngayon, °Bé",
       "pint": "Ang pint weight nito ngayon, oz kada imperial pint"
     },
     "target": {
       "sg": "Ang SG na gusto mo",
-      "baume": "Ang densidad na gusto mo, °Bé",
+      "baume": "Ang density na gusto mo, °Bé",
       "pint": "Ang pint weight na gusto mo, oz"
     },
     "drySg": "SG ng tuyong materials",
@@ -768,10 +768,10 @@
     "drySgNeeded": "Ilagay ang SG ng tuyong materials para makita ang tuyong glaze sa balde at ang tubig para sa bagong batch.",
     "estimate": {
       "sheet": "Tantiya na {sg}, mula sa data sheet ng bawat materyal. Baguhin ito kung mas alam mo.",
-      "mineral": "Tantiya na {sg}, mula sa kung ano ang gawa ng bawat material: ang sinukat na densidad ng mineral nito. Baguhin ito kung mas alam mo.",
+      "mineral": "Tantiya na {sg}, mula sa kung ano ang gawa ng bawat material: ang sinukat na density ng mineral nito. Baguhin ito kung mas alam mo.",
       "kind": "Tantiya na {sg}: tumitimbang ng humigit-kumulang 2.6 ang mga feldspar at clay. Baguhin ito kung mas alam mo.",
       "glass": "Tantiya na {sg}, kinalkula mula sa mga oxide ng frits (salamin ang mga ito). Baguhin ito kung mas alam mo.",
-      "mixed": "Tantiya na {sg}, mula sa bawat material: ang sinukat na densidad ng mineral nito, humigit-kumulang 2.6 para sa mga feldspar at clay, at ang frits ay kinalkula mula sa kanilang mga oxide. Baguhin ito kung mas alam mo.",
+      "mixed": "Tantiya na {sg}, mula sa bawat material: ang sinukat na density ng mineral nito, humigit-kumulang 2.6 para sa mga feldspar at clay, at ang frits ay kinalkula mula sa kanilang mga oxide. Baguhin ito kung mas alam mo.",
       "leftOut": "Hindi isinama, dahil hindi alam ang SG nila: {names}.",
       "none": "Walang tantiya para sa recipe na ito: hindi alam ang SG ng {names}. Ilagay ito kung alam mo.",
       "was": "Ang iyong figure ang ginagamit. Ang tantiya ay {sg}; burahin ang field para bumalik dito."

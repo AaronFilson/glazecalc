@@ -675,7 +675,7 @@
     "checksOnly": "这个限值集只检查{oxides}。",
     "notApply": "{name}没有适用于这种烧成（{band}）的数值，所以不做检查：用另一种烧成的数值会产生误导。",
     "topNote": "我们找到的已发表釉料限值只到 Orton 测温锥 10 号，Glazecalc 读取这些限值最远只到 11 号，所以 12 号及以上的烧成不会与限值对照检查。由您的试片决定。",
-    "guidance": "这些只是参考，不是合格与否的判定：超出范围的釉可以没有问题，在范围内的釉仍可能龟裂、溶出或出问题。请试烧。",
+    "guidance": "这些只是参考，不是合格与否的判定：超出范围的釉可以没有问题，在范围内的釉仍可能釉裂、溶出或出问题。请试烧。",
     "source": "来源：",
     "saveFailed": "无法把您选择的限值集保存到您的账户，所以仍在使用之前的限值集。",
     "ownLimits": "这些建议使用 Glazecalc 自己的限值，而不是{name}。",
@@ -725,17 +725,17 @@
       "semi-matte": "半无光",
       "bright": "亮光",
       "underfired": "欠烧",
-      "crazed": "龟裂"
+      "crazed": "釉裂"
     },
     "at": "这种釉的 SiO₂ 为 {silica}，Al₂O₃ 为 {alumina}（比值 {ratio}），位于{region}区域。",
-    "inCrazed": "它位于 Stull 的釉出现龟裂的区域。",
+    "inCrazed": "它位于 Stull 的釉出现釉裂的区域。",
     "offChart": "这种釉的 SiO₂ 为 {silica}，Al₂O₃ 为 {alumina}（比值 {ratio}），超出了图表范围。",
     "unclassified": "这种釉的 SiO₂ 为 {silica}，Al₂O₃ 为 {alumina}（比值 {ratio}），氧化铝含量比 Stull 的任何区域都低，所以图表无法说明它的釉面会是什么样。",
     "noPoint": "没有二氧化硅和氧化铝，就没有可绘制的点。",
     "keyPoint": "圆点：这种釉。",
     "keyBright": "点线：Stull 的釉最亮的位置。",
     "keyLimits": "虚线和阴影：{name}的二氧化硅和氧化铝范围。",
-    "keyCrazed": "斜线填充：它们出现龟裂的位置。",
+    "keyCrazed": "斜线填充：它们出现釉裂的位置。",
     "note": "这是参考，不是预测。R. T. Stull（Transactions of the American Ceramic Society，1912）把熔剂固定为 0.3 K₂O 和 0.7 CaO，在约 Orton 测温锥 11 号烧成；其他熔剂和烧成会移动这些区域，一种只是因为欠烧而无光的釉，也可能落在亮光区。区域按 Glazy 的画法。"
   },
   "slurry": {

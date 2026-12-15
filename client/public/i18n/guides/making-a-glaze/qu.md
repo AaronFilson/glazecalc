@@ -187,7 +187,7 @@ Label: SG maskasqakuna
 | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- | -------------------------------------------------------------------- |
 | Challpuy | {{SG 1.40}} (5 segundos challpunapaq) {{SG 1.50}}-kama (1 segundo challpunapaq); wasipi chaqrusqa q'apasqa esmaltekunaqa {{SG 1.43–1.45}}-pi aswan allin | Ch'uya {{SG 1.46–1.48}}; llimp'iyuq {{SG 1.61}} | {{SG 1.45}}; sut'uptinqa {{SG 1.43}}-kama llamp'uyachiy q'apachiytaq |
 | Brocha   | {{SG 1.25}} (llamp'u ch'uya) {{SG 1.55}}-kama (yana sut'ichaykuna)                                                                                       | {{SG 1.71–1.81}}                                | Productota qatiy; CMC gum utaq brochapaq mediota llamk'achiy         |
-| Phuspuy  | Mana yupay kanchu; Hopper, Ceramic Arts Networkpaq qillqaspa, ancha aswan llamp'u nin, deflocculantwan (slurryta aswan puriqta ruraq yapana)             | {{SG 1.71}}                                     | Mana iñina yupay kanchu; spray boothllapi phuspuy                    |
+| Phuspuy  | Mana yupay kanchu; Hopper, Ceramic Arts Networkpaq qillqaspa, ancha aswan llamp'u nin, defloculantewan (slurryta aswan puriqta ruraq yapana)             | {{SG 1.71}}                                     | Mana iñina yupay kanchu; spray boothllapi phuspuy                    |
 
 Challpuna esmalteta ñawiwan qhawanapaq, AMACO 5 segundos challpun, Estados Unidospa dime qullqinpa rakhun hina llut'anata maskan. Digitalfire 5 segundos challpusqa probetakunata ruphachin qhawanapaq.
 

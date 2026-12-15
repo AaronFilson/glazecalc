@@ -36,12 +36,12 @@ Inombolo yokuncipha sekukonke yomkhiqizi ithatha ngokuthi kunenani elithile lama
 Table: Amazinga ajwayelekile okumunca amanzi ngesigaba sobumba
 Label: Ukumunca amanzi okujwayelekile ngesigaba sobumba
 
-| Isigaba sobumba     | Ukumunca amanzi okujwayelekile | Okushoyo ekusebenzeni kwezitsha zokudla                           |
-| ------------------- | -----------------------------: | ----------------------------------------------------------------- |
-| I-porcelain         |                         0–0.5% | I-vitrification ephelele, iqine kakhulu, ikhanyela uma incane     |
-| I-stoneware         |                       0.5–2.5% | Yenziwe i-vitrification; ngaphansi kuka-~2% kulungele izinkomishi |
-| I-white earthenware |                          8–15% | Inezimbobo; incike ngokuphelele ku-glaze ephelele engena-crazing  |
-| I-terra cotta       |                          6–15% | Inezimbobo; izitsha zezitshalo nezitsha zokushisa okuphansi       |
+| Isigaba sobumba        | Ukumunca amanzi okujwayelekile | Okushoyo ekusebenzeni kwezitsha zokudla                           |
+| ---------------------- | -----------------------------: | ----------------------------------------------------------------- |
+| I-porcelain            |                         0–0.5% | I-vitrification ephelele, iqine kakhulu, ikhanyela uma incane     |
+| I-stoneware            |                       0.5–2.5% | Yenziwe i-vitrification; ngaphansi kuka-~2% kulungele izinkomishi |
+| I-earthenware emhlophe |                          8–15% | Inezimbobo; incike ngokuphelele ku-glaze ephelele engena-crazing  |
+| I-terra cotta          |                          6–15% | Inezimbobo; izitsha zezitshalo nezitsha zokushisa okuphansi       |
 
 ### Ugibe lobumba lwe-cone 5–10
 

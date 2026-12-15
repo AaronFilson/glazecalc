@@ -725,7 +725,7 @@
       "semi-matte": "manamana-dɔɔnin (semi-matte)",
       "bright": "manamanalen",
       "underfired": "jɛni-dɛsɛlen",
-      "crazed": "fara-misɛnnilen"
+      "crazed": "crazing kɛlen"
     },
     "at": "Nin glaze, SiO₂ {silica} ni Al₂O₃ {alumina} (suma {ratio}), bɛ {region} yɔrɔ la.",
     "inCrazed": "A bɛ yɔrɔ la Stull ka glazew crazing kɛra min na.",
@@ -735,7 +735,7 @@
     "keyPoint": "Pɛɛn: nin glaze.",
     "keyBright": "Pɛɛn-sira: Stull ka glazew tun manamanalen bɛɛ yɔrɔ min na.",
     "keyLimits": "Sira-tigɛlenw ni dibi-da: {name} ka silica ni alumina jɛrɛw.",
-    "keyCrazed": "Sira-tigɛlenw: u fara misɛnniw kɛra yɔrɔ min na.",
+    "keyCrazed": "Sira-tigɛlenw: u crazing kɛra yɔrɔ min na.",
     "note": "Ɲɛminɛlan don, kiriyɛli tɛ. R. T. Stull (Transactions of the American Ceramic Society, 1912) ye jɛnili kɛ cone 11 ɲɔgɔn la ni fluxw sigilen bɛ 0.3 K₂O ani 0.7 CaO la; flux wɛrɛw ni jɛnili wɛrɛw bɛ yɔrɔw ladon, ani glaze min manamanabali don dɔrɔn barisa a ma jɛni ka bɔ a la, o bɛ se ka jira i n’a fɔ manamanalen halibi. Yɔrɔw bɛ i n’a fɔ Glazy b’u ja cogo min na."
   },
   "slurry": {

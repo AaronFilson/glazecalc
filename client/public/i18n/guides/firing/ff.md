@@ -19,11 +19,11 @@ Limooje kooneeji ina njaha gila 022, ɓurɗo buubde, haa 42. Zero yeeso ina maan
 Table: Keeri gulol koowaaɗi, ngam kooneeji darorooji e hoore mum en e {{108 °F/h; 60 °C/h}}
 Label: Firing ranges
 
-| Keeri          | Kooneeji |                       Nguleeki | Kuutoragol koowangol                          |
-| -------------- | -------- | -----------------------------: | --------------------------------------------- |
-| Gulol les      | 06–04    |  {{1828–1945 °F; 998–1063 °C}} | Émailuuji faïence (earthenware); bisque       |
-| Gulol hakkunde | 5–6      | {{2167–2232 °F; 1186–1222 °C}} | Grès e porselen e four kuuraa                 |
-| Gulol toowngol | 9–10     | {{2300–2345 °F; 1260–1285 °C}} | Ko ɓuri heewde ko grès e porselen e four gaas |
+| Keeri          | Kooneeji |                       Nguleeki | Kuutoragol koowangol                            |
+| -------------- | -------- | -----------------------------: | ----------------------------------------------- |
+| Gulol les      | 06–04    |  {{1828–1945 °F; 998–1063 °C}} | Émailuuji faïence (earthenware); bisque         |
+| Gulol hakkunde | 5–6      | {{2167–2232 °F; 1186–1222 °C}} | Grès e porcelaine e four kuuraa                 |
+| Gulol toowngol | 9–10     | {{2300–2345 °F; 1260–1285 °C}} | Ko ɓuri heewde ko grès e porcelaine e four gaas |
 
 Yeeyooɓe to UK, Orop, Ostarali e Nuwel Selannde ina keewi hokkude nguleeki e °C wonaa koon: yiytu koon ɓurɗo ɓadtindaade e taabal les ngal, tabitina ɗum e koon seede. Kooneeji Seger e Staffordshire, doggi Orop kiiɗɗi ɗii, potaani sikkireede ina njogii limooje goote e Orton, ko ɗum waɗi ngal ballitowel ina huutoroo kooneeji Orton.
 
@@ -177,7 +177,7 @@ Kooneeji mawɗi ina cokli **palak** (jogorɗo hebinooɗo) walla **tappol** loope
 
 ### No gollortoo
 
-Tuubiyel porselen ina naata e nder four. E joofnirde mum, koon tokooso walla baaru ina lelii e dow ballitooje njamndi ɗiɗi, les **sawru nantoowo** ({{en: sensing rod}}) yirlotoondu hono balansoore. Yaasi four oo, joofnirde sawru ndee woɗɗunde ina jogii teddeendi e kuufoyel. Nde koon oo ɗigginii tuurii haa fotde 90°, sawru nduu ina jippoo haa heewa ngam woppude teddeendi ndii, teddeendi ndii ina yana, kadi kuuraa fayde e elemaaji ɗii ina taƴee.
+Tuubiyel porcelaine ina naata e nder four. E joofnirde mum, koon tokooso walla baaru ina lelii e dow ballitooje njamndi ɗiɗi, les **sawru nantoowo** ({{en: sensing rod}}) yirlotoondu hono balansoore. Yaasi four oo, joofnirde sawru ndee woɗɗunde ina jogii teddeendi e kuufoyel. Nde koon oo ɗigginii tuurii haa fotde 90°, sawru nduu ina jippoo haa heewa ngam woppude teddeendi ndii, teddeendi ndii ina yana, kadi kuuraa fayde e elemaaji ɗii ina taƴee.
 
 Kooneeji tokoosi e baaruuji « ina ndokka safrooɓe nguleeki potndi ». Orton ina teskoo wonde puɗɗotooɓe heewɓe ina cuɓoo baaruuji, sabu mbaadi mum en potndi ina hoyna waɗde ɗi no gootum sahaa fof. Koon tokooso ina ceewa, ko ɗum waɗi to jooɗii ina teeŋti: so geɗel mum cewngel woni les sawru nduu four oo ina udditoo ina buubi, so geɗel mum tekkungel ina wuli, mbaydi « haa 1/2 koon ».
 
@@ -193,7 +193,7 @@ Tuugnorɗe ina luurdi. Dawson, baɗnooɗo sitter oo, ina wiya huutoro limoore wo
 Laawol Dawson, ngol huutortee kadi e ƴeewndo ko adii kala gulol:
 
 1. Uddit kala buutoŋaaji. Ƴeewto so sawru nantoowo nduu ina diwa no weebi, jooɗii e hakkunde tuubiyel ngel, kadi tuuraaki walla ñaañaaka. So ina leeli, Dawson ina wiya lomtina tuubiyel ngel e moɓɓondiral mum.
-2. Boroosu cuurel ɓuttuɗo e **kiln wash** gulol toowngol (cuurel kaɗoowel geɗel ɓolwuɗo ɗakkude) e ballitooje koon ɗee e sawru nduu to ngol memata koon oo. Woto waɗ wash e koon oo walla tuubiyel porselen ngel hay sahaa.
+2. Boroosu cuurel ɓuttuɗo e **kiln wash** gulol toowngol (cuurel kaɗoowel geɗel ɓolwuɗo ɗakkude) e ballitooje koon ɗee e sawru nduu to ngol memata koon oo. Woto waɗ wash e koon oo walla tuubiyel porcelaine ngel hay sahaa.
 3. Loow etaajeruuji e kaake ko famɗi fof 1 in (25 mm) dow walla les tuubiyel ngel, ngam hoto hay huunde memde, yande e dow walla faddude ngel.
 4. Ɓam teddeendi ndii, ɓooy kuufoyel ngel les e dow jaɓɓorgo, lel koon oo walla baaru oo e dow ballitooje ɗee tawa ina fawii e paltol njamndi ngol, no deftere sitter maa hollirta, e mbaadi gootiri sahaa fof. Ƴeewto ɗum kadi ko adii nde udataa kuufre oo: « KOON WALLA BAARU WAƊAAƊO NO FOTAANI INAA WAAWI ADDANDE GULOL ƁURTUNGOL. »
 5. Teel saawirgal keerol ngal ({{en: limit timer}}), ñukku paltol ngol haa udditoo. Jogoro four oo ina fotti e nokku les teddeendi ndii ina laaɓi, ngam teddeendi ndii waawa yande.
@@ -465,7 +465,7 @@ Gulol émail ina ɓolwa émail oo haa laatoo weero e bisque oo. Ko ɓuri heewde 
 ### Loowde ngam gulol émail
 
 - Kaake émailaaɗe potaani memondirde walla memde mahol ngol: woppu fotde ½ in (13 mm).
-- Jogoro émail oo yaasi koyngal ngal (**dry-footing**), walla waɗ kaake gulol les e dow **stilts**, darnooje tokoose jogiiɗe toɓɓe. Grès e porselen potaani daraade e stilts, naatotooɗi heen e ngool nguleeki; huutoro kiln wash gulol toowngol walla njaareendi silis wonaa ɗuum.
+- Jogoro émail oo yaasi koyngal ngal (**dry-footing**), walla waɗ kaake gulol les e dow **stilts**, darnooje tokoose jogiiɗe toɓɓe. Grès e porcelaine potaani daraade e stilts, naatotooɗi heen e ngool nguleeki; huutoro kiln wash gulol toowngol walla njaareendi silis wonaa ɗuum.
 - Woppu ko famɗi fof 1 in (25 mm) hakkunde seraaji etaajeruuji ɗii e mahol ngol walla sitter oo.
 
 ### Taskaramuuji kompiiter

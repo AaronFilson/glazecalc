@@ -23,7 +23,7 @@ Mpo na **mbɛki ya ezipeli mpe ba-théières**, meka bonene ya kati ya monɔkɔ 
 
 ### Komeka barre na yo moko ya bokɛmi (SHAB)
 
-Motuya ya bokɛmi mobimba ya mosali ekanisaka motuya mɔkɔ ya mai, ndenge mɔkɔ ya kosala mpe cône mɔkɔ. Kosala na tour ebendaka biteni ya mabele na nzela ya kobaluka; mbɛki oyo ebimisami na machine to esopami na moule ekoki kokɛma ndenge ekeseni na bolai mpe na bonene. Mpo na komeka bokɛmi na yo moko ya atelie:
+Motuya ya bokɛmi mobimba ya mosali ekanisaka motuya mɔkɔ ya mai, ndenge mɔkɔ ya kosala mpe cône mɔkɔ. Kosala na tour ebendaka biteni ya mabele na nzela ya kobaluka; mbɛki oyo esalami na extrusion to esopami na moule ekoki kokɛma ndenge ekeseni na bolai mpe na bonene. Mpo na komeka bokɛmi na yo moko ya atelie:
 
 1. Bongisa barre ya lolenge mɔkɔ mpe tya bilembo mibale ya polele oyo ekabwani mpenza na **100 mm** ntango mabele ezali makasi kasi ya mwa mai to ya pɛtɛɛ.
 2. Meka kati na bilembo ntango ekauki nyɔnsɔ (`drying shrinkage = (wet - dry) / wet * 100`).

@@ -350,7 +350,7 @@ Label: Defects
 | Crawling  | Bisque ina jogii punndi, walla cuurel tekkungel fecci | Laaɓtin bisque oo; cuurel ɓurngel ɓuttude          |
 | Pinholes  | Buulol henndu ngol udditaaki                          | Dartagol e dow gulol ngol; cuurel ɓurngel ɓuttude  |
 
-[Fottugol émail e ayibuuji](/guides/glazing-basics#fit-and-defects) ina faamnina heen gooto fof, e ƴeewndo ndiyam galaas ngam crazing. Woto huutoro kaake jogiiɗe crazing walla shivering ngam nguura walla njaraa.
+[Fottugol émail e ayibuuji](/guides/glazing-basics#fit-and-defects) ina faamnina heen gooto fof, e ƴeewndo ndiyam glaas ngam crazing. Woto huutoro kaake jogiiɗe crazing walla shivering ngam nguura walla njaraa.
 
 ::food-limits
 

@@ -39,7 +39,79 @@
     "dryingShrinkage": "Biçûkbûna hişkbûnê",
     "firingShrinkage": "Biçûkbûna pêjandinê",
     "totalShrinkage": "Biçûkbûna tevahî",
-    "absorption": "Mijandina avê"
+    "absorption": "Mijandina avê",
+    "firedAtCone": "Pêjandî li konî",
+    "waterOfPlasticity": "Ava şiklgiriyê",
+    "finer1um": "Ji 1 µm hûrtir",
+    "finer2um": "Ji 2 µm hûrtir",
+    "mesh": "Mezinahiya perçeyan",
+    "dryStrength": "Hêza piştî hişkbûnê",
+    "density": "Tîrbûna madeyên hişk",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terakota an firaxên heriyê yên sor",
+    "whiteEarthenware": "Firaxên heriyê yên spî",
+    "stoneware": "Stoneware",
+    "porcelain": "Porselen",
+    "flameware": "Firaxên li ser agir",
+    "sculptureOrRaku": "Peykersazî an rakû",
+    "paperClay": "Heriya kaxezî"
+  },
+  "forming": {
+    "throwing": "Çêkirina li ser çerxê",
+    "handbuilding": "Çêkirina bi destan",
+    "casting": "Rijandina heriya avî di qalibê de",
+    "pressing": "Pêlêkirina di qalibê de",
+    "jiggering": "Çêkirina bi jigger an jolly",
+    "extruding": "Derxistina bi ekstruderê",
+    "sculpture": "Peykersazî"
+  },
+  "kinds": {
+    "clayBody": "Laşê heriyê",
+    "slip": "Heriya avî",
+    "engobe": "Engob",
+    "castingSlip": "Heriya avî ya qalibê",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g ji bo 100 g hişk",
+    "wet": "% ji heriya şil"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay (heriya plastîk)",
+    "kaolin": "Kaolîn",
+    "fireClay": "Heriya berxwedêrê germê (fire clay)",
+    "stonewareClay": "Heriya stoneware",
+    "earthenwareClay": "Heriya firaxên heriyê an heriya sor",
+    "plasticizer": "Bentonît an plastîkkereke din",
+    "feldspar": "Feldspar",
+    "nephelineSyenite": "Nefelîn siyenît",
+    "silica": "Sîlîka",
+    "talc": "Talk",
+    "wollastonite": "Wolastonît",
+    "grog": "Şamot an molokît",
+    "refractory": "Kiyanît, pîrofîlît an madeya berxwedêrê germê",
+    "deflocculant": "Deflokûlant",
+    "flocculant": "Flokûlant",
+    "other": "Yên din"
+  },
+  "fitTests": {
+    "iwct": "Ji 300 °F ber bi ava qeşayî (IWCT)",
+    "bwiw": "Ji ava kelandî ber bi ava qeşayî (BWIW)",
+    "pressure": "Beroşa zextê an otoklav",
+    "gbbt": "Ceribandina xwarbûna glaze û laş (GBBT)",
+    "other": "Ceribandineke din"
+  },
+  "fitResults": {
+    "passed": "Derbasbûyî",
+    "crazed": "Bi qelşên hûr",
+    "shivered": "Qepaxbûyî"
+  },
+  "summary": {
+    "shrinkage": "biçûkbûn {value}%",
+    "absorption": "mijandina avê {value}%"
   },
   "materialSheet": {
     "heading": "Taybetmendiyên fîzîkî (pelê daneyên herî / mîneralê)",
@@ -89,7 +161,8 @@
     "compareBtn": "Bide ber hev",
     "comparing": "Tê berawirdkirin",
     "removeCompare": "{name} ji berawirdkirinê rake",
-    "catalogHeading": "Li hemû {count} heriyan li gorî pola laşê heriyê bigere"
+    "catalogHeading": "Li hemû {count} heriyan li gorî pola laşê heriyê bigere",
+    "otherClass": "Yên din"
   },
   "info": {
     "overviewHeading": "Pêşdîtin",
@@ -201,11 +274,11 @@
     "deformation": "Deformasyon",
     "slipHeading": "Giraniya taybet a heriya avî ya qalibê",
     "slipHelp": "Di navbera SG ya armanc a heriya avî ya qalibê û ava ji bo her 100 g heriya hişk de veguherînin.",
-    "targetSg": "SG ya armanc a heriya avî",
+    "targetSg": "SG ya armanc a heriya avî ya qalibê",
     "solidsSg": "SG ya madeyên hişk ên heriyê",
     "waterPer100": "Av ji bo 100 g hişk (g)",
     "waterNeeded": "Nêzîkî ava pêwîst",
-    "sgFromWater": "SG ya texmînkirî ya heriya avî",
+    "sgFromWater": "SG ya texmînkirî ya heriya avî ya qalibê",
     "castingRange": "Navbera tîpîk a SG ya heriya avî ya qalibê: {min}–{max}",
     "ctaText": "Vê şivika ceribandinê tomar bikin da ku xêza camîbûna heriya xwe li seranserê konî û pêjandinan bişopînin.",
     "ctaButton": "Şivika ceribandinê li heriyên min tomar bike",
@@ -271,7 +344,7 @@
     "waterAmount": "Av (%)",
     "waterBasis": "Bingehê avê",
     "sgTarget": "SG ya armanc",
-    "addSlipStep": "Gava deflokûlasyon / heriya avî zêde bike",
+    "addSlipStep": "Gava deflokûlasyon / heriya avî ya qalibê zêde bike",
     "stepDate": "Dîrok",
     "stepDefloc": "Deflokûlant",
     "stepWater": "Ava lêzêdekirî",
@@ -286,7 +359,8 @@
     "saveFailed": "Ev herî nehat tomarkirin.",
     "trashed": "Herî şandin Çopê.",
     "deleteFailed": "Ev herî nehat şandin Çopê.",
-    "unsavedConfirm": "Guhertinên we yên netomarkirî li ser vê heriyê hene. Bê tomarkirin derkevin?"
+    "unsavedConfirm": "Guhertinên we yên netomarkirî li ser vê heriyê hene. Bê tomarkirin derkevin?",
+    "standardClay": "{name} (standard)"
   },
   "shared": {
     "kicker": "Laşê heriyê yê parvekirî",

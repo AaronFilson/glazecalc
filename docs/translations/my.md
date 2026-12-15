@@ -184,3 +184,31 @@ All rows marked **No source** / **Native check** should be reviewed by a Myanmar
 - **မီးဖို (`kiln`) vs မီးဖိုချောင် (`kitchen`):** `မီးဖို` is kiln/furnace; keep `မီးဖိုချောင်` clearly distinct for kitchen.
 - **No `one` plural branch:** `Intl.PluralRules('my')` has `other` only.
 - **No Myanmar digits `၀–၉` in `.json`/`.md`:** Always write ASCII `0–9` and `.`.
+
+## Clay labels (2026-12)
+
+| English                                    | မြန်မာဘာသာ                              | Note                                                                                                                    |
+| ------------------------------------------ | -------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| terra cotta, red earthenware               | မြေနီထည်; အနီရောင် အတ်သန်ဝဲ                   | Body class; terra cotta as the clay guide's table. Native check.                                                        |
+| white earthenware                          | အဖြူရောင် အတ်သန်ဝဲ                          | Body class, as the clay guide's table.                                                                                  |
+| flameware                                  | မီးခံအိုးခွက်                                | Body class, as records/my.json. မီးခံ is also fire clay and refractory. Native check.                                     |
+| sculpture, raku                            | ပန်းပု; raku                             | As records/my.json.                                                                                                     |
+| paper clay                                 | စက္ကူရော ရွှံ့စေး                            | Body class. No source.                                                                                                  |
+| throwing                                   | အိုးထိန်းစက်ပေါ်တွင် လှည့်ခြင်း                    | Forming method. အိုးထိန်းစက် (potter's wheel) as regions/my.json; လှည့်ခြင်း as the clay file. Not စက်ဘီး (bicycle). Native check. |
+| handbuilding, pressing                     | လက်ဖြင့် ပုံသွင်းခြင်း; ဖိ၍ ပုံသွင်းခြင်း            | Forming methods. No source.                                                                                             |
+| slip casting, casting slip                 | ရွှံ့ရည်ဖြင့် ပုံလောင်းခြင်း; ပုံလောင်းရွှံ့ရည်           | ပုံလောင်း and ရွှံ့ရည် (slip) as the clay file and guide.                                                                       |
+| jiggering, jollying                        | လှည့်ပုံစံခွက်ဖြင့် ပုံသွင်းခြင်း                     | Forming on a turning mould; one term for both, no English gloss (it shows as a badge). No source.                       |
+| extruding                                  | ညှစ်ထုတ်ခြင်း                               | As the clay guide and records.                                                                                          |
+| engobe, terra sigillata                    | အန်ဂုတ်; Terra sigillata                  | Engobe as the clay file. No source.                                                                                     |
+| fire clay                                  | မီးခံရွှံ့စေး                                | Material class, and the records. Native check.                                                                          |
+| stoneware clay, earthenware clay, red clay | စတုန်းဝဲ ရွှံ့စေး; အတ်သန်ဝဲ ရွှံ့စေး; ရွှံ့စေးနီ          | Material classes. Native check.                                                                                         |
+| plasticizer                                | ပျော့ပျောင်းကူပစ္စည်း                       | As records/my.json.                                                                                                     |
+| grog, molochite                            | ဂရော့; molochite                        | Grog as `fields.grog`; molochite is a trade name.                                                                       |
+| kyanite, pyrophyllite, refractory          | kyanite; pyrophyllite; မီးခံပစ္စည်း        | Minerals in Latin, as records; မီးခံ as records' refractory bodies.                                                       |
+| particle size, finer than 1 µm             | အမှုန်အရွယ်အစား; 1 µm ထက် ပိုနုသော အမှုန်          | As records/my.json.                                                                                                     |
+| dry strength                               | အခြောက် ခိုင်ခံ့မှု                            | Data-sheet heading, as `materialSheet.density`'s အခြောက်. Native check.                                                  |
+| density of the solids                      | အစိုင်အခဲ၏ သိပ်သည်းဆ                          | Data-sheet heading (g/cm³); အစိုင်အခဲ as `vitrification.solidsSg`.                                                          |
+| boiling water, ice water                   | ရေဆူ; ရေခဲရေ                             | Fit tests, as the clay guide. IWCT, BWIW, GBBT kept.                                                                    |
+| pressure cooker, autoclave                 | ဖိအားအိုး; autoclave                      | No source.                                                                                                              |
+| glaze-body bend test (GBBT)                | စဉ့်နှင့် ကိုယ်ထည် ကွေးမှု စမ်းသပ်မှု (GBBT)           | ကွေးမှု as the clay file's Bow.                                                                                            |
+| fit result: passed, crazed, shivered       | အောင်မြင်သည်; အက်ကွဲကြောင်းငယ်ဖြစ်သည်; အဖတ်လိုက်ကွာသည် | As the clay guide's results.                                                                                            |

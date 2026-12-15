@@ -39,7 +39,79 @@
     "dryingShrinkage": "Skupljanje pri sušenju",
     "firingShrinkage": "Skupljanje pri pečenju",
     "totalShrinkage": "Ukupno skupljanje",
-    "absorption": "Upijanje vode"
+    "absorption": "Upijanje vode",
+    "firedAtCone": "Pečeno na kupi",
+    "waterOfPlasticity": "Voda plastičnosti",
+    "finer1um": "Čestice manje od 1 µm",
+    "finer2um": "Čestice manje od 2 µm",
+    "mesh": "Veličina čestica",
+    "dryStrength": "Čvrstoća u suvom stanju",
+    "density": "Gustina čvrstih čestica",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terakota ili crvena zemljana keramika",
+    "whiteEarthenware": "Bela zemljana keramika",
+    "stoneware": "Kamenina",
+    "porcelain": "Porcelan",
+    "flameware": "Keramika otporna na plamen",
+    "sculptureOrRaku": "Masa za skulpturu ili raku",
+    "paperClay": "Papirna glina"
+  },
+  "forming": {
+    "throwing": "Izvlačenje na točku",
+    "handbuilding": "Ručno oblikovanje",
+    "casting": "Livenje u kalupe",
+    "pressing": "Presovanje",
+    "jiggering": "Oblikovanje šablonom",
+    "extruding": "Ekstrudiranje",
+    "sculpture": "Vajanje"
+  },
+  "kinds": {
+    "clayBody": "Keramička masa",
+    "slip": "Šliker",
+    "engobe": "Engoba",
+    "castingSlip": "Šliker za livenje",
+    "terraSigillata": "Tera sigilata"
+  },
+  "waterBases": {
+    "dry": "g na 100 g suve mase",
+    "wet": "% mokre gline"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Vatrostalna glina",
+    "stonewareClay": "Glina za kameninu",
+    "earthenwareClay": "Glina za zemljanu keramiku ili crvena glina",
+    "plasticizer": "Bentonit ili drugi plastifikator",
+    "feldspar": "Feldspat",
+    "nephelineSyenite": "Nefelinski sijenit",
+    "silica": "Kvarc",
+    "talc": "Talk",
+    "wollastonite": "Volastonit",
+    "grog": "Šamot ili Molochite",
+    "refractory": "Kijanit, pirofilit ili vatrostalna sirovina",
+    "deflocculant": "Deflokulant",
+    "flocculant": "Flokulant",
+    "other": "Ostalo"
+  },
+  "fitTests": {
+    "iwct": "Sa 300 °F u ledenu vodu (IWCT)",
+    "bwiw": "Iz ključale u ledenu vodu (BWIW)",
+    "pressure": "Ekspres lonac ili autoklav",
+    "gbbt": "Test savijanja glazure i mase (GBBT)",
+    "other": "Drugi test"
+  },
+  "fitResults": {
+    "passed": "Uspešno",
+    "crazed": "Pucanje glazure",
+    "shivered": "Ljuštenje glazure"
+  },
+  "summary": {
+    "shrinkage": "skupljanje {value} %",
+    "absorption": "upijanje {value} %"
   },
   "materialSheet": {
     "heading": "Fizička svojstva (tehnički list gline / minerala)",
@@ -89,7 +161,8 @@
     "compareBtn": "Uporedi",
     "comparing": "U poređenju",
     "removeCompare": "Ukloni {name} iz poređenja",
-    "catalogHeading": "Pregledajte svih {count} glina po klasi mase"
+    "catalogHeading": "Pregledajte svih {count} glina po klasi mase",
+    "otherClass": "Ostalo"
   },
   "info": {
     "overviewHeading": "Pregled",
@@ -286,7 +359,8 @@
     "saveFailed": "Ova glina nije mogla biti sačuvana.",
     "trashed": "Glina je premeštena u Korpu za otpatke.",
     "deleteFailed": "Ova glina nije mogla biti premeštena u Korpu za otpatke.",
-    "unsavedConfirm": "Imate nesačuvane izmene ove gline. Napustiti bez čuvanja?"
+    "unsavedConfirm": "Imate nesačuvane izmene ove gline. Napustiti bez čuvanja?",
+    "standardClay": "{name} (standardna)"
   },
   "shared": {
     "kicker": "Podeljena keramička masa",

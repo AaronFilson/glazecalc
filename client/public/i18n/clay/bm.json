@@ -39,7 +39,79 @@
     "dryingShrinkage": "Jali dɔgɔyali",
     "firingShrinkage": "Jɛnili dɔgɔyali",
     "totalShrinkage": "Dɔgɔyali bɛɛ lajɛlen",
-    "absorption": "Ji minni"
+    "absorption": "Ji minni",
+    "firedAtCone": "Jɛnilen cone na",
+    "waterOfPlasticity": "Nɔgɔya ji",
+    "finer1um": "Kisɛw minnu ka misɛn ni 1 µm ye",
+    "finer2um": "Kisɛw minnu ka misɛn ni 2 µm ye",
+    "mesh": "Kisɛ bonya",
+    "dryStrength": "Jalen barika",
+    "density": "Fɛn jalenw tɛliya",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terra cotta walima earthenware bilenman",
+    "whiteEarthenware": "Earthenware jɛman",
+    "stoneware": "Stoneware",
+    "porcelain": "Porcelain",
+    "flameware": "Tasuma-minɛn",
+    "sculptureOrRaku": "Ja-dilan walima raku",
+    "paperClay": "Papiye bɔgɔ"
+  },
+  "forming": {
+    "throwing": "Bɔgɔ muruli",
+    "handbuilding": "Bolo la dilanni",
+    "casting": "Bɔgɔji bɔnni",
+    "pressing": "Bɔgɔ digili",
+    "jiggering": "Jiggering walima jollying",
+    "extruding": "Bɔgɔ bɔli masini fɛ",
+    "sculpture": "Ja-dilan"
+  },
+  "kinds": {
+    "clayBody": "Bɔgɔ sɛbɛ",
+    "slip": "Slip",
+    "engobe": "Engobe",
+    "castingSlip": "Casting slip",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g 100 g jalen kɔnɔ",
+    "wet": "% bɔgɔ kɛnɛ kɔnɔ"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Fire clay",
+    "stonewareClay": "Stoneware bɔgɔ",
+    "earthenwareClay": "Earthenware bɔgɔ walima bɔgɔ bilenman",
+    "plasticizer": "Bentonite walima plasticizer wɛrɛ",
+    "feldspar": "Feldspar",
+    "nephelineSyenite": "Nepheline syenite",
+    "silica": "Silica",
+    "talc": "Talc",
+    "wollastonite": "Wollastonite",
+    "grog": "Grog walima molochite",
+    "refractory": "Kyanite, pyrophyllite walima tasuma-muɲubaga wɛrɛ",
+    "deflocculant": "Deflocculant",
+    "flocculant": "Flocculant",
+    "other": "Wɛrɛw"
+  },
+  "fitTests": {
+    "iwct": "Ka bɔ 300 °F fo ji-galasi (IWCT)",
+    "bwiw": "Ka bɔ ji-wulilen fo ji-galasi (BWIW)",
+    "pressure": "Pressure cooker (cocotte-minute) walima autoclave",
+    "gbbt": "Glaze ni bɔgɔ kuruli kɔrɔbɔli (GBBT)",
+    "other": "Kɔrɔbɔli wɛrɛ"
+  },
+  "fitResults": {
+    "passed": "A bɛnna",
+    "crazed": "A ye crazing kɛ",
+    "shivered": "A ye shivering kɛ"
+  },
+  "summary": {
+    "shrinkage": "dɔgɔyali {value}%",
+    "absorption": "ji minni {value}%"
   },
   "materialSheet": {
     "heading": "Fari taabolow (bɔgɔ / kabakurun kunnafonisɛbɛn)",
@@ -89,7 +161,8 @@
     "compareBtn": "U suma ɲɔgɔn na",
     "comparing": "A bɛ suma",
     "removeCompare": "{name} bɔ sumali la",
-    "catalogHeading": "Bɔgɔ {count} bɛɛ lajɛ bɔgɔ sɛbɛ suguya fɛ"
+    "catalogHeading": "Bɔgɔ {count} bɛɛ lajɛ bɔgɔ sɛbɛ suguya fɛ",
+    "otherClass": "Wɛrɛw"
   },
   "info": {
     "overviewHeading": "Kɛnɛkɔrɔ lajɛli",
@@ -286,7 +359,8 @@
     "saveFailed": "Ma se ka nin bɔgɔ mara.",
     "trashed": "Bɔgɔ taara Ɲamanmara la.",
     "deleteFailed": "Ma se ka nin bɔgɔ taa Ɲamanmara la.",
-    "unsavedConfirm": "Falenni marabaliw b’i fɛ nin bɔgɔ kan. Ka bɔ marali kɔ wa?"
+    "unsavedConfirm": "Falenni marabaliw b’i fɛ nin bɔgɔ kan. Ka bɔ marali kɔ wa?",
+    "standardClay": "{name} (gansan)"
   },
   "shared": {
     "kicker": "Bɔgɔ sɛbɛ tilalen",
@@ -326,11 +400,11 @@
   "blends": {
     "modeLabel": "Mun bɛ ɲagami",
     "modeGlazes": "Glazew",
-    "modeClays": "Bɔgɔw ni bɔgɔjiw",
+    "modeClays": "Bɔgɔw ni slipw",
     "backToClays": "Kɔsegi bɔgɔw ma",
-    "needTwoClays": "Bɔgɔ walima bɔgɔji fila mara a dɔgɔyalenba la minnu bɛ ni baarakɛminɛn kɛcogow ye walasa ka sira, fila-fila walima saba-saba ɲagami jɔ.",
+    "needTwoClays": "Bɔgɔ walima slip fila mara a dɔgɔyalenba la minnu bɛ ni baarakɛminɛn kɛcogow ye walasa ka sira, fila-fila walima saba-saba ɲagami jɔ.",
     "openClays": "Taa n ka bɔgɔw la",
-    "chooseClay": "Bɔgɔ walima bɔgɔji dɔ sugandi",
+    "chooseClay": "Bɔgɔ walima slip dɔ sugandi",
     "chemistryHeading": "Bɔgɔ sɛbɛ simi bɔgɔkuru kelen-kelen bɛɛ ye",
     "plasticCol": "Nɔgɔman"
   },

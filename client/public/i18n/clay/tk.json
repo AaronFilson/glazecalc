@@ -39,7 +39,79 @@
     "dryingShrinkage": "Guratma kiçelmesi",
     "firingShrinkage": "Bişiriş kiçelmesi",
     "totalShrinkage": "Umumy kiçelme",
-    "absorption": "Suw siňdiriş"
+    "absorption": "Suw siňdiriş",
+    "firedAtCone": "Bişirilen konus",
+    "waterOfPlasticity": "Maýyşgaklyk suwy",
+    "finer1um": "1 µm-den inçe",
+    "finer2um": "2 µm-den inçe",
+    "mesh": "Bölejikleriň ululygy",
+    "dryStrength": "Gury berklik",
+    "density": "Gaty maddanyň dykyzlygy",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terrakota ýa-da gyzyl pes temperaturaly keramika",
+    "whiteEarthenware": "Ak pes temperaturaly keramika",
+    "stoneware": "Daş keramika",
+    "porcelain": "Farfor",
+    "flameware": "Oda goýulýan gap-gaç",
+    "sculptureOrRaku": "Heýkeltaraşlyk ýa-da raku",
+    "paperClay": "Kagyzly toýun"
+  },
+  "forming": {
+    "throwing": "Küýzegär çarhynda ýasamak",
+    "handbuilding": "El bilen ýasamak",
+    "casting": "Suwuk toýny galyba guýmak",
+    "pressing": "Galyba basyp ýasamak",
+    "jiggering": "Aýlanýan galypda şablon bilen ýasamak",
+    "extruding": "Ekstruziýa bilen ýasamak",
+    "sculpture": "Heýkeltaraşlyk"
+  },
+  "kinds": {
+    "clayBody": "Keramiki massa",
+    "slip": "Suwuk toýun",
+    "engobe": "Angob",
+    "castingSlip": "Guýma üçin suwuk toýun",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g/100 g gury toýun",
+    "wet": "Çyg toýnuň %-i"
+  },
+  "materialClasses": {
+    "ballClay": "Ýagly toýun (ball clay)",
+    "kaolin": "Kaolin",
+    "fireClay": "Oda çydamly toýun",
+    "stonewareClay": "Daş keramika toýny",
+    "earthenwareClay": "Pes temperaturaly keramika toýny ýa-da gyzyl toýun",
+    "plasticizer": "Bentonit ýa-da başga maýyşgaklandyryjy",
+    "feldspar": "Dala şpaty",
+    "nephelineSyenite": "Nefelin siýenit",
+    "silica": "Kremniý dioksidi",
+    "talc": "Talk",
+    "wollastonite": "Wollastonit",
+    "grog": "Şamot ýa-da molohit",
+    "refractory": "Kianit, pirofillit ýa-da oda çydamly material",
+    "deflocculant": "Suwuklandyryjy",
+    "flocculant": "Galyňlaşdyryjy",
+    "other": "Başga"
+  },
+  "fitTests": {
+    "iwct": "300 °F temperaturadan buzly suwa (IWCT)",
+    "bwiw": "Gaýnag suwdan buzly suwa (BWIW)",
+    "pressure": "Basyşly gazan ýa-da awtoklaw",
+    "gbbt": "Syrça-massa egilme synagy (GBBT)",
+    "other": "Başga synag"
+  },
+  "fitResults": {
+    "passed": "Synagdan geçdi",
+    "crazed": "Jaýryk atdy",
+    "shivered": "Gyralardan gopdy"
+  },
+  "summary": {
+    "shrinkage": "kiçelme {value} %",
+    "absorption": "suw siňdiriş {value} %"
   },
   "materialSheet": {
     "heading": "Fiziki häsiýetler (toýun / mineral maglumat sahypasy)",
@@ -89,7 +161,8 @@
     "compareBtn": "Deňeşdir",
     "comparing": "Deňeşdirilýär",
     "removeCompare": "«{name}» toýny deňeşdirmeden aýyr",
-    "catalogHeading": "Ähli {count} toýny massanyň klasy boýunça gözden geçiriň"
+    "catalogHeading": "Ähli {count} toýny massanyň klasy boýunça gözden geçiriň",
+    "otherClass": "Beýlekiler"
   },
   "info": {
     "overviewHeading": "Umumy maglumat",
@@ -172,7 +245,7 @@
   },
   "vitrification": {
     "title": "Aýnalaşma, suw siňdiriş we SHAB synag çybygy kalkulýatory",
-    "lead": "Bişen keramiki massanyň içgi gap-gaçlary üçin ýeterlik aýnalaşandygyny 2 agramly gaýnatma synagy, doly ASTM C373 synag çybygy hasaplamasy we guýma suwuk toýun udel agramy bilen barlaň.",
+    "lead": "Bişen keramiki massanyň içgi gap-gaçlary üçin ýeterlik aýnalaşandygyny 2 agramly gaýnatma synagy, doly ASTM C373 synag çybygy hasaplamasy we guýma üçin suwuk toýun udel agramy bilen barlaň.",
     "boilHeading": "Çalt 2 agramly gaýnatma synagy",
     "boilHelp": "Gury syrçasyz bişen bölegi çekiň, 2 sagat gaýnadyň (ýa-da 1 sagat gaýnadyp suwda sowadyň), üstüni çygly esgi bilen süpüriň we gaýtadan çekiň.",
     "dryWeight": "Bişen gury agramy (g)",
@@ -199,14 +272,14 @@
     "porosity": "Görünýän öýjüklilik",
     "bulkDensity": "Göwrüm dykyzlygy",
     "deformation": "Deformasiýa",
-    "slipHeading": "Guýma suwuk toýnuň udel agramy",
-    "slipHelp": "Maksat guýma suwuk toýun udel agramy bilen 100 g gury toýna düşýän suw mukdarynyň arasynda öwrüň.",
-    "targetSg": "Maksat suwuk toýun udel agramy",
+    "slipHeading": "Guýma üçin suwuk toýnuň udel agramy",
+    "slipHelp": "Guýma üçin suwuk toýnuň maksat udel agramy bilen 100 g gury toýna düşýän suw mukdarynyň arasynda öwrüň.",
+    "targetSg": "Guýma üçin suwuk toýnuň maksat udel agramy",
     "solidsSg": "Gury toýun bölejikleriniň udel agramy",
     "waterPer100": "100 g gury toýna suw (g)",
     "waterNeeded": "Takmynan gerek suw",
-    "sgFromWater": "Çaklanylýan udel agram",
-    "castingRange": "Adaty guýma suwuk toýun udel agram aralygy: {min}–{max}",
+    "sgFromWater": "Guýma üçin suwuk toýnuň çaklanylýan udel agramy",
+    "castingRange": "Guýma üçin suwuk toýnuň adaty udel agram aralygy: {min}–{max}",
     "ctaText": "Toýnuňyzyň konuslar we bişirişler boýunça aýnalaşma egrisini yzarlamak üçin bu synag çybygyny ýatda saklaň.",
     "ctaButton": "Synag çybygyny toýunlaryma ýatda sakla",
     "defaultClayName": "Ussahana synag toýny"
@@ -271,7 +344,7 @@
     "waterAmount": "Suw (%)",
     "waterBasis": "Suw esasy",
     "sgTarget": "Maksat udel agram",
-    "addSlipStep": "Deflokulýasiýa / suwuk toýun ädimini goş",
+    "addSlipStep": "Deflokulýasiýa / guýma üçin suwuk toýun ädimini goş",
     "stepDate": "Sene",
     "stepDefloc": "Suwuklandyryjy",
     "stepWater": "Goşulan suw",
@@ -286,7 +359,8 @@
     "saveFailed": "Bu toýny ýatda saklap bolmady.",
     "trashed": "Toýun Sebede geçirildi.",
     "deleteFailed": "Bu toýny Sebede geçirip bolmady.",
-    "unsavedConfirm": "Bu toýunda ýatda saklanmadyk üýtgetmeleriňiz bar. Ýatda saklamazdan çykylsynmy?"
+    "unsavedConfirm": "Bu toýunda ýatda saklanmadyk üýtgetmeleriňiz bar. Ýatda saklamazdan çykylsynmy?",
+    "standardClay": "{name} (standart)"
   },
   "shared": {
     "kicker": "Paýlaşylan keramiki massa",
@@ -312,10 +386,10 @@
     "warnHighIron": "Garaňky demirli / marganesli toýun: ilkinji bişirişi güýçli wentilýasiýa bilen haýal geçiriň we iňňe deşikleri, çişme ýa-da reňk üýtgemesi üçin barlaň.",
     "benchmark": {
       "above-crazed": "Tejribe gabat geliş belligi (bu toýunda {peers} synalan syrça): bu syrçanyň giňelmesi şu ýerde jaýryk atan syrçanyňka deň ýa-da ondan ýokary.",
-      "within-passed": "Tejribe gabat geliş belligi (bu toýunda {peers} synalan syrça): bu syrçanyň giňelmesi şu toýunda üstünlikli geçen aralygyňyzyň içinde.",
+      "within-passed": "Tejribe gabat geliş belligi (bu toýunda {peers} synalan syrça): bu syrçanyň giňelmesi şu toýunda synagdan geçen aralygyňyzyň içinde.",
       "below-shivered": "Tejribe gabat geliş belligi (bu toýunda {peers} synalan syrça): bu syrçanyň giňelmesi şu ýerde gyralardan gopan syrçanyňka deň ýa-da ondan pes.",
-      "between": "Tejribe gabat geliş belligi (bu toýunda {peers} synalan syrça): bu syrçanyň giňelmesi üstünlikli we şowsuz synaglaryňyzyň arasynda — BWIW synagyny geçiriň.",
-      "mixed": "Tejribe gabat geliş belligi (bu toýunda {peers} synalan syrça): üstünlikli we şowsuz synaglaryň giňelmesi gabat gelýär — göni şu toýunda synap görüň."
+      "between": "Tejribe gabat geliş belligi (bu toýunda {peers} synalan syrça): bu syrçanyň giňelmesi synagdan geçen we geçmedik syrçalaryňyzyň arasynda — BWIW synagyny geçiriň.",
+      "mixed": "Tejribe gabat geliş belligi (bu toýunda {peers} synalan syrça): synagdan geçen we geçmedik syrçalaryň giňelmesi gabat gelýär — göni şu toýunda synap görüň."
     },
     "caveats": {
       "matte-crystalline": "Duýduryş: ýalpyldysyz / kristal syrçalarda emele gelýän kristallaryň hakyky giňelmesi hasaplanan oksid COE bahasyndan tapawutlanýar.",

@@ -945,3 +945,31 @@ Added for Hindi:
 - **Shops:** Bhoomi Pottery, Clay Station, Sara.
 - **Japanese names** in the firing guide and region notes: Hepburn romanization with the English gloss the guide gives,
   never Japanese script.
+
+## Clay labels (2026-12)
+
+| English                              | Hindi                     | Note                                                                                             |
+| ------------------------------------ | ------------------------- | ------------------------------------------------------------------------------------------------ |
+| shrinkage, absorption                | सिकुड़न; अवशोषण (जल अवशोषण) | As the clay file's `sheet.*`: "सिकुड़न {value}%", "अवशोषण {value}%" in a clay's summary line.      |
+| fired at cone (data sheet)           | पकाने का कोन               | Data-sheet heading: the cone the sheet's figures were fired at. No source.                       |
+| water of plasticity                  | सुघट्यता का जल              | As `materialSheet.waterOfPlasticity`.                                                            |
+| particle size                        | कण आकार                   | Data-sheet heading, as `meta.materialsCompare`. No source.                                       |
+| dry strength                         | सूखी मज़बूती                 | Data-sheet heading, as the records. No source.                                                   |
+| flameware                            | फ़्लेमवेयर                    | Tier 1. Body class, as the records. No source; Native check.                                     |
+| sculpture                            | मूर्तिकला                   | Body class ("मूर्तिकला या राकू") and forming method. No source.                                     |
+| paper clay                           | पेपर क्ले                    | Tier 1. f. Body class, like बॉल क्ले. No source.                                                   |
+| throwing                             | चाक पर बनाना              | Forming method, as the clay guide ("चाक पर बनाने से") and `workspace.sizingHeading`.               |
+| handbuilding                         | हाथ से बनाना               | Forming method. No source.                                                                       |
+| slip casting, casting slip           | स्लिप कास्टिंग; कास्टिंग स्लिप  | Tier 1. Forming method (the Hindi Wikipedia's "स्लिप कस्टिंग", 2.3) and the kind, as the clay file. |
+| pressing                             | साँचे में दबाना               | Forming method (press moulding). No source; Native check.                                        |
+| jiggering, jollying                  | जिगरिंग; जॉलीइंग            | Tier 1. Forming method. No source; Native check.                                                 |
+| extruding                            | एक्सट्रूड करना               | Tier 1. Forming method, as the records ("एक्सट्रूड किया जा सकता है") and the clay guide.             |
+| terra sigillata                      | टेरा सिगिलाटा              | Tier 1. f. Kind. No source.                                                                      |
+| fire clay                            | फ़ायर क्ले                   | Tier 2. f. Bhoomi ("Fire Clay 1 Kg"); also for the English "fireclay" (records).                 |
+| red clay                             | लाल मिट्टी                 | "Earthenware or red clay" → "अर्दनवेयर क्ले या लाल मिट्टी", as the recipe file ("लाल मिट्टी").         |
+| plasticizer                          | सुघट्यकारक                  | Tier 3, from सुघट्य (2.3), as the chemistry file and the records. Native check.                    |
+| grog, molochite                      | ग्रॉग; Molochite           | ग्रॉग as `fields.grog`; Molochite is Imerys' trade name, in Latin letters.                        |
+| kyanite, pyrophyllite                | कायानाइट; पाइरोफ़िलाइट     | Tier 2. As the records.                                                                          |
+| pressure cooker, autoclave           | प्रेशर कुकर; ऑटोक्लेव          | Fit test; ऑटोक्लेव as the clay guide.                                                              |
+| glaze-body bend test (GBBT)          | ग्लेज़-बॉडी बेंड जाँच (GBBT)    | Fit test; जाँच as the clay file's other tests. GBBT, IWCT and BWIW kept. No source.               |
+| fit result: passed, crazed, shivered | पास हुआ; क्रेज़ हुआ; शिवर हुआ   | Agree with ग्लेज़ (m.) and परिणाम (m.); as the clay guide ("पास, क्रेज़ और शिवर हुए").                  |

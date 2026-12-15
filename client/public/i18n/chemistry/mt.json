@@ -33,6 +33,6 @@
   "body-unclassified-materials": "Materjali mhux ikklassifikati ({materials}) jingħaddu bħala mhux plastiċi sakemm tingħatalhom klassi ta’ materjal.",
   "body-porcelain-low-silica": "Porċellani b’inqas minn madwar {min}% silika miżjuda ({silica}%) għandhom tendenza jagħmlu x-xegħir fil-glejżijiet; ittestja kif il-glejż jaqbel mat-tafal.",
   "body-drying-shrinkage-high": "It-tiċkin waqt it-tnixxif ({shrinkage}%) huwa ogħla minn {max}%, fejn jikber ir-riskju ta’ xquq u tgħawwiġ.",
-  "body-casting-plastic-range": "Is-sehem ta’ tafal plastiku ({plastic}%) huwa barra mill-medda tas-soltu ta’ {low}–{high}% għal barbotina tal-ikkastjar.",
-  "body-casting-bentonite-high": "Il-plastifikant li jintefaħ ({plasticizer}%) jaqbeż {max}%, u dan jista’ jagħmel barbotina tal-ikkastjar tissotropika u bil-mod biex tiskula."
+  "body-casting-plastic-range": "Is-sehem ta’ tafal plastiku ({plastic}%) huwa barra mill-medda tas-soltu ta’ {low}–{high}% għal slip għall-forom.",
+  "body-casting-bentonite-high": "Il-plastifikant li jintefaħ ({plasticizer}%) jaqbeż {max}%, u dan jista’ jagħmel slip għall-forom tissotropiku u bil-mod biex jiskula."
 }

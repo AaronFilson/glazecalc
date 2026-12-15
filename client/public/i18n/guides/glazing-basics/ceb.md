@@ -137,7 +137,7 @@ Gihimo ni R. T. Stull ang chart gikan sa mga test nga iyang gipatik niadtong 191
 
 Lagmit lain ang imong glaze. Ang boron, ang uban nga fluxes ug ang ubos nga cone tanan mo-usab sa mga region. Niadtong 2025, usa ka artikulo sa Ceramics Monthly nagsulay sa cone 6 nga glaze nga gi-flux sa borates ug daghang iron. Gibutang kini sa chart nga crazed, matte ug underfired. Sa tinuod, hingpit kini nga natunaw, satin ug dili crazed. Nag-ingon ang mga tagsulat nga ang mga glaze nga adunay borates dili maayo ang pag-plot sa chart. Busa gamita ang mga region isip giya, dili isip tagna.
 
-Ang **crazed** region mao ang dapit diin nag-crazed ang mga test ni Stull, sa iyang luwad. Dili kini nagsulti kung unsa ka maayo nga mo-fit ang imong glaze sa imong clay body. Ang crazing nagdepende sa thermal expansion sa glaze ug luwad. Ang expansion figure sa Glazecalc makatabang nga itandi ang mga glaze, ug ang tinuod nga test ang magdesisyon: ang ice-water test sa [Glaze fit ug mga depekto](/guides/glazing-basics#fit-and-defects).
+Ang **crazed** region mao ang dapit diin nagka-crazing ang mga test ni Stull, sa iyang luwad. Dili kini nagsulti kung unsa ka maayo nga mo-fit ang imong glaze sa imong clay body. Ang crazing nagdepende sa thermal expansion sa glaze ug luwad. Ang expansion figure sa Glazecalc makatabang nga itandi ang mga glaze, ug ang tinuod nga test ang magdesisyon: ang ice-water test sa [Glaze fit ug mga depekto](/guides/glazing-basics#fit-and-defects).
 
 Ang **limit formulas** usa ka lahi nga himan para sa parehas nga pangutana: mga range sa silica, alumina ug sa fluxes para sa stable nga glaze sa usa ka cone. Gipatin-aw sa [Kaluwasan sa pagkaon](/guides/glazing-basics#food-safety) kini, ug ngano nga wala silay mapamatud-an nga sila ra.
 

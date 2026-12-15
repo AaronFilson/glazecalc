@@ -208,7 +208,7 @@ The nine tables follow terms.md's sections (2.1 to 2.8) and the sign-in table (2
 
 | English                         | Filipino                                          | Notes                                                                                                              |
 | ------------------------------- | ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| clay body (body)                | show English                                      | No Filipino source read; the English term is kept.                                                                 |
+| clay body (body)                | katawan ng luwad; records: body (show English)    | As the clay pages, the clay guide and the site.                                                                    |
 | ware (pot, piece)               | palayok (the traditional pot); ware: show English | palayok from Tagalog Wikipedia (Palayok) and Vera Files: the earthenware cooking pot. Not a general word for ware. |
 | functional ware                 | show English                                      | No Filipino source read; the English term is kept.                                                                 |
 | hollowware, flatware            | show English                                      | No Filipino source read; the English term is kept.                                                                 |
@@ -384,7 +384,7 @@ The nine tables follow terms.md's sections (2.1 to 2.8) and the sign-in table (2
 | studio notebook (notebook)                                                             | show English | No Filipino source read; the English term is kept. |
 | material (Materials)                                                                   | show English | No Filipino source read; the English term is kept. |
 | My materials                                                                           | show English | No Filipino source read; the English term is kept. |
-| Standard (standard materials)                                                          | show English | No Filipino source read; the English term is kept. |
+| Standard (standard materials)                                                          | show English | Standard clays on the clay pages: karaniwan.       |
 | library                                                                                | show English | No Filipino source read; the English term is kept. |
 | additive (Additives)                                                                   | show English | No Filipino source read; the English term is kept. |
 | amount (Amount)                                                                        | show English | No Filipino source read; the English term is kept. |
@@ -471,3 +471,26 @@ Added for Filipino:
 - **china clay**: "china" is porcelain, not the country.
 - **soda**: potters' "soda" is the oxide Na₂O; soda ash is Na₂CO₃.
 - **silica**: the oxide SiO₂, not silicon (the element) or silicone (the rubber).
+
+## Clay labels (2026-12)
+
+| English                                                        | Filipino                                                                    | Note                                                                                                            |
+| -------------------------------------------------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| shrinkage (drying, firing, total)                              | pagliit (pagliit sa pagpapatuyo, pagliit sa pagpapaputok, kabuuang pagliit) | As the clay pages and the clay guide write it. Summary line "shrinkage 12%" → "pagliit 12%".                    |
+| water absorption (absorption)                                  | pagsipsip ng tubig (pagsipsip)                                              | As the clay pages; summary line "absorption 1%" → "pagsipsip 1%".                                               |
+| water of plasticity                                            | tubig para sa plastisidad                                                   | Data-sheet heading, as the clay file's other labels.                                                            |
+| particle size                                                  | laki ng butil                                                               | Data-sheet heading, as the root file and the records write it.                                                  |
+| dry strength                                                   | tuyong tibay                                                                | Data-sheet heading, as the records write it.                                                                    |
+| terra cotta, red earthenware, white earthenware                | show English: terra cotta; pulang earthenware; puting earthenware           | Body classes, as the clay guide's table. "Terra cotta or red earthenware" → "Terra cotta o pulang earthenware". |
+| flameware, paper clay                                          | show English                                                                | No Filipino source read.                                                                                        |
+| sculpture                                                      | eskultura                                                                   | Body class "Sculpture or raku" → "Eskultura o raku"; forming method "Eskultura". Usage.                         |
+| throwing, handbuilding                                         | paghubog sa gulong; paghubog gamit ang kamay                                | Forming methods; throwing as the clay guide writes it. Native check.                                            |
+| slip casting, pressing                                         | pagbuhos ng slip sa molde; pagdiin sa molde                                 | Forming methods, after the clay guide's "binuhos sa molde". Native check.                                       |
+| extruding                                                      | pag-extrude                                                                 | Forming method, as the records' "i-extrude".                                                                    |
+| jiggering, jollying                                            | show English                                                                | "Jiggering or jollying" → "Jiggering o jollying".                                                               |
+| casting slip, terra sigillata                                  | show English                                                                | As the clay file.                                                                                               |
+| fire clay, plasticizer, grog, molochite, kyanite, pyrophyllite | show English                                                                | Material classes, as the records. "Kyanite, pyrophyllite or refractory" → "Kyanite, pyrophyllite o refractory". |
+| boiling water, ice water                                       | kumukulong tubig; tubig na may yelo                                         | Glaze-fit tests BWIW and IWCT, as the clay guide; IWCT, BWIW and GBBT keep their names.                         |
+| pressure cooker, autoclave                                     | show English                                                                | Glaze-fit test.                                                                                                 |
+| glaze-body bend test (GBBT)                                    | pagsubok sa pagbaluktot ng glaze at katawan (GBBT)                          | No source. Native check.                                                                                        |
+| fit result: passed, crazed, shivered                           | pumasa; nagka-crazing; nagka-shivering                                      | As the clay guide and the clay file's fit notes.                                                                |

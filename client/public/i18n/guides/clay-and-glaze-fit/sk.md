@@ -23,7 +23,7 @@ Pri **dózach s viečkom a čajníkoch** zmerajte vnútorný priemer osadenia a 
 
 ### Meranie vlastnej tyčinky zmrštenia (SHAB)
 
-Údaj o celkovom zmrštení od výrobcu predpokladá určitý obsah vody, spôsob tvarovania a kužeľ. Točenie na kruhu naťahuje častice hliny v smere otáčania; ťahané alebo liate výrobky sa môžu zmršťovať inak na výšku než na šírku. Ak chcete zmerať skutočné dielenské zmrštenie:
+Údaj o celkovom zmrštení od výrobcu predpokladá určitý obsah vody, spôsob tvarovania a kužeľ. Točenie na kruhu naťahuje častice hliny v smere otáčania; vytláčané alebo liate výrobky sa môžu zmršťovať inak na výšku než na šírku. Ak chcete zmerať skutočné dielenské zmrštenie:
 
 1. Vyvaľkajte rovnomernú tyčinku a v kožovitom stave alebo za plasticka vyrazte dve ostré značky presne **100 mm** od seba.
 2. Odmerajte vzdialenosť medzi značkami po úplnom vysušení (`zmrštenie pri sušení = (mokrý - suchý) / mokrý * 100`).

@@ -91,7 +91,7 @@ Za uporabo orodij za gline v Glazecalcu ne potrebujete recepta iz surovin:
 
 - Prebrskajte objavljene tehnične podatke v [Imeniku standardnih glin](/clays) ali primerjajte surove glinene minerale enega ob drugem v orodju [Primerjaj surovine](/materials/compare).
 - Začnite pri standardni komercialni masi ali dodajte lastno delavniško oziroma reciklirano glino zgolj po imenu, beležite testne ploščice SHAB in preskuse s kuhanjem ter povežite preizkušene glazure neposredno z glineno maso, na kateri so bile žgane.
-- Če iz surovin sami sestavljate glinene mase, livne mase ali engobe, razširite izbirni razdelek z receptom in nastavitvami vode za livno maso ter izračunajte oksidno kemijo, razmerje plastičnih in neplastičnih surovin ter ciljno relativno gostoto.
+- Če iz surovin sami sestavljate glinene mase, livne mase ali engobe, razširite izbirni razdelek z receptom in nastavitvami vode za glineni preliv ter izračunajte oksidno kemijo, razmerje plastičnih in neplastičnih surovin ter ciljno relativno gostoto.
 
 ## Viri {#sources}
 

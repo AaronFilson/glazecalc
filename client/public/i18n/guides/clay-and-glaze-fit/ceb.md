@@ -36,12 +36,12 @@ Ang **vitrification** mao ang ang-ang kung hangtod asa pun-on sa bildo ang mga b
 Table: Kasagarang mga sakup sa pagsuyop sa tubig sumala sa klase sa luwad
 Label: Kasagarang pagsuyop sa tubig sumala sa klase sa luwad
 
-| Klase sa luwad    | Kasagarang pagsuyop sa tubig | Praktikal nga kahulogan para sa gamit nga sudlanan              |
-| ----------------- | ---------------------------: | --------------------------------------------------------------- |
-| Porcelain         |                       0–0.5% | Hingpit nga vitrified, siksik, medyo sihag kung nipis           |
-| Stoneware         |                     0.5–2.5% | Vitrified; ubos sa ~2% mao ang standard sa adlaw-adlaw nga tasa |
-| White earthenware |                        8–15% | Busloton; nagsalig lamang sa tibuok ug walay crazing nga glaze  |
-| Terra cotta       |                        6–15% | Busloton; mga kaang ug low-fire nga mga piyesa                  |
+| Klase sa luwad       | Kasagarang pagsuyop sa tubig | Praktikal nga kahulogan para sa gamit nga sudlanan              |
+| -------------------- | ---------------------------: | --------------------------------------------------------------- |
+| Porcelain            |                       0–0.5% | Hingpit nga vitrified, siksik, medyo sihag kung nipis           |
+| Stoneware            |                     0.5–2.5% | Vitrified; ubos sa ~2% mao ang standard sa adlaw-adlaw nga tasa |
+| Puti nga earthenware |                        8–15% | Busloton; nagsalig lamang sa tibuok ug walay crazing nga glaze  |
+| Terra cotta          |                        6–15% | Busloton; mga kaang ug low-fire nga mga piyesa                  |
 
 ### Ang lit-ag sa luwad nga Cone 5–10
 

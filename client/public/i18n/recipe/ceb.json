@@ -278,7 +278,7 @@
       "analysis": "<b>Analysis and limits</b>, ubos sa resipe, nagpakita sa moles sa matag oxide, mole %, ug fired weight %, ang loss on ignition ug ang kalkulado nga thermal expansion, usa ka estimate alang sa pagtandi sa mga glaze.",
       "limits": "<b>Limits</b> nagtandi sa unity formula ngadto sa set sa limitasyon: ang stable glaze limits ni Hesselberth & Roy gawas kung pilion nimo ang kaugalingong sa Glazecalc (ang pagpili gitipigan uban sa imong settings). Gisusi niini ang firing band nga gihatag sa resipe nga <b>Firing</b>: ang cone niini, o ang range niini. Ang range nga motabok sa mga band, sama sa cone 6 hangtod 10, nagpakita sa duha ka band nga checks tupad-tupad. Aron masusi ang usa ra ka band, pilia kini sa kaugalingong <b>Mga limitasyon alang sa</b> box sa limitasyon, nga mo-override sa firing sa resipe ug gitipigan uban sa resipe. Ang mga figure ni Hesselberth & Roy alang sa cone 6 ug cone 10, busa sa low fire nagsulti kini nga dili kini mohaum. Giya ra sila, dili pass o fail. Sa ibabaw, usa ka linya ang nagtandi sa boron, silica ug alumina sa glaze sa pagpaputok niini, pinaagi sa Katz boron rule ug sa mga figure ni Hesselberth & Roy bisan unsang limitasyon ang imong pilion: naghatag kini ug note lamang kung magkauyon sila nga ang glaze daw sa laing pagpaputok, nagsulti kung dili kini makahukom (lead, lithium, raku ug uban pa), ug giya lang kini, dili test.",
       "stull": "Ang <b>Stull chart</b> nagplano sa silica sa glaze batok sa alumina niini, uban ang matte, semi-matte ug bright nga rehiyon ni Stull ug ang range sa set sa limitasyon. Giya kini sa ibabaw, dili prediksyon.",
-      "slurry": "<b>Specific gravity and water</b> naggamit sa formula ni Brongniart: timbangi ang gisukod nga volume sa glaze, unya tan-awa ang uga nga glaze sa bucket, ang tubig nga modala niini ngadto sa SG nga gusto nimo, o ang tubig alang sa bag-ong batch. Ang densidad mosunod sa imong setting alang sa specific gravity, Baumé o pint weight."
+      "slurry": "<b>Specific gravity and water</b> naggamit sa formula ni Brongniart: timbangi ang gisukod nga volume sa glaze, unya tan-awa ang uga nga glaze sa bucket, ang tubig nga modala niini ngadto sa SG nga gusto nimo, o ang tubig alang sa bag-ong batch. Ang density mosunod sa imong setting alang sa specific gravity, Baumé o pint weight."
     },
     "print": {
       "heading": "I-print alang sa glaze room",
@@ -728,14 +728,14 @@
       "crazed": "crazed"
     },
     "at": "Kini nga glaze, SiO₂ {silica} ug Al₂O₃ {alumina} (ratio {ratio}), anaa sa {region} nga rehiyon.",
-    "inCrazed": "Anaa kini sa dapit diin nag-crazing ang mga glaze ni Stull.",
+    "inCrazed": "Anaa kini sa dapit diin nagka-crazing ang mga glaze ni Stull.",
     "offChart": "Kini nga glaze, SiO₂ {silica} ug Al₂O₃ {alumina} (ratio {ratio}), wala sa chart.",
     "unclassified": "Kini nga glaze, SiO₂ {silica} ug Al₂O₃ {alumina} (ratio {ratio}), mas gamay ang alumina kaysa sa bisan unsang rehiyon ni Stull, busa ang chart wala magsulti kung unsa ang iyang ibabaw.",
     "noPoint": "Walay punto nga ma-plot kung walay silica ug alumina.",
     "keyPoint": "Tuldok: kini nga glaze.",
     "keyBright": "Tuldok nga linya: diin labing hayag ang mga glaze ni Stull.",
     "keyLimits": "Dashed nga linya ug shading: ang silica ug alumina range sa {name}.",
-    "keyCrazed": "Hatching: diin sila nag-crazing.",
+    "keyCrazed": "Hatching: diin sila nagka-crazing.",
     "note": "Giya, dili prediksyon. R. T. Stull (Transactions of the American Ceramic Society, 1912) nagpaputok sa mga cone 11 nga gamay ang kalainan, uban ang fluxes nga naayos sa 0.3 K₂O ug 0.7 CaO; ang laing fluxes ug pagpaputok magbalhin sa mga rehiyon, ug ang glaze nga matte tungod lamang kay underfired mahimo gihapon ma-plot nga bright. Ang mga rehiyon sama sa gi-drawing kanila sa Glazy."
   },
   "slurry": {
@@ -755,12 +755,12 @@
     },
     "measured": {
       "sg": "Ang SG niini karon",
-      "baume": "Ang densidad niini karon, °Bé",
+      "baume": "Ang density niini karon, °Bé",
       "pint": "Ang pint weight niini karon, oz kada imperial pint"
     },
     "target": {
       "sg": "Ang SG nga gusto nimo",
-      "baume": "Ang densidad nga gusto nimo, °Bé",
+      "baume": "Ang density nga gusto nimo, °Bé",
       "pint": "Ang pint weight nga gusto nimo, oz"
     },
     "drySg": "SG sa mga uga nga materyales",

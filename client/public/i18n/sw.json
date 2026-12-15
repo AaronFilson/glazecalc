@@ -44,7 +44,7 @@
     "clayInfo": "{name}: kusinyaa, ufyonzaji wa maji na TDS ya udongo - Glazecalc",
     "clay": "Udongo na michanganyiko ya udongo - Glazecalc",
     "shrinkage": "Kikokotoo cha kusinyaa kwa udongo na ukubwa wa mfuniko - Glazecalc",
-    "vitrification": "Kikokotoo cha vitrification, ufyonzaji wa kuchemsha na SG ya slip - Glazecalc",
+    "vitrification": "Kikokotoo cha vitrification, ufyonzaji wa kuchemsha na SG ya slip ya kumimina - Glazecalc",
     "materialsCompare": "Linganisha malighafi za kauri na udongo kando kwa kando - Glazecalc",
     "clayAndGlazeFit": "Udongo wa mfinyanzi, ugeukaji kioo (vitrification) na ulinganifu wa glaze - Glazecalc"
   },
@@ -225,8 +225,8 @@
     "clays": "Udongo wa kibiashara na slip kutoka watengenezaji duniani kote: kusinyaa, ufyonzaji wa maji, masafa ya kuchoma, upanuzi wa joto na data ya TDS.",
     "clayInfo": "{name}: kusinyaa kwa TDS, ufyonzaji wa maji, masafa ya kuchoma na maelezo ya udongo katika maktaba ya kawaida ya udongo ya Glazecalc.",
     "shrinkage": "Kikokotoo cha bure cha kusinyaa kwa udongo: badilisha vipimo vibichi kuwa vilivyochomwa, pima ukubwa wa kufinyanga na mifuniko kwa urahisi.",
-    "vitrification": "Kagua vitrification ya udongo na vikombe vinavyovuja: hesabu ufyonzaji wa kuchemsha, kusinyaa kwa SHAB, vinyweleo ASTM C373 na SG ya slip.",
-    "materialsCompare": "Linganisha malighafi za kauri na udongo kando kwa kando: kusinyaa, ufyonzaji, unyumbufu, msongamano, oksidi na LOI kutoka karatasi za data.",
+    "vitrification": "Kagua vitrification ya udongo na vikombe vinavyovuja: hesabu ufyonzaji wa kuchemsha, kusinyaa kwa SHAB, vinyweleo ASTM C373, msongamano wa jumla na SG ya slip ya kumimina.",
+    "materialsCompare": "Linganisha malighafi za kauri na udongo kando kwa kando: kusinyaa, ufyonzaji, unyumbufu, ukubwa wa chembe, msongamano, oksidi na LOI kutoka karatasi za data.",
     "clayAndGlazeFit": "Mwongozo rahisi kuhusu kusinyaa kwa udongo, vitrification, vikombe vinavyovuja, majaribio ya BWIW na IWCT, na kuchoma udongo mweusi wa chuma.",
     "imageAlt": "Nembo ya Glazecalc na kichwa chake, kemia ya bure ya glaze kwa wafinyanzi, kando ya picha ya vifurushi vya koni zilizochomwa."
   },

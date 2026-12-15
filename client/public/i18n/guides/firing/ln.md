@@ -21,7 +21,7 @@ Label: Bandelo ya botumbi
 
 | Ndelo             | Ba cônes |                        Molunge | Bosaleli ya momeseno                    |
 | ----------------- | -------- | -----------------------------: | --------------------------------------- |
-| Molunge ya nse    | 06–04    |  {{1828–1945 °F; 998–1063 °C}} | Ba émail ya mabele ya pɛtɛɛ; biscuit    |
+| Molunge ya nse    | 06–04    |  {{1828–1945 °F; 998–1063 °C}} | Ba émail ya faïence; biscuit            |
 | Molunge ya kati   | 5–6      | {{2167–2232 °F; 1186–1222 °C}} | Grès mpe porcelaine ya four ya kura     |
 | Molunge ya likolo | 9–10     | {{2300–2345 °F; 1260–1285 °C}} | Mingi mingi grès mpe porcelaine ya gaze |
 

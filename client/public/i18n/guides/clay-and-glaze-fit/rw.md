@@ -23,7 +23,7 @@ Ku **bibindi n’ibirahure by’icyayi bifite imipfundikizo**, pima umurambararo
 
 ### Gupima agakoni ko kwiyegeranya (SHAB)
 
-Umubare wo kwiyegeranya kose utangwa n’uruganda uba ushingiye ku gipimo cyihariye cy’amazi, uburyo bwo kubumba na cone. Kubumba ku ruziga bikurura uduce tw’ibumba mu cyerekezo cy’uruziga; ibibumbano byaciwe cyangwa byasutswe bishobora kwiyegeranya bitandukanye mu burebure n’ubugari. Kugira ngo upime kwiyegeranya kw’ibumba ryo mu bubumbyi:
+Umubare wo kwiyegeranya kose utangwa n’uruganda uba ushingiye ku gipimo cyihariye cy’amazi, uburyo bwo kubumba na cone. Kubumba ku ruziga bikurura uduce tw’ibumba mu cyerekezo cy’uruziga; ibibumbano byasohowe mu mashini cyangwa byasutswe bishobora kwiyegeranya bitandukanye mu burebure n’ubugari. Kugira ngo upime kwiyegeranya kw’ibumba ryo mu bubumbyi:
 
 1. Ramburira agakoni kangana hose hanyuma ushyireho ibimenyetso bibiri bisobanutse bitandukanyijwe neza na **100 mm** igihe kimeze nka leather-hard cyangwa cyoroshye.
 2. Pima hagati y’ibimenyetso igihe cyumye burundu (`drying shrinkage = (wet - dry) / wet * 100`).
@@ -40,7 +40,7 @@ Label: Kunywa amazi gasanzwe ukurikije icyiciro cy’ibumba
 | ------------------ | --------------------: | ------------------------------------------------------------ |
 | Porcelain          |                0–0,5% | Vitrified burundu, gifite ubucucike, kibonerana iyo ari gito |
 | Stoneware          |              0,5–2,5% | Vitrified; munsi ya ~2% ni byo bisanzwe ku bikombe           |
-| White earthenware  |                 8–15% | Kinywa amazi; gishingira gusa ku ikoti ritagira crazing      |
+| Earthenware yera   |                 8–15% | Kinywa amazi; gishingira gusa ku ikoti ritagira crazing      |
 | Terra cotta        |                 6–15% | Kinywa amazi; ibyibo by’indabyo n’ibitwikwa ku rwego ruto    |
 
 ### Umutego w’ibumba rya Cone 5–10

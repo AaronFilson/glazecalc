@@ -39,7 +39,79 @@
     "dryingShrinkage": "Tiċkin fit-tnixxif",
     "firingShrinkage": "Tiċkin fil-ħami",
     "totalShrinkage": "Tiċkin totali",
-    "absorption": "Assorbiment tal-ilma"
+    "absorption": "Assorbiment tal-ilma",
+    "firedAtCone": "Moħmi fil-kon",
+    "waterOfPlasticity": "Ilma tal-plastiċità",
+    "finer1um": "Partiċelli iżgħar minn 1 µm",
+    "finer2um": "Partiċelli iżgħar minn 2 µm",
+    "mesh": "Daqs tal-partiċelli",
+    "dryStrength": "Saħħa meta jinxef",
+    "density": "Densità tas-solidi",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terrakotta jew fuħħar aħmar",
+    "whiteEarthenware": "Fuħħar abjad",
+    "stoneware": "Stoneware",
+    "porcelain": "Porċellana",
+    "flameware": "Oġġetti reżistenti għan-nar",
+    "sculptureOrRaku": "Skultura jew raku",
+    "paperClay": "Tafal bil-karta"
+  },
+  "forming": {
+    "throwing": "Xogħol fuq it-torn",
+    "handbuilding": "Xogħol bl-idejn",
+    "casting": "Tferrigħ tas-slip f’forom",
+    "pressing": "Ippressar f’forom",
+    "jiggering": "Jiggering jew jollying",
+    "extruding": "Estrużjoni",
+    "sculpture": "Skultura"
+  },
+  "kinds": {
+    "clayBody": "Tafal",
+    "slip": "Slip",
+    "engobe": "Engobe",
+    "castingSlip": "Slip għall-forom",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g għal kull 100 g niexef",
+    "wet": "% tat-tafal imxarrab"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kawlina",
+    "fireClay": "Tafal refrattarju",
+    "stonewareClay": "Tafal tal-istoneware",
+    "earthenwareClay": "Tafal tal-fuħħar jew tafal aħmar",
+    "plasticizer": "Bentonit jew plastifikant ieħor",
+    "feldspar": "Feldspar",
+    "nephelineSyenite": "Sijenit tan-nefelina",
+    "silica": "Silika",
+    "talc": "Talk",
+    "wollastonite": "Wollastonit",
+    "grog": "Xamott jew molochite",
+    "refractory": "Kjanit, pirofillit jew materjal refrattarju",
+    "deflocculant": "Deflokkulant",
+    "flocculant": "Flokkulant",
+    "other": "Ieħor"
+  },
+  "fitTests": {
+    "iwct": "Minn 300 °F għal ilma bis-silġ (IWCT)",
+    "bwiw": "Minn ilma jagħli għal ilma bis-silġ (BWIW)",
+    "pressure": "Borma tal-pressjoni jew awtoklavi",
+    "gbbt": "Test tal-liwja tal-glejż u t-tafal (GBBT)",
+    "other": "Test ieħor"
+  },
+  "fitResults": {
+    "passed": "Għadda",
+    "crazed": "Għamel xegħir",
+    "shivered": "Tqaxxar"
+  },
+  "summary": {
+    "shrinkage": "tiċkin {value}%",
+    "absorption": "assorbiment {value}%"
   },
   "materialSheet": {
     "heading": "Proprjetajiet fiżiċi (skeda teknika ta’ tafal / mineral)",
@@ -78,8 +150,8 @@
   "directory": {
     "crumb": "Tafal standard",
     "title": "Direttorju tat-tafal standard",
-    "lead": "Skedi tekniċi verifikati mill-produtturi għal taħlitiet kummerċjali u ta’ referenza tat-tafal, bil-lingwa oriġinali tas-suq ta’ kull tafal.",
-    "findHeading": "Sib taħlita tat-tafal",
+    "lead": "Skedi tekniċi verifikati mill-produtturi għal tafal kummerċjali u ta’ referenza, bil-lingwa oriġinali tas-suq ta’ kull tafal.",
+    "findHeading": "Sib tafal",
     "nativeNote": "L-ismijiet u n-noti tat-tafal kummerċjali jintwerew bil-lingwa li jinbiegħu biha biex tkun tista’ tqabbel il-boroż u l-kodiċijiet tal-fornituri direttament (it-traduzzjoni tal-browser taħdem fuq kull paġna tat-tafal).",
     "notListedHeading": "Mhux fil-lista? Żid it-tafal tal-istudjo jew riċiklat tiegħek f’10 sekondi",
     "notListedText": "M’għandekx bżonn riċetta ta’ materji primi. Issejvja tafal bl-isem biss biex iżżomm kont tat-tiċkin, it-testijiet tat-tgħolija u t-testijiet tal-qbil tal-glejż.",
@@ -89,7 +161,8 @@
     "compareBtn": "Qabbel",
     "comparing": "Fit-tqabbil",
     "removeCompare": "Neħħi “{name}” mit-tqabbil",
-    "catalogHeading": "Fittex fil-{count} tipi ta’ tafal kollha skont il-klassi"
+    "catalogHeading": "Fittex fil-{count} tipi ta’ tafal kollha skont il-klassi",
+    "otherClass": "Oħrajn"
   },
   "info": {
     "overviewHeading": "Ħarsa ġenerali",
@@ -201,11 +274,11 @@
     "deformation": "Deformazzjoni",
     "slipHeading": "Gravità speċifika tas-slip għall-forom",
     "slipHelp": "Aqleb bejn l-SG tal-mira tas-slip għall-forom u l-ilma għal kull 100 g tafal niexef.",
-    "targetSg": "SG tal-mira tas-slip",
+    "targetSg": "SG tal-mira tas-slip għall-forom",
     "solidsSg": "SG tas-solidi tat-tafal niexef",
     "waterPer100": "Ilma għal kull 100 g niexef (g)",
     "waterNeeded": "Ilma approssimattiv meħtieġ",
-    "sgFromWater": "SG stmata tas-slip",
+    "sgFromWater": "SG stmata tas-slip għall-forom",
     "castingRange": "Medda tipika ta’ SG għal slip għall-forom: {min}–{max}",
     "ctaText": "Issejvja din il-virga tat-test biex issegwi l-kurva tal-vitrifikazzjoni tat-tafal tiegħek fuq koni u ħamjiet differenti.",
     "ctaButton": "Issejvja l-virga tat-test fit-tafal tiegħi",
@@ -215,7 +288,7 @@
     "title": "Tafal u taħlitiet tat-tafal",
     "lead": "Żomm kont tat-tafal kummerċjali, it-tafal riċiklat tal-istudjo, il-vireg tat-test SHAB, it-testijiet tat-tgħolija u riċetti fakultattivi tat-tafal jew tas-slip.",
     "newClay": "Tafal ġdid tal-istudjo",
-    "newClayHeading": "Taħlita ġdida tat-tafal",
+    "newClayHeading": "Tafal ġdid",
     "addFromStandard": "Żid mit-Tafal Standard",
     "standardPickerHeading": "Ikkopja tafal kummerċjali standard jew ta’ referenza",
     "reclaimMixBtn": "Taħlita ta’ 2 tipi ta’ tafal / riċiklat",
@@ -257,7 +330,7 @@
     "maturityWindow": "Fil-medda tal-mira: kon {low}–{high}",
     "barsCount": "Vireg",
     "tier3Heading": "Riċetta, kimika tal-ossidi, ilma / SG tas-slip u qsim (fakultattiv)",
-    "baseClayLabel": "Taħlita bażika tat-tafal (biex jitqabbel it-tiċkin tas-slip / engobe)",
+    "baseClayLabel": "Tafal bażi (biex jitqabbel it-tiċkin tas-slip / engobe)",
     "materialsHeading": "Materji primi",
     "batchGrams": "Ammont (g)",
     "chooseMaterial": "Agħżel materjal biex iżżid…",
@@ -286,11 +359,12 @@
     "saveFailed": "Ma rnexxilniex nissejvjaw dan it-tafal.",
     "trashed": "It-tafal tressaq lejn il-Barmil.",
     "deleteFailed": "Ma rnexxilniex inressqu dan it-tafal lejn il-Barmil.",
-    "unsavedConfirm": "Għandek bidliet mhux issejvjati f’dan it-tafal. Titlaq mingħajr ma tissejvja?"
+    "unsavedConfirm": "Għandek bidliet mhux issejvjati f’dan it-tafal. Titlaq mingħajr ma tissejvja?",
+    "standardClay": "{name} (standard)"
   },
   "shared": {
-    "kicker": "Taħlita tat-tafal maqsuma",
-    "lead": "Sommarju għall-qari biss ta’ taħlita tat-tafal maqsuma mill-pitazz ta’ Glazecalc ta’ fuħħari.",
+    "kicker": "Tafal maqsum",
+    "lead": "Sommarju għall-qari biss ta’ tafal maqsum mill-pitazz ta’ Glazecalc ta’ fuħħari.",
     "openInMyClays": "Iftaħ fit-tafal tiegħi",
     "saveCopy": "Issejvja kopja fit-tafal tiegħi",
     "savedCopy": "Ġiet issejvjata kopja fit-tafal tiegħek.",
@@ -337,7 +411,7 @@
   "import": {
     "saveAsLabel": "Issejvja r-riċetti ppejstjati bħala",
     "saveAsGlaze": "Riċetta tal-glejż",
-    "saveAsClay": "Taħlita tat-tafal / slip"
+    "saveAsClay": "Tafal / slip"
   },
   "firing": {
     "claysHeading": "Tafal u vireg tat-test f’din il-ħamja"

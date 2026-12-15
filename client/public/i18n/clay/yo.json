@@ -39,7 +39,79 @@
     "dryingShrinkage": "Ìdínkù nígbà gbígbẹ",
     "firingShrinkage": "Ìdínkù nígbà ìsun",
     "totalShrinkage": "Àpapọ̀ ìdínkù ìwọ̀n",
-    "absorption": "Fífà omi mu"
+    "absorption": "Fífà omi mu",
+    "firedAtCone": "Cone tí a sun dé",
+    "waterOfPlasticity": "Omi ìrọ̀rùn ìṣẹ̀dá",
+    "finer1um": "Kúlú tí ó kéré ju 1 µm lọ",
+    "finer2um": "Kúlú tí ó kéré ju 2 µm lọ",
+    "mesh": "Ìtóbi kúlú",
+    "dryStrength": "Agbára gbígbẹ",
+    "density": "Ìkìmọ́lẹ̀ àwọn kúlú",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terra cotta tàbí earthenware pupa",
+    "whiteEarthenware": "Earthenware funfun",
+    "stoneware": "Stoneware",
+    "porcelain": "Porcelain",
+    "flameware": "Flameware",
+    "sculptureOrRaku": "Mímọ ère tàbí raku",
+    "paperClay": "Amọ̀ oníwèé"
+  },
+  "forming": {
+    "throwing": "Mímọ lórí kẹ̀kẹ́",
+    "handbuilding": "Mímọ pẹ̀lú ọwọ́",
+    "casting": "Dídà slip sínú mọ́ọ̀dì",
+    "pressing": "Títẹ̀ sínú mọ́ọ̀dì",
+    "jiggering": "Jiggering tàbí jollying",
+    "extruding": "Fífún jáde (extruding)",
+    "sculpture": "Mímọ ère"
+  },
+  "kinds": {
+    "clayBody": "Àdàpọ̀ amọ̀",
+    "slip": "Slip",
+    "engobe": "Engobe",
+    "castingSlip": "Casting slip",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g fún 100 g gbígbẹ",
+    "wet": "% ti amọ̀ tútù"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Fireclay",
+    "stonewareClay": "Amọ̀ stoneware",
+    "earthenwareClay": "Amọ̀ earthenware tàbí amọ̀ pupa",
+    "plasticizer": "Bentonite tàbí ohun mìíràn tí ń mú amọ̀ rọ̀",
+    "feldspar": "Feldspar",
+    "nephelineSyenite": "Nepheline syenite",
+    "silica": "Silica",
+    "talc": "Talc",
+    "wollastonite": "Wollastonite",
+    "grog": "Grog tàbí molochite",
+    "refractory": "Kyanite, pyrophyllite tàbí ohun tí ó le sí iná",
+    "deflocculant": "Deflocculant",
+    "flocculant": "Flocculant",
+    "other": "Òmíràn"
+  },
+  "fitTests": {
+    "iwct": "300 °F sí omi yìnyín (IWCT)",
+    "bwiw": "Omi tí ń hó sí omi yìnyín (BWIW)",
+    "pressure": "Ìkòkò ìfúnpá tàbí autoclave",
+    "gbbt": "Ìdánwò títẹ̀ glaze-amọ̀ (GBBT)",
+    "other": "Ìdánwò mìíràn"
+  },
+  "fitResults": {
+    "passed": "Ó yọrí sí rere",
+    "crazed": "Ó ṣe crazing",
+    "shivered": "Ó ṣe shivering"
+  },
+  "summary": {
+    "shrinkage": "ìdínkù {value}%",
+    "absorption": "fífà omi {value}%"
   },
   "materialSheet": {
     "heading": "Àwọn ànímọ́ ara (ìwé dátà amọ̀ / òkúta)",
@@ -89,7 +161,8 @@
     "compareBtn": "Fi wé",
     "comparing": "Ń fi wé",
     "removeCompare": "Yọ {name} kúrò nínú ìfiwéra",
-    "catalogHeading": "Ẹ wo gbogbo amọ̀ {count} nípa ìsọ̀rí amọ̀"
+    "catalogHeading": "Ẹ wo gbogbo amọ̀ {count} nípa ìsọ̀rí amọ̀",
+    "otherClass": "Òmíràn"
   },
   "info": {
     "overviewHeading": "Àkópọ̀",
@@ -286,7 +359,8 @@
     "saveFailed": "A kò lè fi amọ̀ yìí pamọ́.",
     "trashed": "A ti gbé amọ̀ lọ sí Ààtàn.",
     "deleteFailed": "A kò lè gbé amọ̀ yìí lọ sí Ààtàn.",
-    "unsavedConfirm": "Ẹ ní àwọn àyípadà tí kò tíì pamọ́ sí amọ̀ yìí. Ṣé ẹ fẹ́ kúrò láìfi pamọ́?"
+    "unsavedConfirm": "Ẹ ní àwọn àyípadà tí kò tíì pamọ́ sí amọ̀ yìí. Ṣé ẹ fẹ́ kúrò láìfi pamọ́?",
+    "standardClay": "{name} (àjùmọ̀lò)"
   },
   "shared": {
     "kicker": "Àdàpọ̀ amọ̀ tí a pín",

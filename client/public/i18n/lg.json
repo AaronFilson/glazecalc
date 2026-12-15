@@ -225,8 +225,8 @@
     "clays": "Amabumba g’ebibumbe ne slips ez’amagoba okuva mu bakola ensi yonna: okufunyira, okuyingiza amazzi, okwokya, WAK ne TDS enkulu.",
     "clayInfo": "{name}: okufunyira kwa TDS, okuyingiza amazzi, ebbugumu ly’okwokya n’ebiwandiiko by’ebbumba mu tterekero lya Glazecalc.",
     "shrinkage": "Ekibalo ky’okufunyira kw’ebbumba eky’obwereere: kyusa ebipimo ebisi ku byokeddwa, pima obunene bw’okubumba n’ebisaanikira.",
-    "vitrification": "Kebera okufuuka endabirwamu n’ebikopo ebitonnya: bala okuyingiza amazzi mu kufumba, SHAB, ASTM C373 porosity, bulk density ne slip SG.",
-    "materialsCompare": "Geraageranya ebikozesebwa ebibisi n’amabumba wabbali: okufunyira, okuyingiza amazzi, obugonvu, obunene bw’obuweke, oxides ne LOI.",
+    "vitrification": "Kebera okufuuka endabirwamu n’ebikopo ebitonnya: bala okuyingiza amazzi mu kufumba, SHAB, ASTM C373 porosity, bulk density ne SG ya casting slip.",
+    "materialsCompare": "Geraageranya ebikozesebwa ebibisi n’amabumba wabbali: okufunyira, okuyingiza amazzi, obugonvu, obunene bw’obuweke, obukwafu, oxides ne LOI.",
     "clayAndGlazeFit": "Ekiragirira eky’olulimi olwangu ku kufunyira kw’ebbumba, okufuuka endabirwamu, ebikopo ebitonnya, BWIW/IWCT n’amabumba amaddugavu.",
     "imageAlt": "Akabonero ka Glazecalc n’omutwe gwakyo, obukemiko bwa glaze obw’obwereere eri ababumbi, wabbali w’ekifaananyi ky’ebibinja bya cone ebyokeddwa."
   },

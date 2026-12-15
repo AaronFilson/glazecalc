@@ -193,7 +193,7 @@ Aron masusi ang dipping glaze pinaagi sa mata, ang AMACO nagdip sulod sa 5 ka se
 
 ### Tubig alang sa target nga SG: among banabana
 
-Ang table sa ubos among kaugalingong aritmetika, dili sa usa ka tinubdan. Gihunahuna niini nga ang partikulo sa pulbos adunay density nga 2.6 g kada cm³, nga usa ka pagpalagay, dili usa ka sukat. Ang luwad, mga soluble nga materyales ug gelling nagbag-o sa tinuod nga glaze, busa gamita kini aron magsugod, unya sukda. Ingon nga check, gitagna niini ang {{SG 1.44}} para sa parehas nga gibug-aton sa pulbos ug tubig, hapit sa gisukod sa Digitalfire nga {{SG 1.46}}. Gipakita usab niini nga ang 70 hangtod 80 mL kada 100 g nagsugod kanimo sa ibabaw sa {{SG 1.50}}, mas baga pa kaysa sa imong kinahanglan.
+Ang table sa ubos among kaugalingong aritmetika, dili sa usa ka tinubdan. Gihunahuna niini nga ang partikulo sa pulbos adunay densidad nga 2.6 g kada cm³, nga usa ka pagpalagay, dili usa ka sukat. Ang luwad, mga soluble nga materyales ug gelling nagbag-o sa tinuod nga glaze, busa gamita kini aron magsugod, unya sukda. Ingon nga check, gitagna niini ang {{SG 1.44}} para sa parehas nga gibug-aton sa pulbos ug tubig, hapit sa gisukod sa Digitalfire nga {{SG 1.46}}. Gipakita usab niini nga ang 70 hangtod 80 mL kada 100 g nagsugod kanimo sa ibabaw sa {{SG 1.50}}, mas baga pa kaysa sa imong kinahanglan.
 
 Table: Tubig alang sa target nga specific gravity (among banabana)
 Label: Tubig alang sa target nga specific gravity
@@ -207,7 +207,7 @@ Label: Tubig alang sa target nga specific gravity
 
 ### Pangita ang dry SG sa imong glaze samtang nagahalo
 
-Ang 2.6 sa ibabaw usa ka tagna. Ang kaugalingong figure sa imong glaze, ang density sa uga niini nga pulbos, mahimong makuha gikan sa tulo ka numero nga makuha nimo samtang nagahalo. Pinaagi niini, mahimo nimong kuwentahon gikan sa SG kung pila ang pulbos sa bisan unsang timba sa maong glaze sa ulahi, ug ang tubig sa sunod nga batch. Among aritmetika, dili sa tinubdan:
+Ang 2.6 sa ibabaw usa ka tagna. Ang kaugalingong figure sa imong glaze, ang densidad sa uga niini nga pulbos, mahimong makuha gikan sa tulo ka numero nga makuha nimo samtang nagahalo. Pinaagi niini, mahimo nimong kuwentahon gikan sa SG kung pila ang pulbos sa bisan unsang timba sa maong glaze sa ulahi, ug ang tubig sa sunod nga batch. Among aritmetika, dili sa tinubdan:
 
 1. Isulat ang gibug-aton sa uga nga pulbos sa batch: ang total sa resipe.
 2. Timbangi ang walay sulod nga timba sa dili pa magsugod, o markahan ang gibug-aton niini sa ibabaw.

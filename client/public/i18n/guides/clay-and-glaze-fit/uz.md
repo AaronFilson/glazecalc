@@ -45,7 +45,7 @@ Label: Loy sinfi boʻyicha odatiy suv shimishi
 
 ### Konus 5–10 loyining tuzogʻi
 
-Koʻplab tijorat stoneware massalari **«Konus 5–10»** yoki **«oʻrta-yuqori haroratli»** deb sotiladi, lekin suv shimishi faqat konus 10 da e’lon qilinadi (masalan, konus 10 da 1,0 %). Konus 6 da pishirilganda xuddi shu massa **4–6 %** suv shimishiga ega boʻlishi mumkin. Yetarlicha shishalanmagan loydan yasalgan krujka sirlanmagan tagligidan namlik **oʻtkazishi**, idish yuvish mashinasida dogʻ qoldirishi, mayda yoriqlar ichida mogʻor bosishi yoki mikrotoʻlqinli pechda termik zarbadan yorilishi mumkin.
+Koʻplab tijorat toshsimon keramika massalari **«Konus 5–10»** yoki **«oʻrta-yuqori haroratli»** deb sotiladi, lekin suv shimishi faqat konus 10 da e’lon qilinadi (masalan, konus 10 da 1,0 %). Konus 6 da pishirilganda xuddi shu massa **4–6 %** suv shimishiga ega boʻlishi mumkin. Yetarlicha shishalanmagan loydan yasalgan krujka sirlanmagan tagligidan namlik **oʻtkazishi**, idish yuvish mashinasida dogʻ qoldirishi, mayda yoriqlar ichida mogʻor bosishi yoki mikrotoʻlqinli pechda termik zarbadan yorilishi mumkin.
 
 Oʻz konusingizda oziq-ovqat yoki ichimlik idishlari uchun biror loyga ishonishdan oldin sirlanmagan pishirilgan sterjen yoki halqada **2-ogʻirlikli qaynatish sinovi** oʻtkazing:
 
@@ -75,7 +75,7 @@ Yevropa va Osiyoning ayrim qismlarida loy texnik pasportlari koʻpincha **WAK** 
 
 1. **Qaynoq suvdan muzli suvga (BWIW) termik zarba sinovi:** Sirlangan sinov namunasini 5–10 daqiqa qaynoq suvga soling, soʻng darhol muzli suvga botiring. Buni bir necha sikl takrorlang va mayda yoriqlarni koʻrsatish uchun yuzaga siyoh yoki achchiq choy surting.
 2. **Muzli suvdan qaynoq suvga (IWCT) / avtoklav sinovi:** Kechikkan yoriqlarni ertaroq aniqlash uchun sovuq va issiq sikllarni (yoki bugʻ bosimini) navbatma-navbat qoʻllang.
-3. **Oʻz loyingizda empirik taqqoslash:** Muayyan loy massasida oʻz konusingizda 3–4 ta sirni sinab koʻrganingizdan soʻng, Glazecalc har qanday yangi sirning hisoblangan kengayishini oʻsha loydagi **muvaffaqiyatli**, **yoriqli** va **koʻchib tushgan** namunalaringiz bilan solishtiradi — shu bilan birga hisoblangan COE kamroq bashorat qiladigan mat, yuqori borli va litiyli sirlarni alohida belgilaydi.
+3. **Oʻz loyingizda empirik taqqoslash:** Muayyan loy massasida oʻz konusingizda 3–4 ta sirni sinab koʻrganingizdan soʻng, Glazecalc har qanday yangi sirning hisoblangan kengayishini oʻsha loydagi **muvaffaqiyatli**, **mayda yoriqlar bergan** va **koʻchib tushgan** namunalaringiz bilan solishtiradi — shu bilan birga hisoblangan COE kamroq bashorat qiladigan mat, yuqori borli va litiyli sirlarni alohida belgilaydi.
 
 ## Toʻq temirli va marganetsli loylar {#dark-clays}
 

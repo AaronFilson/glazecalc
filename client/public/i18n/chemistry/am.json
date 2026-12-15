@@ -34,5 +34,5 @@
   "body-porcelain-low-silica": "ከ{min}% ገደማ ያነሰ የተጨመረ ሲሊካ ({silica}%) ያላቸው ፖርሲሊኖች በግላዞች ላይ ጥቃቅን ስንጥቆች (crazing) የመፍጠር አዝማሚያ አላቸው፤ የግላዝ ተስማሚነትን (glaze fit) ይሞክሩ።",
   "body-drying-shrinkage-high": "የማድረቅ መኮማተር ({shrinkage}%) ከ{max}% በላይ ነው፣ እዚያም የመሰንጠቅ እና የመጠምዘዝ አደጋ ይጨምራል።",
   "body-casting-plastic-range": "የፕላስቲክ ሸክላ ድርሻ ({plastic}%) ከተለመደው {low}–{high}% የcasting slip ክልል ውጭ ነው።",
-  "body-casting-bentonite-high": "የሚያብጥ plasticizer ({plasticizer}%) ከ{max}% ይበልጣል፣ ይህም casting slipን thixotropic እና ለማፍሰስ ቀርፋፋ ሊያደርገው ይችላል።"
+  "body-casting-bentonite-high": "የሚያብጥ ተለጣጭነት ጨማሪ ({plasticizer}%) ከ{max}% ይበልጣል፣ ይህም casting slipን thixotropic እና ለማፍሰስ ቀርፋፋ ሊያደርገው ይችላል።"
 }

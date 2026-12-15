@@ -129,15 +129,15 @@ Köhnə kitablar bu hesablamaları əl ilə, **molekulyar çəki** (bir mol mate
 
 ## Hədlər və Stull diaqramı {#stull-chart}
 
-**Stull diaqramı** şirlərin xəritəsidir. Onun vahid formuldan gələn iki oxu var: aşağıda üfüqi istiqamətdə silisium dioksid (SiO₂) və yan tərəfdə şaquli istiqamətdə alüminium oksid (Al₂O₃). Hər şir bir nöqtədir. Xəritə mat, parlaq, az bişmiş və krazinqli kimi sahələrə bölünür. Glazecalc-ın [resept səhifəsi](/recipe) şirinizi onun üzərində çəkir.
+**Stull diaqramı** şirlərin xəritəsidir. Onun vahid formuldan gələn iki oxu var: aşağıda üfüqi istiqamətdə silisium dioksid (SiO₂) və yan tərəfdə şaquli istiqamətdə alüminium oksid (Al₂O₃). Hər şir bir nöqtədir. Xəritə mat, parlaq, az bişmiş və xırda çatlamış kimi sahələrə bölünür. Glazecalc-ın [resept səhifəsi](/recipe) şirinizi onun üzərində çəkir.
 
 ::stull-chart
 
 R. T. Stull diaqramı 1912-ci ildə dərc etdiyi sınaqlardan yaradıb. Onları təxminən konus 11-də bişirib və hər sınaqda eyni əridicilər olub: 0,3 kalium oksid (K₂O) və 0,7 kalsium oksid (CaO). Yalnız silisium dioksid və alüminium oksid dəyişib. Beləliklə, diaqram həmin istilikdə o şirlər üçün doğrudur.
 
-Sizin şiriniz böyük ehtimalla fərqlidir. Bor, digər əridicilər və aşağı konuslar hamısı sahələri sürüşdürür. 2025-ci ildə Ceramics Monthly məqaləsi boratlarla əridilmiş və tərkibində çox dəmir olan konus 6 şirini sınaqdan keçirib. Diaqram onu krazinqli, mat və az bişmiş sahəyə qoymuşdu. Əslində isə tam ərimiş, ipək parıltılı və çatsız idi. Müəlliflər deyirlər ki, boratlı şirlər diaqramda yaxşı əks olunmur. Ona görə sahələri proqnoz kimi deyil, bələdçi kimi işlədin.
+Sizin şiriniz böyük ehtimalla fərqlidir. Bor, digər əridicilər və aşağı konuslar hamısı sahələri sürüşdürür. 2025-ci ildə Ceramics Monthly məqaləsi boratlarla əridilmiş və tərkibində çox dəmir olan konus 6 şirini sınaqdan keçirib. Diaqram onu xırda çatlamış, mat və az bişmiş sahəyə qoymuşdu. Əslində isə tam ərimiş, ipək parıltılı və çatsız idi. Müəlliflər deyirlər ki, boratlı şirlər diaqramda yaxşı əks olunmur. Ona görə sahələri proqnoz kimi deyil, bələdçi kimi işlədin.
 
-**Krazinqli** sahə Stull-un öz sınaqlarının onun öz gilində çatladığı yerdir. O, şirinizin sizin gil kütlənizə necə uyğunlaşdığını demir. Krazinq həm şirin, həm də gilin istilik genişlənməsindən asılıdır. Glazecalc-ın genişlənmə rəqəmi şirləri müqayisə etməyə kömək edir, əsl sınaq isə qərar verir: [Şir və gil uyğunluğu və qüsurlar](/guides/glazing-basics#fit-and-defects) bölməsindəki buzlu su sınağı.
+**Xırda çatlamış** sahə Stull-un öz sınaqlarının onun öz gilində çatladığı yerdir. O, şirinizin sizin gil kütlənizə necə uyğunlaşdığını demir. Krazinq həm şirin, həm də gilin istilik genişlənməsindən asılıdır. Glazecalc-ın genişlənmə rəqəmi şirləri müqayisə etməyə kömək edir, əsl sınaq isə qərar verir: [Şir və gil uyğunluğu və qüsurlar](/guides/glazing-basics#fit-and-defects) bölməsindəki buzlu su sınağı.
 
 **Hədd formulları** eyni sual üçün başqa alətdir: müəyyən konusda sabit şirlər üçün silisium dioksid, alüminium oksid və əridici diapazonları. [Qida təhlükəsizliyi](/guides/glazing-basics#food-safety) onları və təkbaşına niyə heç nə sübut etmədiklərini izah edir.
 

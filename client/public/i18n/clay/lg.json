@@ -39,7 +39,79 @@
     "dryingShrinkage": "Okufunyira mu kukala",
     "firingShrinkage": "Okufunyira mu kwokya",
     "totalShrinkage": "Okufunyira kwonna",
-    "absorption": "Okuyingiza amazzi"
+    "absorption": "Okuyingiza amazzi",
+    "firedAtCone": "Kyokeddwa ku cone",
+    "waterOfPlasticity": "Amazzi g’obugonvu",
+    "finer1um": "Wansi wa 1 µm",
+    "finer2um": "Wansi wa 2 µm",
+    "mesh": "Obunene bw’obuweke",
+    "dryStrength": "Amaanyi g’ebbumba ekkalu",
+    "density": "Obukwafu bw’ebikalu",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terra cotta oba earthenware emmyufu",
+    "whiteEarthenware": "Earthenware enjeru",
+    "stoneware": "Stoneware",
+    "porcelain": "Porcelain",
+    "flameware": "Flameware",
+    "sculptureOrRaku": "Okubumba ebifaananyi oba raku",
+    "paperClay": "Ebbumba ery’empapula"
+  },
+  "forming": {
+    "throwing": "Okubumba ku nnamuziga",
+    "handbuilding": "Okubumba n’emikono",
+    "casting": "Okufuka slip mu moolodi",
+    "pressing": "Okunyiga mu moolodi",
+    "jiggering": "Jiggering oba jollying",
+    "extruding": "Okufulumya n’ekyuma",
+    "sculpture": "Okubumba ebifaananyi"
+  },
+  "kinds": {
+    "clayBody": "Ebbumba ly’ekibumbe",
+    "slip": "Slip",
+    "engobe": "Engobe",
+    "castingSlip": "Casting slip",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g ku buli 100 g ekkalu",
+    "wet": "% y’ebbumba ebbisi"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Fire clay",
+    "stonewareClay": "Ebbumba lya stoneware",
+    "earthenwareClay": "Ebbumba lya earthenware oba erya langi emmyufu",
+    "plasticizer": "Bentonite oba ekigonza ekirala",
+    "feldspar": "Feldspar",
+    "nephelineSyenite": "Nepheline syenite",
+    "silica": "Silica",
+    "talc": "Talc",
+    "wollastonite": "Wollastonite",
+    "grog": "Grog oba molochite",
+    "refractory": "Kyanite, pyrophyllite oba ekigumira omuliro omungi",
+    "deflocculant": "Ekirongosa amazzi (deflocculant)",
+    "flocculant": "Ekikwasa ekitabule (flocculant)",
+    "other": "Ebirala"
+  },
+  "fitTests": {
+    "iwct": "Okuva ku 300 °F okudda mu mazzi g’omuzira (IWCT)",
+    "bwiw": "Okuva mu mazzi ageesera okudda mu mazzi g’omuzira (BWIW)",
+    "pressure": "Pressure cooker oba autoclave",
+    "gbbt": "Okugezesa okw’okuweta glaze n’ebbumba (GBBT)",
+    "other": "Okugezesa okulala"
+  },
+  "fitResults": {
+    "passed": "Yayita",
+    "crazed": "Yafuna crazing",
+    "shivered": "Yafuna shivering"
+  },
+  "summary": {
+    "shrinkage": "okufunyira {value}%",
+    "absorption": "okuyingiza amazzi {value}%"
   },
   "materialSheet": {
     "heading": "Ebisonjola by’omubiri (olupapula lw’ebipimo by’ebbumba / ejjinja)",
@@ -89,7 +161,8 @@
     "compareBtn": "Geraageranya",
     "comparing": "Kigeraageranya",
     "removeCompare": "Ggya {name} mu kugeraageranya",
-    "catalogHeading": "Kebera amabumba gonna {count} okusinziira ku kibinja ky’ebbumba"
+    "catalogHeading": "Kebera amabumba gonna {count} okusinziira ku kibinja ky’ebbumba",
+    "otherClass": "Ebirala"
   },
   "info": {
     "overviewHeading": "Okulambika okw’awamu",
@@ -273,7 +346,7 @@
     "sgTarget": "SG ey’ekigendererwa",
     "addSlipStep": "Ggattako omutendera gwa deflocculation / slip",
     "stepDate": "Ennaku z’omwezi",
-    "stepDefloc": "Deflocculant",
+    "stepDefloc": "Ekirongosa amazzi (deflocculant)",
     "stepWater": "Amazzi agagattiddwako",
     "stepSg": "SG epimiddwa",
     "shareHeading": "Akagatta k’okugaba akasomesa bwokisi bwokka",
@@ -286,7 +359,8 @@
     "saveFailed": "Tekyasobodde kutereka bbumba lino.",
     "trashed": "Ebbumba litwaliddwa mu Bisuuliddwa.",
     "deleteFailed": "Tekyasobodde kutwala bbumba lino mu Bisuuliddwa.",
-    "unsavedConfirm": "Olina enkyukakyuka ezitannaterekebwa ku bbumba lino. Ogende nga totesse?"
+    "unsavedConfirm": "Olina enkyukakyuka ezitannaterekebwa ku bbumba lino. Ogende nga totesse?",
+    "standardClay": "{name} (ery’omutindo)"
   },
   "shared": {
     "kicker": "Ebbumba ly’ekibumbe erigabiddwa",

@@ -39,7 +39,79 @@
     "dryingShrinkage": "Ukucutheka kokoma",
     "firingShrinkage": "Ukucutheka kokutshisa",
     "totalShrinkage": "Ukucutheka okupheleleyo",
-    "absorption": "Ukufunxa amanzi"
+    "absorption": "Ukufunxa amanzi",
+    "firedAtCone": "Itshiswe kwi-cone",
+    "waterOfPlasticity": "Amanzi e-plasticity",
+    "finer1um": "Ngaphantsi kwe-1 µm",
+    "finer2um": "Ngaphantsi kwe-2 µm",
+    "mesh": "Ubukhulu bamasuntswana",
+    "dryStrength": "Amandla odongo olomileyo",
+    "density": "I-density yezinto eziqinileyo",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "I-terra cotta okanye i-earthenware ebomvu",
+    "whiteEarthenware": "I-earthenware emhlophe",
+    "stoneware": "I-stoneware",
+    "porcelain": "I-porcelain",
+    "flameware": "I-flameware",
+    "sculptureOrRaku": "Imifanekiso eqingqiweyo okanye i-raku",
+    "paperClay": "I-paper clay"
+  },
+  "forming": {
+    "throwing": "Ukubumba ngevili",
+    "handbuilding": "Ukubumba ngesandla",
+    "casting": "Ukugalela i-slip",
+    "pressing": "Ukucinezela",
+    "jiggering": "I-jiggering okanye i-jollying",
+    "extruding": "Ukukhupha nge-extruder",
+    "sculpture": "Ukuqingqa"
+  },
+  "kinds": {
+    "clayBody": "Udongo",
+    "slip": "I-slip",
+    "engobe": "I-engobe",
+    "castingSlip": "I-casting slip",
+    "terraSigillata": "I-terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g kwi-100 g eyomileyo",
+    "wet": "% yodongo olumanzi"
+  },
+  "materialClasses": {
+    "ballClay": "I-ball clay",
+    "kaolin": "I-kaolin",
+    "fireClay": "I-fire clay",
+    "stonewareClay": "Udongo lwe-stoneware",
+    "earthenwareClay": "Udongo lwe-earthenware okanye olubomvu",
+    "plasticizer": "I-bentonite okanye enye i-plasticizer",
+    "feldspar": "I-feldspar",
+    "nephelineSyenite": "I-nepheline syenite",
+    "silica": "I-silica",
+    "talc": "I-talc",
+    "wollastonite": "I-wollastonite",
+    "grog": "I-grog okanye i-molochite",
+    "refractory": "I-kyanite, i-pyrophyllite okanye i-refractory",
+    "deflocculant": "I-deflocculant",
+    "flocculant": "I-flocculant",
+    "other": "Ezinye"
+  },
+  "fitTests": {
+    "iwct": "Ukusuka kwi-300 °F ukuya emanzini omkhenkce (IWCT)",
+    "bwiw": "Ukusuka emanzini abilayo ukuya emanzini omkhenkce (BWIW)",
+    "pressure": "I-pressure cooker okanye i-autoclave",
+    "gbbt": "Uvavanyo lokugoba lwe-glaze nodongo (GBBT)",
+    "other": "Olunye uvavanyo"
+  },
+  "fitResults": {
+    "passed": "Iphumelele",
+    "crazed": "Ibe ne-crazing",
+    "shivered": "Ibe ne-shivering"
+  },
+  "summary": {
+    "shrinkage": "ukucutheka {value}%",
+    "absorption": "ukufunxa amanzi {value}%"
   },
   "materialSheet": {
     "heading": "Iimpawu zomzimba (ishiti ledatha yodongo / iminerali)",
@@ -89,7 +161,8 @@
     "compareBtn": "Thelekisa",
     "comparing": "Kuyathelekiswa",
     "removeCompare": "Susa {name} kuthelekiso",
-    "catalogHeading": "Khangela zonke ezi-{count} zeendidi zodongo ngodidi lodongo"
+    "catalogHeading": "Khangela zonke ezi-{count} zeendidi zodongo ngodidi lodongo",
+    "otherClass": "Ezinye"
   },
   "info": {
     "overviewHeading": "Isishwankathelo",
@@ -201,11 +274,11 @@
     "deformation": "Ukugoba",
     "slipHeading": "I-specific gravity ye-casting slip",
     "slipHelp": "Guqula phakathi kwe-casting slip SG efunekayo namanzi kwi-100 g nganye yodongo olomileyo.",
-    "targetSg": "I-slip SG efunekayo",
+    "targetSg": "I-casting slip SG efunekayo",
     "solidsSg": "I-SG yodongo olomileyo",
     "waterPer100": "Amanzi kwi-100 g eyomileyo (g)",
     "waterNeeded": "Amanzi aqikelelwayo afunekayo",
-    "sgFromWater": "I-slip SG eqikelelwayo",
+    "sgFromWater": "I-casting slip SG eqikelelwayo",
     "castingRange": "Uluhlu oluqhelekileyo lwe-casting slip SG: {min}–{max}",
     "ctaText": "Gcina le bha yovavanyo ukuze ulandelele igophe le-vitrification lodongo lwakho kwii-cone nokutshisa.",
     "ctaButton": "Gcina ibha yovavanyo kudongo lwam",
@@ -286,7 +359,8 @@
     "saveFailed": "Ayikwazanga ukugcina olu dongo.",
     "trashed": "Udongo luhanjiswe kwi-Trash.",
     "deleteFailed": "Ayikwazanga ukuhambisa olu dongo kwi-Trash.",
-    "unsavedConfirm": "Unalo utshintsho olungagcinwanga kolu dongo. Ufuna ukuhamba ungagcinanga?"
+    "unsavedConfirm": "Unalo utshintsho olungagcinwanga kolu dongo. Ufuna ukuhamba ungagcinanga?",
+    "standardClay": "{name} (olusemgangathweni)"
   },
   "shared": {
     "kicker": "Udongo ekwabelwana ngalo",

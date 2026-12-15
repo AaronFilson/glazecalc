@@ -44,7 +44,7 @@
     "clayInfo": "{name}: pengecutan jasad tanah liat, penyerapan dan TDS - Glazecalc",
     "clay": "Tanah liat dan jasad tanah liat - Glazecalc",
     "shrinkage": "Kalkulator pengecutan tanah liat dan saiz penutup - Glazecalc",
-    "vitrification": "Kalkulator vitrifikasi tanah liat, penyerapan rebusan dan SG slip - Glazecalc",
+    "vitrification": "Kalkulator vitrifikasi tanah liat, penyerapan rebusan dan SG slip tuangan - Glazecalc",
     "materialsCompare": "Bandingkan bahan seramik dan tanah liat bersebelahan - Glazecalc",
     "clayAndGlazeFit": "Jasad tanah liat, vitrifikasi dan keserasian sepuh - Glazecalc"
   },
@@ -225,7 +225,7 @@
     "clays": "Jasad tanah liat komersial dan slip daripada pengilang seluruh dunia: pengecutan, penyerapan air, julat pembakaran, pengembangan terma dan data TDS.",
     "clayInfo": "{name}: pengecutan TDS, penyerapan air, julat pembakaran dan nota jasad tanah liat dalam pustaka tanah liat standard Glazecalc.",
     "shrinkage": "Kalkulator pengecutan tanah liat percuma untuk pembuat tembikar: tukar ukuran basah kepada dibakar serta kira saiz penutup dan ruang kelegaan.",
-    "vitrification": "Semak vitrifikasi tanah liat dan cawan meresap air: kira penyerapan air rebusan, pengecutan SHAB, keliangan ASTM C373, ketumpatan pukal dan SG slip.",
+    "vitrification": "Semak vitrifikasi tanah liat dan cawan meresap air: kira penyerapan air rebusan, pengecutan SHAB, keliangan ASTM C373, ketumpatan pukal dan SG slip tuangan.",
     "materialsCompare": "Bandingkan bahan mentah seramik dan tanah liat bersebelahan: pengecutan, penyerapan, keplastikan, saiz zarah, ketumpatan, oksida dan LOI.",
     "clayAndGlazeFit": "Panduan mudah tentang pengecutan tanah liat, vitrifikasi, cawan meresap air, ujian kejutan terma BWIW/IWCT dan pembakaran tanah liat gelap.",
     "imageAlt": "Logo Glazecalc dan tajuknya, kimia sepuh percuma untuk pembuat tembikar, di sebelah foto pek kon yang telah dibakar."

@@ -6,9 +6,9 @@
     "delete": "휴지통으로 이동"
   },
   "bands": {
-    "low": "저화도(06~02)",
-    "mid": "중화도(5~6)",
-    "high": "고화도(9~10)"
+    "low": "저화도(오튼 콘 06~02)",
+    "mid": "중화도(오튼 콘 5~6)",
+    "high": "고화도(오튼 콘 9~10)"
   },
   "nav": {
     "shrinkage": "수축률 계산기",
@@ -39,7 +39,79 @@
     "dryingShrinkage": "건조 수축률",
     "firingShrinkage": "소성 수축률",
     "totalShrinkage": "전체 수축률",
-    "absorption": "흡수율"
+    "absorption": "흡수율",
+    "firedAtCone": "소성 콘(오튼)",
+    "waterOfPlasticity": "가소성 수분",
+    "finer1um": "1 µm 미만 입자",
+    "finer2um": "2 µm 미만 입자",
+    "mesh": "입도",
+    "dryStrength": "건조 강도",
+    "density": "고형분 밀도",
+    "coneAt": "{cone}({temperature})",
+    "withUnit": "{label}({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "테라코타 또는 붉은 도기",
+    "whiteEarthenware": "백색 도기",
+    "stoneware": "석기",
+    "porcelain": "자기",
+    "flameware": "직화용 내열 도자기",
+    "sculptureOrRaku": "조형용 또는 라쿠용",
+    "paperClay": "페이퍼 클레이"
+  },
+  "forming": {
+    "throwing": "물레 성형",
+    "handbuilding": "손 성형",
+    "casting": "주입 성형",
+    "pressing": "프레스 성형",
+    "jiggering": "지거 성형 또는 졸리 성형",
+    "extruding": "압출 성형",
+    "sculpture": "조형"
+  },
+  "kinds": {
+    "clayBody": "점토 소지",
+    "slip": "슬립",
+    "engobe": "화장토",
+    "castingSlip": "주입용 슬립",
+    "terraSigillata": "테라 시질라타"
+  },
+  "waterBases": {
+    "dry": "건조 점토 100 g당 g",
+    "wet": "젖은 점토 대비 %"
+  },
+  "materialClasses": {
+    "ballClay": "볼 클레이",
+    "kaolin": "고령토",
+    "fireClay": "내화점토",
+    "stonewareClay": "석기 점토",
+    "earthenwareClay": "도기 점토 또는 붉은 점토",
+    "plasticizer": "벤토나이트 또는 기타 가소제",
+    "feldspar": "장석",
+    "nephelineSyenite": "네플린사이나이트",
+    "silica": "실리카",
+    "talc": "활석",
+    "wollastonite": "월라스토나이트(규회석)",
+    "grog": "샤모트 또는 Molochite",
+    "refractory": "남정석, 파이로필라이트 또는 기타 내화물",
+    "deflocculant": "해교제",
+    "flocculant": "응집제",
+    "other": "기타"
+  },
+  "fitTests": {
+    "iwct": "300 °F에서 얼음물로(IWCT)",
+    "bwiw": "끓는 물에서 얼음물로(BWIW)",
+    "pressure": "압력솥 또는 오토클레이브",
+    "gbbt": "유약-소지 굽힘 시험(GBBT)",
+    "other": "다른 시험"
+  },
+  "fitResults": {
+    "passed": "합격",
+    "crazed": "빙렬",
+    "shivered": "시버링"
+  },
+  "summary": {
+    "shrinkage": "수축률 {value}%",
+    "absorption": "흡수율 {value}%"
   },
   "materialSheet": {
     "heading": "물리적 특성(점토 / 광물 기술 자료)",
@@ -89,7 +161,8 @@
     "compareBtn": "비교",
     "comparing": "비교 중",
     "removeCompare": "비교에서 {name} 제거",
-    "catalogHeading": "소지 분류별로 전체 {count}개 점토 둘러보기"
+    "catalogHeading": "소지 분류별로 전체 {count}개 점토 둘러보기",
+    "otherClass": "기타"
   },
   "info": {
     "overviewHeading": "개요",
@@ -200,12 +273,12 @@
     "bulkDensity": "부피 밀도",
     "deformation": "변형",
     "slipHeading": "주입용 슬립 비중",
-    "slipHelp": "목표 슬립 비중과 건조 점토 100 g당 물의 양을 서로 변환합니다.",
-    "targetSg": "목표 슬립 비중",
+    "slipHelp": "목표 주입용 슬립 비중과 건조 점토 100 g당 물의 양을 서로 변환합니다.",
+    "targetSg": "목표 주입용 슬립 비중",
     "solidsSg": "건조 점토 고형분 비중",
     "waterPer100": "건조 점토 100 g당 물(g)",
     "waterNeeded": "대략적인 필요 수량",
-    "sgFromWater": "추정 슬립 비중",
+    "sgFromWater": "추정 주입용 슬립 비중",
     "castingRange": "일반적인 주입용 슬립 비중 범위: {min}~{max}",
     "ctaText": "이 시편 막대를 저장해 콘과 소성별 점토 소결 곡선을 기록하세요.",
     "ctaButton": "내 점토에 시편 막대 저장",
@@ -286,7 +359,8 @@
     "saveFailed": "이 점토를 저장하지 못했습니다.",
     "trashed": "점토를 휴지통으로 옮겼습니다.",
     "deleteFailed": "이 점토를 휴지통으로 옮기지 못했습니다.",
-    "unsavedConfirm": "이 점토에 저장하지 않은 변경 사항이 있습니다. 저장하지 않고 나가시겠습니까?"
+    "unsavedConfirm": "이 점토에 저장하지 않은 변경 사항이 있습니다. 저장하지 않고 나가시겠습니까?",
+    "standardClay": "{name}(표준)"
   },
   "shared": {
     "kicker": "공유된 점토 소지",

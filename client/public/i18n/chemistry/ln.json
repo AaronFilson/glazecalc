@@ -33,6 +33,6 @@
   "body-unclassified-materials": "Biloko oyo ekabolami te ({materials}) etangamaka lokola oyo ezangi plastiki kino ekozwa kelasi ya eloko.",
   "body-porcelain-low-silica": "Ba-porcelaines oyo ezali na silice ebakisami na nse ya pene na {min}% ({silica}%) ememaka tressaillage na ba-émaux; meka bokokani ya émail mpe mabele.",
   "body-drying-shrinkage-high": "Bokangami na kokauka ({shrinkage}%) eleki {max}%, esika likama ya kopasuka mpe kogumbama emataka.",
-  "body-casting-plastic-range": "Ndambu ya mabele ya lima ya plastique ({plastic}%) ezali libanda ya esika ya momeseno {low}–{high}% ya barbotine ya kosopa na moule.",
-  "body-casting-bentonite-high": "Plastifiant oyo evimbaka ({plasticizer}%) eleki {max}%, oyo ekoki kokomisa barbotine ya kosopa na moule thixotropique mpe kosala ete ebima malɛmbɛ."
+  "body-casting-plastic-range": "Ndambu ya mabele ya lima ya plastique ({plastic}%) ezali libanda ya esika ya momeseno {low}–{high}% ya barbotine ya kosopa.",
+  "body-casting-bentonite-high": "Plastifiant oyo evimbaka ({plasticizer}%) eleki {max}%, oyo ekoki kokomisa barbotine ya kosopa thixotropique mpe kosala ete ebima malɛmbɛ."
 }

@@ -546,3 +546,35 @@ From terms.md, unchanged:
   Potterycrafts, Valentine Clays, Sibelco, Imerys, Walker Ceramics and the other suppliers named; the poison services
   in `safety/en.json`.
 - **Placeholders and tags:** `{name}`, `{count}` and the rest, and `<b>`, `<settings>` and other tags.
+
+## Clay labels (2026-12)
+
+| English                                 | Punjabi (Shahmukhi)               | Note                                                                                                                                |
+| --------------------------------------- | --------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| shrinkage; absorption, water absorption | سکڑاؤ؛ جذب، پانی دا جذب           | As the clay file's `sheet.*`; a clay's summary line "سکڑاؤ {value}%"، "جذب {value}%". No source.                                    |
+| fired at cone (a data sheet's heading)  | پکائی دا مخروط                    | The cone the sheet's figures were fired at, as "پکائی دا رنگ" (Fired color). No source.                                             |
+| water of plasticity                     | لچک دا پانی                       | As `materialSheet.waterOfPlasticity`. No source.                                                                                    |
+| finer than 1 µm                         | 1 µm توں باریک                    | "باریک" as the records. Never "ودھ" beside the figure, which would read "more than 1 µm". No source.                                |
+| particle size                           | ذریاں دا سائز                     | As the root file's `meta.materialsCompare` and the records. No source.                                                              |
+| dry strength                            | خشک مضبوطی                        | As the records. No source.                                                                                                          |
+| density of the solids                   | ٹھوس مادے دی کثافت                | In g/cm³, so "کثافت" (2.6), never "کثافت اضافی"; "ٹھوس مادہ" as `vitrification.solidsSg`. No source.                                |
+| terra cotta; red (earthenware, clay)    | ٹیراکوٹا؛ لال (لال سفال، لال مٹی) | Body class "ٹیراکوٹا یا لال سفال", as the clay guide's table; "لال مٹی" as the recipe file. No source.                              |
+| white earthenware                       | سفید سفال                         | Body class, as the clay guide's table. No source.                                                                                   |
+| flameware                               | فلیم ویئر                         | Body class, as the records. A clay for direct flame, not "آگ دا مقابلہ کرن والا" (refractory). No source; Native check.             |
+| sculpture                               | مجسمہ سازی                        | Body class ("مجسمہ سازی یا راکو") and forming method, as the records. No source.                                                    |
+| paper clay                              | پیپر کلے                          | Body class, like "بال کلے". No source.                                                                                              |
+| throwing; handbuilding                  | چاک اتے بنانا؛ ہتھ نال بنانا      | Forming methods; "چاک اتے بنانا" as `workspace.sizingHeading` and the clay guide. No source.                                        |
+| slip casting; casting slip              | سلپ کاسٹنگ؛ کاسٹنگ سلپ            | The forming method and the kind, as the clay file. No source.                                                                       |
+| pressing (press moulding)               | سانچے وچ دبانا                    | Forming method; "سانچہ" as the records' plaster moulds. No source; Native check.                                                    |
+| jiggering, jollying                     | جگرنگ، جولیئنگ                    | Forming method. No source; Native check.                                                                                            |
+| extruding                               | ایکسٹروڈ کرنا                     | Forming method, as the clay guide ("ایکسٹروڈ … کیتے برتن"); the records write "ایکسٹروڈ" and the noun "ایکسٹروژن". No source.       |
+| terra sigillata                         | ٹیرا سگیلاٹا                      | Kind. No source.                                                                                                                    |
+| fire clay                               | فائر کلے                          | Material class, like "بال کلے", as the records. No source.                                                                          |
+| stoneware clay, earthenware clay        | سٹون ویئر مٹی، سفال مٹی           | Material classes, as the records. No source.                                                                                        |
+| plasticizer                             | لچک دین والا مٹیریل               | As "لچکدار" for plastic (2.3, not the polymer), as the chemistry file and the records; never "پلاسٹکائزر". No source; Native check. |
+| grog; molochite                         | گروگ؛ Molochite                   | "گروگ" as `fields.grog`; Molochite is Imerys' trade name, in Latin letters.                                                         |
+| kyanite, pyrophyllite                   | کایانائٹ، پائروفیلائٹ             | As the records. No source.                                                                                                          |
+| pressure cooker, autoclave              | پریشر ککر، آٹوکلیو                | Fit test; "آٹوکلیو" as the clay guide. No source.                                                                                   |
+| ice water (IWCT, BWIW)                  | برف دا پانی                       | As the clay guide. IWCT, BWIW and GBBT kept.                                                                                        |
+| glaze-body bend test (GBBT)             | گلیز-باڈی جھکاؤ ٹیسٹ (GBBT)       | "جھکاؤ" as the clay file's sag (`vitrification.shabHelp`); "ٹیسٹ" as its "Test method". No source; Native check.                    |
+| fit result: passed, crazed, shivered    | کامیاب؛ کریزنگ والا؛ شیورنگ والا  | Agreeing with "نتیجہ" (m.), as `recipeFit` and the clay guide ("کامیاب، کریزنگ والے تے شیورنگ والے"). No source.                    |

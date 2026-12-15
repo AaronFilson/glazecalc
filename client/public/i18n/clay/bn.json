@@ -39,7 +39,79 @@
     "dryingShrinkage": "শুকানোর সংকোচন",
     "firingShrinkage": "পোড়ানোর সংকোচন",
     "totalShrinkage": "মোট সংকোচন",
-    "absorption": "পানি শোষণ"
+    "absorption": "পানি শোষণ",
+    "firedAtCone": "শঙ্কুতে পোড়ানো",
+    "waterOfPlasticity": "নমনীয়তার পানি",
+    "finer1um": "1 µm-এর চেয়ে মিহি",
+    "finer2um": "2 µm-এর চেয়ে মিহি",
+    "mesh": "কণার আকার",
+    "dryStrength": "শুকনো শক্তি",
+    "density": "কঠিন অংশের ঘনত্ব",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "টেরাকোটা বা লাল পোড়ামাটির পাত্র",
+    "whiteEarthenware": "সাদা পোড়ামাটির পাত্র",
+    "stoneware": "স্টোনওয়্যার",
+    "porcelain": "পোর্সেলিন",
+    "flameware": "ফ্লেমওয়্যার",
+    "sculptureOrRaku": "ভাস্কর্য বা রাকু",
+    "paperClay": "পেপার ক্লে"
+  },
+  "forming": {
+    "throwing": "চাকায় গড়া",
+    "handbuilding": "হাতে গড়া",
+    "casting": "স্লিপ কাস্টিং",
+    "pressing": "ছাঁচে চেপে গড়া",
+    "jiggering": "জিগারিং বা জলিইং",
+    "extruding": "এক্সট্রুড করা",
+    "sculpture": "ভাস্কর্য"
+  },
+  "kinds": {
+    "clayBody": "ক্লে বডি",
+    "slip": "স্লিপ",
+    "engobe": "এনগোব",
+    "castingSlip": "কাস্টিং স্লিপ",
+    "terraSigillata": "টেরা সিগিলাটা"
+  },
+  "waterBases": {
+    "dry": "প্রতি 100 g শুকনো কাদামাটিতে g",
+    "wet": "ভেজা কাদামাটির %"
+  },
+  "materialClasses": {
+    "ballClay": "বল ক্লে",
+    "kaolin": "কেওলিন (চায়না ক্লে)",
+    "fireClay": "ফায়ার ক্লে",
+    "stonewareClay": "স্টোনওয়্যার কাদামাটি",
+    "earthenwareClay": "পোড়ামাটির পাত্রের কাদামাটি বা লাল কাদামাটি",
+    "plasticizer": "বেন্টোনাইট বা অন্য প্লাস্টিসাইজার",
+    "feldspar": "ফেল্ডস্পার",
+    "nephelineSyenite": "নেফেলিন সায়েনাইট",
+    "silica": "সিলিকা",
+    "talc": "ট্যালক",
+    "wollastonite": "ওলাস্টোনাইট",
+    "grog": "গ্রগ বা Molochite",
+    "refractory": "কায়ানাইট, পাইরোফিলাইট বা তাপসহ উপাদান",
+    "deflocculant": "ডিফ্লকুলেন্ট",
+    "flocculant": "ফ্লকুলেন্ট",
+    "other": "অন্যান্য"
+  },
+  "fitTests": {
+    "iwct": "300 °F থেকে বরফ পানি (IWCT)",
+    "bwiw": "ফুটন্ত পানি থেকে বরফ পানি (BWIW)",
+    "pressure": "প্রেশার কুকার বা অটোক্লেভ",
+    "gbbt": "গ্লেজ-বডি বাঁক পরীক্ষা (GBBT)",
+    "other": "অন্য কোনো পরীক্ষা"
+  },
+  "fitResults": {
+    "passed": "সফল",
+    "crazed": "ক্রেজিং হওয়া",
+    "shivered": "শিভারিং হওয়া"
+  },
+  "summary": {
+    "shrinkage": "সংকোচন {value}%",
+    "absorption": "পানি শোষণ {value}%"
   },
   "materialSheet": {
     "heading": "ভৌত ধর্ম (কাদামাটি / খনিজ তথ্যপত্র)",
@@ -89,7 +161,8 @@
     "compareBtn": "তুলনা করুন",
     "comparing": "তুলনা চলছে",
     "removeCompare": "তুলনা থেকে {name} সরান",
-    "catalogHeading": "বডির শ্রেণি অনুযায়ী সব {count}টি কাদামাটি দেখুন"
+    "catalogHeading": "বডির শ্রেণি অনুযায়ী সব {count}টি কাদামাটি দেখুন",
+    "otherClass": "অন্যান্য"
   },
   "info": {
     "overviewHeading": "সংক্ষিপ্ত বিবরণ",
@@ -236,7 +309,7 @@
     "coneHigh": "উচ্চ শঙ্কু",
     "targetAbsMax": "লক্ষ্য সর্বোচ্চ পানি শোষণ",
     "highIronLabel": "বেশি লোহা বা ম্যাঙ্গানিজযুক্ত বডি (গাঢ় / দাগযুক্ত কাদামাটির সতর্কতা)",
-    "sizingHeading": "চাকার মাপ ও ঢাকনার মাপ",
+    "sizingHeading": "চাকায় গড়ার মাপ ও ঢাকনার মাপ",
     "shrinkFromBars": "আপনার মাপা টেস্ট বার ব্যবহার করে ({rate}% গড় মোট সংকোচন)",
     "shrinkFromSheet": "প্রকাশিত / তথ্যপত্রের মোট সংকোচন ব্যবহার করে ({rate}%)",
     "lidFiredCm": "লক্ষ্য পোড়ানো গ্যালারি (cm)",
@@ -286,7 +359,8 @@
     "saveFailed": "এই কাদামাটি সংরক্ষণ করা যায়নি।",
     "trashed": "কাদামাটি ট্র্যাশে সরানো হয়েছে।",
     "deleteFailed": "এই কাদামাটি ট্র্যাশে সরানো যায়নি।",
-    "unsavedConfirm": "এই কাদামাটিতে আপনার অসংরক্ষিত পরিবর্তন রয়েছে। সংরক্ষণ না করেই বের হবেন?"
+    "unsavedConfirm": "এই কাদামাটিতে আপনার অসংরক্ষিত পরিবর্তন রয়েছে। সংরক্ষণ না করেই বের হবেন?",
+    "standardClay": "{name} (মানক)"
   },
   "shared": {
     "kicker": "শেয়ার করা ক্লে বডি",

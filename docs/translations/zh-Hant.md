@@ -826,17 +826,17 @@ Where the three differ, this page follows Google, whose words most Taiwanese pho
 
 Terms for the round 14 English (the Stull chart, dry SG, the famous glazes and the new standard materials), 4 November 2026.
 
-| English                                         | 繁體中文                         | Notes                                                                                                           |
-| ----------------------------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| Stull chart                                     | Stull 圖                         | **show English**. As the recipe page already writes it. Regions as there: 未熔, 霧面, 半霧面, 亮面, 欠燒, 龜裂. |
-| dry SG (of a glaze's powder)                    | 乾比重                           | No source. The app's "SG of the dry materials" is 「乾原料的比重」.                                             |
-| cristobalite inversion                          | 白矽石相變                       | Beside 石英相變. 白矽石 is the Taiwan mineral name for cristobalite (Usage; mainland 方石英).                   |
-| colemanite                                      | 硬硼鈣石                         | The mineral's Chinese name (Usage).                                                                             |
-| porcelain stone                                 | 瓷石                             | The Jingdezhen term, as the English quotes it.                                                                  |
-| synthetic ash                                   | 合成代用品 (of 土灰, 藁灰, 柞灰) | No source; the Japanese names kept as the English gives them.                                                   |
-| rice-straw ash                                  | 稻草灰                           | Usage.                                                                                                          |
-| sludge (dried glaze sludge from a rinse bucket) | 沉渣                             | No source.                                                                                                      |
-| Famous glazes                                   | 名釉                             | Usage.                                                                                                          |
+| English                                         | 繁體中文                         | Notes                                                                                                                                                           |
+| ----------------------------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Stull chart                                     | Stull 圖                         | **show English**. As the recipe page already writes it. Regions as there: 未熔, 霧面, 半霧面, 亮面, 欠燒, 開片 (crazing's word, as the clay file's fit result). |
+| dry SG (of a glaze's powder)                    | 乾比重                           | No source. The app's "SG of the dry materials" is 「乾原料的比重」.                                                                                             |
+| cristobalite inversion                          | 白矽石相變                       | Beside 石英相變. 白矽石 is the Taiwan mineral name for cristobalite (Usage; mainland 方石英).                                                                   |
+| colemanite                                      | 硬硼鈣石                         | The mineral's Chinese name (Usage).                                                                                                                             |
+| porcelain stone                                 | 瓷石                             | The Jingdezhen term, as the English quotes it.                                                                                                                  |
+| synthetic ash                                   | 合成代用品 (of 土灰, 藁灰, 柞灰) | No source; the Japanese names kept as the English gives them.                                                                                                   |
+| rice-straw ash                                  | 稻草灰                           | Usage.                                                                                                                                                          |
+| sludge (dried glaze sludge from a rinse bucket) | 沉渣                             | No source.                                                                                                                                                      |
+| Famous glazes                                   | 名釉                             | Usage.                                                                                                                                                          |
 
 ## 3. Never translated
 
@@ -882,3 +882,35 @@ Added for Traditional Chinese:
 - **Shops and makers**: 太麟化工原料有限公司, 釉藥堂, 鴻勝爐業.
 - **The law's names**: 食品安全衛生管理法, 食品器具容器包裝衛生標準, 職業安全衛生法, 勞工作業場所容許暴露標準, 危害性化學品標示及通識規則,
   職業安全衛生設施規則.
+
+## Clay labels (2026-12)
+
+| English                                                | 繁體中文                                   | Note                                                                                                                          |
+| ------------------------------------------------------ | ------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
+| shrinkage (drying, firing, total)                      | 收縮率（乾燥收縮率, 燒成收縮率, 總收縮率） | As the clay pages and the clay guide. The summary "shrinkage 12%" → 「收縮率 12%」.                                           |
+| water of plasticity                                    | 可塑含水率                                 | As the clay file's data-sheet form.                                                                                           |
+| fired at cone                                          | 燒成錐號                                   | Data-sheet heading.                                                                                                           |
+| particle size                                          | 粒徑                                       | Data-sheet heading, as the root file and the records.                                                                         |
+| dry strength                                           | 乾坯強度                                   | Data-sheet heading, as the records.                                                                                           |
+| density of the solids                                  | 固體密度                                   | Data-sheet heading, in g/cm³.                                                                                                 |
+| finer than (a particle size)                           | 細於                                       | "Finer than 1 µm" → 「細於 1 µm 的顆粒」, as the records' 細於 2 微米.                                                        |
+| terra cotta, red earthenware                           | 赤陶, 紅陶                                 | Body class "Terra cotta or red earthenware" → 「赤陶或紅陶」; the clay guide's table writes 紅陶（赤陶）.                     |
+| white earthenware                                      | 白色陶器                                   | Body class, as the clay guide's table.                                                                                        |
+| flameware                                              | 直火耐熱器皿                               | Body class, as the records. No source.                                                                                        |
+| sculpture or raku (a body)                             | 雕塑或樂燒坯土                             | Body class; the records write 雕塑坯土.                                                                                       |
+| paper clay                                             | 紙漿土                                     | Usage. Not 紙黏土 (the air-dry craft clay).                                                                                   |
+| throwing, handbuilding, pressing, extruding, sculpture | 拉坯, 手工成形, 壓模成形, 擠出成形, 雕塑   | Forming methods; 成形 as the clay file's 成形方式; 擠出 as the clay guide and the records.                                    |
+| slip casting                                           | 注漿成形                                   | Forming method, as the clay guide.                                                                                            |
+| jiggering, jollying                                    | 陽模旋坯, 陰模旋坯                         | "Jiggering or jollying" → 「陽模或陰模旋坯成形」. **Native check**: no source read.                                           |
+| casting slip                                           | 注漿泥漿                                   | As the clay file, the chemistry, the records and the clay guide.                                                              |
+| terra sigillata                                        | 精細泥漿（terra sigillata）                | The Latin name kept beside it. No source.                                                                                     |
+| fire clay                                              | 耐火黏土                                   | As the records.                                                                                                               |
+| stoneware clay, earthenware clay, red clay             | 炻器黏土, 陶器黏土, 紅土                   | As the records and the recipe page.                                                                                           |
+| plasticizer                                            | 增塑劑                                     | As the chemistry warning on this class ("Bentonite or other plasticizer" → 「皂土或其他增塑劑」); the records write the same. |
+| grog, molochite                                        | 熟料, Molochite                            | 熟料 as the clay file's "Grog / texture"; Molochite (Imerys) kept as a trade name.                                            |
+| kyanite, pyrophyllite                                  | 藍晶石, 葉蠟石                             | As the records.                                                                                                               |
+| IWCT, BWIW                                             | 300 °F 至冰水（IWCT）, 沸水至冰水（BWIW）  | As the clay guide's 沸水至冰水（BWIW）; the tests keep their names.                                                           |
+| pressure cooker, autoclave                             | 壓力鍋, 高壓釜                             | 高壓釜 as the clay guide.                                                                                                     |
+| glaze-body bend test (GBBT)                            | 坯釉彎曲試驗（GBBT）                       | 試驗 as the clay file's 煮沸試驗. No source.                                                                                  |
+| fit result: passed                                     | 通過                                       | With 開片 and 跳釉, as the clay guide's 「通過、開片與跳釉」.                                                                 |
+| dry clay, wet clay (water basis)                       | 乾土, 濕泥                                 | "g per 100 g dry" → 「g / 100 g 乾土」; "% of the wet clay" → 「占濕泥的 %」.                                                 |

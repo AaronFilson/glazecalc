@@ -646,3 +646,36 @@ Added for Czech:
   č. 361/2007 Sb.; ČSN EN 1388, ČSN EN 149; and the abbreviations PEL, NPK-P, CHOPN, KTR, ZŽ.
 - **The loanwords Czech potters use as they are:** Ball Clay, China Clay, Cornish stone, raku, temmoku, krakelé,
   Kiln-Sitter, mesh, HEPA, fit test, offset.
+
+## Clay labels (2026-12)
+
+| English                                 | Czech                                    | Note                                                                                                 |
+| --------------------------------------- | ---------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| terra cotta                             | terakota (f)                             | As the clay-and-glaze-fit guide. "Terra cotta or red earthenware" → „Terakota nebo červená hrnčina“. |
+| flameware                               | keramika na přímý oheň                   | No Czech source found; descriptive.                                                                  |
+| paper clay                              | papírová hlína                           |                                                                                                      |
+| sculpture or raku (body class)          | sochařská nebo raku hmota                |                                                                                                      |
+| throwing                                | točení na kruhu                          | A forming method.                                                                                    |
+| handbuilding                            | ruční modelování                         |                                                                                                      |
+| slip casting                            | lití do forem                            | The slip itself is „licí hmota“ (2.3).                                                               |
+| pressing (press moulding)               | vtlačování do forem                      |                                                                                                      |
+| jiggering or jollying                   | vytáčení šablonou                        | No source checked. Not „obtáčení“, which is trimming (2.3).                                          |
+| extruding                               | protlačování                             | As the records („mazivo pro protlačování“).                                                          |
+| sculpture (a forming method)            | sochařská tvorba                         |                                                                                                      |
+| terra sigillata                         | terra sigillata (f, uninflected)         |                                                                                                      |
+| fire clay                               | žáruvzdorný jíl                          | As the records.                                                                                      |
+| stoneware clay                          | kameninový jíl                           |                                                                                                      |
+| earthenware clay                        | hrnčířský jíl                            | "Earthenware or red clay" → „Hrnčířský nebo červený jíl“.                                            |
+| plasticizer                             | plastifikátor (m)                        | As the records.                                                                                      |
+| grog                                    | šamot (m)                                | As the clay file („Šamot / zrnitost“). Molochite keeps its trade name.                               |
+| kyanite, pyrophyllite                   | kyanit, pyrofylit                        | "Kyanite, pyrophyllite or refractory" → „Kyanit, pyrofylit nebo jiná žáruvzdorná surovina“.          |
+| shrinkage                               | smrštění (n)                             | As the clay file.                                                                                    |
+| water of plasticity                     | záměsová voda                            | As the clay file.                                                                                    |
+| particle size                           | velikost částic                          | A data sheet's heading.                                                                              |
+| finer than 1 µm                         | podíl částic pod 1 µm                    |                                                                                                      |
+| dry strength                            | pevnost za sucha                         |                                                                                                      |
+| density of the solids                   | měrná hmotnost pevných částic            | In g/cm³; „měrná hmotnost“ as for SG (2.6).                                                          |
+| g per 100 g dry                         | g na 100 g sušiny                        | As the clay file's „Voda na 100 g sušiny“.                                                           |
+| pressure cooker, autoclave              | tlakový hrnec, autokláv                  |                                                                                                      |
+| glaze-body bend test (GBBT)             | ohybová zkouška glazury na střepu (GBBT) |                                                                                                      |
+| Passed, Crazed, Shivered (a fit result) | Vyhovuje, Trhlinkuje, Odprýskává         | Present-tense verbs: free of gender, and the same form for all three.                                |

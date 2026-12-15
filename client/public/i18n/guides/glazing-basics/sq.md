@@ -24,7 +24,7 @@ Një recetë rendit lëndë të para, si feldspati, shkumësi (karbonati i kalci
 
 **Masa argjilore** {{en: clay body}} është argjila nga e cila është bërë ena. Ka tre lloje kryesore.
 
-- **Terrakota / argjila e ulët** {{en: earthenware}}: një masë për pjekje të ulët, rreth konit 06–02, që është poroze në kone të ulëta dhe më e dendur kur piqet më nxehtë. Shpesh e kuqe ose krem, ka nevojë për glazurë që të mbajë ujin.
+- **Qeramika me pjekje të ulët** {{en: earthenware}}: një masë për pjekje të ulët, rreth konit 06–02, që është poroze në kone të ulëta dhe më e dendur kur piqet më nxehtë. Shpesh e kuqe ose krem, ka nevojë për glazurë që të mbajë ujin.
 - **Gres** {{en: stoneware}}: një masë për pjekje të mesme deri të lartë, rreth konit 5–10, që bëhet qelqore ose gati qelqore.
 - **Porcelan**: një masë e bardhë e pasur me kaolinë, shpesh e tejdukshme. Shumica e porcelanit është për pjekje të lartë, por ka edhe porcelane për konin 6.
 
@@ -32,7 +32,7 @@ Një recetë rendit lëndë të para, si feldspati, shkumësi (karbonati i kalci
 
 ### Veshjet dhe tharja
 
-**Engoba e hollë / barbotina** {{en: slip}} është argjilë e pezulluar në ujë, për derdhje në kallëp, ngjitje ose dekorim. Një **engobë** {{en: engobe}} është një veshje e ngjashme me barbotinën, shpesh e ngjyrosur, me më shumë materiale jo-argjilore. Një **nënglazurë** {{en: underglaze}} është dekorim me barbotinë të ngjyrosur ose okside, zakonisht i mbuluar me një glazurë transparente.
+**Argjila e lëngshme** {{en: slip}} është argjilë e pezulluar në ujë, për derdhje në kallëp, ngjitje ose dekorim. Një **angobë** {{en: engobe}} është një veshje e ngjashme me argjilën e lëngshme, shpesh e ngjyrosur, me më shumë materiale jo-argjilore. Një **nënglazurë** {{en: underglaze}} është dekorim me argjilë të lëngshme të ngjyrosur ose okside, zakonisht i mbuluar me një glazurë transparente.
 
 Enët e papjekura quhen **argjilë e papjekur** {{en: greenware}} (burimet nuk pajtohen nëse fjala mbulon gjithë qeramikën e papjekur apo vetëm atë të tharë). Ndërsa thahet, bëhet **e fortë si lëkurë** {{en: leather-hard}}, e ngurtë por ende pak e lagësht, faza për rrafshim dhe vendosje dorezash; pastaj **plotësisht e tharë** {{en: bone dry}}, pa ujë të lirë, shumë e brishtë dhe gati për pjekje.
 
@@ -64,11 +64,11 @@ Numrat e koneve shkojnë nga 022 deri në 42. Një zero në fillim shënon serin
 Table: Zonat e pjekjes: konet vetëmbështetëse Orton në {{108 °F; 60 °C}} në orë
 Label: Zonat e pjekjes
 
-| Zona           | Konet |        °F |        °C | Përdoret për               |
-| -------------- | ----- | --------: | --------: | -------------------------- |
-| Pjekje e ulët  | 06–04 | 1828–1945 |  998–1063 | Glazura terrakote; biskuit |
-| Pjekje e mesme | 5–6   | 2167–2232 | 1186–1222 | Gres dhe porcelan          |
-| Pjekje e lartë | 9–10  | 2300–2345 | 1260–1285 | Gres dhe porcelan          |
+| Zona           | Konet |        °F |        °C | Përdoret për                                    |
+| -------------- | ----- | --------: | --------: | ----------------------------------------------- |
+| Pjekje e ulët  | 06–04 | 1828–1945 |  998–1063 | Glazura për qeramikë me pjekje të ulët; biskuit |
+| Pjekje e mesme | 5–6   | 2167–2232 | 1186–1222 | Gres dhe porcelan                               |
+| Pjekje e lartë | 9–10  | 2300–2345 | 1260–1285 | Gres dhe porcelan                               |
 
 > [!NOTE]
 > Emërtoni dhe programoni pjekjet tuaja sipas konit dhe trajtojini temperaturat si të përafërta. Një **kon dëshmitar** {{en: witness cone}} në raft mes enëve, ose një **tufë konësh** {{en: cone pack}} me tre kone (udhërrëfyes, pjekjeje dhe mbrojtës), tregon punën termike që morën vërtet enët tuaja.
@@ -323,6 +323,9 @@ Argjilë plastike (ball clay)
 Alumina (Al₂O₃)
 : Stabilizuesi kryesor: ndalon rrjedhjen dhe shton fortësinë. Nga argjilat dhe feldspatet.
 
+Angobë dhe argjilë e lëngshme (slip)
+: Argjilë në ujë; angoba është një veshje e ngjashme me argjilën e lëngshme, me më shumë material jo-argjilor.
+
 Bentonit
 : Një argjilë shumë e imët e shtuar rreth 1–2% për të penguar fundosjen e glazurës. Mbi 3% mund ta çajë glazurën ndërsa thahet.
 
@@ -346,9 +349,6 @@ Dyll izolues (wax resist)
 
 E sigurt për ushqim
 : Ligjërisht, që çliron më pak plumb dhe kadmium se kufijtë në një provë me acid. Jo e njëjtë me «pa plumb».
-
-Engobë dhe barbotinë (slip)
-: Argjilë në ujë; engoba është një veshje e ngjashme me barbotinën me më shumë material jo-argjilor.
 
 Feldspat
 : Një mineral që jep fluks alkalik me aluminë dhe silikë: potas, natrium ose nefelin sienit.
@@ -399,7 +399,7 @@ Mbledhja në ishuj (crawling)
 : Glazura që tërhiqet në pika gjatë pjekjes, duke lënë argjilën zhveshur.
 
 Nënglazurë (underglaze)
-: Dekorim me barbotinë të ngjyrosur ose okside, zakonisht nën një glazurë transparente.
+: Dekorim me argjilë të lëngshme të ngjyrosur ose okside, zakonisht nën një glazurë transparente.
 
 Ngjyrues dhe pigment qeramik (stain)
 : Një oksid ose karbonat metali që ngjyros glazurën; pigmenti është një ngjyrues i prodhuar në fabrikë, më i qëndrueshëm.
@@ -437,6 +437,9 @@ Porcelan
 Puna termike (heatwork)
 : Efekti i kombinuar i temperaturës dhe kohës në furrë; ajo që matin konet.
 
+Qeramikë me pjekje të ulët (earthenware)
+: Një masë për pjekje të ulët (rreth konit 06–02), poroze në kone të ulëta dhe më e dendur kur piqet më nxehtë.
+
 R₂O dhe RO
 : Flukset alkalike (Na₂O, K₂O, Li₂O) dhe flukset e tokave alkaline (CaO, MgO, BaO, SrO, me ZnO).
 
@@ -463,9 +466,6 @@ Shtesë (additive)
 
 Stabilizues
 : Një oksid, kryesisht alumina, që trash shkrirjen dhe shton qëndrueshmërinë.
-
-Terrakotë / argjilë e ulët (earthenware)
-: Një masë për pjekje të ulët (rreth konit 06–02), poroze në kone të ulëta dhe më e dendur kur piqet më nxehtë.
 
 Tiksotropia
 : Rrjedhja kur përzihet, mpiksja në një xhel të butë kur rri qetë.

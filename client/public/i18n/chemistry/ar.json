@@ -34,5 +34,5 @@
   "body-porcelain-low-silica": "تميل خلطات البورسلين التي تحتوي على أقل من نحو {min}% من السيليكا المضافة ({silica}%) إلى التسبب في التشقق الشعري للطلاءات؛ يجب اختبار تطابق الطلاء.",
   "body-drying-shrinkage-high": "انكماش التجفيف ({shrinkage}%) يتجاوز {max}%، حيث يرتفع خطر التشقق والالتواء.",
   "body-casting-plastic-range": "حصة الطين اللدِن ({plastic}%) خارج نطاق طين الصب السائل المعتاد البالغ {low}–{high}%.",
-  "body-casting-bentonite-high": "يتجاوز الملدِّن المنتفخ ({plasticizer}%) نسبة {max}%، مما قد يجعل طين الصب السائل ذا تميُّع (thixotropic) وبطيء التفريغ."
+  "body-casting-bentonite-high": "تتجاوز المادة المُلدِّنة المنتفخة ({plasticizer}%) نسبة {max}%، مما قد يجعل طين الصب السائل ذا تميُّع (thixotropic) وبطيء التفريغ."
 }

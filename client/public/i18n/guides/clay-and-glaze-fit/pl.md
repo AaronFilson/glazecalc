@@ -75,7 +75,7 @@ Karty techniczne glin w Europie i części Azji często podają **WAK** (współ
 
 1. **Próba szoku termicznego wrzątek–woda z lodem (BWIW):** zanurzyć szkliwioną próbkę we wrzącej wodzie na 5–10 minut, a następnie od razu przenieść ją do wody z lodem. Powtórzyć kilka cykli i natrzeć powierzchnię tuszem lub mocną herbatą, aby ujawnić pęknięcia włoskowate.
 2. **Próba woda z lodem–wrzątek (IWCT) / autoklaw:** naprzemiennie stosować cykle zimne i gorące (lub ciśnienie pary), aby wcześniej wykryć opóźnione pęknięcia włoskowate.
-3. **Empiryczne porównanie na własnej glinie:** po przetestowaniu 3–4 szkliw na konkretnej masie ceramicznej na docelowym stożku Glazecalc porównuje obliczoną rozszerzalność każdego nowego szkliwa z własnymi wzorcami **pozytywnymi**, **spękanymi** i **odpryskującymi** na tej samej glinie – jednocześnie wyraźnie oznaczając szkliwa matowe, wysokoborowe i litowe, dla których obliczone COE ma mniejszą wartość prognostyczną.
+3. **Empiryczne porównanie na własnej glinie:** po przetestowaniu 3–4 szkliw na konkretnej masie ceramicznej na docelowym stożku Glazecalc porównuje obliczoną rozszerzalność każdego nowego szkliwa z własnymi wzorcami na tej samej glinie (**wynik pozytywny**, **pęknięcia włoskowate**, **odpryskiwanie szkliwa**) – jednocześnie wyraźnie oznaczając szkliwa matowe, wysokoborowe i litowe, dla których obliczone COE ma mniejszą wartość prognostyczną.
 
 ## Ciemne gliny żelazowe i manganowe {#dark-clays}
 

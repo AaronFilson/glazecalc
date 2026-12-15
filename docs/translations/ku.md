@@ -448,7 +448,7 @@ Added during Round 15b first-pass translation (all **No source; Native check**):
 | Oxidiser / Caustic / Sensitiser | oksîdker / xurîner / hesasker           | Safety hazard terms in `records/ku.json`.      |
 | Engineering controls            | kontrolên endezyariyê                   | Workplace dust/fume controls.                  |
 | Molar mass / Atomic weight      | giraniya molî / giraniya atomî          | Chemistry calculation terms.                   |
-| Shrinkage / Water absorption    | kêmbûna mezinahiyê / mijîna avê         | Fired clay body tests.                         |
+| Shrinkage / Water absorption    | biçûkbûn / mijandina avê                | Fired clay body tests.                         |
 | Dry-footing                     | binî-ziwa                               | Uncoated pot foot on kiln shelf.               |
 
 ## 3. Never translated
@@ -465,3 +465,28 @@ From [terms.md](terms.md), unchanged:
 - **Materials by trade name:** Ferro and Vibrantz frits (3110, 3124, 3134, 3195, 3249), Fusion frits (F-19 and others), Potterycrafts P3124 and P3195, Custer feldspar (Custer Spar), G-200, G-200 EU, G-200 HP, Mahavir, Minspar 200, Kona F-4, Norflux, FFF, Gerstley Borate, Gillespie Borate, Laguna Borate, Portabor, EPK, Grolleg, Eckalite, Eckaglas, TWVA, HVAR, Zircopax, Superpax, Excelopax, Ultrox, Zircosil, Darvan, Volclay, Bentone, Vansil, NYAD, Alberta Slip, Albany slip, Bayferrox, Mason stains, AMACO.
 - **Sources, agencies and suppliers:** Glazy, Digitalfire, Ceramic Arts Network, Ceramics Monthly, HSE, OSHA, NIOSH, IARC, ECHA, FDA, CDC, EPA, NHS, COSHH, NEPSI, Safe Work Australia, WorkSafe New Zealand; Laguna, Potclays, Potterycrafts, Valentine Clays, Sibelco, Imerys, Walker Ceramics; poison services in `safety/en.json`.
 - **Placeholders and tags:** `{name}`, `{count}`, `{region}` and the rest, and `<b>`, `<settings>` and other tags.
+
+## Clay labels (2026-12)
+
+| English                                          | Kurmanji Kurdish                                          | Note                                                                                               |
+| ------------------------------------------------ | --------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| water of plasticity                              | ava şiklgiriyê                                            | As `clay.materialSheet.waterOfPlasticity`. No source. Native check.                                |
+| particle size                                    | mezinahiya perçeyan                                       | As the materials' notes. No source. Native check.                                                  |
+| dry strength                                     | hêza piştî hişkbûnê                                       | `hişk` as the clay file's "dry"; the records follow it. Native check.                              |
+| density of the solids                            | tîrbûna madeyên hişk                                      | g/cm³, not SG. No source. Native check.                                                            |
+| terra cotta (red earthenware), white earthenware | terakota (firaxên heriyê yên sor); firaxên heriyê yên spî | Body classes, as the clay guide's table. Native check.                                             |
+| flameware                                        | firaxên li ser agir                                       | Body class for direct flame, as the kyanite note in `records/ku.json`. Native check.               |
+| sculpture                                        | peykersazî                                                | Body class "Sculpture or raku" and forming method; the kyanite note writes `peyker`. Native check. |
+| paper clay                                       | heriya kaxezî                                             | No source. Native check.                                                                           |
+| throwing, handbuilding                           | çêkirina li ser çerxê; çêkirina bi destan                 | Forming methods; "throwing" as the clay guide. Native check.                                       |
+| slip casting, casting slip                       | rijandina heriya avî di qalibê de; heriya avî ya qalibê   | Casting slip as the clay file. Native check.                                                       |
+| pressing, extruding                              | pêlêkirina di qalibê de; derxistina bi ekstruderê         | Forming methods. No source. Native check.                                                          |
+| jiggering, jollying                              | çêkirina bi jigger an jolly                               | English tool names kept. No source. Native check.                                                  |
+| terra sigillata                                  | terra sigillata                                           | Latin name kept.                                                                                   |
+| fire clay                                        | heriya berxwedêrê germê (fire clay)                       | Material class, from "refractory" (2.2); the records follow it. Native check.                      |
+| plasticizer                                      | plastîkker                                                | As the chemistry warnings and materials' notes. Native check.                                      |
+| grog, molochite                                  | şamot; molokît                                            | Grog as `clay.fields.grog`. Native check.                                                          |
+| kyanite, pyrophyllite                            | kiyanît; pîrofîlît                                        | As the materials' notes.                                                                           |
+| pressure cooker, autoclave                       | beroşa zextê; otoklav                                     | Glaze-fit tests. No source. Native check.                                                          |
+| glaze-body bend test (GBBT)                      | ceribandina xwarbûna glaze û laş (GBBT)                   | GBBT, IWCT and BWIW keep their names. Native check.                                                |
+| fit result: passed, crazed, shivered             | derbasbûyî; bi qelşên hûr; qepaxbûyî                      | Crazed as crazing (2.5) and the Stull chart, not bare `qelşdayî` (cracked). Native check.          |

@@ -33,6 +33,6 @@
   "body-unclassified-materials": "Indo itabangĩtwo ({materials}) itaragwo ta itoomĩkaga nginya rĩrĩa ikaheo kĩbango gĩa kĩndũ.",
   "body-porcelain-low-silica": "Porcelain iria irĩ na silica nyongerere nini gũkĩra hakuhĩ {min}% ({silica}%) kaingĩ nĩitũmaga glaze igĩe mĩatũka mĩnini; geria kũringana kwa glaze na rĩũmba.",
   "body-drying-shrinkage-high": "Kũnyiiha gwa kũũma ({shrinkage}%) gũkĩrĩtie {max}%, harĩa ũgwati wa gũtatũka na kũgonyoka wongerekaga.",
-  "body-casting-plastic-range": "Gĩcunjĩ kĩa rĩũmba rĩũmĩkaga ({plastic}%) kĩrĩ nja wa mũhaka wa kawaida wa {low}–{high}% wa mũtukanio wa rĩũmba rũtweku (casting slip).",
-  "body-casting-bentonite-high": "Kĩũmĩkia kĩrĩa kĩĩmbaga ({plasticizer}%) gĩkĩrĩtie {max}%, ũndũ ũrĩa ũngĩtũma mũtukanio wa rĩũmba rũtweku (casting slip) ũtuĩke thixotropic na ũhũthĩre kahinda gũitĩka."
+  "body-casting-plastic-range": "Gĩcunjĩ kĩa rĩũmba rĩũmĩkaga ({plastic}%) kĩrĩ nja wa mũhaka wa kawaida wa {low}–{high}% wa casting slip.",
+  "body-casting-bentonite-high": "Kĩũmĩkia kĩrĩa kĩĩmbaga ({plasticizer}%) gĩkĩrĩtie {max}%, ũndũ ũrĩa ũngĩtũma casting slip ĩtuĩke thixotropic na ĩhũthĩre kahinda gũitĩka."
 }

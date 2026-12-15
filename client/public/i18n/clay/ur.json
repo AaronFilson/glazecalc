@@ -39,7 +39,79 @@
     "dryingShrinkage": "سوکھنے کا سکڑاؤ",
     "firingShrinkage": "پکائی کا سکڑاؤ",
     "totalShrinkage": "کل سکڑاؤ",
-    "absorption": "پانی کا جذب"
+    "absorption": "پانی کا جذب",
+    "firedAtCone": "پکائی کا مخروط",
+    "waterOfPlasticity": "لچک کا پانی",
+    "finer1um": "1 µm سے باریک",
+    "finer2um": "2 µm سے باریک",
+    "mesh": "ذرات کا سائز",
+    "dryStrength": "خشک مضبوطی",
+    "density": "ٹھوس اجزا کی کثافت",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "ٹیراکوٹا یا لال ارتھن ویئر",
+    "whiteEarthenware": "سفید ارتھن ویئر",
+    "stoneware": "اسٹون ویئر",
+    "porcelain": "پورسلین",
+    "flameware": "شعلہ بردار برتن",
+    "sculptureOrRaku": "مجسمہ سازی یا راکو",
+    "paperClay": "پیپر کلے"
+  },
+  "forming": {
+    "throwing": "چاک پر بنانا",
+    "handbuilding": "ہاتھ سے بنانا",
+    "casting": "سلپ کاسٹنگ",
+    "pressing": "سانچے میں دبانا",
+    "jiggering": "جگرنگ یا جولیئنگ",
+    "extruding": "ایکسٹروڈ کرنا",
+    "sculpture": "مجسمہ سازی"
+  },
+  "kinds": {
+    "clayBody": "مٹی کا مرکب",
+    "slip": "سلپ",
+    "engobe": "اینگوب",
+    "castingSlip": "کاسٹنگ سلپ",
+    "terraSigillata": "ٹیرا سگیلاٹا"
+  },
+  "waterBases": {
+    "dry": "ہر 100 g خشک مٹی پر g",
+    "wet": "گیلی مٹی کا %"
+  },
+  "materialClasses": {
+    "ballClay": "بال کلے",
+    "kaolin": "کاؤلن",
+    "fireClay": "فائر کلے",
+    "stonewareClay": "اسٹون ویئر مٹی",
+    "earthenwareClay": "ارتھن ویئر مٹی یا لال مٹی",
+    "plasticizer": "بینٹونائٹ یا لچک بڑھانے والا کوئی اور مادہ",
+    "feldspar": "فیلڈ اسپار",
+    "nephelineSyenite": "نیفلین سائنائٹ",
+    "silica": "سلیکا",
+    "talc": "ٹیلک",
+    "wollastonite": "ولاسٹونائٹ",
+    "grog": "گروگ یا Molochite",
+    "refractory": "کائینائٹ، پائروفائلائٹ یا آگ سہنے والا مادہ",
+    "deflocculant": "ڈیفلوکولینٹ",
+    "flocculant": "فلوکولینٹ",
+    "other": "دیگر"
+  },
+  "fitTests": {
+    "iwct": "300 °F سے برفیلے پانی میں (IWCT)",
+    "bwiw": "ابلتے پانی سے برفیلے پانی میں (BWIW)",
+    "pressure": "پریشر ککر یا آٹوکلیو",
+    "gbbt": "گلیز اور مٹی کی خم جانچ (GBBT)",
+    "other": "کوئی اور جانچ"
+  },
+  "fitResults": {
+    "passed": "کامیاب",
+    "crazed": "کریزنگ والا",
+    "shivered": "شیورنگ والا"
+  },
+  "summary": {
+    "shrinkage": "سکڑاؤ {value}%",
+    "absorption": "جذب {value}%"
   },
   "materialSheet": {
     "heading": "طبیعی خصوصیات (چکنی مٹی / معدن ڈیٹا شیٹ)",
@@ -89,7 +161,8 @@
     "compareBtn": "موازنہ کریں",
     "comparing": "موازنہ میں",
     "removeCompare": "موازنہ سے {name} ہٹائیں",
-    "catalogHeading": "مٹی کی قسم کے مطابق تمام {count} چکنی مٹیاں دیکھیں"
+    "catalogHeading": "مٹی کی قسم کے مطابق تمام {count} چکنی مٹیاں دیکھیں",
+    "otherClass": "دیگر"
   },
   "info": {
     "overviewHeading": "جائزہ",
@@ -286,7 +359,8 @@
     "saveFailed": "یہ چکنی مٹی محفوظ نہیں کی جا سکی۔",
     "trashed": "چکنی مٹی ردی کی ٹوکری میں منتقل ہو گئی۔",
     "deleteFailed": "اس چکنی مٹی کو ردی کی ٹوکری میں منتقل نہیں کیا جا سکا۔",
-    "unsavedConfirm": "اس مٹی میں آپ کی غیر محفوظ تبدیلیاں ہیں۔ کیا محفوظ کیے بغیر باہر جائیں؟"
+    "unsavedConfirm": "اس مٹی میں آپ کی غیر محفوظ تبدیلیاں ہیں۔ کیا محفوظ کیے بغیر باہر جائیں؟",
+    "standardClay": "{name} (معیاری)"
   },
   "shared": {
     "kicker": "شیئر کیا گیا مٹی کا مرکب",

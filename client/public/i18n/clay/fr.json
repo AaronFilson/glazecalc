@@ -39,7 +39,79 @@
     "dryingShrinkage": "Retrait au séchage",
     "firingShrinkage": "Retrait à la cuisson",
     "totalShrinkage": "Retrait total",
-    "absorption": "Absorption d’eau"
+    "absorption": "Absorption d’eau",
+    "firedAtCone": "Cuit au cône",
+    "waterOfPlasticity": "Eau de plasticité",
+    "finer1um": "Particules de moins de 1 µm",
+    "finer2um": "Particules de moins de 2 µm",
+    "mesh": "Granulométrie",
+    "dryStrength": "Résistance à sec",
+    "density": "Densité des matières sèches",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terre cuite ou faïence rouge",
+    "whiteEarthenware": "Faïence blanche",
+    "stoneware": "Grès",
+    "porcelain": "Porcelaine",
+    "flameware": "Terre culinaire allant au feu",
+    "sculptureOrRaku": "Sculpture ou raku",
+    "paperClay": "Terre papier"
+  },
+  "forming": {
+    "throwing": "Tournage",
+    "handbuilding": "Modelage",
+    "casting": "Coulage",
+    "pressing": "Estampage",
+    "jiggering": "Calibrage",
+    "extruding": "Extrusion",
+    "sculpture": "Sculpture"
+  },
+  "kinds": {
+    "clayBody": "Pâte",
+    "slip": "Barbotine",
+    "engobe": "Engobe",
+    "castingSlip": "Barbotine de coulage",
+    "terraSigillata": "Terre sigillée"
+  },
+  "waterBases": {
+    "dry": "g pour 100 g à sec",
+    "wet": "% de la terre humide"
+  },
+  "materialClasses": {
+    "ballClay": "Argile ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Argile réfractaire",
+    "stonewareClay": "Argile à grès",
+    "earthenwareClay": "Argile à faïence ou argile rouge",
+    "plasticizer": "Bentonite ou autre plastifiant",
+    "feldspar": "Feldspath",
+    "nephelineSyenite": "Néphéline syénite",
+    "silica": "Silice",
+    "talc": "Talc",
+    "wollastonite": "Wollastonite",
+    "grog": "Chamotte ou molochite",
+    "refractory": "Cyanite, pyrophyllite ou matière réfractaire",
+    "deflocculant": "Défloculant",
+    "flocculant": "Floculant",
+    "other": "Autre"
+  },
+  "fitTests": {
+    "iwct": "De 300 °F à l’eau glacée (IWCT)",
+    "bwiw": "De l’eau bouillante à l’eau glacée (BWIW)",
+    "pressure": "Autocuiseur ou autoclave",
+    "gbbt": "Test de courbure émail-terre (GBBT)",
+    "other": "Autre test"
+  },
+  "fitResults": {
+    "passed": "Réussi",
+    "crazed": "Tressaillé",
+    "shivered": "Écaillé"
+  },
+  "summary": {
+    "shrinkage": "retrait {value} %",
+    "absorption": "absorption {value} %"
   },
   "materialSheet": {
     "heading": "Propriétés physiques (fiche technique argile / minéral)",
@@ -53,7 +125,7 @@
     "totalShrinkage": "Retrait total (%)",
     "absorption": "Absorption d’eau (%)",
     "waterOfPlasticity": "Eau de plasticité (%)",
-    "density": "Densité à sec"
+    "density": "Densité des matières sèches"
   },
   "picker": {
     "searchLabel": "Rechercher des terres",
@@ -89,7 +161,8 @@
     "compareBtn": "Comparer",
     "comparing": "En comparaison",
     "removeCompare": "Retirer {name} de la comparaison",
-    "catalogHeading": "Parcourir les {count} terres par famille de pâte"
+    "catalogHeading": "Parcourir les {count} terres par famille de pâte",
+    "otherClass": "Autres"
   },
   "info": {
     "overviewHeading": "Aperçu",
@@ -201,11 +274,11 @@
     "deformation": "Déformation",
     "slipHeading": "Densité de barbotine de coulage",
     "slipHelp": "Convertissez entre la densité cible de barbotine de coulage et la quantité d’eau pour 100 g d’argile sèche.",
-    "targetSg": "Densité cible de barbotine",
+    "targetSg": "Densité cible de barbotine de coulage",
     "solidsSg": "Densité des matières sèches",
     "waterPer100": "Eau pour 100 g à sec (g)",
     "waterNeeded": "Eau nécessaire (env.)",
-    "sgFromWater": "Densité estimée de barbotine",
+    "sgFromWater": "Densité estimée de barbotine de coulage",
     "castingRange": "Plage typique de densité de barbotine de coulage : {min}–{max}",
     "ctaText": "Enregistrez cette barrette d’essai pour suivre la courbe de vitrification de votre terre selon les cônes et les cuissons.",
     "ctaButton": "Enregistrer la barrette dans mes terres",
@@ -267,7 +340,7 @@
     "gramsCol": "Peser",
     "chemistryHeading": "Chimie calculée de la pâte",
     "makeupLine": "Composition : {plastic} % plastique · {nonPlastic} % dégraissant · {silica} % silice libre",
-    "waterHeading": "Eau de façonnage et densité de barbotine",
+    "waterHeading": "Eau de plasticité et densité de barbotine",
     "waterAmount": "Eau (%)",
     "waterBasis": "Base de calcul de l’eau",
     "sgTarget": "Densité cible",
@@ -286,7 +359,8 @@
     "saveFailed": "Impossible d’enregistrer cette terre.",
     "trashed": "Terre mise à la corbeille.",
     "deleteFailed": "Impossible de mettre cette terre à la corbeille.",
-    "unsavedConfirm": "Vous avez des modifications non enregistrées sur cette terre. Quitter sans enregistrer ?"
+    "unsavedConfirm": "Vous avez des modifications non enregistrées sur cette terre. Quitter sans enregistrer ?",
+    "standardClay": "{name} (standard)"
   },
   "shared": {
     "kicker": "Terre partagée",
@@ -312,7 +386,7 @@
     "warnHighIron": "Terre sombre riche en fer ou en manganèse : faites un biscuit lent avec une bonne ventilation et surveillez les trous d’épingle, les boursouflures ou les variations de couleur.",
     "benchmark": {
       "above-crazed": "Repère empirique ({peers} émaux testés sur cette terre) : la dilatation de cet émail est supérieure ou égale à celle d’un émail qui a tressaillé ici.",
-      "within-passed": "Repère empirique ({peers} émaux testés sur cette terre) : la dilatation de cet émail se situe dans votre plage validée sur cette terre.",
+      "within-passed": "Repère empirique ({peers} émaux testés sur cette terre) : la dilatation de cet émail se situe dans la plage de vos essais réussis sur cette terre.",
       "below-shivered": "Repère empirique ({peers} émaux testés sur cette terre) : la dilatation de cet émail est inférieure ou égale à celle d’un émail qui s’est écaillé ici.",
       "between": "Repère empirique ({peers} émaux testés sur cette terre) : la dilatation de cet émail se situe entre vos essais réussis et échoués ; faites un test BWIW.",
       "mixed": "Repère empirique ({peers} émaux testés sur cette terre) : les dilatations des essais réussis et échoués se chevauchent ; testez directement sur cette terre."

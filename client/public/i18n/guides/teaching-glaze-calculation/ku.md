@@ -325,7 +325,7 @@ Label: Kaxezê xebatê 5
 
 ### Armanc
 
-- Kêmbûna mezinahiyê û mijîna avê ya laşê heriyê{{en: clay body}} bipîvin.
+- Biçûkbûn û mijandina avê ya laşê heriyê{{en: clay body}} bipîvin.
 - Navê kêmasiyên hevpar, sedemên wan ên asayî û çareseriya yekem bibêjin.
 - Bizanin kîjan kêmasî firaxên heriyê neewle dikin.
 
@@ -336,8 +336,8 @@ Label: Kaxezê xebatê 5
 
 ### Mînaka xebitandî
 
-- **Kêmbûna mezinahiyê**: (dirêjahiya nîşankirî − dirêjahiya piştî pêjandinê) ÷ dirêjahiya nîşankirî × 100. Nîşanên bi dûrahiya 100 mm ku piştî pêjandinê 88 mm tên pîvandin: 12% kêmbûna mezinahiyê.
-- **Mijîna avê**: (giraniya piştî şilkirinê − giraniya hişk) ÷ giraniya hişk × 100. Şivikeke pêjandî ya 50,0 g ku piştî şilkirinê 50,6 g giranî dike: 1,2%.
+- **Biçûkbûn**: (dirêjahiya nîşankirî − dirêjahiya piştî pêjandinê) ÷ dirêjahiya nîşankirî × 100. Nîşanên bi dûrahiya 100 mm ku piştî pêjandinê 88 mm tên pîvandin: 12% biçûkbûn.
+- **Mijandina avê**: (giraniya piştî şilkirinê − giraniya hişk) ÷ giraniya hişk × 100. Şivikeke pêjandî ya 50,0 g ku piştî şilkirinê 50,6 g giranî dike: 1,2%.
 
 Table: Kêmasî, sedem û çareseriya yekem di formula yekîtiyê de
 Label: Kêmasî
@@ -364,10 +364,10 @@ Label: Kêmasî
 Table: Kaxezê xebatê 6: laşê heriyê
 Label: Kaxezê xebatê 6
 
-| Şivik | Dirêjahiya nîşankirî (mm) | Dirêjahiya pêjandî (mm) | Kêmbûn (%) | Giraniya hişk (g) | Giraniya şilkirî (g) | Mijîn (%) |
-| ----- | ------------------------- | ----------------------- | ---------- | ----------------- | -------------------- | --------- |
-| 1     | 100                       |                         |            |                   |                      |           |
-| 2     | 100                       |                         |            |                   |                      |           |
+| Şivik | Dirêjahiya nîşankirî (mm) | Dirêjahiya pêjandî (mm) | Biçûkbûn (%) | Giraniya hişk (g) | Giraniya şilkirî (g) | Mijandin (%) |
+| ----- | ------------------------- | ----------------------- | ------------ | ----------------- | -------------------- | ------------ |
+| 1     | 100                       |                         |              |                   |                      |              |
+| 2     | 100                       |                         |              |                   |                      |              |
 
 ### Kontrol
 

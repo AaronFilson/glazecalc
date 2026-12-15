@@ -285,7 +285,7 @@ Enfufu ya glaze etabuddwa n’amazzi kye **kigango** (`{{en: slurry}}`). **Obuzi
 
 Ebipimo ebigendererwa byawukana okusinziira ku nsibuko. Digitalfire eteeka glaze ez’okunnyika ku 1.40–1.50 ne glaze ez’okusiiga ne bbulasi ez’omu maduuka ku 1.25–1.55, ate Potclays ewa 1.71–1.81 ku kusiiga ne bbulasi ne 1.71 ku kufuuyira. Amagezi gaffe: nnyika ku nga 1.45 nga glaze efukumye katono, gobera ekipande ku glaze y’okusiiga ne bbulasi, era wandiika ekikola.
 
-**Ekigatta obuswa** (`{{en: flocculant}}`, nga `Epsom salts`, `vinegar` oba `calcium chloride`) kigumya ekigango katono, ne kikifuula **thixotropic**: kikulukuta nga kitabulwa era ne kikwata nga kiri kimu, olw’"okubikka glaze mu kyenkanyi awatali kutonnya". **Ekitonnyolola** (`{{en: deflocculant}}`, nga `sodium silicate` oba `Darvan`) kikinafuya. [Engeri y’okukolamu glaze](/guides/making-a-glaze) ennyonnyola okutabula n’okutereeza.
+**Ekikwasa ekitabule** (`{{en: flocculant}}`, nga `Epsom salts`, `vinegar` oba `calcium chloride`) kigumya ekigango katono, ne kikifuula **thixotropic**: kikulukuta nga kitabulwa era ne kikwata nga kiri kimu, olw’"okubikka glaze mu kyenkanyi awatali kutonnya". **Ekirongosa amazzi** (`{{en: deflocculant}}`, nga `sodium silicate` oba `Darvan`) kikinafuya. [Engeri y’okukolamu glaze](/guides/making-a-glaze) ennyonnyola okutabula n’okutereeza.
 
 ### Okuteekako glaze
 

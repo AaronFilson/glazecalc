@@ -39,7 +39,79 @@
     "dryingShrinkage": "შრობის ჯდენა",
     "firingShrinkage": "გამოწვის ჯდენა",
     "totalShrinkage": "სრული ჯდენა",
-    "absorption": "წყალშთანთქმა"
+    "absorption": "წყალშთანთქმა",
+    "firedAtCone": "გამოწვის კონუსი",
+    "waterOfPlasticity": "პლასტიკურობის წყალი",
+    "finer1um": "1 µm-ზე წვრილი",
+    "finer2um": "2 µm-ზე წვრილი",
+    "mesh": "ნაწილაკების ზომა",
+    "dryStrength": "მშრალი სიმტკიცე",
+    "density": "მყარი ნაწილის სიმკვრივე",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "ტერაკოტა ან წითელი დაბალი გამოწვის კერამიკა",
+    "whiteEarthenware": "თეთრი ფაიანსი",
+    "stoneware": "ქვის კერამიკა",
+    "porcelain": "ფაიფური",
+    "flameware": "ცეცხლზე დასადგმელი კერამიკა",
+    "sculptureOrRaku": "სკულპტურა ან რაკუ",
+    "paperClay": "ქაღალდიანი თიხა"
+  },
+  "forming": {
+    "throwing": "ჩარხზე ამოყვანა",
+    "handbuilding": "ხელით ძერწვა",
+    "casting": "შლიკერით ჩამოსხმა",
+    "pressing": "დაწნეხვა",
+    "jiggering": "შაბლონით ფორმირება",
+    "extruding": "ექსტრუზია",
+    "sculpture": "სკულპტურა"
+  },
+  "kinds": {
+    "clayBody": "თიხის მასა",
+    "slip": "შლიკერი",
+    "engobe": "ანგობი",
+    "castingSlip": "საყალიბე შლიკერი",
+    "terraSigillata": "ტერა სიგილატა"
+  },
+  "waterBases": {
+    "dry": "g 100 g მშრალზე",
+    "wet": "სველი თიხის %"
+  },
+  "materialClasses": {
+    "ballClay": "პლასტიკური თიხა (ball clay)",
+    "kaolin": "კაოლინი",
+    "fireClay": "ცეცხლგამძლე თიხა",
+    "stonewareClay": "ქვის კერამიკის თიხა",
+    "earthenwareClay": "დაბალი გამოწვის ან წითელი თიხა",
+    "plasticizer": "ბენტონიტი ან სხვა პლასტიფიკატორი",
+    "feldspar": "მინდვრის შპატი",
+    "nephelineSyenite": "ნეფელინის სიენიტი",
+    "silica": "სილიციუმის დიოქსიდი",
+    "talc": "ტალკი",
+    "wollastonite": "ვოლასტონიტი",
+    "grog": "შამოტი ან Molochite",
+    "refractory": "კიანიტი, პიროფილიტი ან ცეცხლგამძლე მასალა",
+    "deflocculant": "დეფლოკულანტი",
+    "flocculant": "ფლოკულანტი",
+    "other": "სხვა"
+  },
+  "fitTests": {
+    "iwct": "300 °F-დან ყინულიან წყალში (IWCT)",
+    "bwiw": "მდუღარე წყლიდან ყინულიან წყალში (BWIW)",
+    "pressure": "სწრაფსახარში ქვაბი ან ავტოკლავი",
+    "gbbt": "ჭიქურისა და მასის მოხრის ტესტი (GBBT)",
+    "other": "სხვა ტესტი"
+  },
+  "fitResults": {
+    "passed": "წარმატებული",
+    "crazed": "დაბზარული",
+    "shivered": "აშრევებული"
+  },
+  "summary": {
+    "shrinkage": "ჯდენა {value}%",
+    "absorption": "წყალშთანთქმა {value}%"
   },
   "materialSheet": {
     "heading": "ფიზიკური თვისებები (თიხის / მინერალის მონაცემთა ფურცელი)",
@@ -89,7 +161,8 @@
     "compareBtn": "შედარება",
     "comparing": "შედარებაშია",
     "removeCompare": "შედარებიდან ამოღება: {name}",
-    "catalogHeading": "ყველა {count} თიხის დათვალიერება მასის კლასის მიხედვით"
+    "catalogHeading": "ყველა {count} თიხის დათვალიერება მასის კლასის მიხედვით",
+    "otherClass": "სხვა"
   },
   "info": {
     "overviewHeading": "მიმოხილვა",
@@ -267,7 +340,7 @@
     "gramsCol": "ასაწონი",
     "chemistryHeading": "მასის გამოთვლილი ქიმია",
     "makeupLine": "შემადგენლობა: {plastic}% პლასტიკური · {nonPlastic}% არაპლასტიკური · {silica}% თავისუფალი კვარცი",
-    "waterHeading": "პლასტიკური წყალი და შლიკერის კუთრი წონა",
+    "waterHeading": "პლასტიკურობის წყალი და შლიკერის კუთრი წონა",
     "waterAmount": "წყალი (%)",
     "waterBasis": "წყლის საფუძველი",
     "sgTarget": "სამიზნე SG",
@@ -286,7 +359,8 @@
     "saveFailed": "ამ თიხის შენახვა ვერ მოხერხდა.",
     "trashed": "თიხა გადატანილია სანაგვე ყუთში.",
     "deleteFailed": "ამ თიხის სანაგვე ყუთში გადატანა ვერ მოხერხდა.",
-    "unsavedConfirm": "ამ თიხაში შეუნახავი ცვლილებებია. დატოვებთ გვერდს შენახვის გარეშე?"
+    "unsavedConfirm": "ამ თიხაში შეუნახავი ცვლილებებია. დატოვებთ გვერდს შენახვის გარეშე?",
+    "standardClay": "{name} (სტანდარტული)"
   },
   "shared": {
     "kicker": "გაზიარებული თიხის მასა",

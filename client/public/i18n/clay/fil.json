@@ -39,7 +39,79 @@
     "dryingShrinkage": "Pagliit sa pagpapatuyo",
     "firingShrinkage": "Pagliit sa pagpapaputok",
     "totalShrinkage": "Kabuuang pagliit",
-    "absorption": "Pagsipsip ng tubig"
+    "absorption": "Pagsipsip ng tubig",
+    "firedAtCone": "Pinaputok sa cone",
+    "waterOfPlasticity": "Tubig para sa plastisidad",
+    "finer1um": "Mas pino kaysa 1 µm",
+    "finer2um": "Mas pino kaysa 2 µm",
+    "mesh": "Laki ng butil",
+    "dryStrength": "Tuyong tibay",
+    "density": "Density ng mga solido",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terra cotta o pulang earthenware",
+    "whiteEarthenware": "Puting earthenware",
+    "stoneware": "Stoneware",
+    "porcelain": "Porcelain",
+    "flameware": "Flameware",
+    "sculptureOrRaku": "Eskultura o raku",
+    "paperClay": "Paper clay"
+  },
+  "forming": {
+    "throwing": "Paghubog sa gulong",
+    "handbuilding": "Paghubog gamit ang kamay",
+    "casting": "Pagbuhos ng slip sa molde",
+    "pressing": "Pagdiin sa molde",
+    "jiggering": "Jiggering o jollying",
+    "extruding": "Pag-extrude",
+    "sculpture": "Eskultura"
+  },
+  "kinds": {
+    "clayBody": "Katawan ng luwad",
+    "slip": "Slip",
+    "engobe": "Engobe",
+    "castingSlip": "Casting slip",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g bawat 100 g tuyo",
+    "wet": "% ng basang luwad"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Fire clay",
+    "stonewareClay": "Luwad na stoneware",
+    "earthenwareClay": "Luwad na earthenware o pulang luwad",
+    "plasticizer": "Bentonite o iba pang plasticizer",
+    "feldspar": "Feldspar",
+    "nephelineSyenite": "Nepheline syenite",
+    "silica": "Silica",
+    "talc": "Talc",
+    "wollastonite": "Wollastonite",
+    "grog": "Grog o molochite",
+    "refractory": "Kyanite, pyrophyllite o refractory",
+    "deflocculant": "Deflocculant",
+    "flocculant": "Flocculant",
+    "other": "Iba pa"
+  },
+  "fitTests": {
+    "iwct": "300 °F tungong tubig na may yelo (IWCT)",
+    "bwiw": "Kumukulong tubig tungong tubig na may yelo (BWIW)",
+    "pressure": "Pressure cooker o autoclave",
+    "gbbt": "Pagsubok sa pagbaluktot ng glaze at katawan (GBBT)",
+    "other": "Ibang pagsubok"
+  },
+  "fitResults": {
+    "passed": "Pumasa",
+    "crazed": "Nagka-crazing",
+    "shivered": "Nagka-shivering"
+  },
+  "summary": {
+    "shrinkage": "pagliit {value}%",
+    "absorption": "pagsipsip {value}%"
   },
   "materialSheet": {
     "heading": "Mga katangiang pisikal (data sheet ng luwad / mineral)",
@@ -89,7 +161,8 @@
     "compareBtn": "Ihambing",
     "comparing": "Inihahambing",
     "removeCompare": "Alisin ang {name} sa paghahambing",
-    "catalogHeading": "Tingnan ang lahat ng {count} luwad ayon sa klase ng katawan"
+    "catalogHeading": "Tingnan ang lahat ng {count} luwad ayon sa klase ng katawan",
+    "otherClass": "Iba pa"
   },
   "info": {
     "overviewHeading": "Pangkalahatang-ideya",
@@ -126,7 +199,7 @@
     "pickHeading": "Pumili ng mga materyales na ihahambing",
     "slotLabel": "Materyal {n}",
     "choosePlaceholder": "Pumili ng materyal…",
-    "standardMaterials": "Mga karaniwang materyales",
+    "standardMaterials": "Standard materials",
     "myMaterials": "Mga materyales ko",
     "addSlot": "Magdagdag ng isa pang materyal",
     "removeSlot": "Alisin ang materyal {n}",
@@ -140,7 +213,7 @@
   },
   "shrinkage": {
     "title": "Kalkulador ng pagliit ng luwad at sukat ng takip",
-    "lead": "Kalkulahin ang basang sukat ng paghubog mula sa nais na sukat pagkaputok, ang sukat pagkaputok mula sa sinukat na basa, at ang puwang ng patungan / takip ng garapon—hindi kailangan ng account.",
+    "lead": "Kalkulahin ang basang sukat ng paghubog sa gulong mula sa nais na sukat pagkaputok, ang sukat pagkaputok mula sa sinukat na basa, at ang puwang ng patungan / takip ng garapon—hindi kailangan ng account.",
     "rateHeading": "Kabuuang antas ng pagliit",
     "rateLabel": "Kabuuang pagliit (%)",
     "unitLabel": "Mga yunit",
@@ -231,17 +304,17 @@
     "myClays": "Mga luwad ko ({count})",
     "filterMyClays": "Salain ang mga luwad ko…",
     "noClaysYet": "Wala pang naka-save na luwad. Magdagdag gamit ang pangalan o kumopya mula sa Karaniwang luwad.",
-    "namePlaceholder": "hal., B-Mix 5, Nireklamo sa Studio, Porselana #2",
+    "namePlaceholder": "hal., B-Mix 5, Nireklamo sa Studio, Porcelain #2",
     "coneLow": "Mababang cone",
     "coneHigh": "Mataas na cone",
     "targetAbsMax": "Target na pinakamataas na pagsipsip",
     "highIronLabel": "Katawang may mataas na bakal o manganese (mga paalala sa maitim / batik-batik na luwad)",
-    "sizingHeading": "Sukat ng paghubog at takip",
+    "sizingHeading": "Sukat ng paghubog sa gulong at takip",
     "shrinkFromBars": "Ginagamit ang sinukat mong mga baras ng pagsubok ({rate}% karaniwang kabuuang pagliit)",
     "shrinkFromSheet": "Ginagamit ang inilathala / data sheet na kabuuang pagliit ({rate}%)",
     "lidFiredCm": "Target na patungan pagkaputok (cm)",
     "lidResult": "Hubugin ang patungan sa {gallery} cm · takip sa {lid} cm (2.5 mm puwang pagkaputok)",
-    "noShrinkageYet": "Magdagdag ng kabuuang pagliit mula sa data sheet o isang pinaputok na baras ng pagsubok upang makalkula ang basang sukat ng paghubog.",
+    "noShrinkageYet": "Magdagdag ng kabuuang pagliit mula sa data sheet o isang pinaputok na baras ng pagsubok upang makalkula ang basang sukat ng paghubog sa gulong.",
     "quickBoilHeading": "Mabilisang pagsubok sa pagpapakulo na may 2 timbang",
     "logBoilAsBar": "Itala bilang baras ng pagsubok",
     "boilLogged": "Naidagdag ang pagsubok sa pagpapakulo bilang baras ng pagsubok. I-save ang luwad upang mapanatili ito.",
@@ -286,7 +359,8 @@
     "saveFailed": "Hindi ma-save ang luwad na ito.",
     "trashed": "Inilipat ang luwad sa Trash.",
     "deleteFailed": "Hindi mailipat ang luwad na ito sa Trash.",
-    "unsavedConfirm": "May mga pagbabago kang hindi pa na-save sa luwad na ito. Aalis nang hindi nagse-save?"
+    "unsavedConfirm": "May mga pagbabago kang hindi pa na-save sa luwad na ito. Aalis nang hindi nagse-save?",
+    "standardClay": "{name} (karaniwan)"
   },
   "shared": {
     "kicker": "Ibinahaging katawan ng luwad",

@@ -39,7 +39,79 @@
     "dryingShrinkage": "Mbelata nha ịkpọ nkụ",
     "firingShrinkage": "Mbelata nha ịgba ọkụ",
     "totalShrinkage": "Ngụkọta mbelata nha",
-    "absorption": "Mmịnye mmiri"
+    "absorption": "Mmịnye mmiri",
+    "firedAtCone": "Cone a gbara ọkụ",
+    "waterOfPlasticity": "Mmiri plasticity",
+    "finer1um": "Mkpụrụ dị obere karịa 1 µm",
+    "finer2um": "Mkpụrụ dị obere karịa 2 µm",
+    "mesh": "Nha mkpụrụ",
+    "dryStrength": "Ike akọrọ",
+    "density": "Density nke ihe siri ike",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terra cotta ma ọ bụ earthenware uhie",
+    "whiteEarthenware": "Earthenware ọcha",
+    "stoneware": "Stoneware",
+    "porcelain": "Porcelain",
+    "flameware": "Flameware",
+    "sculptureOrRaku": "Akpụrụakpụ ma ọ bụ raku",
+    "paperClay": "Ụrọ akwụkwọ"
+  },
+  "forming": {
+    "throwing": "Ịkpụ na wheel",
+    "handbuilding": "Ịkpụ n'aka",
+    "casting": "Ịwụnye slip n'ihe ọkpụkpụ",
+    "pressing": "Ịpịa n'ihe ọkpụkpụ",
+    "jiggering": "Jiggering ma ọ bụ jollying",
+    "extruding": "Ịkpụ n'extruder",
+    "sculpture": "Ịkpụ akpụrụakpụ"
+  },
+  "kinds": {
+    "clayBody": "Ụrọ",
+    "slip": "Slip",
+    "engobe": "Engobe",
+    "castingSlip": "Casting slip",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g kwa 100 g akọrọ",
+    "wet": "% nke ụrọ dị mmiri"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Fireclay",
+    "stonewareClay": "Ụrọ stoneware",
+    "earthenwareClay": "Ụrọ earthenware ma ọ bụ ụrọ uhie",
+    "plasticizer": "Bentonite ma ọ bụ ihe ọzọ na-enye plasticity",
+    "feldspar": "Feldspar",
+    "nephelineSyenite": "Nepheline syenite",
+    "silica": "Silica",
+    "talc": "Talc",
+    "wollastonite": "Wollastonite",
+    "grog": "Grog ma ọ bụ molochite",
+    "refractory": "Kyanite, pyrophyllite ma ọ bụ ihe na-eguzogide ọkụ",
+    "deflocculant": "Deflocculant",
+    "flocculant": "Flocculant",
+    "other": "Ndị ọzọ"
+  },
+  "fitTests": {
+    "iwct": "300 °F gaa na mmiri ice (IWCT)",
+    "bwiw": "Mmiri na-esi ọkụ gaa na mmiri ice (BWIW)",
+    "pressure": "Ite nrụgide ma ọ bụ autoclave",
+    "gbbt": "Nnwale ịgbagọ glaze-ụrọ (GBBT)",
+    "other": "Nnwale ọzọ"
+  },
+  "fitResults": {
+    "passed": "Gafere",
+    "crazed": "Nwere crazing",
+    "shivered": "Nwere shivering"
+  },
+  "summary": {
+    "shrinkage": "mbelata nha {value}%",
+    "absorption": "mmịnye mmiri {value}%"
   },
   "materialSheet": {
     "heading": "Njirimara anụ ahụ (mpempe data ụrọ / mineral)",
@@ -89,7 +161,8 @@
     "compareBtn": "Tụlee",
     "comparing": "Na-atụlee",
     "removeCompare": "Wepụ {name} na ntụnyere",
-    "catalogHeading": "Chọgharịa ụrọ {count} niile site na klaasị ụrọ"
+    "catalogHeading": "Chọgharịa ụrọ {count} niile site na klaasị ụrọ",
+    "otherClass": "Ndị ọzọ"
   },
   "info": {
     "overviewHeading": "Nchịkọta",
@@ -172,7 +245,7 @@
   },
   "vitrification": {
     "title": "Ihe ngụkọ vitrification, mmịnye mmiri na ogwe nnwale SHAB",
-    "lead": "Lelee ma ụrọ a gbara ọkụ ezuola vitrification maka iko ihe ọṅụṅụ site na nnwale ịsị ọkụ 2-weight, mgbakọ ogwe nnwale ASTM C373 zuru ezu, na slip SG.",
+    "lead": "Lelee ma ụrọ a gbara ọkụ ezuola vitrification maka iko ihe ọṅụṅụ site na nnwale ịsị ọkụ 2-weight, mgbakọ ogwe nnwale ASTM C373 zuru ezu, na casting slip SG.",
     "boilHeading": "Nnwale ịsị ọkụ 2-weight dị ngwa",
     "boilHelp": "Tụọ ịdị arọ nke ụrọ a gbara ọkụ akọrọ enweghị glaze, sie ya na mmiri awa 2 (ma ọ bụ sie awa 1 ma hapụ ka ọ jụọ oyi na mmiri), hichaa mmiri n'elu ya, wee tụọ ya ọzọ.",
     "dryWeight": "Ịdị arọ akọrọ a gbara ọkụ (g)",
@@ -286,7 +359,8 @@
     "saveFailed": "Enweghị ike ichekwa ụrọ a.",
     "trashed": "E bugara ụrọ ahụ n'Ebe mkpofu.",
     "deleteFailed": "Enweghị ike ibuga ụrọ a n'Ebe mkpofu.",
-    "unsavedConfirm": "Ị nwere mgbanwe a na-echekwaoghị n'ụrọ a. Pụọ n'echekwaghị?"
+    "unsavedConfirm": "Ị nwere mgbanwe a na-echekwaoghị n'ụrọ a. Pụọ n'echekwaghị?",
+    "standardClay": "{name} (ọkọlọtọ)"
   },
   "shared": {
     "kicker": "Ụrọ e kesara",

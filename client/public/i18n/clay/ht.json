@@ -39,7 +39,79 @@
     "dryingShrinkage": "Retresisman nan seche",
     "firingShrinkage": "Retresisman nan kwison",
     "totalShrinkage": "Retresisman total",
-    "absorption": "Absòpsyon dlo"
+    "absorption": "Absòpsyon dlo",
+    "firedAtCone": "Kwit nan kòn",
+    "waterOfPlasticity": "Dlo plastisite",
+    "finer1um": "Patikil pi fen pase 1 µm",
+    "finer2um": "Patikil pi fen pase 2 µm",
+    "mesh": "Gwosè patikil",
+    "dryStrength": "Fòs sèk",
+    "density": "Dansite matyè solid yo",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terakota oswa tè kuit wouj",
+    "whiteEarthenware": "Tè kuit blan ba tanperati",
+    "stoneware": "Grè",
+    "porcelain": "Pòslèn",
+    "flameware": "Veso flanm",
+    "sculptureOrRaku": "Eskilti oswa raku",
+    "paperClay": "Ajil papye"
+  },
+  "forming": {
+    "throwing": "Tounen sou tou",
+    "handbuilding": "Fòme ak men",
+    "casting": "Koule nan moul",
+    "pressing": "Peze nan moul",
+    "jiggering": "Kalibraj",
+    "extruding": "Ekstrisyon",
+    "sculpture": "Eskilti"
+  },
+  "kinds": {
+    "clayBody": "Kò ajil",
+    "slip": "Ajil likid",
+    "engobe": "Angòb",
+    "castingSlip": "Ajil likid pou koule",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g pou 100 g sèk",
+    "wet": "% ajil mouye a"
+  },
+  "materialClasses": {
+    "ballClay": "Ajil plastik (ball clay)",
+    "kaolin": "Kaolen",
+    "fireClay": "Ajil refraktè",
+    "stonewareClay": "Ajil grè",
+    "earthenwareClay": "Ajil tè kuit oswa ajil wouj",
+    "plasticizer": "Bentonit oswa lòt plastifyan",
+    "feldspar": "Feldspat",
+    "nephelineSyenite": "Siyenit nefelin",
+    "silica": "Silis",
+    "talc": "Talk",
+    "wollastonite": "Wolastonit",
+    "grog": "Chamòt oswa molochite",
+    "refractory": "Kyanit, piwofilit oswa materyèl refraktè",
+    "deflocculant": "Deflokilan",
+    "flocculant": "Flokilan",
+    "other": "Lòt"
+  },
+  "fitTests": {
+    "iwct": "300 °F nan dlo glas (IWCT)",
+    "bwiw": "Dlo bouyi nan dlo glas (BWIW)",
+    "pressure": "Chodyè presyon oswa otoklav",
+    "gbbt": "Tès koube emay-kò ajil (GBBT)",
+    "other": "Yon lòt tès"
+  },
+  "fitResults": {
+    "passed": "Reyisi",
+    "crazed": "Fann fen",
+    "shivered": "Ekale"
+  },
+  "summary": {
+    "shrinkage": "retresisman {value}%",
+    "absorption": "absòpsyon {value}%"
   },
   "materialSheet": {
     "heading": "Pwopriyete fizik (fich teknik ajil / mineral)",
@@ -89,7 +161,8 @@
     "compareBtn": "Konpare",
     "comparing": "Ap konpare",
     "removeCompare": "Retire {name} nan konparezon an",
-    "catalogHeading": "Gade tout {count} ajil yo pa klas kò ajil"
+    "catalogHeading": "Gade tout {count} ajil yo pa klas kò ajil",
+    "otherClass": "Lòt"
   },
   "info": {
     "overviewHeading": "Apèsi",
@@ -227,7 +300,7 @@
     "reclaimEstimateNote": "Estimasyon pondere yo se pwen depa sèlman — toujou fè yon ba retresisman ak yon tès bouyi sou melanj resikle atelye yo.",
     "useReclaimMix": "Kòmanse yon nouvo ajil ak melanj sa a",
     "openBlends": "Melanj an liy / triyaksyal",
-    "openImport": "Kole resèt ajil / slip",
+    "openImport": "Kole resèt ajil / ajil likid",
     "myClays": "Ajil mwen yo ({count})",
     "filterMyClays": "Filtre ajil mwen yo…",
     "noClaysYet": "Poko gen okenn ajil anrejistre. Ajoute youn pa non li oswa kopye nan Ajil estanda.",
@@ -257,7 +330,7 @@
     "maturityWindow": "Anndan fenèt sib la: kòn {low}–{high}",
     "barsCount": "Ba",
     "tier3Heading": "Resèt, chimi oksid, dlo / SG ajil likid ak pataj (opsyonèl)",
-    "baseClayLabel": "Kò ajil baz (pou matche retresisman slip / angòb)",
+    "baseClayLabel": "Kò ajil baz (pou matche retresisman ajil likid / angòb)",
     "materialsHeading": "Matyè premyè",
     "batchGrams": "Lo (g)",
     "chooseMaterial": "Chwazi yon materyèl pou ajoute…",
@@ -271,7 +344,7 @@
     "waterAmount": "Dlo (%)",
     "waterBasis": "Baz dlo",
     "sgTarget": "SG sib",
-    "addSlipStep": "Ajoute etap deflokilasyon / slip",
+    "addSlipStep": "Ajoute etap deflokilasyon / ajil likid",
     "stepDate": "Dat",
     "stepDefloc": "Deflokilan",
     "stepWater": "Dlo ajoute",
@@ -286,7 +359,8 @@
     "saveFailed": "Pa t kapab anrejistre ajil sa a.",
     "trashed": "Ajil la deplase nan Kòbèy la.",
     "deleteFailed": "Pa t kapab deplase ajil sa a nan Kòbèy la.",
-    "unsavedConfirm": "Ou gen chanjman ki pa anrejistre sou ajil sa a. Kite san anrejistre?"
+    "unsavedConfirm": "Ou gen chanjman ki pa anrejistre sou ajil sa a. Kite san anrejistre?",
+    "standardClay": "{name} (estanda)"
   },
   "shared": {
     "kicker": "Kò ajil pataje",

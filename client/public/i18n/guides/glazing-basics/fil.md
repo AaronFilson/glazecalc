@@ -129,15 +129,15 @@ Mas matatandang aklat ang gumagawa ng aritmetikang ito nang manu-mano, gamit ang
 
 ## Mga limit at ang Stull chart {#stull-chart}
 
-Ang **Stull chart** ay mapa ng mga glaze. May dalawang axis ito, parehong mula sa unity formula: silica (SiO₂) sa ilalim at alumina (Al₂O₃) sa gilid. Isang punto ang bawat glaze. Hinahati ang mapa sa mga rehiyon, gaya ng matte, bright (makintab), underfired at crazed. Iginuguhit ng [recipe page](/recipe) ng Glazecalc ang glaze na ginagawa sa mapa.
+Ang **Stull chart** ay mapa ng mga glaze. May dalawang axis ito, parehong mula sa unity formula: silica (SiO₂) sa ilalim at alumina (Al₂O₃) sa gilid. Isang punto ang bawat glaze. Hinahati ang mapa sa mga rehiyon, gaya ng matte, bright (makintab), underfired at nagka-crazing. Iginuguhit ng [recipe page](/recipe) ng Glazecalc ang glaze na ginagawa sa mapa.
 
 ::stull-chart
 
 Si R. T. Stull ang gumawa ng chart mula sa mga pagsubok na inilathala niya noong 1912. Pinaputok niya ang mga ito sa humigit-kumulang cone 11, at pareho ang mga flux ng lahat ng pagsubok: 0.3 potash (K₂O) at 0.7 calcium oxide (CaO). Silica at alumina lang ang nagbago. Kaya totoo ang chart para sa mga glaze na iyon sa init na iyon.
 
-Malamang na iba ang glaze na ginagamit ngayon. Ginagalaw ng boron, ng iba pang flux at ng mas mababang cone ang mga rehiyon. Noong 2025, sinubukan ng isang artikulo sa Ceramics Monthly ang isang cone 6 na glaze na pinatunaw ng mga borate at maraming iron bilang flux. Inilagay ito ng chart sa crazed, matte at underfired. Sa totoo lang, ganap itong natunaw, satin, at hindi crazed. Sabi ng mga awtor, hindi maayos na naipoplot sa chart ang mga glaze na may borate. Kaya gamitin ang mga rehiyon bilang gabay, hindi bilang hula.
+Malamang na iba ang glaze na ginagamit ngayon. Ginagalaw ng boron, ng iba pang flux at ng mas mababang cone ang mga rehiyon. Noong 2025, sinubukan ng isang artikulo sa Ceramics Monthly ang isang cone 6 na glaze na pinatunaw ng mga borate at maraming iron bilang flux. Inilagay ito ng chart sa nagka-crazing, matte at underfired. Sa totoo lang, ganap itong natunaw, satin, at hindi nagka-crazing. Sabi ng mga awtor, hindi maayos na naipoplot sa chart ang mga glaze na may borate. Kaya gamitin ang mga rehiyon bilang gabay, hindi bilang hula.
 
-Ang rehiyon ng **crazed** ay kung saan nag-crazed ang sariling pagsubok ni Stull, sa kanyang luwad. Hindi nito sinasabi kung gaano kaangkop ang glaze sa katawan ng luwad. Nakasalalay ang crazing sa thermal expansion ng glaze at ng luwad. Nakatutulong ang figure ng expansion ng Glazecalc sa paghahambing ng mga glaze, at ang totoong pagsubok ang nagpapasya: ang ice-water test sa [Glaze fit at defects](/guides/glazing-basics#fit-and-defects).
+Ang rehiyon ng **nagka-crazing** ay kung saan nagka-crazing ang sariling pagsubok ni Stull, sa kanyang luwad. Hindi nito sinasabi kung gaano kaangkop ang glaze sa katawan ng luwad. Nakasalalay ang crazing sa thermal expansion ng glaze at ng luwad. Nakatutulong ang figure ng expansion ng Glazecalc sa paghahambing ng mga glaze, at ang totoong pagsubok ang nagpapasya: ang ice-water test sa [Glaze fit at defects](/guides/glazing-basics#fit-and-defects).
 
 Ibang kasangkapan ang **limit formulas** para sa parehong tanong: mga saklaw ng silica, alumina at mga flux para sa stable na glaze sa isang cone. Ipinaliliwanag ito ng [Kaligtasan sa pagkain](/guides/glazing-basics#food-safety), at kung bakit wala itong napapatunayan nang mag-isa.
 

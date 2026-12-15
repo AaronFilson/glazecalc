@@ -39,7 +39,79 @@
     "dryingShrinkage": "Quritish qisqarishi",
     "firingShrinkage": "Pishirish qisqarishi",
     "totalShrinkage": "Umumiy qisqarish",
-    "absorption": "Suv shimishi"
+    "absorption": "Suv shimishi",
+    "firedAtCone": "Pishirish konusi",
+    "waterOfPlasticity": "Plastiklik suvi",
+    "finer1um": "1 µm dan mayda",
+    "finer2um": "2 µm dan mayda",
+    "mesh": "Zarracha oʻlchami",
+    "dryStrength": "Quruq mustahkamlik",
+    "density": "Qattiq zarrachalar zichligi",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terrakota yoki qizil sopol",
+    "whiteEarthenware": "Oq past haroratli sopol",
+    "stoneware": "Toshsimon keramika",
+    "porcelain": "Chinni",
+    "flameware": "Olovga qoʻyiladigan keramika",
+    "sculptureOrRaku": "Haykaltaroshlik yoki raku",
+    "paperClay": "Qogʻozli loy"
+  },
+  "forming": {
+    "throwing": "Kulolchilik charxida yasash",
+    "handbuilding": "Qoʻlda shakllantirish",
+    "casting": "Shlikerni qolipga quyish",
+    "pressing": "Presslash",
+    "jiggering": "Shablon bilan shakllantirish",
+    "extruding": "Ekstruziya qilish",
+    "sculpture": "Haykaltaroshlik"
+  },
+  "kinds": {
+    "clayBody": "Loy massasi",
+    "slip": "Shliker",
+    "engobe": "Angob",
+    "castingSlip": "Quyma shliker",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "100 g quruq loyga g",
+    "wet": "Nam loyga nisbatan %"
+  },
+  "materialClasses": {
+    "ballClay": "Plastik gil (ball clay)",
+    "kaolin": "Kaolin",
+    "fireClay": "Olovbardosh gil",
+    "stonewareClay": "Toshsimon keramika gili",
+    "earthenwareClay": "Past haroratli yoki qizil gil",
+    "plasticizer": "Bentonit yoki boshqa plastifikator",
+    "feldspar": "Dala shpati",
+    "nephelineSyenite": "Nefelin siyenit",
+    "silica": "Kremnezem",
+    "talc": "Talk",
+    "wollastonite": "Vollastonit",
+    "grog": "Shamot yoki moloxit",
+    "refractory": "Kianit, pirofillit yoki olovbardosh material",
+    "deflocculant": "Deflokulyant",
+    "flocculant": "Flokulyant",
+    "other": "Boshqa"
+  },
+  "fitTests": {
+    "iwct": "300 °F dan muzli suvga (IWCT)",
+    "bwiw": "Qaynoq suvdan muzli suvga (BWIW)",
+    "pressure": "Bosimli qozon yoki avtoklav",
+    "gbbt": "Sir va massaning egilish sinovi (GBBT)",
+    "other": "Boshqa sinov"
+  },
+  "fitResults": {
+    "passed": "Muvaffaqiyatli",
+    "crazed": "Mayda yoriqlar bergan",
+    "shivered": "Koʻchib tushgan"
+  },
+  "summary": {
+    "shrinkage": "qisqarish {value} %",
+    "absorption": "suv shimishi {value} %"
   },
   "materialSheet": {
     "heading": "Fizik xususiyatlar (loy / mineral pasporti)",
@@ -89,7 +161,8 @@
     "compareBtn": "Taqqoslash",
     "comparing": "Taqqoslanmoqda",
     "removeCompare": "{name} loyini taqqoslashdan olib tashlash",
-    "catalogHeading": "Barcha {count} ta loyni massa sinfi boʻyicha koʻrish"
+    "catalogHeading": "Barcha {count} ta loyni massa sinfi boʻyicha koʻrish",
+    "otherClass": "Boshqa"
   },
   "info": {
     "overviewHeading": "Umumiy ma’lumot",
@@ -201,11 +274,11 @@
     "deformation": "Deformatsiya",
     "slipHeading": "Quyma shliker solishtirma ogʻirligi (SG)",
     "slipHelp": "Maqsadli quyma shliker SG va 100 g quruq loyga kerakli suv miqdori oʻrtasida hisoblang.",
-    "targetSg": "Maqsadli shliker SG",
+    "targetSg": "Maqsadli quyma shliker SG",
     "solidsSg": "Quruq loy zarrachalari SG",
     "waterPer100": "100 g quruq loyga suv (g)",
     "waterNeeded": "Taxminiy kerakli suv",
-    "sgFromWater": "Taxminiy shliker SG",
+    "sgFromWater": "Taxminiy quyma shliker SG",
     "castingRange": "Odatiy quyma shliker SG oraligʻi: {min}–{max}",
     "ctaText": "Turli konuslar va pishirishlarda loyingizning shishalanish egri chizigʻini kuzatish uchun ushbu sinov sterjenini saqlang.",
     "ctaButton": "Sinov sterjenini loylarimga saqlash",
@@ -271,7 +344,7 @@
     "waterAmount": "Suv (%)",
     "waterBasis": "Suv asosi",
     "sgTarget": "Maqsadli SG",
-    "addSlipStep": "Deflokulyatsiya / shliker bosqichi qoʻshish",
+    "addSlipStep": "Deflokulyatsiya / quyma shliker bosqichi qoʻshish",
     "stepDate": "Sana",
     "stepDefloc": "Deflokulyant",
     "stepWater": "Qoʻshilgan suv",
@@ -286,7 +359,8 @@
     "saveFailed": "Ushbu loyni saqlab boʻlmadi.",
     "trashed": "Loy Savatga oʻtkazildi.",
     "deleteFailed": "Ushbu loyni Savatga oʻtkazib boʻlmadi.",
-    "unsavedConfirm": "Ushbu loyda saqlanmagan oʻzgarishlaringiz bor. Saqlamasdan chiqasizmi?"
+    "unsavedConfirm": "Ushbu loyda saqlanmagan oʻzgarishlaringiz bor. Saqlamasdan chiqasizmi?",
+    "standardClay": "{name} (standart)"
   },
   "shared": {
     "kicker": "Ulashilgan loy massasi",
@@ -311,7 +385,7 @@
     "warnFoodCrazed": "Oziq-ovqat yuzasi ogohlantirishi: ushbu sir bu loyda mayda yoriqlar toʻri (tsek) bergan. Yoriqli roʻzgʻor idishlari namlikni saqlab qolishi va vaqt oʻtishi bilan kuchsizlanishi mumkin.",
     "warnHighIron": "Toʻq temir/marganetsli loy: biskvit pishirishni kuchli shamollatish bilan sekin oʻtkazing hamda igna teshikchalar, pufaklanish yoki rang oʻzgarishini tekshiring.",
     "benchmark": {
-      "above-crazed": "Empirik moslik izohi (ushbu loyda {peers} ta sinalgan qiyosiy sir): ushbu sirning kengayishi shu yerda yoriq bergan sirnikiga teng yoki undan yuqori.",
+      "above-crazed": "Empirik moslik izohi (ushbu loyda {peers} ta sinalgan qiyosiy sir): ushbu sirning kengayishi shu yerda mayda yoriqlar bergan sirnikiga teng yoki undan yuqori.",
       "within-passed": "Empirik moslik izohi (ushbu loyda {peers} ta sinalgan qiyosiy sir): ushbu sirning kengayishi bu loydagi muvaffaqiyatli diapazoningiz ichida.",
       "below-shivered": "Empirik moslik izohi (ushbu loyda {peers} ta sinalgan qiyosiy sir): ushbu sirning kengayishi shu yerda koʻchib tushgan sirnikiga teng yoki undan past.",
       "between": "Empirik moslik izohi (ushbu loyda {peers} ta sinalgan qiyosiy sir): ushbu sirning kengayishi muvaffaqiyatli va muvaffaqiyatsiz namunalaringiz orasida — BWIW sinovini oʻtkazing.",

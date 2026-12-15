@@ -447,7 +447,7 @@ Iraq and Iran (`IQ`, `IR`) are not EU member states and their region data is not
 | mix ticket                                  | پسوولەی تێکەڵکردن                                                     | Batch printout. Native check.  |
 | dry-footing, wadding                        | وشک-بنکەکردن؛ گڵەپێچ                                                  | Firing/records. Native check.  |
 | mirror test, bending face                   | تاقیکردنەوەی ئاوێنە؛ ڕووی چەماندنەوە                                  | Firing guide. Native check.    |
-| shrinkage, water absorption                 | چوونەوەیەک؛ هەڵمژینی ئاو                                              | Teaching guide. Native check.  |
+| shrinkage, water absorption                 | گرژبوون؛ مژینی ئاو                                                    | Teaching guide. Native check.  |
 | alkaline earths                             | زەمینە ئەلکالینییەکان                                                 | Glazing basics. Native check.  |
 | cristobalite inversion                      | گۆڕانی کریستۆباڵایت                                                   | Firing/basics. Native check.   |
 | inhalable fraction, nuisance dust           | بەشی هەناسەپێدراو (inhalable)؛ تۆزی بێزارکەر                          | Safety/records. Native check.  |
@@ -469,3 +469,28 @@ From [terms.md](terms.md), unchanged:
 - **Materials by trade name:** Ferro and Vibrantz frits (3110, 3124, 3134, 3195, 3249), Fusion frits (F-19 and others), Potterycrafts P3124 and P3195, Custer feldspar (Custer Spar), G-200, G-200 EU, G-200 HP, Mahavir, Minspar 200, Kona F-4, Norflux, FFF, Gerstley Borate, Gillespie Borate, Laguna Borate, Portabor, EPK, Grolleg, Eckalite, Eckaglas, TWVA, HVAR, Zircopax, Superpax, Excelopax, Ultrox, Zircosil, Darvan, Volclay, Bentone, Vansil, NYAD, Alberta Slip, Albany slip, Bayferrox, Mason stains, AMACO.
 - **Sources, agencies and suppliers:** Glazy, Digitalfire, Ceramic Arts Network, Ceramics Monthly, HSE, OSHA, NIOSH, IARC, ECHA, FDA, CDC, EPA, NHS, COSHH, NEPSI, Safe Work Australia, WorkSafe New Zealand; Laguna, Potclays, Potterycrafts, Valentine Clays, Sibelco, Imerys, Walker Ceramics; poison services in `safety/en.json`.
 - **Placeholders and tags:** `{name}`, `{count}`, `{region}` and the rest, and `<b>`, `<settings>` and other tags.
+
+## Clay labels (2026-12)
+
+| English                                          | Sorani Kurdish                                 | Note                                                                                       |
+| ------------------------------------------------ | ---------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| water of plasticity                              | ئاوی شێوەگری                                   | As `clay.materialSheet.waterOfPlasticity`. No source. Native check.                        |
+| particle size                                    | قەبارەی تەنۆلکە                                | As the materials' notes. No source. Native check.                                          |
+| dry strength                                     | پتەویی وشک                                     | As the materials' notes. No source. Native check.                                          |
+| density of the solids                            | چڕیی ماددە ڕەقەکان                             | g/cm³, not SG. No source. Native check.                                                    |
+| terra cotta (red earthenware), white earthenware | تێراکۆتا (گڵینەی سوور)؛ گڵینەی سپی             | Body classes, as the clay guide's table. Native check.                                     |
+| flameware                                        | قاپی بەرگەگری گڕ                               | Body class for direct flame, as the kyanite note in `records/ckb.json`. Native check.      |
+| sculpture                                        | پەیکەرسازی                                     | Body class "Sculpture or raku" and forming method, as the kyanite note. Native check.      |
+| paper clay                                       | گڵی کاغەزی                                     | No source. Native check.                                                                   |
+| throwing, handbuilding                           | دروستکردن لەسەر چەرخ؛ دروستکردن بە دەست        | Forming methods; "throwing" as the clay guide. Native check.                               |
+| slip casting, casting slip                       | ڕشتنی قوڕی شل لە قاڵبدا؛ قوڕی شلی قاڵب         | Casting slip as the clay file; chemistry and the materials' notes follow it. Native check. |
+| pressing, extruding                              | پەستاندن لە قاڵبدا؛ دەرکردن بە ئێکسترودەر      | Forming methods. Extruding as the materials' notes and the clay guide. Native check.       |
+| jiggering, jollying                              | دروستکردن بە جیگەر یان جۆلی                    | No source. Native check.                                                                   |
+| terra sigillata                                  | تێرا سیگیلاتا                                  | Latin name. Native check.                                                                  |
+| fire clay                                        | گڵی بەرگەگری گەرمی (fire clay)                 | Material class, from "refractory" (2.2); the materials' notes follow it. Native check.     |
+| plasticizer                                      | شێوەگرکەر                                      | From شێوەگری (2.3), as the materials' notes and the chemistry warning. Native check.       |
+| grog, molochite                                  | شامۆت؛ مۆلۆکایت                                | Grog as `clay.fields.grog`. Native check.                                                  |
+| kyanite, pyrophyllite                            | کیانایت؛ پایرۆفیلایت                           | As the materials' notes.                                                                   |
+| pressure cooker, autoclave                       | مەنجەڵی پەستان؛ ئۆتۆکلاڤ                       | Glaze-fit tests; autoclave as the clay guide. Native check.                                |
+| glaze-body bend test (GBBT)                      | تاقیکردنەوەی چەماندنەوەی گڵەیز و تێکەڵە (GBBT) | GBBT, IWCT and BWIW keep their names. Native check.                                        |
+| fit result: passed, crazed, shivered             | سەرکەوتوو؛ قڵیشاو؛ هەڵوەریو                    | As the clay guide's benchmarks. Native check.                                              |

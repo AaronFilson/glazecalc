@@ -23,7 +23,7 @@ Harĩ **nyũngũ irĩ na ikunĩko na mbĩrĩka cia cai**, thima wariĩ wa thĩin
 
 ### Gũthima kĩgeria gĩaku gĩa kũnyiiha (SHAB)
 
-Namba ya mũthondeki ya kũnyiiha guothe ĩĩciragia mũigana mũna wa maaĩ, njĩra ya kũũmba na cone. Kũũmba harĩ gĩtĩ gĩa kũthiũrũrũka kũgucagia tũcunjĩ twa rĩũmba na mwena wa gĩtĩ; nyũngũ cia kũhihinywo kana cia gũitwo mũũmbĩre-inĩ no inyiihie ngũrani ũraihu-inĩ na wariĩ-inĩ. Nĩguo ũthime kũnyiiha gwa karakana gaku:
+Namba ya mũthondeki ya kũnyiiha guothe ĩĩciragia mũigana mũna wa maaĩ, njĩra ya kũũmba na cone. Kũũmba harĩ gĩtĩ gĩa kũthiũrũrũka kũgucagia tũcunjĩ twa rĩũmba na mwena wa gĩtĩ; nyũngũ cia gũtindĩkĩrio na extruder kana cia gũitwo mũũmbĩre-inĩ no inyiihie ngũrani ũraihu-inĩ na wariĩ-inĩ. Nĩguo ũthime kũnyiiha gwa karakana gaku:
 
 1. Thondeka kĩgeria kĩiganaine na ũhũre marũũri merĩ matheru maraihanĩrĩirie **100 mm** biũ rĩrĩa kĩũmĩte hanini (leather-hard) kana kĩũgũ.
 2. Thima gatagatĩ ka marũũri macio rĩrĩa kĩomĩte biũ (`drying shrinkage = (wet - dry) / wet * 100`).
@@ -40,7 +40,7 @@ Label: Kũnyua maaĩ kwa kawaida kũringana na gĩkundi kĩa rĩũmba
 | ------------------ | ----------------------: | ---------------------------------------------------------------- |
 | Porcelain          |                  0–0.5% | Nĩ vitrified biũ, nditũ, ĩhĩtũkagia ũtheri rĩrĩa ĩrĩ nini        |
 | Stoneware          |                0.5–2.5% | Nĩ vitrified; rungu rwa ~2% nĩ gĩthimi kĩa ikombe cia o mũthenya |
-| White earthenware  |                   8–15% | Ĩrĩ na marima; ĩĩhokaga biũ glaze ĩtarĩ na mĩatũka (crazing)     |
+| Earthenware njerũ  |                   8–15% | Ĩrĩ na marima; ĩĩhokaga biũ glaze ĩtarĩ na mĩatũka (crazing)     |
 | Terra cotta        |                   6–15% | Ĩrĩ na marima; nyũngũ cia mĩmera na indo cia mwaki mũnini        |
 
 ### Mũtego wa rĩũmba rĩa Cone 5–10

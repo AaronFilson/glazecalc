@@ -249,3 +249,36 @@ HEPA, FFP2/FFP3, N95, GHS codes**; Glazecalc.
 4. **qu-EC** (Kichwa) readers get Southern Quechua when they ask for Quechua: acceptable, or offer Spanish first?
 5. **Extra review**: two Opus reviews per part and a blind back-translation of every safety part before go-live; a
    native reviewer still wanted.
+
+## Clay labels (2026-12)
+
+| English                                    | Quechua                                                 | Note                                                                                                                 |
+| ------------------------------------------ | ------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| clay body                                  | mitu pasta                                              | As the clay file and guide.                                                                                          |
+| terra cotta, white earthenware             | terracota; yuraq loza de barro                          | Body classes, as the clay guide's table (2026-12). **Native check**                                                  |
+| flameware                                  | chiqan ninapaq mitu pasta                               | Body class; _chiqan nina_ as 2.4; the records follow (2026-12). **Native check**                                     |
+| sculpture                                  | escultura                                               | Spanish loan, as records.                                                                                            |
+| paper clay                                 | papelniyuq mitu                                         | **Native check**                                                                                                     |
+| throwing, handbuilding                     | tornopi ruray; makiwan ruray                            | Forming methods; throwing as the clay guide. **Native check**                                                        |
+| slip casting                               | moldepi hich'ay                                         | As glazing-basics ("moldepi hich'anapaq"); the clay guide's _vaciado_ (cast). **Native check**                       |
+| casting slip                               | molde barbotina                                         | As chemistry and records; the clay file and guides follow (2026-12).                                                 |
+| pressing                                   | moldepi ñit'iy                                          | **Native check**                                                                                                     |
+| jiggering, jollying                        | calibrado                                               | es-419 _calibrado_ (both). **Native check**                                                                          |
+| extruding                                  | extrusión                                               | As records; the clay guide writes _extruido_.                                                                        |
+| slip, engobe, terra sigillata              | barbotina; engobe; terra sigillata                      | Spanish loans; the Latin name kept. Records and glazing-basics follow (2026-12).                                     |
+| ball clay                                  | ball clay                                               | As glazing-basics.                                                                                                   |
+| fire clay, refractory                      | refractario mitu; refractario                           | As records.                                                                                                          |
+| stoneware clay, earthenware clay, red clay | gres mitu; loza de barro mitu; puka mitu                | As records and `recipe` (_puka mitu_).                                                                               |
+| plasticizer                                | plastificante                                           | As chemistry and records.                                                                                            |
+| grog, molochite                            | chamota; molochite                                      | Chamota as the clay file's `fields.grog`; molochite a trade name.                                                    |
+| kyanite, pyrophyllite                      | cianita; pirofilita                                     | As records.                                                                                                          |
+| deflocculant, flocculant                   | defloculante; floculante                                | As the clay file's `workspace.stepDefloc`; the guides follow (2026-12).                                              |
+| water of plasticity                        | plasticidad unu                                         | As the clay file's `materialSheet`. **Native check**                                                                 |
+| particle size, finer than 1 µm             | partícula sayay; 1 µm-manta aswan huch'uy partículakuna | As records ("partícula sayay"). **Native check**                                                                     |
+| dry strength                               | ch'aki kallpa                                           | As records.                                                                                                          |
+| density of the solids                      | sólidokunapa densidadnin                                | Data-sheet heading (g/cm³). **Native check**                                                                         |
+| boiling water, ice water                   | t'impuchkaq unu; chullunku unu                          | Fit tests, as the clay guide. IWCT, BWIW, GBBT kept.                                                                 |
+| pressure cooker, autoclave                 | presión manka; autoclave                                | **Native check**                                                                                                     |
+| glaze-body bend test                       | esmalte-pasta q'iwiy prueba                             | _q'iwiy_ as the clay file's `deformation`. **Native check**                                                          |
+| fit result: passed, crazed, shivered       | allin lluqsiq; cuarteasqa; descascarillasqa             | Agree with _Tupaqnin resultado_; as the clay guide, `recipeFit.benchmark` and the Stull chart's _cuarteasqa_ region. |
+| other (material class; clay group)         | huk kaq; hukkuna                                        |                                                                                                                      |

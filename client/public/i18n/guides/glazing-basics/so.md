@@ -34,7 +34,7 @@ Hab wuxuu taxaa walxo ceyriin ah, sida feldspar, whiting iyo kaolin. Kiln-ka gud
 
 **Slip** waa dhoobo biyo ku sabbaynaysa, oo loogu talagalay shubid, isku xirid ama qurxin. **Engobe** waa lakab slip u eg, inta badan midab leh, oo leh walxo aan dhoobo ahayn oo badan. **Underglaze** waa slip midab leh ama qurxin oksaydh ah, oo badanaa lagu daboolo glaze hufan.
 
-Weelasha aan la gubin waa **greenware** (ilaha isma raacsana in ereygu daboolayo dhammaan weelasha aan la gubin ama kuwa qallalan keliya). Markay qallalayaan waxay noqdaan **leather-hard**, adag laakiin wax yar qoyan, heerka la jarjaro oo la saaro gacmo; kadibna **bone dry**, biyo xor ah oo haray ma jiraan, aad u jilicsan oo diyaar u ah gubid.
+Weelasha aan la gubin waa **greenware** (ilaha isma raacsana in ereygu daboolayo dhammaan weelasha aan la gubin ama kuwa qalalan keliya). Markay qallalayaan waxay noqdaan **leather-hard**, adag laakiin wax yar qoyan, heerka la jarjaro oo la saaro gacmo; kadibna **bone dry**, biyo xor ah oo haray ma jiraan, aad u jilicsan oo diyaar u ah gubid.
 
 ### Labada gubid
 

@@ -39,7 +39,79 @@
     "dryingShrinkage": "Собирање при сушење",
     "firingShrinkage": "Собирање при печење",
     "totalShrinkage": "Вкупно собирање",
-    "absorption": "Впивање вода"
+    "absorption": "Впивање вода",
+    "firedAtCone": "Печено на конус",
+    "waterOfPlasticity": "Вода на пластичност",
+    "finer1um": "Честички помали од 1 µm",
+    "finer2um": "Честички помали од 2 µm",
+    "mesh": "Големина на честичките",
+    "dryStrength": "Цврстина во сува состојба",
+    "density": "Густина на цврстите честички",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Теракота или црвена земјена керамика",
+    "whiteEarthenware": "Бела земјена керамика",
+    "stoneware": "Каменина",
+    "porcelain": "Порцелан",
+    "flameware": "Керамика отпорна на пламен",
+    "sculptureOrRaku": "Маса за скулптура или раку",
+    "paperClay": "Хартиена глина"
+  },
+  "forming": {
+    "throwing": "Обликување на тркало",
+    "handbuilding": "Рачно обликување",
+    "casting": "Леење во калапи",
+    "pressing": "Пресување",
+    "jiggering": "Обликување со шаблон",
+    "extruding": "Екструдирање",
+    "sculpture": "Вајање"
+  },
+  "kinds": {
+    "clayBody": "Керамичка маса",
+    "slip": "Течна глина",
+    "engobe": "Ангоба",
+    "castingSlip": "Течна глина за леење",
+    "terraSigillata": "Тера сигилата"
+  },
+  "waterBases": {
+    "dry": "g на 100 g сува глина",
+    "wet": "% од влажната глина"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay (пластична глина)",
+    "kaolin": "Каолин",
+    "fireClay": "Огноотпорна глина",
+    "stonewareClay": "Глина за каменина",
+    "earthenwareClay": "Глина за земјена керамика или црвена глина",
+    "plasticizer": "Бентонит или друг пластификатор",
+    "feldspar": "Фелдспат",
+    "nephelineSyenite": "Нефелин сиенит",
+    "silica": "Силициум диоксид",
+    "talc": "Талк",
+    "wollastonite": "Воластонит",
+    "grog": "Шамот или Molochite",
+    "refractory": "Кијанит, пирофилит или огноотпорна суровина",
+    "deflocculant": "Дефлокулант",
+    "flocculant": "Флокулант",
+    "other": "Друго"
+  },
+  "fitTests": {
+    "iwct": "Од 300 °F во ледена вода (IWCT)",
+    "bwiw": "Од врела во ледена вода (BWIW)",
+    "pressure": "Експрес лонец или автоклав",
+    "gbbt": "Тест на виткање на глазурата и масата (GBBT)",
+    "other": "Друг тест"
+  },
+  "fitResults": {
+    "passed": "Успешно",
+    "crazed": "Мрежести пукнатини",
+    "shivered": "Лупење на глазурата"
+  },
+  "summary": {
+    "shrinkage": "собирање {value} %",
+    "absorption": "впивање {value} %"
   },
   "materialSheet": {
     "heading": "Физички својства (технички лист на глина / минерал)",
@@ -89,7 +161,8 @@
     "compareBtn": "Спореди",
     "comparing": "Се споредува",
     "removeCompare": "Отстрани ја „{name}“ од споредбата",
-    "catalogHeading": "Прелистајте ги сите {count} глини по класа на масата"
+    "catalogHeading": "Прелистајте ги сите {count} глини по класа на масата",
+    "otherClass": "Друго"
   },
   "info": {
     "overviewHeading": "Преглед",
@@ -286,7 +359,8 @@
     "saveFailed": "Глината не можеше да се зачува.",
     "trashed": "Глината е преместена во корпата за отпадоци.",
     "deleteFailed": "Глината не можеше да се премести во корпата за отпадоци.",
-    "unsavedConfirm": "Имате незачувани промени во оваа глина. Да ја напуштите страницата без зачувување?"
+    "unsavedConfirm": "Имате незачувани промени во оваа глина. Да ја напуштите страницата без зачувување?",
+    "standardClay": "{name} (стандардна)"
   },
   "shared": {
     "kicker": "Споделена керамичка маса",

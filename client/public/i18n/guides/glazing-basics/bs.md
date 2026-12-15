@@ -32,7 +32,7 @@ Recept navodi sirovine, poput feldspata{{en: feldspar}}, krede{{en: whiting}} i 
 
 ### Premazi i sušenje
 
-**Glinena kaša**{{en: slip}} je glina u vodi, za livenje, spajanje ili ukrašavanje. **Engoba**{{en: engobe}} je premaz sličan glinenoj kaši, često obojen, s više sirovina koje nisu glina. **Podglazurna boja**{{en: underglaze}} je obojena glinena kaša ili ukras od oksida, obično prekriven prozirnom glazurom.
+**Glinena kaša**{{en: slip}} ili šliker je glina u vodi, za livenje, spajanje ili ukrašavanje. **Engoba**{{en: engobe}} je premaz sličan glinenoj kaši, često obojen, s više sirovina koje nisu glina. **Podglazurna boja**{{en: underglaze}} je obojena glinena kaša ili ukras od oksida, obično prekriven prozirnom glazurom.
 
 Nepečeni predmeti su **nepečena glina**{{en: greenware}} (izvori se ne slažu da li taj naziv obuhvata sve nepečene predmete ili samo suhe). Dok se suše, postaju **kožno tvrdi**{{en: leather-hard}}, čvrsti, ali još malo vlažni, što je faza za struganje i dodavanje drški; zatim **potpuno suhi**{{en: bone dry}}, bez preostale slobodne vode, vrlo krhki i spremni za pečenje.
 

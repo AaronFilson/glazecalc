@@ -246,3 +246,37 @@ Never soften warnings or change modal verbs (`must` / `should` / `may` / `never`
 ## 3. Never translated
 
 Formulas (`SiO₂`, `Al₂O₃`, `B₂O₃`, `PbO`, `R₂O`, `RO`), cone numbers (`022` to `42`), mesh numbers (`80`, `325 mesh`), unit symbols (`°C`, `°F`, `°Bé`, `g`, `kg`, `mg`, `µg`, `mL`, `L`, `lb`, `oz`, `%`, `ppm`, `mg/m³`, `kWh`), codes and standards (`N95`, `P100`, `FFP2`, `FFP3`, `P2`, `P3`, `EN 149`, `HEPA`, `Class M`, `ASTM C738`, `ISO 6486`, `84/500/EEC`, `(EU) 2017/2398`, `H360FD`, `GHS08`), trade names (`Ferro 3134`, `Custer Spar`, `Gerstley Borate`, `Orton`, `Seger`, `Skutt`, `Dawson`, `Glazecalc`), placeholders (`{name}`, `{count}`), tags (`<settings>`, `<en>`), and guide marks (`{{SG 1.45}}`, `{{2232 °F; 1222 °C}}`, `:::orton`, `::poison-lines`).
+
+## Clay labels (2026-12)
+
+| English                                 | Sesotho (`st-ZA`)                                                  | Note                                                                                       |
+| --------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| shrinkage; water absorption             | ho honyela; ho monya metsi                                         | As the clay file and the clay guide. Summary line: "ho honyela 12%", "ho monya metsi 1%".  |
+| fired at cone                           | e tjhesitswe ho cone                                               | Data-sheet heading, as recipeFit's "Ho cone".                                              |
+| water of plasticity                     | metsi a bonolo (plasticity)                                        | As the clay file's materialSheet.                                                          |
+| particle size                           | boholo ba dikarolwana                                              | _dikarolwana_ (particles) as the clay guide. **Native check**.                             |
+| finer than 1 µm                         | e nyenyane ho feta 1 µm                                            | Data-sheet heading.                                                                        |
+| dry strength                            | matla a ommeng                                                     | As the records. **Native check**.                                                          |
+| density of the solids                   | density ya dintho tse tiileng                                      | _dintho tse tiileng_ (solids) as the records.                                              |
+| terra cotta, red earthenware            | terra cotta; earthenware e kgubedu                                 | Class names in English, as the clay guide's table.                                         |
+| white earthenware                       | earthenware e tshweu                                               | As the clay guide's table.                                                                 |
+| flameware                               | flameware                                                          | English kept, as the records.                                                              |
+| sculpture                               | ditshwantsho tse bopilweng (class); ho bopa ditshwantsho (forming) | **No source / Native check**.                                                              |
+| paper clay                              | paper clay                                                         | English kept.                                                                              |
+| throwing                                | ho bopa ka lebili                                                  | As the clay guide.                                                                         |
+| handbuilding                            | ho bopa ka matsoho                                                 | **Native check**.                                                                          |
+| slip casting                            | ho tshela slip ka moolodi                                          | As the clay guide's _tshetsweng ka moolodi_. **Native check**.                             |
+| pressing                                | ho hatella ka moolodi                                              | Forming method. **Native check**.                                                          |
+| jiggering, jollying                     | jiggering, jollying                                                | English kept.                                                                              |
+| extruding                               | ho ntsha ka motjhini                                               | As the clay guide's _ntshitsweng ka motjhini_ and the records. **Native check**.           |
+| casting slip                            | casting slip                                                       | As the clay file, the chemistry file and the records.                                      |
+| terra sigillata                         | terra sigillata                                                    | English kept.                                                                              |
+| fire clay                               | fire clay                                                          | English kept, as the records.                                                              |
+| stoneware clay; earthenware or red clay | letsopa la stoneware; letsopa la earthenware kapa le lefubedu      | Material classes.                                                                          |
+| plasticizer                             | plasticizer                                                        | As the chemistry file and the records.                                                     |
+| grog, molochite                         | grog; molochite                                                    | Grog as the clay file; Molochite a trade name.                                             |
+| kyanite, pyrophyllite                   | kyanite; pyrophyllite                                              | English kept. "or refractory" → _kapa motswako o mamellang motjheso_, as the firing guide. |
+| ice water; boiling water                | metsi a leqhwa; metsi a belang                                     | As the clay guide.                                                                         |
+| pressure cooker; autoclave              | pressure cooker; autoclave                                         | English kept.                                                                              |
+| bend test                               | teko ya ho kobeha                                                  | _ho kobeha_ as the clay file's "Ho kobeha (mm)".                                           |
+| fit result: passed, crazed, shivered    | e atlehile; e bile le crazing; e bile le shivering                 | The glaze is the subject, as recipeFit.                                                    |

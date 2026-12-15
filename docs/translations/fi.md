@@ -704,3 +704,36 @@ Added for Finnish:
 - **Finnish agencies, services and their abbreviations:** Työterveyslaitos (TTL), Työsuojeluhallinto
   (tyosuojelu.fi), Tukes, Ruokavirasto, Myrkytystietokeskus (HUS), Kotus; HTP, KTT, ASA-rekisteri.
 - **Shops:** Kerasil, Varnia, Septaria (Kerasil's Helsinki shop).
+
+## Clay labels (2026-12)
+
+Terms of the clay labels (`clay/fi.json`: data-sheet headings, body classes, forming methods, material classes, fit
+tests and results). No web source could be checked for these: they are potters' usage or plain descriptive Finnish, for
+a Finnish potter to check.
+
+| English                                          | Finnish                                  | Note                                                                                       |
+| ------------------------------------------------ | ---------------------------------------- | ------------------------------------------------------------------------------------------ |
+| water of plasticity                              | plastisuusvesi                           | Data-sheet heading, as `materialSheet.waterOfPlasticity`.                                  |
+| particle size                                    | raekoko                                  | Data-sheet heading; the sheet's own words beside it stay as printed.                       |
+| finer than 1 µm, finer than 2 µm                 | hiukkaset alle 1 µm; hiukkaset alle 2 µm | Data-sheet headings, with ”(%)” after them.                                                |
+| dry strength                                     | kuivalujuus                              | Data-sheet heading.                                                                        |
+| density of the solids                            | kiintoaineen tiheys                      | In g/cm³. A glaze's density stays ”lasitteen tiheys” (2.6).                                |
+| fired at cone (data-sheet heading)               | poltettu keilaan                         | As recipe "Fired to cone" (2.8).                                                           |
+| terra cotta or red earthenware (body class)      | terrakotta tai punasavi                  | See Pitfalls: terrakotta, punasavi.                                                        |
+| white earthenware                                | valkoinen savitavara                     | As the clay-and-glaze-fit guide's table. Not ”fajanssi”, which also means tin-glazed ware. |
+| flameware                                        | liekinkestävä massa                      | Not ”tulenkestävä” (refractory).                                                           |
+| sculpture or raku (body class)                   | veistos- tai rakumassa                   |                                                                                            |
+| paper clay                                       | paperisavi                               |                                                                                            |
+| throwing, handbuilding                           | dreijaus; käsinrakennus                  | Forming methods.                                                                           |
+| slip casting, pressing (press moulding)          | valaminen; muottiin painaminen           | The casting slip itself is ”valusavi” (2.3).                                               |
+| jiggering or jollying                            | kaavaindreijaus                          | One forming method: a coinage (shaping on a turning mould with a profile tool).            |
+| extruding, sculpture (forming)                   | pursottaminen; kuvanveisto               |                                                                                            |
+| terra sigillata                                  | terra sigillata                          | The Latin name kept.                                                                       |
+| grog, molochite                                  | samotti; molokiitti                      | "Grog or molochite" → ”Samotti tai molokiitti”.                                            |
+| plasticizer (bentonite or other)                 | plastisuutta lisäävä aine                | "Bentonite or other plasticizer" → ”Bentoniitti tai muu plastisuutta lisäävä aine”.        |
+| kyanite, pyrophyllite                            | kyaniitti; pyrofylliitti                 | The records write ”kyaniittirikaste”.                                                      |
+| pressure cooker, autoclave                       | painekattila; autoklaavi                 | A fit test.                                                                                |
+| glaze-body bend test (GBBT)                      | lasitteen ja massan taivutuskoe (GBBT)   | IWCT, BWIW and GBBT keep their names.                                                      |
+| passed, crazed, shivered (a fit test's result)   | hyväksytty; säröillyt; hilseillyt        | Past participles, as the guide's ”hyväksyttyihin, säröilleisiin ja hilseilleisiin”.        |
+| g per 100 g dry; % of the wet clay (water basis) | g/100 g kuiva-ainetta; % märästä savesta | The symbol stays (”g/100 g”), as in 2.9.                                                   |
+| {name} (standard) (a standard clay in a list)    | {name} (vakiosavi)                       | The directory is ”Vakiosavien hakemisto”.                                                  |
