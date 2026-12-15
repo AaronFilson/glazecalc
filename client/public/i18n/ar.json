@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "فتح وتعديل في الحاسبة"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "مخروط {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "مخروط {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "من {low} إلى {high}"
+    }
   }
 }

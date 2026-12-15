@@ -1069,15 +1069,6 @@
     "temperatureProblem": "ካብ {min} ክሳብ {max} ዘሎ ሙቐት ሃቡ።",
     "rateProblem": "ነቲ ፍጥነት ኣብ ሰዓት ብምሉእ ቁጽሪ ዲግሪታት ሃብዎ።",
     "holdProblem": "ነቲ ምጽናሕ ክሳብ ሓደ መዓልቲ ብምሉኣት ደቓይቕ ሃብዎ።",
-    "one": {
-      "orton": "ኮን {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "ኮን {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} ክሳብ {high}"
-    },
     "testedAt": "ኣብ {cones} ተፈቲኑ",
     "testedOne": "ነዚ ኣብ {cone} ብምቅጻል ፈቲነዮ ኣለኹ",
     "statedUntested": "ዝተገልጸ {cone}፤ ከም ዝተፈተነ ምልክት ኣይተገብረን",

@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Ku fur oo ku hagaaji xisaabiyaha"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "cone {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "cone {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} ilaa {high}"
+    }
   }
 }

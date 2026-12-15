@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Di hesabkerê de veke û eyar bike"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "konî {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "konî {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} heta {high}"
+    }
   }
 }

@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Hesaplayıcıda aç ve ayarla"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "{cone} numaralı piramit",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "{low}–{high} numaralı piramitler",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} ile {high} arası"
+    }
   }
 }

@@ -1069,15 +1069,6 @@
     "temperatureProblem": "{min} થી {max} સુધીનું તાપમાન આપો.",
     "rateProblem": "દરને કલાક દીઠ અંશની પૂર્ણાંક સંખ્યા તરીકે આપો.",
     "holdProblem": "હોલ્ડ પૂરી મિનિટમાં આપો, વધુમાં વધુ એક દિવસ.",
-    "one": {
-      "orton": "કોન {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "કોન {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} થી {high}"
-    },
     "testedAt": "{cones} પર ટેસ્ટ કર્યો",
     "testedOne": "મેં આને {cone} પર પકવીને ટેસ્ટ કર્યું છે",
     "statedUntested": "જણાવેલ {cone}; ટેસ્ટ કરેલું તરીકે ટિક નથી",

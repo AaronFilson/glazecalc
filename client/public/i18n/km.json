@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "បើក និងកែតម្រូវក្នុងកម្មវិធីគណនា"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "កោណ {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "កោណ {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} ដល់ {high}"
+    }
   }
 }

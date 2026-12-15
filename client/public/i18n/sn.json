@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Vhura uye gadzirisa mukalkuleta"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "cone {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "cone {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} kusvika ku {high}"
+    }
   }
 }

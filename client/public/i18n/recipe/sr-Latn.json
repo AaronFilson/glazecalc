@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Unesite temperaturu od {min} do {max}.",
     "rateProblem": "Unesite brzinu kao ceo broj stepeni na sat.",
     "holdProblem": "Unesite zadržavanje u celim minutima, do jednog dana.",
-    "one": {
-      "orton": "kupa {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "kupa {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} do {high}"
-    },
     "testedAt": "Testirano na {cones}",
     "testedOne": "Probno sam ovo ispekao na {cone}",
     "statedUntested": "Navedeno {cone}; nije označeno kao testirano",

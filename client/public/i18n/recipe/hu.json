@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Adjon meg {min} és {max} közötti hőmérsékletet.",
     "rateProblem": "A sebességet egész számú fok/óraként adja meg.",
     "holdProblem": "A hőntartást egész percekben adja meg, legfeljebb egy napig.",
-    "one": {
-      "orton": "gúla {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "gúla {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low}–{high}"
-    },
     "testedAt": "Kipróbálva: {cones}",
     "testedOne": "Kipróbáltam kiégetni: {cone}",
     "statedUntested": "Megadva {cone}; nincs kipróbáltként bejelölve",

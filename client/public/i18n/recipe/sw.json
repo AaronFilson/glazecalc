@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Toa joto kutoka {min} hadi {max}.",
     "rateProblem": "Toa kasi kama namba nzima ya digrii kwa saa.",
     "holdProblem": "Toa muda wa kushikilia kwa dakika nzima, hadi siku moja.",
-    "one": {
-      "orton": "koni {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "koni {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} hadi {high}"
-    },
     "testedAt": "Imejaribiwa katika {cones}",
     "testedOne": "Nimeijaribu kwa kuichoma katika {cone}",
     "statedUntested": "Imetajwa {cone}; haijawekwa alama kuwa imejaribiwa",

@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Atidaryti ir koreguoti skaičiuoklėje"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "piroskopas {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "piroskopai {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "nuo {low} iki {high}"
+    }
   }
 }

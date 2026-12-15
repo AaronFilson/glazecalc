@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Hãy nhập nhiệt độ từ {min} đến {max}.",
     "rateProblem": "Hãy nhập tốc độ là số nguyên độ mỗi giờ.",
     "holdProblem": "Hãy nhập thời gian giữ nhiệt là số phút nguyên, tối đa một ngày.",
-    "one": {
-      "orton": "côn {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "côn {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} đến {high}"
-    },
     "testedAt": "Đã thử ở {cones}",
     "testedOne": "Tôi đã nung thử men này ở {cone}",
     "statedUntested": "Ghi là {cone}; chưa đánh dấu là đã thử",

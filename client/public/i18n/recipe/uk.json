@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Укажіть температуру від {min} до {max}.",
     "rateProblem": "Укажіть швидкість як ціле число градусів на годину.",
     "holdProblem": "Укажіть витримку в цілих хвилинах, до однієї доби.",
-    "one": {
-      "orton": "конус {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "конус {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "від {low} до {high}"
-    },
     "testedAt": "Випробувано на: {cones}",
     "testedOne": "Цю глазур випробувано на {cone}",
     "statedUntested": "Заявлено: {cone}; не позначено як випробуваний",

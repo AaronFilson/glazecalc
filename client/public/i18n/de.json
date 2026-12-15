@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Im Rechner öffnen und anpassen"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "Kegel {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "Kegel {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} bis {high}"
+    }
   }
 }

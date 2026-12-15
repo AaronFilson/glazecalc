@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Բացել և հարմարեցնել հաշվիչում"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "կոնուս {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "կոնուս {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low}–{high}"
+    }
   }
 }

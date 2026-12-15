@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Hapni dhe rregulloni në llogaritës"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "kon {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "konet {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} deri në {high}"
+    }
   }
 }

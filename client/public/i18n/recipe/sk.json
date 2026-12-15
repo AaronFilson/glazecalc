@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Zadajte teplotu od {min} do {max}.",
     "rateProblem": "Zadajte rýchlosť ako celé číslo stupňov za hodinu.",
     "holdProblem": "Zadajte výdrž v celých minútach, najviac jeden deň.",
-    "one": {
-      "orton": "kužeľ {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "kužeľ {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} až {high}"
-    },
     "testedAt": "Vyskúšané na {cones}",
     "testedOne": "Vyskúšané vypálením na {cone}",
     "statedUntested": "Uvedené {cone}; nie je označené ako vyskúšané",

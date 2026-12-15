@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Укажите температуру от {min} до {max}.",
     "rateProblem": "Укажите скорость в виде целого числа градусов в час.",
     "holdProblem": "Укажите выдержку в целых минутах, до одних суток.",
-    "one": {
-      "orton": "конус {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "конус {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "от {low} до {high}"
-    },
     "testedAt": "Испытано на: {cones}",
     "testedOne": "Я проводил пробный обжиг на {cone}",
     "statedUntested": "Указано: {cone}; не отмечен как испытанный",

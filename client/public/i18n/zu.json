@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Vula futhi ulungise kusibali"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "i-cone {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "i-cone {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} kuya ku-{high}"
+    }
   }
 }

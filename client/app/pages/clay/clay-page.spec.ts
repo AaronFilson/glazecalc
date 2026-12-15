@@ -415,8 +415,8 @@ describe('ClayPage', () => {
 
       expect(el.querySelectorAll('.my-clay-btn')).toHaveLength(3);
       expect(el.querySelector('.my-clays-list')?.textContent).toContain('Stoneware');
-      expect(el.querySelector('.my-clays-list')?.textContent).toContain('Cone 5–6');
-      expect(el.querySelector('.my-clays-list')?.textContent).toContain('slip');
+      expect(el.querySelector('.my-clays-list')?.textContent).toContain('cone 5–6');
+      expect(el.querySelector('.my-clays-list')?.textContent).toContain('Slip');
 
       const filterInput = el.querySelector<HTMLInputElement>('#my-clays-filter')!;
       await typeIn(fixture, filterInput, 'coarse 35');
@@ -833,9 +833,12 @@ describe('ClayPage', () => {
         ['r-name', undefined]
       ]);
       expect(el.textContent).toContain('Clear Liner');
-      expect(el.textContent).toContain('passed');
-      expect(el.textContent).toContain('crazed');
-      expect(el.textContent).toContain('shivered');
+      // Results and tests in words (the test by its short name), not their codes.
+      expect(el.textContent).toContain('Passed');
+      expect(el.textContent).toContain('Crazed');
+      expect(el.textContent).toContain('Shivered');
+      expect(el.textContent).toContain('BWIW');
+      expect(el.textContent).not.toContain('bwiw');
       expect(el.textContent).toContain('5 cycles clean');
     });
   });

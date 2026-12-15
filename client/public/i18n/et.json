@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Ava ja kohanda kalkulaatoris"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "koonus {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "koonused {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} kuni {high}"
+    }
   }
 }

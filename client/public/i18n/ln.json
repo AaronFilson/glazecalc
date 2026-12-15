@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Fungola mpe bongisa na etangeli"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "cône {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "cône {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} tee na {high}"
+    }
   }
 }

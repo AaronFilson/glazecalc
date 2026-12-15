@@ -1069,15 +1069,6 @@
     "temperatureProblem": "{min} ilə {max} aralığında temperatur verin.",
     "rateProblem": "Sürəti saatda tam dərəcə ədədi kimi verin.",
     "holdProblem": "Saxlamanı bir günə qədər tam dəqiqələrlə verin.",
-    "one": {
-      "orton": "konus {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "konus {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low}–{high}"
-    },
     "testedAt": "Sınaqdan keçirilib: {cones}",
     "testedOne": "Bunu {cone} nömrəsində sınaq bişirməsindən keçirmişəm",
     "statedUntested": "Göstərilib: {cone}; sınaqdan keçirilmiş kimi işarələnməyib",

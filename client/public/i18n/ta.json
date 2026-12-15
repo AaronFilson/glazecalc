@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "கணிப்பானில் திறந்து சரிசெய்"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "கோன் {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "கோன் {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} முதல் {high} வரை"
+    }
   }
 }

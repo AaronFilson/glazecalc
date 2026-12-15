@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Iftaħ u aġġusta fil-kalkulatur"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "kon {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "koni {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "minn {low} sa {high}"
+    }
   }
 }

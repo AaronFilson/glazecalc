@@ -1069,15 +1069,6 @@
     "temperatureProblem": "{min} dan {max} gacha harorat kiriting.",
     "rateProblem": "Tezlikni soatiga butun graduslar soni sifatida kiriting.",
     "holdProblem": "Ushlab turishni bir kungacha boʻlgan butun daqiqalarda kiriting.",
-    "one": {
-      "orton": "konus {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "konus {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} dan {high} gacha"
-    },
     "testedAt": "Sinalgan: {cones}",
     "testedOne": "Men buni {cone} da sinovdan oʻtkazganman",
     "statedUntested": "Koʻrsatilgan: {cone}; sinalgan deb belgilanmagan",

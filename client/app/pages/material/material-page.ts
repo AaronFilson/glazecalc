@@ -7,6 +7,7 @@ import { formatFormula } from '../../../../lib/chemistry';
 import { ApiResourceFactory } from '../../core/api-resource.service';
 import { errorMessage } from '../../core/error-message';
 import { Material } from '../../core/models';
+import { materialClassLabel } from '../../i18n/clay-labels';
 import { PAGE_LANGUAGE } from '../../i18n/language';
 import { Busy } from '../../shared/busy';
 import { CHEMISTRY_FORM_STYLES, ChemistryForm } from '../../shared/chemistry-form';
@@ -44,6 +45,7 @@ export class MaterialPage implements OnInit {
 
   protected readonly oxides = FIRED_OXIDES;
   protected readonly materialClasses = MATERIAL_CLASSES;
+  protected readonly materialClassLabel = materialClassLabel;
   protected readonly firstOf = firstOf;
   protected readonly fieldsText = fieldsText;
   protected readonly formatFormula = formatFormula;

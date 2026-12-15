@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Oscail agus coigeartaigh san áireamhán"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "cón {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "cón {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} go {high}"
+    }
   }
 }

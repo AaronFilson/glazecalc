@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Mở và điều chỉnh trong công cụ tính"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "côn {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "côn {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} đến {high}"
+    }
   }
 }

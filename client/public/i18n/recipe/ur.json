@@ -1069,15 +1069,6 @@
     "temperatureProblem": "{min} سے {max} تک کا درجۂ حرارت دیں۔",
     "rateProblem": "رفتار فی گھنٹہ ڈگریوں کے پورے عدد میں دیں۔",
     "holdProblem": "ہولڈ پورے منٹوں میں دیں، زیادہ سے زیادہ ایک دن۔",
-    "one": {
-      "orton": "مخروط {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "مخروط {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} سے {high}"
-    },
     "testedAt": "{cones} پر آزمایا گیا",
     "testedOne": "میں نے اسے {cone} پر پکا کر آزمایا ہے",
     "statedUntested": "بتایا گیا {cone}؛ آزمائے جانے کا نشان نہیں",

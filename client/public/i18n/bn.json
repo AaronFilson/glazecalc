@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "ক্যালকুলেটরে খুলে সমন্বয় করুন"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "শঙ্কু {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "শঙ্কু {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} থেকে {high}"
+    }
   }
 }

@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Maak oop en pas aan in sakrekenaar"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "kegel {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "kegel {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} tot {high}"
+    }
   }
 }

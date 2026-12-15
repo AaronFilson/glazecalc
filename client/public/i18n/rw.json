@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Fungura kandi uhindure muri calculator"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "cone {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "cone {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} kugeza {high}"
+    }
   }
 }

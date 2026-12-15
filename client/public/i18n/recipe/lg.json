@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Wa ebbugumu okuva ku {min} okutuuka ku {max}.",
     "rateProblem": "Wa obwangu nga namba enjjuvu eya digiri buli ssaawa.",
     "holdProblem": "Wa okukuumira mu ddakiika enjjuvu, okutuuka ku lunaku.",
-    "one": {
-      "orton": "cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} okutuuka ku {high}"
-    },
     "testedAt": "Egezeseddwa ku {cones}",
     "testedOne": "Nze nkyokedde mu kugezesa ku {cone}",
     "statedUntested": "Kyogerwako {cone}; tekirambiddwa nga kigezeseddwa",

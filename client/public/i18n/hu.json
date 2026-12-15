@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Megnyitás és módosítás a kalkulátorban"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "gúla {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "gúla {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low}–{high}"
+    }
   }
 }

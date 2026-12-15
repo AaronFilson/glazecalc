@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Indique una temperatura de {min} a {max}.",
     "rateProblem": "Indique la velocidad como un número entero de grados por hora.",
     "holdProblem": "Indique el mantenimiento en minutos enteros, hasta un día.",
-    "one": {
-      "orton": "cono {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cono {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} a {high}"
-    },
     "testedAt": "Probado a {cones}",
     "testedOne": "La he probado cociéndola a {cone}",
     "statedUntested": "Indicado {cone}; no marcado como probado",

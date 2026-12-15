@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Temperaturany {min}–{max} aralygynda beriň.",
     "rateProblem": "Tizligi sagatdaky graduslaryň bitin sany hökmünde beriň.",
     "holdProblem": "Saklamany bitin minutlarda, iň köp bir güne çenli beriň.",
-    "one": {
-      "orton": "konus {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "konus {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low}–{high}"
-    },
     "testedAt": "Synalan: {cones}",
     "testedOne": "Muny synag üçin şu bişirişde bişirdim: {cone}",
     "statedUntested": "Görkezilen: {cone}; synalan diýlip bellenmedik",

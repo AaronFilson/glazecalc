@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Pesa mɔlunge uta {min} tee na {max}.",
     "rateProblem": "Pesa mbangu lokola motuya ya mobimba ya ba-degrés na ngonga.",
     "holdProblem": "Pesa palier na ba-miniti ya mobimba, tee na mokolo mɔkɔ.",
-    "one": {
-      "orton": "cône {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cône {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} tee na {high}"
-    },
     "testedAt": "Emekami na {cones}",
     "testedOne": "Nameki kotumba oyo na {cone}",
     "statedUntested": "Elobami {cone}; etyami elembo lokola emekami te",

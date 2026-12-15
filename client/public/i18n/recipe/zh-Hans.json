@@ -1069,15 +1069,6 @@
     "temperatureProblem": "请填写 {min} 到 {max} 之间的温度。",
     "rateProblem": "请把速率填写为每小时若干度的整数。",
     "holdProblem": "请把保温时间填写为整数分钟，最多一天。",
-    "one": {
-      "orton": "Orton 测温锥 {cone} 号",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "Orton 测温锥 {low}～{high} 号",
-      "sk": "SK {low}～{high}",
-      "temperature": "{low} 至 {high}"
-    },
     "testedAt": "测试过的锥号：{cones}",
     "testedOne": "我已在{cone}试烧过",
     "statedUntested": "标注为{cone}；未勾选为测试过",

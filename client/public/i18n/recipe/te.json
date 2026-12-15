@@ -1069,15 +1069,6 @@
     "temperatureProblem": "{min} నుండి {max} వరకు ఒక ఉష్ణోగ్రత ఇవ్వండి.",
     "rateProblem": "రేటును గంటకు డిగ్రీల పూర్ణ సంఖ్యగా ఇవ్వండి.",
     "holdProblem": "హోల్డును పూర్తి నిమిషాలలో ఇవ్వండి, గరిష్ఠంగా ఒక రోజు.",
-    "one": {
-      "orton": "కోన్ {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "కోన్ {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} నుండి {high} వరకు"
-    },
     "testedAt": "పరీక్షించినది: {cones}",
     "testedOne": "నేను దీన్ని {cone} వద్ద కాల్చి పరీక్షించాను",
     "statedUntested": "పేర్కొన్నది {cone}; పరీక్షించినదిగా టిక్ చేయలేదు",

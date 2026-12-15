@@ -39,7 +39,79 @@
     "dryingShrinkage": "Drying shrinkage",
     "firingShrinkage": "Firing shrinkage",
     "totalShrinkage": "Total shrinkage",
-    "absorption": "Water absorption"
+    "absorption": "Water absorption",
+    "firedAtCone": "Fired at cone",
+    "waterOfPlasticity": "Water of plasticity",
+    "finer1um": "Finer than 1 µm",
+    "finer2um": "Finer than 2 µm",
+    "mesh": "Particle size",
+    "dryStrength": "Dry strength",
+    "density": "Density of the solids",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terra cotta or red earthenware",
+    "whiteEarthenware": "White earthenware",
+    "stoneware": "Stoneware",
+    "porcelain": "Porcelain",
+    "flameware": "Flameware",
+    "sculptureOrRaku": "Sculpture or raku",
+    "paperClay": "Paper clay"
+  },
+  "forming": {
+    "throwing": "Throwing",
+    "handbuilding": "Handbuilding",
+    "casting": "Slip casting",
+    "pressing": "Pressing",
+    "jiggering": "Jiggering or jollying",
+    "extruding": "Extruding",
+    "sculpture": "Sculpture"
+  },
+  "kinds": {
+    "clayBody": "Clay body",
+    "slip": "Slip",
+    "engobe": "Engobe",
+    "castingSlip": "Casting slip",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g per 100 g dry",
+    "wet": "% of the wet clay"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Fire clay",
+    "stonewareClay": "Stoneware clay",
+    "earthenwareClay": "Earthenware or red clay",
+    "plasticizer": "Bentonite or other plasticizer",
+    "feldspar": "Feldspar",
+    "nephelineSyenite": "Nepheline syenite",
+    "silica": "Silica",
+    "talc": "Talc",
+    "wollastonite": "Wollastonite",
+    "grog": "Grog or molochite",
+    "refractory": "Kyanite, pyrophyllite or refractory",
+    "deflocculant": "Deflocculant",
+    "flocculant": "Flocculant",
+    "other": "Other"
+  },
+  "fitTests": {
+    "iwct": "300 °F to ice water (IWCT)",
+    "bwiw": "Boiling to ice water (BWIW)",
+    "pressure": "Pressure cooker or autoclave",
+    "gbbt": "Glaze-body bend test (GBBT)",
+    "other": "Another test"
+  },
+  "fitResults": {
+    "passed": "Passed",
+    "crazed": "Crazed",
+    "shivered": "Shivered"
+  },
+  "summary": {
+    "shrinkage": "shrinkage {value}%",
+    "absorption": "absorption {value}%"
   },
   "materialSheet": {
     "heading": "Physical properties (clay / mineral data sheet)",
@@ -89,7 +161,8 @@
     "compareBtn": "Compare",
     "comparing": "Comparing",
     "removeCompare": "Remove {name} from comparison",
-    "catalogHeading": "Browse all {count} clays by body class"
+    "catalogHeading": "Browse all {count} clays by body class",
+    "otherClass": "Other"
   },
   "info": {
     "overviewHeading": "Overview",
@@ -175,7 +248,6 @@
     "lead": "Check whether a fired clay body is vitrified for functional drinkware with a 2-weight boil check, full ASTM C373 test bar math, and casting slip SG.",
     "boilHeading": "Quick 2-weight boil check",
     "boilHelp": "Weigh a dry unglazed fired piece, boil 2 hours (or boil 1 hour and cool in water), blot damp, and weigh again.",
-    "bodyClassLabel": "Body class",
     "dryWeight": "Fired dry weight (g)",
     "boiledWeight": "Boiled / soaked weight (g)",
     "soakedWeight": "Soaked weight (g)",
@@ -197,9 +269,6 @@
     "suspendedWeight": "Suspended (g)",
     "bowMm": "Bow (mm)",
     "sagMm": "Sag (mm)",
-    "dryingShrinkage": "Drying shrinkage",
-    "firingShrinkage": "Firing shrinkage",
-    "totalShrinkage": "Total shrinkage",
     "porosity": "Apparent porosity",
     "bulkDensity": "Bulk density",
     "deformation": "Deformation",
@@ -290,7 +359,8 @@
     "saveFailed": "Could not save this clay.",
     "trashed": "Clay moved to the Trash.",
     "deleteFailed": "Could not move this clay to the Trash.",
-    "unsavedConfirm": "You have unsaved changes to this clay. Leave without saving?"
+    "unsavedConfirm": "You have unsaved changes to this clay. Leave without saving?",
+    "standardClay": "{name} (standard)"
   },
   "shared": {
     "kicker": "Shared clay body",

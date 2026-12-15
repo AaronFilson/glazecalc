@@ -5,15 +5,7 @@ import { Title } from '@angular/platform-browser';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { TranslocoDirective, translate } from '@jsverse/transloco';
 import { firstValueFrom } from 'rxjs';
-import {
-  BODY_CLASSES,
-  FORMING_METHODS,
-  SHEET_FIELDS,
-  barResults,
-  bodyMakeup,
-  calculateBody,
-  optionLabel
-} from '../../../../lib/body';
+import { barResults, bodyMakeup, calculateBody } from '../../../../lib/body';
 import { formatFormula } from '../../../../lib/chemistry';
 import { MaterialInput } from '../../../../lib/chemistry';
 import type { FiringBand } from '../../../../lib/recipe/limits';
@@ -25,7 +17,7 @@ import { errorMessage } from '../../core/error-message';
 import { Additive, Clay, Recipe } from '../../core/models';
 import { PendingClayService } from '../../core/pending-clay.service';
 import { PendingRecipeService } from '../../core/pending-recipe.service';
-import { clayFiringLabel } from '../clays/standard-clays';
+import { bodyClassLabel, clayFiringText, formingLabel, readerOf, sheetRows } from '../../i18n/clay-labels';
 import { Busy } from '../../shared/busy';
 import { localDate } from '../../shared/dates';
 import { fixed } from '../../shared/format';
@@ -783,7 +775,7 @@ export class SharedPage implements OnInit {
   protected readonly savedClayCopyId = signal<string | null>(null);
   protected readonly formatFormula = formatFormula;
   protected readonly clayBarResults = barResults;
-  protected readonly clayFiring = clayFiringLabel;
+  protected readonly clayFiring = (clay: SharedClay): string => clayFiringText(clay, readerOf(this.locale));
   protected readonly state = signal<'loading' | 'gone' | 'failed'>('loading');
   protected readonly problem = signal('');
   protected readonly view = signal<View>('recipe');
@@ -940,22 +932,7 @@ export class SharedPage implements OnInit {
     });
   }
 
-  protected readonly sharedClaySheetRows = computed(() => {
-    const sheet = this.clay()?.sheet;
-    if (!sheet) return [];
-    const out: Array<{ field: string; label: string; value: string }> = [];
-    for (const meta of SHEET_FIELDS) {
-      if (meta.field === 'fired') continue;
-      const raw = sheet[meta.field];
-      if (raw === undefined || raw === null || raw === '') continue;
-      out.push({
-        field: String(meta.field),
-        label: meta.label,
-        value: meta.unit ? `${raw} ${meta.unit}` : String(raw)
-      });
-    }
-    return out;
-  });
+  protected readonly sharedClaySheetRows = computed(() => sheetRows(this.clay()?.sheet));
 
   protected readonly sharedClayChem = computed(() => {
     const mats = this.clay()?.materials ?? [];
@@ -973,11 +950,11 @@ export class SharedPage implements OnInit {
   });
 
   protected clayClassLabel(c: SharedClay): string {
-    return c.bodyClass ? optionLabel(BODY_CLASSES, c.bodyClass) : '';
+    return bodyClassLabel(c.bodyClass);
   }
 
   protected clayFormingLabel(c: SharedClay): string {
-    return c.forming ? optionLabel(FORMING_METHODS, c.forming) : '';
+    return formingLabel(c.forming);
   }
 
   private toDraftClay(): Clay | null {

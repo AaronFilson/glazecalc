@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Germahiyekê ji {min} heta {max} bidin.",
     "rateProblem": "Lezê wek hejmareke tam a pileyên di saetekê de bidin.",
     "holdProblem": "Rawestandinê bi deqîqeyên tam bidin, herî zêde rojek.",
-    "one": {
-      "orton": "konî {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "konî {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} heta {high}"
-    },
     "testedAt": "Ceribandî li {cones}",
     "testedOne": "Min ev li {cone} bi ceribandinê pêjandiye",
     "statedUntested": "Diyarkirî {cone}; wek ceribandî nehatiye nîşankirin",

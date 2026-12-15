@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Nikeza izinga lokushisa kusuka ku-{min} kuya ku-{max}.",
     "rateProblem": "Nikeza isivinini njengenombolo ephelele yamadigri ngehora.",
     "holdProblem": "Nikeza ukubamba ngemizuzu ephelele, okungeqile osukwini olulodwa.",
-    "one": {
-      "orton": "i-cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "i-cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} kuya ku-{high}"
-    },
     "testedAt": "Kuhlolwe ku-{cones}",
     "testedOne": "Ngiyihloliwe ngayishisa ku-{cone}",
     "statedUntested": "Kushiwo {cone}; akumakwanga njengokuhloliwe",

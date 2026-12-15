@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Ba da zafi daga {min} zuwa {max}.",
     "rateProblem": "Ba da saurin a matsayin cikakkiyar lambar digiri a awa.",
     "holdProblem": "Ba da riƙewar a cikakkun mintoci, har zuwa yini ɗaya.",
-    "one": {
-      "orton": "cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} zuwa {high}"
-    },
     "testedAt": "An gwada a {cones}",
     "testedOne": "Na gasa shi kuma na gwada shi a {cone}",
     "statedUntested": "An bayyana {cone}; ba a yi masa alama a matsayin an gwada ba",

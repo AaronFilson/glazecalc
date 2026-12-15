@@ -1069,15 +1069,6 @@
     "temperatureProblem": "ใส่อุณหภูมิตั้งแต่ {min} ถึง {max}",
     "rateProblem": "ใส่อัตราเป็นจำนวนเต็มขององศาต่อชั่วโมง",
     "holdProblem": "ใส่เวลาคงอุณหภูมิเป็นจำนวนเต็มของนาที ไม่เกินหนึ่งวัน",
-    "one": {
-      "orton": "โคน {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "โคน {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} ถึง {high}"
-    },
     "testedAt": "ทดสอบที่ {cones}",
     "testedOne": "ฉันเคยเผาทดสอบที่ {cone} แล้ว",
     "statedUntested": "ระบุ {cone} ยังไม่ได้ติ๊กว่าทดสอบแล้ว",

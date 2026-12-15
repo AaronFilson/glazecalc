@@ -1069,15 +1069,6 @@
     "temperatureProblem": "{min} ते {max} पर्यंतचे तापमान द्या.",
     "rateProblem": "दर प्रति तास अंशांच्या पूर्ण संख्येत द्या.",
     "holdProblem": "होल्ड पूर्ण मिनिटांत द्या, जास्तीत जास्त एक दिवस.",
-    "one": {
-      "orton": "कोन {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "कोन {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} ते {high}"
-    },
     "testedAt": "{cones} वर चाचणी केली",
     "testedOne": "मी हे {cone} वर भाजून तपासले आहे",
     "statedUntested": "नमूद केलेले {cone}; चाचणी केलेले म्हणून खूण केलेली नाही",

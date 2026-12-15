@@ -1069,15 +1069,6 @@
     "temperatureProblem": "يُرجى إدخال درجة حرارة من {min} إلى {max}.",
     "rateProblem": "يُرجى إدخال المعدل كعدد صحيح من الدرجات في الساعة.",
     "holdProblem": "يُرجى إدخال مدة التثبيت بالدقائق كاملة، حتى يوم.",
-    "one": {
-      "orton": "مخروط {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "مخروط {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "من {low} إلى {high}"
-    },
     "testedAt": "اختُبر عند {cones}",
     "testedOne": "جرّبتُ حرقه عند {cone}",
     "statedUntested": "المذكور {cone}؛ لم يُحدَّد على أنه مُختبَر",

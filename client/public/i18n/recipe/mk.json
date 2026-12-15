@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Внесете температура од {min} до {max}.",
     "rateProblem": "Внесете ја брзината како цел број степени на час.",
     "holdProblem": "Внесете го задржувањето во цели минути, најмногу еден ден.",
-    "one": {
-      "orton": "конус {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "конус {low} – {high}",
-      "sk": "SK {low} – {high}",
-      "temperature": "од {low} до {high}"
-    },
     "testedAt": "Испробано на {cones}",
     "testedOne": "Го испробав во печење на {cone}",
     "statedUntested": "Наведено {cone}; не е означено како испробано",

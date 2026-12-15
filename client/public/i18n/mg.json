@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Sokafy ary ahitsio ao amin’ny kajy"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "kôna {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "kôna {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} hatramin’ny {high}"
+    }
   }
 }

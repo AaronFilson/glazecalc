@@ -18,6 +18,7 @@ import type { FiringBlock } from '../../../../lib/cones/firing';
 import { resultKey, type ClayFitEntry, type ConeResult } from '../../../../lib/cones/results';
 import type { Clay, Recipe, RecipeAnalysis } from '../../core/models';
 import { GcClayPicker } from '../../shared/clay-picker';
+import { fitResultLabel, fitTestLabel } from '../../i18n/clay-labels';
 import { fixed } from '../../shared/format';
 import { STANDARD_CLAYS, isMissingCone6Absorption, sheetAbsorption } from '../clays/standard-clays';
 import { silicaAluminaRatio } from './unity-formula';
@@ -102,7 +103,7 @@ interface FlatClayFit {
                 >
                   <option value="">{{ t('clay.recipeFit.resultUnset') }}</option>
                   @for (opt of fitResults; track opt.value) {
-                    <option [value]="opt.value">{{ opt.label }}</option>
+                    <option [value]="opt.value">{{ fitResultLabel(opt.value) }}</option>
                   }
                 </select>
                 <select
@@ -113,7 +114,7 @@ interface FlatClayFit {
                 >
                   <option value="">{{ t('clay.recipeFit.testUnset') }}</option>
                   @for (opt of fitTests; track opt.value) {
-                    <option [value]="opt.value">{{ opt.short || opt.label }}</option>
+                    <option [value]="opt.value">{{ fitTestLabel(opt.value) }}</option>
                   }
                 </select>
                 <button
@@ -239,6 +240,8 @@ export class RecipeClayFit {
   protected readonly standardClays = STANDARD_CLAYS;
   protected readonly fitResults = FIT_RESULTS;
   protected readonly fitTests = FIT_TESTS;
+  protected readonly fitResultLabel = fitResultLabel;
+  protected readonly fitTestLabel = fitTestLabel;
   protected readonly fixed = fixed;
   protected readonly benchmarkKey = (status: FitBenchmarkStatus): string | undefined => BENCHMARK_KEYS[status];
   protected readonly caveatKey = (caveat: FitCaveat): string => CAVEAT_KEYS[caveat];

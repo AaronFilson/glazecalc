@@ -1069,15 +1069,6 @@
     "temperatureProblem": "{min} ৰ পৰা {max} লৈ এটা তাপমাত্ৰা দিয়ক।",
     "rateProblem": "হাৰ প্ৰতি ঘণ্টাত ডিগ্ৰীৰ এটা পূৰ্ণসংখ্যা হিচাপে দিয়ক।",
     "holdProblem": "পূৰ্ণ মিনিটত ধৰি ৰখা সময় দিয়ক, এদিনলৈকে।",
-    "one": {
-      "orton": "cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} ৰ পৰা {high}"
-    },
     "testedAt": "{cones} ত test কৰা",
     "testedOne": "এইটো {cone} ত test-fire কৰা হৈছে",
     "statedUntested": "{cone} বুলি উল্লেখ; test হিচাপে টিক দিয়া হোৱা নাই",

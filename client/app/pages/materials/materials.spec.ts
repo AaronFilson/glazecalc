@@ -18,7 +18,9 @@ import { Material } from '../../core/models';
 import { PendingRecipeService } from '../../core/pending-recipe.service';
 import { signedInGuard } from '../../core/signed-in.guard';
 import { useCodedMessages } from '../../i18n/coded';
+import { LocaleService } from '../../core/locale.service';
 import { PAGE_LANGUAGE } from '../../i18n/language';
+import { formatTemperature, upTo } from '../../shared/format';
 import { API, httpMock, settle, skippedHeadings, testProviders } from '../../testing/test-providers';
 import { COMMON_STUDIO_CONES, ConesPage, resolveConeLookup, witnessPackFor } from './cones-page';
 import { MaterialInfoPage, analysisOf, equivalentKind, hasFlux } from './material-info-page';
@@ -644,15 +646,18 @@ describe('the page of a standard material', () => {
     expect(sheetSection).not.toBeNull();
     const sheetText = (sheetSection.textContent ?? '').replace(/\s+/g, ' ').trim();
     expect(sheetText).toContain('Physical properties');
-    expect(sheetText).toContain('5.4 %');
+    // Figures in the reader's number format, temperatures in their scale (the region's, not the page's language).
+    const temperature = (celsius: number) =>
+      formatTemperature(celsius, TestBed.inject(LocaleService).temperature()).replace(/\s+/g, ' ');
+    expect(sheetText).toContain(`${upTo(5.4, 2)} %`);
     expect(sheetText).toContain('31 %');
-    expect(sheetText).toContain('Cone 6 (1222 °C)');
-    expect(sheetText).toContain('6.2%');
-    expect(sheetText).toContain('11.6%');
-    expect(sheetText).toContain('3.1%');
-    expect(sheetText).toContain('Cone 10');
-    expect(sheetText).toContain('1100 °C');
-    expect(sheetText).toContain('8.5%');
+    expect(sheetText).toContain(`cone 6 (${temperature(1222)})`);
+    expect(sheetText).toContain(`${upTo(6.2, 2)}%`);
+    expect(sheetText).toContain(`${upTo(11.6, 2)}%`);
+    expect(sheetText).toContain(`${upTo(3.1, 2)}%`);
+    expect(sheetText).toContain('cone 10');
+    expect(sheetText).toContain(temperature(1100));
+    expect(sheetText).toContain(`${upTo(8.5, 2)}%`);
     expect(sheetText).toContain('—');
 
     // "Compare side by side" link with ?m=epk-kaolin
@@ -668,7 +673,7 @@ describe('the page of a standard material', () => {
     const firedOnlySection = firedOnlyPage.querySelector('[aria-labelledby="physical-sheet"]') as HTMLElement;
     expect(firedOnlySection).not.toBeNull();
     expect(firedOnlySection.querySelector('dl.facts')).toBeNull();
-    expect(firedOnlySection.querySelector('table')?.textContent).toContain('Cone 8');
+    expect(firedOnlySection.querySelector('table')?.textContent).toContain('cone 8');
 
     // When language is not in CLAY_SCOPE_LANGUAGES ('zz'), materialClass, physical sheet, and compare link are hidden
     const { page: untranslatedPage } = await render(clayMat, 'zz', ['en']);

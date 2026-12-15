@@ -5,33 +5,29 @@ import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { map } from 'rxjs';
 import { TranslocoDirective, translate } from '@jsverse/transloco';
-import {
-  BODY_CLASSES,
-  FORMING_METHODS,
-  SHEET_FIELDS,
-  firedFromWet,
-  optionLabel,
-  wetFromFired
-} from '../../../../lib/body';
+import { firedFromWet, wetFromFired } from '../../../../lib/body';
 import { formatFormula } from '../../../../lib/chemistry';
 import { ORTON, SK } from '../../../../lib/cones';
 import { AuthService } from '../../core/auth.service';
+import { LocaleService } from '../../core/locale.service';
 import type { Clay } from '../../core/models';
 import { PendingClayService } from '../../core/pending-clay.service';
 import { isClayScopeTranslated } from '../../i18n/clay-i18n';
+import {
+  bodyClassLabel,
+  clayFiringText,
+  claySummary,
+  firedRows,
+  formingLabel,
+  readerOf,
+  sheetRows
+} from '../../i18n/clay-labels';
 import { PAGE_LANGUAGE } from '../../i18n/language';
 import { Breadcrumb } from '../../shared/breadcrumb';
 import { fixed, listOf } from '../../shared/format';
 import { PageHeader } from '../../shared/page-header';
 import { StructuredData, type Crumb, conesLabel, referencePage, withoutBrand } from '../../shared/structured-data';
-import {
-  bodyClassSpecOf,
-  clayDescriptionSummary,
-  clayFiringLabel,
-  clayPath,
-  isMissingCone6Absorption,
-  sheetTotalShrinkage
-} from './standard-clays';
+import { bodyClassSpecOf, clayPath, isMissingCone6Absorption, sheetTotalShrinkage } from './standard-clays';
 
 /**
  * Public Standard Clay Page (/clays/:slug): displays verified primary-TDS physical & firing data
@@ -51,9 +47,9 @@ import {
       <p class="guide-note">{{ t('clay.notTranslated') }}</p>
     }
 
-    <div class="clay-badges" [attr.lang]="clayLang()">
+    <div class="clay-badges">
       @if (clay().manufacturer) {
-        <span class="badge-pill">{{ clay().manufacturer }}</span>
+        <span class="badge-pill" [attr.lang]="clayLang()">{{ clay().manufacturer }}</span>
       }
       @if (bodyClassLabel()) {
         <span class="badge-pill">{{ bodyClassLabel() }}</span>
@@ -136,7 +132,7 @@ import {
           <dl class="facts">
             @for (row of sheetRows(); track row.field) {
               <dt>{{ row.label }}</dt>
-              <dd>{{ row.value }}</dd>
+              <dd [attr.lang]="row.printed ? clayLang() : null">{{ row.value }}</dd>
             }
           </dl>
         }
@@ -327,6 +323,9 @@ export class ClayInfoPage {
   private readonly router = inject(Router);
   private readonly auth = inject(AuthService);
   private readonly pending = inject(PendingClayService);
+  private readonly locale = inject(LocaleService);
+  /** How the reader fires, for cones and temperatures in their scale. */
+  private readonly reader = computed(() => readerOf(this.locale));
 
   protected readonly language = inject(PAGE_LANGUAGE);
   protected readonly translated = computed(() => isClayScopeTranslated(this.language));
@@ -344,16 +343,10 @@ export class ClayInfoPage {
   protected readonly formatFormula = formatFormula;
 
   protected readonly clayLang = computed(() => this.clay().lang || 'en');
-  protected readonly bodyClassLabel = computed(() => {
-    const cls = this.clay().bodyClass;
-    return cls ? optionLabel(BODY_CLASSES, cls) : '';
-  });
-  protected readonly formingLabel = computed(() => {
-    const f = this.clay().forming;
-    return f ? optionLabel(FORMING_METHODS, f) : '';
-  });
+  protected readonly bodyClassLabel = computed(() => bodyClassLabel(this.clay().bodyClass));
+  protected readonly formingLabel = computed(() => formingLabel(this.clay().forming));
   protected readonly conesLabel = conesLabel;
-  protected readonly firingLabel = computed(() => clayFiringLabel(this.clay()));
+  protected readonly firingLabel = computed(() => clayFiringText(this.clay(), this.reader()));
   protected readonly firingFragment = computed<string | undefined>(() => {
     const f = this.clay().firedAt;
     const cone = f?.high ?? f?.low;
@@ -375,7 +368,7 @@ export class ClayInfoPage {
     const n = this.clay().notes;
     return Array.isArray(n) ? n.filter(Boolean) : n ? [n] : [];
   });
-  protected readonly leadLine = computed(() => clayDescriptionSummary(this.clay()));
+  protected readonly leadLine = computed(() => claySummary(this.clay(), this.reader()));
   protected readonly classSpec = computed(() => bodyClassSpecOf(this.clay().bodyClass));
   protected readonly missingCone6 = computed(() => isMissingCone6Absorption(this.clay()));
   protected readonly totalShrinkage = computed(() => sheetTotalShrinkage(this.clay()));
@@ -389,38 +382,16 @@ export class ClayInfoPage {
     return s !== null ? firedFromWet(this.measuredWetCm(), s) : null;
   });
 
-  protected readonly sheetRows = computed(() => {
-    const sheet = this.clay().sheet;
-    if (!sheet) return [];
-    const out: Array<{ field: string; label: string; value: string }> = [];
-    for (const meta of SHEET_FIELDS) {
-      if (meta.field === 'fired') continue;
-      const raw = sheet[meta.field];
-      if (raw === undefined || raw === null || raw === '') continue;
-      const value = meta.unit ? `${raw} ${meta.unit}` : String(raw);
-      out.push({ field: String(meta.field), label: meta.label, value });
-    }
-    return out;
-  });
-
+  protected readonly sheetRows = computed(() => sheetRows(this.clay().sheet));
   protected readonly firedRows = computed(() => {
-    const fired = this.clay().sheet?.fired ?? [];
-    return fired.map((r) => {
-      const cone = r.cone ? String(r.cone).trim() : '';
+    const sheet = this.clay().sheet;
+    const fired = sheet?.fired ?? [];
+    return firedRows(sheet, this.reader()).map((row, i) => {
+      const cone = fired[i]?.cone ? String(fired[i].cone).trim() : '';
       const hasOrton =
         !!cone &&
         (ORTON.chart.cones.some((c) => c.cone === cone) || ORTON.published.cones.some((c) => c.cone === cone));
-      return {
-        label: cone
-          ? `Cone ${cone}${r.celsius ? ` (${r.celsius} °C)` : ''}`
-          : r.celsius !== undefined
-            ? `${r.celsius} °C`
-            : '—',
-        fragment: hasOrton ? 'cone-' + cone.replace(/\./g, '-') : undefined,
-        firingShrinkage: r.firingShrinkage !== undefined ? `${r.firingShrinkage}%` : '—',
-        totalShrinkage: r.totalShrinkage !== undefined ? `${r.totalShrinkage}%` : '—',
-        absorption: r.absorption !== undefined ? `${r.absorption}%` : '—'
-      };
+      return { ...row, fragment: hasOrton ? 'cone-' + cone.replace(/\./g, '-') : undefined };
     });
   });
 
@@ -442,7 +413,7 @@ export class ClayInfoPage {
   protected readonly structured = computed(() => {
     const c = this.clay();
     const title = withoutBrand(translate('titles.clayInfo', { name: c.name }));
-    const summary = clayDescriptionSummary(c);
+    const summary = claySummary(c, this.reader());
     const description = translate('meta.clayInfo', { name: c.name, summary });
     return referencePage(
       title,

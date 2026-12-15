@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "계산기에서 열고 조정"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "오튼 콘 {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "오튼 콘 {low}~{high}",
+      "sk": "SK {low}~{high}",
+      "temperature": "{low}~{high}"
+    }
   }
 }

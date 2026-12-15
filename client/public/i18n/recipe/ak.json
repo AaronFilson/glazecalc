@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Ma ɔhyew bi firi {min} kɔsi {max}.",
     "rateProblem": "Ma ntɛmntɛm no sɛ nɔma mũ ma degrees dɔnhwerewa baako.",
     "holdProblem": "Ma kura-mu no wɔ simma mũ mu, kɔsi da baako.",
-    "one": {
-      "orton": "cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} kɔsi {high}"
-    },
     "testedAt": "Wɔasɔ ahwɛ wɔ {cones}",
     "testedOne": "Mahye sɔhwɛ yei wɔ {cone}",
     "statedUntested": "Wɔaka {cone}; wɔnnkyeaa sɛ wɔasɔ ahwɛ",

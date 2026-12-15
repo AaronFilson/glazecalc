@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Nika ubushushu ukusuka kwi {min} ukuya kwi {max}.",
     "rateProblem": "Nika isantya njengenani elipheleleyo lee-degrees ngeyure.",
     "holdProblem": "Nika ixesha lokubamba ngemizuzu epheleleyo, ukuya kuthi ga kwilanga elinye.",
-    "one": {
-      "orton": "i-cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "i-cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} ukuya ku {high}"
-    },
     "testedAt": "Iviwe kwi {cones}",
     "testedOne": "Ndiyivavanyile kwi {cone}.",
     "statedUntested": "Ichazwe {cone}; ayifakwanga i-tick njengeyaviweyo",

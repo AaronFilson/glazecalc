@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Ṣí i kí o sì ṣàtúnṣe nínú ẹ̀rọ ìṣirò"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "cone {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "cone {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} sí {high}"
+    }
   }
 }

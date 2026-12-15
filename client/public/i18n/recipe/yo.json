@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Ẹ fún un ní ìwọ̀n ooru láti {min} dé {max}.",
     "rateProblem": "Ẹ fún un ní ìyára bí odidi nọ́ńbà degree ní wákàtí kan.",
     "holdProblem": "Ẹ fún un ní dídúró ní odidi ìṣẹ́jú, tí kò ju ọjọ́ kan lọ.",
-    "one": {
-      "orton": "cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} sí {high}"
-    },
     "testedAt": "A dán an wò ní {cones}",
     "testedOne": "Mo ti sun ún wò ní {cone}",
     "statedUntested": "A sọ {cone}; a kò sàmì sí pé a ti dán an wò",

@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Ouvri epi ajiste nan kalkilatè a"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "kòn {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "kòn {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} rive {high}"
+    }
   }
 }

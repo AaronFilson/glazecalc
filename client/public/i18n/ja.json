@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "計算ツールで開いて調整"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "オルトンコーン {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "オルトンコーン {low}〜{high}",
+      "sk": "SK {low}〜{high}",
+      "temperature": "{low}〜{high}"
+    }
   }
 }

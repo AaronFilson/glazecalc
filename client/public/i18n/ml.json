@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "കാൽക്കുലേറ്ററിൽ തുറന്ന് ക്രമീകരിക്കുക"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "കോൺ {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "കോൺ {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} മുതൽ {high} വരെ"
+    }
   }
 }

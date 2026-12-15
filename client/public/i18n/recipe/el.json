@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Δώστε θερμοκρασία από {min} έως {max}.",
     "rateProblem": "Δώστε τον ρυθμό ως ακέραιο αριθμό βαθμών την ώρα.",
     "holdProblem": "Δώστε την παραμονή σε ακέραια λεπτά, έως μία ημέρα.",
-    "one": {
-      "orton": "κώνος {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "κώνος {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} έως {high}"
-    },
     "testedAt": "Δοκιμάστηκε σε {cones}",
     "testedOne": "Την έχω δοκιμάσει ψήνοντας σε {cone}",
     "statedUntested": "Δηλωμένο {cone}· δεν έχει σημειωθεί ως δοκιμασμένο",

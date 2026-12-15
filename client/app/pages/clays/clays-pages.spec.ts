@@ -9,12 +9,14 @@ import {
   convertToParamMap,
   provideRouter
 } from '@angular/router';
+import { TranslocoService } from '@jsverse/transloco';
 import { of } from 'rxjs';
 import { AuthService } from '../../core/auth.service';
+import { LocaleService } from '../../core/locale.service';
 import type { Clay } from '../../core/models';
 import { PendingClayService } from '../../core/pending-clay.service';
 import { PAGE_LANGUAGE } from '../../i18n/language';
-import { formatLocale } from '../../shared/format';
+import { formatLocale, formatTemperature } from '../../shared/format';
 import { settle, testProviders } from '../../testing/test-providers';
 import { ClayInfoPage } from './clay-info-page';
 import { clayDescriptionSummaryResolver, clayList, clayOf, clayTitleParams, knownClay } from './clay-route';
@@ -26,8 +28,6 @@ import {
   clayBySlug,
   clayByUuid,
   clayConeBand,
-  clayDescriptionSummary,
-  clayFiringLabel,
   clayPath,
   isMissingCone6Absorption,
   numericSheetValue,
@@ -180,38 +180,9 @@ describe('standard-clays helpers', () => {
     ).toBe(1.5);
     expect(sheetAbsorption({})).toBeNull();
 
-    expect(clayFiringLabel({})).toBe('');
-    expect(clayFiringLabel({ firedAt: { scale: 'orton' } })).toBe('');
-    expect(clayFiringLabel({ firedAt: { scale: 'temperature', low: '1120', high: '1280' } })).toBe('1120–1280 °C');
-    expect(clayFiringLabel({ firedAt: { scale: 'temperature', low: '1230' } })).toBe('1230 °C');
-    expect(clayFiringLabel({ firedAt: { scale: 'temperature', low: '1230', high: '1230' } })).toBe('1230 °C');
-    expect(clayFiringLabel({ firedAt: { scale: 'orton', low: '5', high: '6' } })).toBe('Cone 5–6');
-    expect(clayFiringLabel({ firedAt: { scale: 'orton', low: '6', high: '6' } })).toBe('Cone 6');
-    expect(clayFiringLabel({ firedAt: { scale: 'sk', low: '6a', high: '10' } })).toBe('SK 6a–10');
-    expect(clayFiringLabel({ firedAt: { scale: 'sk', low: '8' } })).toBe('SK 8');
-
     expect(bodyClassSpecOf('stoneware')?.value).toBe('stoneware');
     expect(bodyClassSpecOf('')).toBeUndefined();
     expect(bodyClassSpecOf(undefined)).toBeUndefined();
-
-    expect(
-      clayDescriptionSummary({
-        name: 'Test Body',
-        manufacturer: 'Maker Co',
-        bodyClass: 'stoneware',
-        firedAt: { scale: 'orton', low: '5', high: '6' },
-        sheet: { totalShrinkage: 12, absorption: 1.5 }
-      })
-    ).toBe('Maker Co · stoneware · Cone 5–6 · shrinkage 12% · absorption 1.5%');
-
-    expect(
-      clayDescriptionSummary({
-        name: 'Fired Fallback Body',
-        sheet: { fired: [{ cone: '6', totalShrinkage: 11.5, absorption: 2 }] }
-      })
-    ).toBe('shrinkage 11.5% · absorption 2%');
-
-    expect(clayDescriptionSummary({ name: 'Bare Body' })).toBe('');
   });
 });
 
@@ -227,8 +198,11 @@ describe('clay-route guards and resolvers', () => {
   it('resolves clay records, list, titleParams, descriptionSummary, and knownClay guard', async () => {
     const canMatch = (segments: Array<{ path: string }>) =>
       (knownClay as unknown as (r: never, s: Array<{ path: string }>) => Promise<boolean>)({} as never, segments);
+    TestBed.configureTestingModule({ providers: testProviders() });
     const resolve = <T>(fn: unknown, slug: string) =>
-      (fn as (r: ActivatedRouteSnapshot, s: never) => Promise<T>)(routeSnap(slug), {} as never);
+      TestBed.runInInjectionContext(() =>
+        (fn as (r: ActivatedRouteSnapshot, s: never) => Promise<T>)(routeSnap(slug), {} as never)
+      );
 
     expect(await canMatch([{ path: 'clays' }, { path: 'witgert-nr-11' }])).toBe(true);
     expect(await canMatch([{ path: 'clays' }, { path: 'unknown-clay' }])).toBe(false);
@@ -241,7 +215,8 @@ describe('clay-route guards and resolvers', () => {
 
     const summary = await resolve<string>(clayDescriptionSummaryResolver, 'witgert-nr-11');
     expect(summary).toContain('Arno Witgert');
-    expect(summary).toContain('1000–1300 °C');
+    const temperature = TestBed.inject(LocaleService).temperature();
+    expect(summary).toContain(`${formatTemperature(1000, temperature)} to ${formatTemperature(1300, temperature)}`);
     expect(await resolve<string>(clayDescriptionSummaryResolver, 'unknown-clay')).toBe('');
   });
 
@@ -483,15 +458,63 @@ describe('ClayInfoPage (/clays/:slug)', () => {
     return { fixture, el: fixture.nativeElement as HTMLElement };
   };
 
+  /** A temperature as the page writes it, in the test reader's scale. */
+  const readerTemperature = (celsius: number) =>
+    formatTemperature(celsius, TestBed.inject(LocaleService).temperature());
+
+  it("shows the catalog's words by their keys, so a translation replaces every one", async () => {
+    TestBed.resetTestingModule();
+    const clay: Clay = {
+      name: 'Marked Body',
+      manufacturer: 'Maker',
+      bodyClass: 'stoneware',
+      forming: 'throwing',
+      firedAt: { scale: 'orton', low: '5', high: '6' },
+      sheet: { mesh: '200 mesh', dryStrength: '550 psi', totalShrinkage: 12, fired: [{ cone: '6', absorption: 1 }] }
+    };
+    TestBed.configureTestingModule({
+      providers: [
+        ...testProviders(),
+        { provide: PAGE_LANGUAGE, useValue: 'en' },
+        { provide: ActivatedRoute, useValue: { data: of({ clay }), snapshot: { data: { clay } } } }
+      ]
+    });
+    const transloco = TestBed.inject(TranslocoService);
+    for (const [key, text] of [
+      ['clay.sheet.mesh', '«Particle size»'],
+      ['clay.sheet.dryStrength', '«Dry strength»'],
+      ['clay.bodyClasses.stoneware', '«Stoneware»'],
+      ['clay.forming.throwing', '«Throwing»'],
+      ['clay.summary.shrinkage', '«shrinkage {value}%»'],
+      ['firingScale.span.orton', '«cone {low}–{high}»'],
+      ['firingScale.one.orton', '«cone {cone}»']
+    ]) {
+      transloco.setTranslationKey(key!, text!);
+    }
+    const fixture = TestBed.createComponent(ClayInfoPage);
+    await fixture.whenStable();
+    const el = fixture.nativeElement as HTMLElement;
+    const text = el.textContent ?? '';
+    for (const marked of ['«Particle size»', '«Dry strength»', '«Stoneware»', '«Throwing»', '«cone 5–6»', '«cone 6»']) {
+      expect(text).toContain(marked);
+    }
+    expect(el.querySelector('.lead-text')?.textContent).toContain('«shrinkage 12%»');
+    for (const english of ['Particle size', 'Dry strength', 'Stoneware', 'Throwing', 'cone 5–6']) {
+      expect(text.replaceAll(/«[^»]*»/g, '')).not.toContain(english);
+    }
+  });
+
   it('renders an Orton dark clay with high-iron warning and interactive wet <-> fired sizing preview', async () => {
     const darkOrton = STANDARD_CLAYS.find((c) => c.name === 'Keane Mid Fire Dark Matter (KC638)')!;
     const { fixture, el } = await renderInfoPage(darkOrton);
 
-    expect(el.textContent).toContain('Cone 5–6');
-    expect(el.querySelector('dd a[href="/cones#cone-6"]')?.textContent?.trim()).toBe('Cone 5–6');
-    expect(el.querySelector('th a[href="/cones#cone-6"]')?.textContent?.trim()).toBe('Cone 6 (1222 °C)');
+    expect(el.textContent).toContain('cone 5–6');
+    expect(el.querySelector('dd a[href="/cones#cone-6"]')?.textContent?.trim()).toBe('cone 5–6');
+    expect(el.querySelector('th a[href="/cones#cone-6"]')?.textContent?.trim()).toBe(
+      `cone 6 (${readerTemperature(1222)})`
+    );
     expect(el.textContent).toContain('Dark iron or manganese body');
-    expect(el.textContent).toContain('Cone 6 (1222 °C)');
+    expect(el.textContent).toContain(`cone 6 (${readerTemperature(1222)})`);
     expect(el.textContent).toContain('Using published total shrinkage of 12.5%:');
     expect(el.textContent).toContain('Throw / form to 11.43 cm wet.');
 
@@ -522,15 +545,17 @@ describe('ClayInfoPage (/clays/:slug)', () => {
     const witgert11 = clayBySlug('witgert-nr-11')!;
     const { el } = await renderInfoPage(witgert11);
 
-    expect(el.querySelector('.clay-badges')?.getAttribute('lang')).toBe('de');
+    // The maker's name is in the clay's language; the badges in words are in the page's.
+    expect(el.querySelector('.clay-badges')?.getAttribute('lang')).toBeNull();
+    expect(el.querySelector('.clay-badges .badge-pill')?.getAttribute('lang')).toBe('de');
     expect(el.textContent).toContain('Witgert Nr. 11');
-    expect(el.textContent).toContain('1000–1300 °C');
+    expect(el.textContent).toContain(`${readerTemperature(1000)} to ${readerTemperature(1300)}`);
     expect(el.textContent).toContain('6 × 10⁻⁶ / °C');
     expect(el.textContent).toContain('(20–400 °C)');
     expect(el.textContent).toContain('quartz inversion at 573 °C');
-    expect(el.textContent).toContain('1100 °C');
-    expect(el.textContent).toContain('1200 °C');
-    expect(el.textContent).toContain('1300 °C');
+    expect(el.textContent).toContain(readerTemperature(1100));
+    expect(el.textContent).toContain(readerTemperature(1200));
+    expect(el.textContent).toContain(readerTemperature(1300));
     expect(el.textContent).toContain('batch to batch');
     expect(el.textContent).not.toContain('does not publish a Cone 5/6 water absorption figure');
 
@@ -573,7 +598,7 @@ describe('ClayInfoPage (/clays/:slug)', () => {
     expect(el.querySelector('.guide-note')?.textContent).toContain(
       'This clay tool is not translated into this language yet'
     );
-    expect(el.querySelector('.clay-badges')?.getAttribute('lang')).toBe('en');
+    expect(el.querySelector('.clay-badges')?.getAttribute('lang')).toBeNull();
     expect(el.textContent).toContain('Single string note.');
     expect(el.textContent).toContain('5.5 × 10⁻⁶ / °C');
     expect(el.textContent).toContain('65.50%');

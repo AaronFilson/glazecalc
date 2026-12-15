@@ -1,4 +1,8 @@
+import { inject } from '@angular/core';
 import { ActivatedRouteSnapshot, CanMatchFn, ResolveFn } from '@angular/router';
+import { TranslocoService } from '@jsverse/transloco';
+import { firstValueFrom } from 'rxjs';
+import { LocaleService } from '../../core/locale.service';
 import type { Clay } from '../../core/models';
 
 const atAddress = async (route: ActivatedRouteSnapshot): Promise<Clay | undefined> =>
@@ -17,8 +21,16 @@ export const clayTitleParams: ResolveFn<{ name: string }> = async (route) => {
   return { name: clay?.name ?? '' };
 };
 
+/**
+ * The clay in a line for its page's description, in the page's language. It runs beside the resolver that
+ * loads the clay scope (scopeTranslations), so it waits for the same load (Transloco loads a file once) before
+ * it reads the words.
+ */
 export const clayDescriptionSummaryResolver: ResolveFn<string> = async (route) => {
-  const mod = await import('./standard-clays');
-  const clay = mod.clayBySlug(route.paramMap.get('slug'));
-  return clay ? mod.clayDescriptionSummary(clay) : '';
+  const transloco = inject(TranslocoService);
+  const locale = inject(LocaleService);
+  const [clay, labels] = await Promise.all([atAddress(route), import('../../i18n/clay-labels')]);
+  if (!clay) return '';
+  await firstValueFrom(transloco.load(`clay/${transloco.getActiveLang()}`));
+  return labels.claySummary(clay, labels.readerOf(locale));
 };

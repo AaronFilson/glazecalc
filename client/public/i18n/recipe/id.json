@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Isi suhu dari {min} sampai {max}.",
     "rateProblem": "Isi laju sebagai bilangan bulat derajat per jam.",
     "holdProblem": "Isi waktu tahan dalam menit bulat, paling lama satu hari.",
-    "one": {
-      "orton": "kerucut {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "kerucut {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} sampai {high}"
-    },
     "testedAt": "Diuji pada {cones}",
     "testedOne": "Saya sudah menguji bakar ini pada {cone}",
     "statedUntested": "Tertulis {cone}; belum dicentang sebagai sudah diuji",

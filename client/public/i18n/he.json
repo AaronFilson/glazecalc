@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "פתיחה והתאמה במחשבון"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "קונוס {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "קונוס {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} עד {high}"
+    }
   }
 }

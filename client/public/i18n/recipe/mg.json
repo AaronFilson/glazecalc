@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Omeo hafanana manomboka amin’ny {min} hatramin’ny {max}.",
     "rateProblem": "Omeo ho isa feno amin’ny degre isan’ora ny taham-piakarana.",
     "holdProblem": "Omeo amin’ny minitra feno ny fihazonana, hatramin’ny iray andro.",
-    "one": {
-      "orton": "kôna {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "kôna {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} hatramin’ny {high}"
-    },
     "testedAt": "Notsapaina tamin’ny {cones}",
     "testedOne": "Efa nandramako nodorana tamin’ny {cone} ity",
     "statedUntested": "Voalaza {cone}; tsy nomarihina ho notsapaina",

@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "لە هەژمارکەردا بیکەنەوە و ڕێکی بخەن"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "قوچەکی {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "قوچەکی {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} تا {high}"
+    }
   }
 }

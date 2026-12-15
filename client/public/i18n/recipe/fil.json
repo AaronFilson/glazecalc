@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Magbigay ng temperatura mula {min} hanggang {max}.",
     "rateProblem": "Ibigay ang bilis bilang buong bilang ng degrees kada oras.",
     "holdProblem": "Ibigay ang hawak sa buong minuto, hanggang isang araw.",
-    "one": {
-      "orton": "cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} hanggang {high}"
-    },
     "testedAt": "Nasubukan sa {cones}",
     "testedOne": "Pinaputukan ko na ito sa {cone}",
     "statedUntested": "Nakasaad na {cone}; hindi minarkahang nasubukan",

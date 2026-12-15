@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "ڪيلڪيوليٽر ۾ کوليو ۽ ترتيب ڏيو"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "شنڪو {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "شنڪو {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} کان {high} تائين"
+    }
   }
 }

@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Navedite temperaturo od {min} do {max}.",
     "rateProblem": "Hitrost navedite kot celo število stopinj na uro.",
     "holdProblem": "Zadržanje navedite v celih minutah, do enega dne.",
-    "one": {
-      "orton": "stožec {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "stožci {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "od {low} do {high}"
-    },
     "testedAt": "Preizkušeno: {cones}",
     "testedOne": "Preizkušeno z žganjem do {cone}",
     "statedUntested": "Navedeno {cone}; ni označeno kot preizkušeno",

@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Fana ka motjheso ho tloha ho {min} ho isa ho {max}.",
     "rateProblem": "Fana ka lebelo e le palo e feletseng ya dikgato ka hora.",
     "holdProblem": "Fana ka ho tshwara ka metsotso e feletseng, ho fihla ho letsatsi.",
-    "one": {
-      "orton": "cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} ho isa ho {high}"
-    },
     "testedAt": "E lekilwe ho {cones}",
     "testedOne": "Ke e lekile ka ho e tjhesa ho {cone}",
     "statedUntested": "E boletswe {cone}; ha ya tshwaywa e le e lekilweng",

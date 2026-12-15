@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "ኣብ ካልኩሌተር ክፈቱን ኣስተኻኽሉን"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "ኮን {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "ኮን {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} ክሳብ {high}"
+    }
   }
 }

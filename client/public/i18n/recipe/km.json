@@ -1069,15 +1069,6 @@
     "temperatureProblem": "ផ្តល់សីតុណ្ហភាពពី {min} ដល់ {max}។",
     "rateProblem": "ផ្តល់អត្រាជាចំនួនគត់នៃដឺក្រេក្នុងមួយម៉ោង។",
     "holdProblem": "ផ្តល់ការរក្សាកម្ដៅថេរគិតជានាទីគត់ រហូតដល់មួយថ្ងៃ។",
-    "one": {
-      "orton": "កោណ {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "កោណ {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} ដល់ {high}"
-    },
     "testedAt": "បានសាកល្បងនៅ {cones}",
     "testedOne": "ខ្ញុំបានដុតសាកល្បងនេះនៅ {cone}",
     "statedUntested": "បានបញ្ជាក់ {cone}; មិនបានគូសថាបានសាកល្បង",

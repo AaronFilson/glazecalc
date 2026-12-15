@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "په محاسبه کوونکی کې خلاص او برابر کړئ"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "مخروط {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "مخروط {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} تر {high}"
+    }
   }
 }

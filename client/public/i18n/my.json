@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "တွက်ချက်စက်တွင် ဖွင့်၍ ချိန်ညှိပါ"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "ကွန်း {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "ကွန်း {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} မှ {high}"
+    }
   }
 }

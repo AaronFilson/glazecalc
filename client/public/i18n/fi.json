@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Avaa ja säädä laskimessa"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "keila {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "keilat {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low}–{high}"
+    }
   }
 }

@@ -1069,15 +1069,6 @@
     "temperatureProblem": "მიუთითეთ ტემპერატურა დიაპაზონში {min}–{max}.",
     "rateProblem": "მიუთითეთ სიჩქარე გრადუსების მთელი რიცხვით საათში.",
     "holdProblem": "მიუთითეთ დაყოვნება მთელი წუთებით, არაუმეტეს ერთი დღისა.",
-    "one": {
-      "orton": "კონუსი {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "კონუსი {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low}–{high}"
-    },
     "testedAt": "გამოცდილია: {cones}",
     "testedOne": "ეს საცდელად გამოვწვი: {cone}",
     "statedUntested": "მითითებულია {cone}; გამოცდილად არ არის მონიშნული",

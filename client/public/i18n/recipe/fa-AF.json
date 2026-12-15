@@ -1069,15 +1069,6 @@
     "temperatureProblem": "دمایی بین {min} تا {max} وارد کنید.",
     "rateProblem": "نرخ را به‌صورت عدد صحیحی از درجه در ساعت وارد کنید.",
     "holdProblem": "توقف در دما را به دقیقه صحیح، تا یک شبانه‌روز وارد کنید.",
-    "one": {
-      "orton": "مخروط {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "مخروط {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} تا {high}"
-    },
     "testedAt": "آزمایش‌شده در {cones}",
     "testedOne": "این را به‌صورت آزمایشی در {cone} پخته‌ام",
     "statedUntested": "اعلام‌شده {cone}؛ به‌عنوان آزمایش‌شده علامت نخورده",

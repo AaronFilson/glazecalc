@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Heana ũrugarĩ kuuma {min} nginya {max}.",
     "rateProblem": "Heana ihenya ta namba ngima ya digirii o ithaa.",
     "holdProblem": "Heana kũrũgamia thĩinĩ wa ndagĩka ngima, nginya mũthenya ũmwe.",
-    "one": {
-      "orton": "cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} nginya {high}"
-    },
     "testedAt": "Ĩgeretio harĩ {cones}",
     "testedOne": "Nĩndageria-cina ĩno harĩ {cone}",
     "statedUntested": "Gwetetwo {cone}; ndĩkĩrĩtwo rũũri ta ĩgeretio",

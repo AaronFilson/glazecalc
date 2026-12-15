@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Ggulawo era okyuse mu kibalo"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "cone {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "cone {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} okutuuka ku {high}"
+    }
   }
 }

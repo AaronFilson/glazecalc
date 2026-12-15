@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Funteni di ka ta {min} fo {max}.",
     "rateProblem": "Teliya di i n’a fɔ digiri jate dafalen lɛrɛ kelen kɔnɔ.",
     "holdProblem": "Hold di miniti dafalenw la, fo tile kelen.",
-    "one": {
-      "orton": "cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} fo {high}"
-    },
     "testedAt": "A kɔrɔbɔra {cones} la",
     "testedOne": "N ye nin jɛni ka kɔrɔbɔ {cone} la",
     "statedUntested": "A fɔra {cone}; a ma taamasiɲɛ kɛ i n’a fɔ kɔrɔbɔlen",

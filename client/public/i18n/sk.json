@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Otvoriť a upraviť v kalkulačke"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "kužeľ {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "kužeľ {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} až {high}"
+    }
   }
 }

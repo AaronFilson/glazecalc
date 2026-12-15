@@ -1069,15 +1069,6 @@
     "temperatureProblem": "{min}-manta {max}-kama temperaturata quy.",
     "rateProblem": "Utqayta sapa horapi tukuy gradokuna yupay hina quy.",
     "holdProblem": "Sayachiyta tukuy minutokunapi quy, huk p'unchawkama.",
-    "one": {
-      "orton": "cono {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cono {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low}-manta {high}-kama"
-    },
     "testedAt": "Pruebasqa: {cones}",
     "testedOne": "Kaytam {cone}pi ruphachispa pruebarqani",
     "statedUntested": "Nisqa {cone}; mana pruebasqa hina marcasqa",

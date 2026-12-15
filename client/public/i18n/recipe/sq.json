@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Jepni një temperaturë nga {min} deri në {max}.",
     "rateProblem": "Jepni shpejtësinë si numër të plotë gradësh në orë.",
     "holdProblem": "Jepni mbajtjen në minuta të plota, deri në një ditë.",
-    "one": {
-      "orton": "kon {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "konet {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} deri në {high}"
-    },
     "testedAt": "Testuar në {cones}",
     "testedOne": "E kam testuar në pjekje te {cone}",
     "statedUntested": "Deklaruar {cone}; e pashënuar si e testuar",

@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Atvērt un pielāgot kalkulatorā"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "konuss {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "konusi {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "no {low} līdz {high}"
+    }
   }
 }

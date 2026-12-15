@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Agħti temperatura minn {min} sa {max}.",
     "rateProblem": "Agħti r-rata bħala numru sħiħ ta’ gradi fis-siegħa.",
     "holdProblem": "Agħti ż-żamma f’minuti sħaħ, sa ġurnata.",
-    "one": {
-      "orton": "kon {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "koni {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "minn {low} sa {high}"
-    },
     "testedAt": "Ittestjat: {cones}",
     "testedOne": "Ttestjajt dan billi ħmejtu sa {cone}",
     "statedUntested": "Iddikjarat {cone}; mhux immarkat bħala ttestjat",

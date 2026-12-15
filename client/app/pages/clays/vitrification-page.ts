@@ -6,6 +6,7 @@ import { marker } from '@jsverse/transloco-keys-manager/marker';
 import { BODY_CLASSES, SLIP_RANGES, barResults, sgFromWaterPer100, waterPer100 } from '../../../../lib/body';
 import type { BodyClass } from '../../../../lib/body';
 import { isClayScopeTranslated } from '../../i18n/clay-i18n';
+import { bodyClassLabel } from '../../i18n/clay-labels';
 import { AuthService } from '../../core/auth.service';
 import { PendingClayService } from '../../core/pending-clay.service';
 import { PAGE_LANGUAGE } from '../../i18n/language';
@@ -33,10 +34,10 @@ import { StructuredData, type Crumb, referencePage, withoutBrand } from '../../s
       <p class="small muted">{{ t('clay.vitrification.boilHelp') }}</p>
       <div class="vitr-grid">
         <div>
-          <label class="form-label" for="boil-class">{{ t('clay.vitrification.bodyClassLabel') }}</label>
+          <label class="form-label" for="boil-class">{{ t('clay.fields.bodyClass') }}</label>
           <select id="boil-class" class="form-select" [ngModel]="bodyClass()" (ngModelChange)="bodyClass.set($event)">
             @for (cls of bodyClasses; track cls.value) {
-              <option [value]="cls.value">{{ cls.label }}</option>
+              <option [value]="cls.value">{{ classLabel(cls.value) }}</option>
             }
           </select>
         </div>
@@ -152,15 +153,15 @@ import { StructuredData, type Crumb, referencePage, withoutBrand } from '../../s
         </div>
         <dl class="facts">
           @if (fullBar().dryingShrinkage !== undefined) {
-            <dt>{{ t('clay.vitrification.dryingShrinkage') }}</dt>
+            <dt>{{ t('clay.sheet.dryingShrinkage') }}</dt>
             <dd>{{ fixed(fullBar().dryingShrinkage!, 2) }}%</dd>
           }
           @if (fullBar().firingShrinkage !== undefined) {
-            <dt>{{ t('clay.vitrification.firingShrinkage') }}</dt>
+            <dt>{{ t('clay.sheet.firingShrinkage') }}</dt>
             <dd>{{ fixed(fullBar().firingShrinkage!, 2) }}%</dd>
           }
           @if (fullBar().totalShrinkage !== undefined) {
-            <dt>{{ t('clay.vitrification.totalShrinkage') }}</dt>
+            <dt>{{ t('clay.sheet.totalShrinkage') }}</dt>
             <dd>{{ fixed(fullBar().totalShrinkage!, 2) }}%</dd>
           }
           @if (fullBar().porosity !== undefined) {
@@ -294,6 +295,7 @@ export class VitrificationPage {
   protected readonly language = inject(PAGE_LANGUAGE);
 
   protected readonly bodyClasses = BODY_CLASSES;
+  protected readonly classLabel = bodyClassLabel;
   protected readonly castingRange = SLIP_RANGES['casting slip']!;
   protected readonly fixed = fixed;
   protected readonly verdictKeys: Record<'tight' | 'moderate' | 'porous', string> = {

@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Bixi heerkul {min} ilaa {max}.",
     "rateProblem": "Bixi xawaaraha tiro dhan oo darajo saacaddiiba ah.",
     "holdProblem": "Bixi haynta daqiiqado dhan, ilaa hal maalin.",
-    "one": {
-      "orton": "cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} ilaa {high}"
-    },
     "testedAt": "Lagu tijaabiyay {cones}",
     "testedOne": "Waan ku tijaabiyay gubasho {cone}",
     "statedUntested": "La sheegay {cone}; looma calaamadeyn inuu tijaabsan yahay",

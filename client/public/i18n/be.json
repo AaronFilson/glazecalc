@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Адкрыць і змяніць у калькулятары"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "конус {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "конусы {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "ад {low} да {high}"
+    }
   }
 }

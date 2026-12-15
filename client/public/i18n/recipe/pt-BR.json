@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Informe uma temperatura de {min} a {max}.",
     "rateProblem": "Informe a taxa como um número inteiro de graus por hora.",
     "holdProblem": "Informe o patamar em minutos inteiros, até um dia.",
-    "one": {
-      "orton": "cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cones {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} a {high}"
-    },
     "testedAt": "Testado em {cones}",
     "testedOne": "Testei queimando em {cone}",
     "statedUntested": "Indicado {cone}; não marcado como testado",

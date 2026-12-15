@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Tanga ubushyuhe buri hagati ya {min} na {max}.",
     "rateProblem": "Tanga umuvuduko nk’umubare wose w’iminota ku isaha.",
     "holdProblem": "Tanga igihe cyo kugumisha mu minota yose, kugeza ku munsi umwe.",
-    "one": {
-      "orton": "cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} kugeza {high}"
-    },
     "testedAt": "Yagerejwe kuri {cones}",
     "testedOne": "Nayitwikiye kuri {cone} nk’igerageza",
     "statedUntested": "Yavuzwe {cone}; ntiyashyirwaho nk’iyagerejweho",

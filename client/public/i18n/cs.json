@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Otevřít a upravit v kalkulačce"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "žároměrka {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "žároměrka {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} až {high}"
+    }
   }
 }

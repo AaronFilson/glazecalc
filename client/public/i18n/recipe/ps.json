@@ -1069,15 +1069,6 @@
     "temperatureProblem": "له {min} تر {max} پورې یوه تودوخه ورکړئ.",
     "rateProblem": "چټکتیا په ساعت کې د بشپړو درجو په توګه ورکړئ.",
     "holdProblem": "درېدنه په بشپړو دقیقو کې، تر یوې ورځې پورې، ورکړئ.",
-    "one": {
-      "orton": "مخروط {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "مخروط {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} تر {high}"
-    },
     "testedAt": "ازمویل شوی په {cones}",
     "testedOne": "ما دا په {cone} کې ازمویلی دی",
     "statedUntested": "ویل شوی {cone}؛ د ازمویل شوی په توګه نه دی نښه شوی",

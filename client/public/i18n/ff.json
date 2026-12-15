@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Uddit tee feewnu e kuutorɗo hiisa"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "cône {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "cône {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} haa {high}"
+    }
   }
 }

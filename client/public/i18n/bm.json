@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "A dayɛlɛn ani k’a labɛn jatebɔlan kɔnɔ"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "cone {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "cone {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} fo {high}"
+    }
   }
 }

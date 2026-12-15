@@ -1069,15 +1069,6 @@
     "temperatureProblem": "ሙቀት ይስጡ፣ ከዝቅተኛው {min} እስከ ከፍተኛው {max}።",
     "rateProblem": "ፍጥነቱን በሰዓት በሙሉ ዲግሪዎች ቁጥር ይስጡ።",
     "holdProblem": "ማቆየቱን በሙሉ ደቂቃዎች ይስጡ፣ እስከ አንድ ቀን።",
-    "one": {
-      "orton": "ኮን {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "ኮን {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} እስከ {high}"
-    },
     "testedAt": "የተሞከረበት፥ {cones}",
     "testedOne": "በ{cone} ሞክሬዋለሁ",
     "statedUntested": "የተገለጸው {cone}፤ እንደተሞከረ ምልክት አልተደረገም",

@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Angiv en temperatur fra {min} til {max}.",
     "rateProblem": "Angiv hastigheden som et helt antal grader pr. time.",
     "holdProblem": "Angiv holdetiden i hele minutter, højst et døgn.",
-    "one": {
-      "orton": "kegle {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "kegle {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} til {high}"
-    },
     "testedAt": "Testet ved {cones}",
     "testedOne": "Jeg har testbrændt den ved {cone}",
     "statedUntested": "Angivet {cone}; ikke markeret som testet",

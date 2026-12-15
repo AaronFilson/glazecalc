@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Buka dan sesuaikan di kalkulator"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "kerucut {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "kerucut {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} sampai {high}"
+    }
   }
 }

@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Тооцоолуурт нээж тохируулах"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "конус {cone}",
+      "sk": "конус SK {cone}"
+    },
+    "span": {
+      "orton": "конус {low}–{high}",
+      "sk": "конус SK {low}–{high}",
+      "temperature": "{low}–{high}"
+    }
   }
 }

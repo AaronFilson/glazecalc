@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Åpne og juster i kalkulatoren"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "kjegle {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "kjegle {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} til {high}"
+    }
   }
 }

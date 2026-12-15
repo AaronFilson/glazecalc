@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "کیلکولیٹر میں کھولیں اور رد و بدل کریں"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "مخروط {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "مخروط {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} سے {high}"
+    }
   }
 }

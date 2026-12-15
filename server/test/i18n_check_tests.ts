@@ -7,6 +7,7 @@ import {
   checkBengali,
   checkDigits,
   checkGuides,
+  checkClayLanguages,
   checkReferenceLanguages,
   checkTranslations,
   checkUrdu,
@@ -697,6 +698,23 @@ describe('message checks', () => {
       }
       // None of the languages shown today has anything missing.
       expect(checkReferenceLanguages()).to.eql([]);
+    });
+
+    it('wants the clay pages complete in every language they are shown in', () => {
+      const dir = mkdtempSync(path.join(tmpdir(), 'i18n-clay-'));
+      try {
+        mkdirSync(path.join(dir, 'clay'));
+        const write = (file: string, messages: object) => writeFileSync(path.join(dir, file), JSON.stringify(messages));
+        write('clay/en.json', { sheet: { mesh: 'Particle size', dryStrength: 'Dry strength' } });
+        write('clay/de.json', { sheet: { mesh: 'Korngröße' } });
+        expect(checkClayLanguages(dir, ['en', 'de'])).to.eql([
+          'clay de: the clay pages are shown in de, but 1 message(s) are missing, such as sheet.dryStrength'
+        ]);
+        expect(checkClayLanguages(dir, ['en'])).to.eql([]);
+        expect(checkClayLanguages(dir, ['en', 'fr'])).to.have.length(1);
+      } finally {
+        rmSync(dir, { recursive: true, force: true });
+      }
     });
 
     it('finds a translation that writes digits other than 0–9, in a message or a guide', () => {

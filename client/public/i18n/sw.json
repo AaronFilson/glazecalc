@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Fungua na urekebishe kwenye kikokotoo"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "koni {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "koni {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} hadi {high}"
+    }
   }
 }

@@ -18,6 +18,7 @@ import {
   checkMaterialNames,
   checkNormalization,
   checkPersoArabic,
+  checkClayLanguages,
   checkReferenceLanguages,
   checkScripts,
   checkTranslations,
@@ -60,7 +61,8 @@ export function runTier0({ includeIcu = true, root = ROOT } = {}) {
     ...checkUrdu(i18nDir),
     ...checkPersoArabic(i18nDir),
     ...checkBengali(i18nDir),
-    ...checkReferenceLanguages(i18nDir)
+    ...checkReferenceLanguages(i18nDir),
+    ...checkClayLanguages(i18nDir)
   ];
   return { problems, mail: mailCoverage(mailDir) };
 }

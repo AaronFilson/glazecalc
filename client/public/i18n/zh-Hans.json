@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "在计算器中打开并调整"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "Orton 测温锥 {cone} 号",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "Orton 测温锥 {low}～{high} 号",
+      "sk": "SK {low}～{high}",
+      "temperature": "{low} 至 {high}"
+    }
   }
 }

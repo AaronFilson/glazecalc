@@ -1069,15 +1069,6 @@
     "temperatureProblem": "{min} کان {max} تائين درجه حرارت ڏيو۔",
     "rateProblem": "رفتار في ڪلاڪ درجن ۾ پورو انگ طور ڏيو۔",
     "holdProblem": "رکڻ جو وقت پورن منٽن ۾ ڏيو، هڪ ڏينهن تائين۔",
-    "one": {
-      "orton": "شنڪو {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "شنڪو {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} کان {high} تائين"
-    },
     "testedAt": "{cones} تي ٽيسٽ ٿيل",
     "testedOne": "{cone} تي ٽيسٽ-پچايو ويو",
     "statedUntested": "{cone} بيان ڪيو ويو؛ ٽيسٽ ٿيل طور چيڪ نه ڪيو ويو",

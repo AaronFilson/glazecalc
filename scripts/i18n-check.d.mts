@@ -44,6 +44,7 @@ export function checkFingerprints(options?: { dir?: string; fingerprints?: strin
 export function checkGuides(dir?: string, englishOnly?: readonly string[]): string[];
 /** Problems with the reference pages' translations: complete in each language they are shown in. */
 export function checkReferenceLanguages(dir?: string, shown?: readonly string[]): string[];
+export function checkClayLanguages(dir?: string, shown?: readonly string[]): string[];
 /** Problems with the English written from code. */
 export function checkSources(dir?: string): Promise<string[]>;
 /** Problems with Korean's script: hanja in its messages or guides that its glossary does not give. */

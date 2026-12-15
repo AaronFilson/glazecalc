@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Hatagi og temperatura gikan sa {min} hangtod {max}.",
     "rateProblem": "Hatagi ang rate isip bug-os nga numero sa degrees kada oras.",
     "holdProblem": "Hatagi ang hold isip bug-os nga minuto, hangtod sa usa ka adlaw.",
-    "one": {
-      "orton": "cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} hangtod {high}"
-    },
     "testedAt": "Gisulayan sa {cones}",
     "testedOne": "Gisulayan na sa pagpaputok sa {cone}",
     "statedUntested": "Gihatag nga {cone}; wala matiki isip gisulayan",

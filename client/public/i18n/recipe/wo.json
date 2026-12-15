@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Joxe tàngoor jóge ci {min} ba {max}.",
     "rateProblem": "Joxe gaawaay bi ni lim bu mat bu degere ci waxtu.",
     "holdProblem": "Joxe téye bi ci simili yu mat, ba benn bés.",
-    "one": {
-      "orton": "cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} ba {high}"
-    },
     "testedAt": "Nattu ci {cones}",
     "testedOne": "Nattu-lakk naa lii ci {cone}",
     "statedUntested": "Wax nañu {cone}; màndargaluwul ni nattu na",

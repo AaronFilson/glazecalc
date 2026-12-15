@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Nye okpomọkụ site na {min} ruo {max}.",
     "rateProblem": "Nye ọsọ ahụ dịka ọnụọgụ zuru ezu nke degree kwa elekere.",
     "holdProblem": "Nye oge idebe na nkeji zuru ezu, ruo otu ụbọchị.",
-    "one": {
-      "orton": "cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} ruo {high}"
-    },
     "testedAt": "Anwalere na {cones}",
     "testedOne": "Anwalaala m ya na {cone}",
     "statedUntested": "A kọwara {cone}; akaghị ya dịka anwalere",

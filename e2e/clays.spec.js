@@ -61,7 +61,8 @@ test.describe('clays, calculators, and clay workspace', () => {
     // Open a German native-language clay page and verify lang attribute + disclaimer + sizing widget.
     await page.goto('/de/clays/witgert-nr-11');
     await expect(page.locator('h1')).toContainText('Witgert');
-    await expect(page.locator('.clay-badges')).toHaveAttribute('lang', 'de');
+    // The maker's name is in the clay's language; the badges in words are in the page's.
+    await expect(page.locator('.clay-badges .badge-pill').first()).toHaveAttribute('lang', 'de');
     await expect(page.locator('#clay-wak-heading')).toBeVisible();
     await expect(page.locator('#clay-source-heading')).toBeVisible();
   });
