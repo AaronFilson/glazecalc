@@ -184,8 +184,27 @@ export const materialNameFiles = () => {
   return out;
 };
 
+/** Extra localized famous-glaze display names (`{ 'famous.shino': '志野' }`) added to `/i18n/cones/<lang>.json`. */
+export function extraConeEntries(language, { glazes = null } = {}) {
+  if (language === 'en') return {};
+  const famous = require('../lib/famous-glazes.js');
+  const list = glazes ?? famous.publishedGlazes();
+  const out = {};
+  for (const glaze of list) {
+    const loc = glaze.names?.[language];
+    if (loc && loc !== glaze.names.en) {
+      out[`famous.${glaze.slug}`] = loc;
+    }
+  }
+  return out;
+}
+
 /** Each language's cone notes file, by its name ('de.json'). */
-export const coneFiles = () => filesFor(coneKeys());
+export const coneFiles = () => {
+  const famous = require('../lib/famous-glazes.js');
+  const glazes = famous.publishedGlazes();
+  return filesFor(coneKeys(), (language) => extraConeEntries(language, { glazes }));
+};
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   let count = 0;

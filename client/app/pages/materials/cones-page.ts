@@ -1,22 +1,33 @@
-import { Location, NgTemplateOutlet } from '@angular/common';
+import { Location } from '@angular/common';
 import { Component, computed, inject, signal } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
-import { TranslocoDirective, translate } from '@jsverse/transloco';
+import { TranslocoDirective, TranslocoService, translate } from '@jsverse/transloco';
 import { marker } from '@jsverse/transloco-keys-manager/marker';
 import { ORTON, SK } from '../../../../lib/cones';
 import { Band, coneBand, coneChoices, coneLabel } from '../../../../lib/cones/firing';
 import { FIRING, FiringBand, HESSELBERTH_ROY_LIMITS, UnityRange } from '../../../../lib/recipe/limits';
-import { celsius as toCelsius, fahrenheit, inScale } from '../../../../lib/recipe/temperature';
+import { celsius as toCelsius, fahrenheit } from '../../../../lib/recipe/temperature';
 import { AuthService } from '../../core/auth.service';
 import { LocaleService } from '../../core/locale.service';
 import { PendingRecipeService } from '../../core/pending-recipe.service';
 import { PAGE_LANGUAGE } from '../../i18n/language';
 import { RichText } from '../../i18n/rich-text';
-import { upTo } from '../../shared/format';
 import { Breadcrumb } from '../../shared/breadcrumb';
+import { upTo } from '../../shared/format';
+import { folded } from '../../shared/library-info';
 import { PageHeader } from '../../shared/page-header';
-import { AUTHOR, type Crumb, StructuredData, referencePage, withoutBrand } from '../../shared/structured-data';
+import {
+  AUTHOR,
+  type Crumb,
+  StructuredData,
+  pageAddress,
+  referencePage,
+  withoutBrand
+} from '../../shared/structured-data';
 import { REFERENCE_LANGUAGE_LIST, referenceText } from './reference-text';
+
+export type ConeUnitMode = 'both' | 'F' | 'C';
+export type ConeRowScope = 'all' | 'common';
 
 /** A cone's temperature in °C and °F, whole degrees: 1305 and 2381. */
 const bothScales = (celsius: number): { c: string; f: string } => ({
@@ -28,6 +39,14 @@ const bothScales = (celsius: number): { c: string; f: string } => ({
 const scalePair = (celsius: number, fahrenheitFirst: boolean): string => {
   const { c, f } = bothScales(celsius);
   return fahrenheitFirst ? `${f} °F / ${c} °C` : `${c} °C / ${f} °F`;
+};
+
+/** Formats a temperature cell in dual °C/°F mode or a single selected scale. */
+const formatTemperature = (celsius: number | undefined, mode: ConeUnitMode, fahrenheitFirst: boolean): string => {
+  if (celsius === undefined) return '–';
+  if (mode === 'F') return `${bothScales(celsius).f} °F`;
+  if (mode === 'C') return `${bothScales(celsius).c} °C`;
+  return scalePair(celsius, fahrenheitFirst);
 };
 
 const coneSlug = (cone: string): string => cone.replace(/\./g, '-');
@@ -62,17 +81,65 @@ const BAND_LABELS: Record<Band, string> = {
   top: marker('recipe.limits.bands.top')
 };
 
-type LookupResult =
+/** Studio cones highlighted in the 1-tap Common filter and quick-jump chips. */
+export const COMMON_STUDIO_CONES = ['022', '018', '010', '06', '05', '04', '5', '6', '8', '10'] as const;
+const COMMON_CONE_SET = new Set<string>(COMMON_STUDIO_CONES);
+
+const OVERGLAZE_CONES = new Set(['022', '021', '020', '019', '018', '017']);
+const LOW_RAKU_CONES = new Set(['016', '015', '014', '013', '012', '011', '010', '09', '08', '07']);
+const BISQUE_CONES = new Set(['05.5', '05', '04']);
+const TERRACOTTA_CONES = new Set(['03', '02', '01']);
+const LOW_MID_CONES = new Set(['1', '2', '3']);
+const MID_STONEWARE_CONES = new Set(['4', '5', '5.5']);
+const MID_PORCELAIN_CONES = new Set(['6', '7']);
+const HIGH_STONEWARE_CONES = new Set(['8', '9', '10', '11']);
+
+/** Returns the localized typical-use translation key for any Orton cone from 022 to 15. */
+const coneUseKey = (cone: string): string => {
+  if (OVERGLAZE_CONES.has(cone)) return marker('reference.cones.useOverglaze');
+  if (LOW_RAKU_CONES.has(cone)) return marker('reference.cones.useLowRaku');
+  if (cone === '06') return marker('reference.cones.common06');
+  if (BISQUE_CONES.has(cone)) return marker('reference.cones.common04');
+  if (TERRACOTTA_CONES.has(cone)) return marker('reference.cones.useTerracotta');
+  if (LOW_MID_CONES.has(cone)) return marker('reference.cones.useLowMid');
+  if (MID_STONEWARE_CONES.has(cone)) return marker('reference.cones.common5');
+  if (MID_PORCELAIN_CONES.has(cone)) return marker('reference.cones.common6');
+  if (HIGH_STONEWARE_CONES.has(cone)) return marker('reference.cones.common10');
+  return marker('reference.cones.useWoodHigh');
+};
+
+const WHOLE_ORTON_CONES = ORTON.chart.cones.map((entry) => entry.cone);
+
+/** Computes the 3-cone witness pack (guide · target · guard) for an Orton cone from 022 to 15. */
+export function witnessPackFor(cone: string): { guide: string; target: string; guard: string } {
+  if (cone === '05.5') return { guide: '06', target: coneLabel(cone), guard: '05' };
+  if (cone === '5.5') return { guide: '5', target: coneLabel(cone), guard: '6' };
+  const idx = WHOLE_ORTON_CONES.indexOf(cone);
+  const guide = idx > 0 ? coneLabel(WHOLE_ORTON_CONES[idx - 1]!) : '–';
+  const guard = idx >= 0 && idx + 1 < WHOLE_ORTON_CONES.length ? coneLabel(WHOLE_ORTON_CONES[idx + 1]!) : '16';
+  return { guide, target: coneLabel(cone), guard };
+}
+
+export type LookupResult =
   | {
       kind: 'cone';
       cone: string;
       label: string;
       slug: string;
       band: FiringBand;
+      witness: { guide: string; target: string; guard: string };
       slow?: number;
       medium?: number;
       fast?: number;
       chart150?: number;
+    }
+  | {
+      kind: 'sk';
+      cone: string;
+      label: string;
+      slug: string;
+      band: FiringBand;
+      celsius: number;
     }
   | {
       kind: 'temperature';
@@ -81,22 +148,43 @@ type LookupResult =
     }
   | { kind: 'empty'; query: string };
 
-const HALF_CONES = new Set(['05.5', '5.5']);
 const RATE_60 = 60;
-const RATE_60_F = Math.round((RATE_60 * 9) / 5);
+const LAST_WINDOW_C = 100;
+const LAST_WINDOW_F = Math.round((LAST_WINDOW_C * 9) / 5);
 const MIN_LOOKUP_C = 550;
 const MAX_LOOKUP_C = 1450;
 
 /**
- * Resolves a quick-lookup query into an Orton cone, nearest cones for a temperature, or an empty state.
+ * Resolves a lookup/filter query into an Orton cone, SK cone, nearest cones for a temperature, or an empty state.
+ * Accepts common studio shorthands and mobile typos (^6, Δ04, C6, o5 -> 05, 5½, SK 8, 6a, 2,232 F).
  */
 export function resolveConeLookup(raw: string, preferFahrenheit: boolean): LookupResult | null {
   const trimmed = raw.trim();
   if (!trimmed) return null;
-  const cleaned = trimmed
-    .replace(/^(?:orton\s+)?(?:cone|△|Δ)\s*/i, '')
-    .replace(/½/g, '.5')
-    .trim();
+  const normalized = trimmed.replace(/½/g, '.5').normalize('NFKC').trim();
+
+  // Explicit SK / Seger cone query ("SK 8", "sk 06a", "seger 10") or an 'a'-suffixed SK number ("6a", "04a").
+  const skPrefixMatch = /^(?:sk|seger)(?:\s+cone)?\s*[-#]?\s*(0?\d{1,2}a?)$/i.exec(normalized);
+  const skSuffixOnly = /^(0?\d{1,2}a)$/i.exec(normalized);
+  const skCandidate = (skPrefixMatch?.[1] ?? skSuffixOnly?.[1])?.toLowerCase();
+  if (skCandidate) {
+    const skEntry = SK.cones.find((entry) => entry.cone.toLowerCase() === skCandidate);
+    if (skEntry) {
+      return {
+        kind: 'sk',
+        cone: skEntry.cone,
+        label: coneLabel(skEntry.cone),
+        slug: coneSlug(skEntry.cone),
+        band: coneBand('sk', skEntry.cone) ?? 'mid',
+        celsius: skEntry.celsius
+      };
+    }
+  }
+
+  let cleaned = normalized
+    .replace(/^(?:orton\s+)?(?:cone|c(?=\d|[oO]\d)|[\^△Δ#])\s*/i, '')
+    .trim()
+    .replace(/^[oO](\d{1,2}(?:\.5)?)$/, '0$1');
 
   if (/^0?\d+(?:\.5)?$/.test(cleaned)) {
     const published = ORTON.published.cones.find((entry) => entry.cone === cleaned);
@@ -109,6 +197,7 @@ export function resolveConeLookup(raw: string, preferFahrenheit: boolean): Looku
         label: coneLabel(cleaned),
         slug: coneSlug(cleaned),
         band,
+        witness: witnessPackFor(cleaned),
         slow: published?.selfSupporting[15],
         medium: published?.selfSupporting[60],
         fast: published?.selfSupporting[150] ?? chart?.celsius,
@@ -117,6 +206,8 @@ export function resolveConeLookup(raw: string, preferFahrenheit: boolean): Looku
     }
   }
 
+  // Allow thousands grouping ("2,232 F" / "1,222 C") as well as decimal comma/point ("1222,5 C").
+  cleaned = cleaned.replace(/^(\d),(\d{3})(?!\d)/, '$1$2');
   const tempMatch = /^(-?\d+(?:[.,]\d+)?)\s*(?:°\s*)?([cf])?$/i.exec(cleaned);
   if (tempMatch) {
     const parsed = Number(tempMatch[1]!.replace(',', '.'));
@@ -146,137 +237,470 @@ export function resolveConeLookup(raw: string, preferFahrenheit: boolean): Looku
   return { kind: 'empty', query: trimmed };
 }
 
+interface MasterConeSourceRow {
+  cone: string;
+  label: string;
+  slug: string;
+  isCommon: boolean;
+  isZeroFlip: boolean;
+  isCone15Legacy: boolean;
+  slowC?: number;
+  mediumC?: number;
+  fastC?: number;
+  large60C?: number;
+  large150C?: number;
+  useKey: string;
+}
+
+const CONE_15_CHART = ORTON.chart.cones.find((entry) => entry.cone === '15')!;
+
+/** Unified 39-row Orton source dataset (022 to 14 from Orton 2016 + cone 15 from Orton's older 150 °C/h chart). */
+const MASTER_ORTON_SOURCE: readonly MasterConeSourceRow[] = [
+  ...ORTON.published.cones.map((entry) => ({
+    cone: entry.cone,
+    label: coneLabel(entry.cone),
+    slug: coneSlug(entry.cone),
+    isCommon: COMMON_CONE_SET.has(entry.cone),
+    isZeroFlip: entry.cone === '1',
+    isCone15Legacy: false,
+    slowC: entry.selfSupporting[15],
+    mediumC: entry.selfSupporting[60],
+    fastC: entry.selfSupporting[150],
+    large60C: entry.large?.[60],
+    large150C: entry.large?.[150],
+    useKey: coneUseKey(entry.cone)
+  })),
+  {
+    cone: CONE_15_CHART.cone,
+    label: coneLabel(CONE_15_CHART.cone),
+    slug: coneSlug(CONE_15_CHART.cone),
+    isCommon: false,
+    isZeroFlip: false,
+    isCone15Legacy: true,
+    slowC: undefined,
+    mediumC: undefined,
+    fastC: undefined,
+    large60C: undefined,
+    large150C: CONE_15_CHART.celsius,
+    useKey: coneUseKey(CONE_15_CHART.cone)
+  }
+];
+
 /**
- * The cone chart: Orton's cones and the SK cones with the temperatures Glazecalc's data gives them
- * (lib/cones/index.js), each chart with its heating rate and where it was read. Features a quick lookup
- * by cone or temperature, common-cone rate comparison, firing-band bridges into the calculator, and both charts.
+ * The cone chart: unified Master Orton Cone Table (022 to 15) right at the top with an integrated live filter/search
+ * toolbar, unit & cone-size toggles, SK (JIS R 8101) table, visual 3-cone witness pack diagram, and firing-band bridges
+ * into the recipe calculator.
  */
 @Component({
   selector: 'gc-cones-page',
-  imports: [Breadcrumb, NgTemplateOutlet, PageHeader, RichText, RouterLink, StructuredData, TranslocoDirective],
+  imports: [Breadcrumb, PageHeader, RichText, RouterLink, StructuredData, TranslocoDirective],
   template: `<ng-container *transloco="let t">
     <gc-structured-data [data]="structured()" />
-    <gc-breadcrumb [crumbs]="crumbs()" />
+    <gc-breadcrumb class="no-print" [crumbs]="crumbs()" />
     <gc-page-header [title]="t('reference.cones.heading')" [lead]="t('reference.cones.lead')" />
     @if (!translated) {
       <p class="guide-note">{{ t('reference.notTranslated') }}</p>
     }
     <p><gc-rich [text]="t('reference.cones.intro')" [links]="{ firing: '/guides/firing#cones' }" /></p>
 
-    <section class="panel" aria-labelledby="common-cones">
-      <h2 id="common-cones">{{ t('reference.cones.commonHeading') }}</h2>
-      <div class="cone-lookup">
-        <label for="cone-lookup-input" class="form-label">{{ t('reference.cones.lookupLabel') }}</label>
-        <input
-          id="cone-lookup-input"
-          type="search"
-          class="form-control cone-lookup-input"
-          [value]="lookupQuery()"
-          [placeholder]="t('reference.cones.lookupPlaceholder')"
-          (input)="lookupQuery.set($any($event.target).value)"
-        />
-        @if (lookupView(); as result) {
-          <div class="cone-lookup-result" aria-live="polite">
-            @if (result.kind === 'cone') {
-              <p class="cone-lookup-summary">
-                <strong>{{
-                  t('reference.cones.lookupResultCone', { cone: result.label, band: result.bandName })
-                }}</strong>
-                {{ result.ratesText }}
-              </p>
-              @if (result.largeText) {
-                <p class="muted">{{ result.largeText }}</p>
-              }
-              <p class="cone-lookup-actions">
-                <a
-                  class="btn btn-primary btn-sm"
-                  [href]="recipeHref(result.band, result.cone)"
-                  (click)="openInCalculator($event, result.band, result.cone)"
-                >
-                  {{ t('reference.cones.bandAction', { cone: result.label }) }}
-                </a>
-                <a class="btn btn-light btn-sm border" [href]="'#cone-' + result.slug">
-                  {{ t('reference.cones.lookupJump', { cone: result.label }) }}
-                </a>
-              </p>
-            } @else if (result.kind === 'temperature') {
-              <p class="cone-lookup-summary">
-                <strong>{{ t('reference.cones.lookupNearest', { temp: result.queryText }) }}</strong>
-              </p>
-              <ul class="cone-lookup-list">
-                @for (match of result.matches; track match.cone) {
-                  <li>
-                    <a [href]="'#cone-' + match.slug">{{
-                      t('reference.cones.lookupResultCone', { cone: match.label, band: match.bandName })
-                    }}</a>
-                    {{ match.tempText }} —
-                    <a
-                      [href]="recipeHref(match.band, match.cone)"
-                      (click)="openInCalculator($event, match.band, match.cone)"
-                    >
-                      {{ t('reference.cones.bandAction', { cone: match.label }) }}
-                    </a>
-                  </li>
-                }
-              </ul>
-            } @else {
-              <p class="muted">{{ t('reference.cones.lookupEmpty', result.params) }}</p>
+    <div class="panel cone-toolbar no-print">
+      <div class="cone-toolbar-top">
+        <div class="cone-search-field">
+          <label for="cone-lookup-input" class="form-label">{{ t('reference.cones.lookupLabel') }}</label>
+          <div class="cone-search-box">
+            <input
+              id="cone-lookup-input"
+              type="search"
+              class="form-control cone-lookup-input"
+              autocomplete="off"
+              [value]="lookupQuery()"
+              [placeholder]="t('reference.cones.lookupPlaceholder')"
+              (input)="setQuery($any($event.target).value)"
+            />
+            @if (lookupQuery()) {
+              <button type="button" class="btn btn-light btn-sm cone-clear-btn" (click)="clearQuery()">
+                {{ t('reference.cones.clearFilter') }}
+              </button>
             }
           </div>
+        </div>
+
+        <div class="cone-toolbar-controls">
+          <div class="cone-control-group" role="group" [attr.aria-label]="t('reference.cones.rowsLabel')">
+            <span class="cone-control-label">{{ t('reference.cones.rowsLabel') }}:</span>
+            <button
+              type="button"
+              class="cone-pill"
+              [attr.aria-pressed]="rowScope() === 'all'"
+              (click)="setRowScope('all')"
+            >
+              {{ t('reference.cones.filterAll') }}
+            </button>
+            <button
+              type="button"
+              class="cone-pill"
+              [attr.aria-pressed]="rowScope() === 'common'"
+              (click)="setRowScope('common')"
+            >
+              {{ t('reference.cones.filterCommon') }}
+            </button>
+          </div>
+
+          <div class="cone-control-group" role="group" [attr.aria-label]="t('reference.cones.unitsLabel')">
+            <span class="cone-control-label">{{ t('reference.cones.unitsLabel') }}:</span>
+            <button
+              type="button"
+              class="cone-pill"
+              [attr.aria-pressed]="unitMode() === 'both'"
+              (click)="unitMode.set('both')"
+            >
+              {{ dualUnitLabel() }}
+            </button>
+            <button
+              type="button"
+              class="cone-pill"
+              [attr.aria-pressed]="unitMode() === 'F'"
+              (click)="unitMode.set('F')"
+            >
+              {{ t('reference.cones.fahrenheit') }}
+            </button>
+            <button
+              type="button"
+              class="cone-pill"
+              [attr.aria-pressed]="unitMode() === 'C'"
+              (click)="unitMode.set('C')"
+            >
+              {{ t('reference.cones.celsius') }}
+            </button>
+          </div>
+
+          <div class="cone-control-group" role="group" [attr.aria-label]="t('reference.cones.columnsLabel')">
+            <span class="cone-control-label">{{ t('reference.cones.columnsLabel') }}:</span>
+            <button type="button" class="cone-pill" [attr.aria-pressed]="!showLarge()" (click)="showLarge.set(false)">
+              {{ t('reference.cones.selfSupportingOnly') }}
+            </button>
+            <button type="button" class="cone-pill" [attr.aria-pressed]="showLarge()" (click)="showLarge.set(true)">
+              {{ t('reference.cones.showLargeCones') }}
+            </button>
+          </div>
+
+          <button type="button" class="btn btn-light btn-sm cone-print-btn" (click)="printChart()">
+            {{ t('recipe.page.print') }}
+          </button>
+        </div>
+      </div>
+
+      <div class="cone-quick-bar" role="group" [attr.aria-label]="t('reference.cones.commonHeading')">
+        @for (chip of quickCones; track chip) {
+          <button
+            type="button"
+            class="cone-chip"
+            [attr.aria-pressed]="activeConeChip() === chip"
+            (click)="toggleConeChip(chip)"
+          >
+            {{ chip }}
+          </button>
         }
+        <span class="cone-jump-links">
+          <a href="#orton">{{ t('reference.cones.ortonHeading') }}</a>
+          <span aria-hidden="true">·</span>
+          <a href="#sk">{{ t('reference.cones.skHeading') }}</a>
+        </span>
       </div>
 
-      <p>
-        {{
-          t('reference.cones.commonIntro', {
-            mediumRate: mediumRate,
-            mediumRateF: mediumRateF,
-            rate: orton.rate,
-            rateF: ortonRateF
-          })
-        }}
-      </p>
-      <div class="guide-table-scroll" tabindex="0" role="region" [attr.aria-label]="t('reference.cones.commonHeading')">
-        <table class="guide-table">
-          <thead>
-            <tr>
-              <th scope="col">{{ t('reference.cones.cone') }}</th>
-              <th scope="col" class="num">{{ commonMediumHeading() }}</th>
-              <th scope="col" class="num">{{ commonFastHeading() }}</th>
-              <th scope="col">{{ t('reference.cones.commonUse') }}</th>
-            </tr>
-          </thead>
-          <tbody>
-            @for (row of commonRows(); track row.cone) {
-              <tr>
-                <th scope="row">
-                  <a [href]="'#cone-' + row.slug">{{ row.label }}</a>
-                </th>
-                <td class="num">{{ row.mediumText }}</td>
-                <td class="num">{{ row.fastText }}</td>
-                <td>{{ t(row.useKey) }}</td>
-              </tr>
+      @if (lookupView(); as result) {
+        <div class="cone-lookup-result" aria-live="polite">
+          @if (result.kind === 'cone') {
+            <p class="cone-lookup-summary">
+              <strong>{{
+                t('reference.cones.lookupResultCone', { cone: result.label, band: result.bandName })
+              }}</strong>
+              {{ result.ratesText }}
+            </p>
+            <p class="cone-witness-line">{{ result.witnessText }}</p>
+            @if (result.largeText) {
+              <p class="muted cone-lookup-meta">{{ result.largeText }}</p>
             }
-          </tbody>
-        </table>
-      </div>
+            <p class="cone-lookup-actions">
+              <a
+                class="btn btn-primary btn-sm"
+                [href]="recipeHref(result.band, result.cone)"
+                (click)="openInCalculator($event, result.band, result.cone)"
+              >
+                {{ t('reference.cones.bandAction', { cone: result.label }) }}
+              </a>
+              <a class="btn btn-light btn-sm" [href]="result.jumpHref">
+                {{ t('reference.cones.lookupJump', { cone: result.label }) }}
+              </a>
+            </p>
+          } @else if (result.kind === 'sk') {
+            <p class="cone-lookup-summary">
+              <strong>{{
+                t('reference.cones.lookupSkResult', {
+                  cone: result.label,
+                  standard: sk.standard,
+                  temp: result.tempText
+                })
+              }}</strong>
+            </p>
+            <p class="muted cone-lookup-meta">
+              {{ t('reference.cones.skCrossNote', { skExample: 'SK 12', ortonExample: 'Orton 10', rate: 100 }) }}
+            </p>
+            <p class="cone-lookup-actions">
+              <a
+                class="btn btn-primary btn-sm"
+                [href]="recipeHref(result.band, result.cone)"
+                (click)="openInCalculator($event, result.band, result.cone, 'sk')"
+              >
+                {{ t('reference.cones.bandAction', { cone: 'SK ' + result.label }) }}
+              </a>
+              <a class="btn btn-light btn-sm" [href]="result.jumpHref">
+                {{ t('reference.cones.lookupJump', { cone: 'SK ' + result.label }) }}
+              </a>
+            </p>
+          } @else if (result.kind === 'temperature') {
+            <p class="cone-lookup-summary">
+              <strong>{{ t('reference.cones.lookupNearest', { temp: result.queryText }) }}</strong>
+            </p>
+            <ul class="cone-lookup-list">
+              @for (match of result.matches; track match.cone) {
+                <li>
+                  <a [href]="'#cone-' + match.slug">{{
+                    t('reference.cones.lookupResultCone', { cone: match.label, band: match.bandName })
+                  }}</a>
+                  {{ match.tempText }} —
+                  <a
+                    [href]="recipeHref(match.band, match.cone)"
+                    (click)="openInCalculator($event, match.band, match.cone)"
+                  >
+                    {{ t('reference.cones.bandAction', { cone: match.label }) }}
+                  </a>
+                </li>
+              }
+            </ul>
+          } @else if (result.kind === 'filtered') {
+            <p class="cone-lookup-summary">
+              <strong>{{ t('picker.results', { count: result.count }) }}</strong>
+            </p>
+          } @else {
+            <p class="muted cone-lookup-meta">{{ t('reference.cones.lookupEmpty', result.params) }}</p>
+          }
+        </div>
+      }
+    </div>
 
-      <div class="cone-notes">
-        <p>{{ t('reference.cones.zeroNote', zeroNoteParams) }}</p>
-        <p>
-          <gc-rich
-            [text]="t('reference.cones.holdNote', holdNoteParams)"
-            [links]="{ firing: '/guides/firing#cones' }"
-          />
-        </p>
+    @for (system of order(); track system) {
+      @if (system === 'orton') {
+        <section class="panel" aria-labelledby="orton">
+          <h2 id="orton">{{ t('reference.cones.ortonHeading') }}</h2>
+          <p>
+            {{
+              t('reference.cones.masterIntro', {
+                year: published.year,
+                windowC: lastWindowC,
+                windowF: lastWindowF,
+                mediumRate: mediumRateText()
+              })
+            }}
+          </p>
+          <div class="guide-table-scroll" tabindex="0" role="region" [attr.aria-label]="masterCaptionText()">
+            <table class="guide-table cone-rate-table cone-sticky-table">
+              <caption>
+                {{
+                  masterCaptionText()
+                }}
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">{{ t('reference.cones.cone') }}</th>
+                  @for (col of masterColumns(); track col.key) {
+                    <th scope="col" class="num" [class.cone-col-benchmark]="col.benchmark">{{ col.heading }}</th>
+                  }
+                  <th scope="col">{{ t('reference.cones.commonUse') }}</th>
+                </tr>
+              </thead>
+              <tbody>
+                @for (row of filteredMasterRows(); track row.cone) {
+                  <tr
+                    [id]="'cone-' + row.slug"
+                    [class.cone-zero-flip]="row.isZeroFlip"
+                    [class.cone-row-match]="row.isExactMatch"
+                  >
+                    <th scope="row">{{ row.label }}</th>
+                    @for (cell of row.cells; track $index) {
+                      <td class="num" [class.cone-col-benchmark]="cell.benchmark">
+                        {{ cell.text }}
+                        @if (cell.legacyLargeTag) {
+                          <span class="cone-cell-tag">{{ t('reference.cones.cone15LargeTag') }}</span>
+                        }
+                      </td>
+                    }
+                    <td class="cone-use-cell">{{ row.useText }}</td>
+                  </tr>
+                }
+              </tbody>
+            </table>
+          </div>
+          <p class="muted">
+            {{ t('reference.cones.largeDiffers') }}
+            <span [attr.lang]="publishedNote.english ? 'en' : null">{{ publishedNote.text }}</span>
+          </p>
+          <p>
+            {{
+              t('reference.cones.publishedSource', {
+                title: published.title,
+                publisher: published.publisher,
+                year: published.year
+              })
+            }}
+            <a [href]="published.source" rel="noopener">{{ t('reference.cones.publishedSourceLink') }}</a>
+          </p>
+          <p>{{ t('reference.cones.above', { list: ortonAbove }) }}</p>
+
+          <details class="cone-legacy-details no-print">
+            <summary>{{ t('reference.cones.legacyToggle', { rate: fastRateText() }) }}</summary>
+            <div
+              class="guide-table-scroll"
+              tabindex="0"
+              role="region"
+              [attr.aria-label]="t('reference.cones.ortonCaption', { rate: orton.rate, rateF: ortonRateF })"
+            >
+              <table class="guide-table cone-sticky-table">
+                <caption>
+                  {{
+                    t('reference.cones.ortonCaption', { rate: orton.rate, rateF: ortonRateF })
+                  }}
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col">{{ t('reference.cones.cone') }}</th>
+                    @for (scaleHead of singleTableScaleHeadings(); track scaleHead) {
+                      <th scope="col" class="num">{{ scaleHead }}</th>
+                    }
+                  </tr>
+                </thead>
+                <tbody>
+                  @for (row of legacyOrtonRows(); track row.cone) {
+                    <tr>
+                      <th scope="row">{{ row.cone }}</th>
+                      @for (val of row.values; track $index) {
+                        <td class="num">{{ val }}</td>
+                      }
+                    </tr>
+                  }
+                </tbody>
+              </table>
+            </div>
+            <p class="muted" [attr.lang]="ortonNote.english ? 'en' : null">{{ ortonNote.text }}</p>
+            <p>
+              {{ t('reference.cones.ortonSource', { title: orton.title, reprinted: orton.reprintedBy }) }}
+              <a [href]="orton.source" rel="noopener">{{ t('reference.cones.ortonSourceLink') }}</a>
+            </p>
+          </details>
+        </section>
+      } @else {
+        <section class="panel" aria-labelledby="sk">
+          <h2 id="sk">{{ t('reference.cones.skHeading') }}</h2>
+          <p>{{ t('reference.cones.skIntro', { standard: sk.standard }) }}</p>
+          <p>{{ t('reference.cones.skCrossNote', { skExample: 'SK 12', ortonExample: 'Orton 10', rate: 100 }) }}</p>
+          <div class="guide-table-scroll" tabindex="0" role="region" [attr.aria-label]="t('reference.cones.skCaption')">
+            <table class="guide-table cone-sticky-table">
+              <caption>
+                {{
+                  t('reference.cones.skCaption')
+                }}
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">{{ t('reference.cones.cone') }}</th>
+                  @for (scaleHead of singleTableScaleHeadings(); track scaleHead) {
+                    <th scope="col" class="num">{{ scaleHead }}</th>
+                  }
+                </tr>
+              </thead>
+              <tbody>
+                @for (row of filteredSkRows(); track row.cone) {
+                  <tr [id]="'sk-' + row.slug" [class.cone-row-match]="row.isExactMatch">
+                    <th scope="row">{{ row.cone }}</th>
+                    @for (val of row.values; track $index) {
+                      <td class="num">{{ val }}</td>
+                    }
+                  </tr>
+                }
+              </tbody>
+            </table>
+          </div>
+          <p class="muted" [attr.lang]="skNote.english ? 'en' : null">{{ skNote.text }}</p>
+          <p>
+            {{ t('reference.cones.skSource', { seller: sk.seller }) }}
+            <a [href]="sk.source" rel="noopener">{{ t('reference.cones.skSourceLink') }}</a>
+          </p>
+        </section>
+      }
+    }
+
+    <section class="panel" aria-labelledby="reading-cones">
+      <h2 id="reading-cones">{{ t('reference.cones.readingHeading') }}</h2>
+      <div class="cone-reading-grid">
+        <figure class="cone-pack-figure">
+          <svg
+            class="cone-pack-svg"
+            viewBox="0 0 360 156"
+            role="img"
+            aria-labelledby="cone-pack-svg-title"
+            focusable="false"
+          >
+            <title id="cone-pack-svg-title">
+              {{
+                t('reference.cones.diagramTitle', {
+                  guide: '5',
+                  target: '6',
+                  angle: '80–90°',
+                  guard: '7'
+                })
+              }}
+            </title>
+            <rect x="20" y="108" width="320" height="18" rx="4" class="svg-plaque" />
+            <line x1="20" y1="126" x2="340" y2="126" class="svg-shelf" />
+            <!-- Guide cone (5): bent past -->
+            <path d="M 56 108 L 74 108 C 80 86, 98 84, 118 103 C 102 96, 82 96, 56 108 Z" class="svg-cone-muted" />
+            <!-- Target cone (6): 80-90° bend (3-4 o'clock), tip near shoulder level -->
+            <path
+              d="M 154 108 L 173 108 C 178 66, 205 56, 226 92 C 206 72, 184 78, 154 108 Z"
+              class="svg-cone-target"
+            />
+            <line x1="150" y1="92" x2="234" y2="92" class="svg-target-line" />
+            <!-- Guard cone (7): upright at 8° -->
+            <polygon points="270,108 288,108 292,30" class="svg-cone-muted" />
+            <text x="76" y="145" text-anchor="middle" class="svg-label">
+              {{ t('reference.cones.diagramGuide', { cone: '5' }) }}
+            </text>
+            <text x="184" y="145" text-anchor="middle" class="svg-label svg-label-strong">
+              {{ t('reference.cones.diagramTarget', { cone: '6' }) }}
+            </text>
+            <text x="284" y="145" text-anchor="middle" class="svg-label">
+              {{ t('reference.cones.diagramGuard', { cone: '7' }) }}
+            </text>
+          </svg>
+        </figure>
+        <div class="cone-reading-notes">
+          <p>{{ t('reference.cones.zeroNote', zeroNoteParams) }}</p>
+          <p>
+            <gc-rich
+              [text]="t('reference.cones.holdNote', holdNoteParams)"
+              [links]="{ firing: '/guides/firing#cones' }"
+            />
+          </p>
+          <p>{{ t('reference.cones.coneSizesNote', { angle: '8°' }) }}</p>
+        </div>
       </div>
     </section>
 
-    <section class="panel" aria-labelledby="firing-bands">
+    <section class="panel no-print" aria-labelledby="firing-bands">
       <h2 id="firing-bands">{{ t('reference.cones.bandsHeading') }}</h2>
       <p>{{ t('reference.cones.bandsIntro') }}</p>
       <div class="cone-bands">
-        @for (card of bandCards; track card.band) {
+        @for (card of bandCardsView(); track card.band) {
           <article class="cone-band-card">
             <h3>{{ t(card.titleKey, card.titleParams) }}</h3>
             <p><gc-rich [text]="t(card.summaryKey, card.summaryParams)" [links]="card.links" /></p>
@@ -310,145 +734,118 @@ export function resolveConeLookup(raw: string, preferFahrenheit: boolean): Looku
         />
       </p>
     </section>
-
-    <ng-template #chart let-caption="caption" let-idPrefix="idPrefix" let-rows="rows">
-      <div class="guide-table-scroll" tabindex="0" role="region" [attr.aria-label]="caption">
-        <table class="guide-table">
-          <caption>
-            {{
-              caption
-            }}
-          </caption>
-          <thead>
-            <tr>
-              <th scope="col">{{ t('reference.cones.cone') }}</th>
-              <th scope="col" class="num">
-                {{ fahrenheitFirst() ? t('reference.cones.fahrenheit') : t('reference.cones.celsius') }}
-              </th>
-              <th scope="col" class="num">
-                {{ fahrenheitFirst() ? t('reference.cones.celsius') : t('reference.cones.fahrenheit') }}
-              </th>
-            </tr>
-          </thead>
-          <tbody>
-            @for (row of rows; track row.cone) {
-              <tr [attr.id]="idPrefix ? idPrefix + '-' + row.slug : null">
-                <th scope="row">{{ row.cone }}</th>
-                <td class="num">{{ fahrenheitFirst() ? row.f : row.c }}</td>
-                <td class="num">{{ fahrenheitFirst() ? row.c : row.f }}</td>
-              </tr>
-            }
-          </tbody>
-        </table>
-      </div>
-    </ng-template>
-
-    @for (system of order(); track system) {
-      @if (system === 'orton') {
-        <section class="panel" aria-labelledby="orton">
-          <h2 id="orton">{{ t('reference.cones.ortonHeading') }}</h2>
-          <ng-container
-            *ngTemplateOutlet="
-              chart;
-              context: {
-                caption: t('reference.cones.ortonCaption', { rate: orton.rate, rateF: ortonRateF }),
-                idPrefix: 'cone',
-                rows: ortonRows
-              }
-            "
-          />
-          <p class="muted" [attr.lang]="ortonNote.english ? 'en' : null">{{ ortonNote.text }}</p>
-          <p>
-            {{ t('reference.cones.ortonSource', { title: orton.title, reprinted: orton.reprintedBy }) }}
-            <a [href]="orton.source" rel="noopener">{{ t('reference.cones.ortonSourceLink') }}</a>
-          </p>
-          <p>{{ t('reference.cones.above', { list: ortonAbove }) }}</p>
-
-          <h3>{{ t('reference.cones.publishedHeading') }}</h3>
-          <p>{{ t('reference.cones.publishedIntro', { year: published.year }) }}</p>
-          <div
-            class="guide-table-scroll"
-            tabindex="0"
-            role="region"
-            [attr.aria-label]="t('reference.cones.publishedCaption', { unit: scale() })"
-          >
-            <table class="guide-table">
-              <caption>
-                {{
-                  t('reference.cones.publishedCaption', { unit: scale() })
-                }}
-              </caption>
-              <thead>
-                <tr>
-                  <th scope="col">{{ t('reference.cones.cone') }}</th>
-                  @for (heading of publishedHeadings(); track $index) {
-                    <th scope="col" class="num">{{ heading }}</th>
-                  }
-                </tr>
-              </thead>
-              <tbody>
-                @for (row of publishedRows(); track row.cone) {
-                  <tr [attr.id]="row.halfAnchor">
-                    <th scope="row">{{ row.cone }}</th>
-                    @for (value of row.values; track $index) {
-                      <td class="num">{{ value }}</td>
-                    }
-                  </tr>
-                }
-              </tbody>
-            </table>
-          </div>
-          <p class="muted">
-            {{ t('reference.cones.largeDiffers') }}
-            <span [attr.lang]="publishedNote.english ? 'en' : null">{{ publishedNote.text }}</span>
-          </p>
-          <p>
-            {{
-              t('reference.cones.publishedSource', {
-                title: published.title,
-                publisher: published.publisher,
-                year: published.year
-              })
-            }}
-            <a [href]="published.source" rel="noopener">{{ t('reference.cones.publishedSourceLink') }}</a>
-          </p>
-        </section>
-      } @else {
-        <section class="panel" aria-labelledby="sk">
-          <h2 id="sk">{{ t('reference.cones.skHeading') }}</h2>
-          <p>{{ t('reference.cones.skIntro', { standard: sk.standard }) }}</p>
-          <p>{{ t('reference.cones.skCrossNote', { skExample: 'SK 12', ortonExample: 'Orton 10', rate: 100 }) }}</p>
-          <ng-container
-            *ngTemplateOutlet="
-              chart;
-              context: { caption: t('reference.cones.skCaption'), idPrefix: 'sk', rows: skRows }
-            "
-          />
-          <p class="muted" [attr.lang]="skNote.english ? 'en' : null">{{ skNote.text }}</p>
-          <p>
-            {{ t('reference.cones.skSource', { seller: sk.seller }) }}
-            <a [href]="sk.source" rel="noopener">{{ t('reference.cones.skSourceLink') }}</a>
-          </p>
-        </section>
-      }
-    }
   </ng-container>`,
   styles: `
-    .cone-lookup {
-      margin-bottom: 1rem;
+    .cone-toolbar {
+      padding: 1rem 1.25rem;
+    }
+    .cone-toolbar-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 0.75rem 1.25rem;
+    }
+    .cone-search-field {
+      flex: 1 1 17rem;
+      min-width: 0;
+    }
+    .cone-search-field .form-label {
+      margin-bottom: 0.25rem;
+      font-size: 0.95rem;
+    }
+    .cone-search-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
     }
     .cone-lookup-input {
+      flex: 1 1 13rem;
       max-width: 24rem;
+      min-width: 0;
+    }
+    .cone-toolbar-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem 0.85rem;
+      min-width: 0;
+    }
+    .cone-control-group {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.25rem;
+      min-width: 0;
+    }
+    .cone-control-label {
+      color: var(--gc-muted);
+      font-size: 0.875rem;
+      font-weight: 600;
+      margin-inline-end: 0.15rem;
+    }
+    .cone-pill,
+    .cone-chip {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2rem;
+      min-width: 2rem;
+      padding: 0.2rem 0.6rem;
+      border: 1px solid var(--gc-border);
+      border-radius: 999px;
+      background: var(--gc-surface);
+      color: var(--gc-text);
+      font-size: 0.875rem;
+      line-height: 1.2;
+      cursor: pointer;
+    }
+    .cone-pill:hover,
+    .cone-chip:hover {
+      background: var(--gc-surface-2);
+      border-color: var(--gc-primary);
+    }
+    .cone-pill[aria-pressed='true'],
+    .cone-chip[aria-pressed='true'] {
+      background: var(--gc-primary);
+      border-color: var(--gc-primary);
+      color: var(--gc-on-primary);
+      font-weight: 600;
+    }
+    .cone-quick-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.35rem;
+      margin-top: 0.75rem;
+      padding-top: 0.65rem;
+      border-top: 1px solid var(--gc-border);
+    }
+    .cone-jump-links {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.35rem;
+      margin-inline-start: auto;
+      font-size: 0.9rem;
     }
     .cone-lookup-result {
       margin-top: 0.75rem;
       padding: 0.75rem 1rem;
-      border-inline-start: 3px solid var(--accent);
-      background: var(--surface-alt, rgba(0, 0, 0, 0.03));
+      border-inline-start: 3px solid var(--gc-primary);
+      background: var(--gc-surface-2);
+      border-radius: 0 8px 8px 0;
     }
     .cone-lookup-summary,
-    .cone-lookup-list {
-      margin: 0 0 0.5rem;
+    .cone-lookup-list,
+    .cone-witness-line,
+    .cone-lookup-meta {
+      margin: 0 0 0.45rem;
+    }
+    .cone-witness-line {
+      font-size: 0.95rem;
+      font-weight: 600;
     }
     .cone-lookup-actions {
       display: flex;
@@ -456,20 +853,118 @@ export function resolveConeLookup(raw: string, preferFahrenheit: boolean): Looku
       gap: 0.5rem;
       margin: 0;
     }
-    .cone-notes {
+    .cone-rate-table td.num,
+    .cone-rate-table thead th.num {
+      white-space: nowrap;
+    }
+    .cone-use-cell {
+      min-width: 11rem;
+    }
+    .cone-sticky-table th[scope='row'],
+    .cone-sticky-table thead th:first-child {
+      position: sticky;
+      inset-inline-start: 0;
+      z-index: 1;
+      background: var(--gc-surface);
+      padding-inline-start: 0.35rem;
+    }
+    .cone-sticky-table thead th:first-child {
+      background: var(--gc-surface-2);
+      z-index: 2;
+    }
+    .cone-col-benchmark {
+      background: var(--gc-surface-2);
+      font-weight: 600;
+    }
+    .cone-zero-flip th,
+    .cone-zero-flip td {
+      border-top: 2px solid var(--gc-primary);
+    }
+    .cone-sticky-table tbody tr:target th,
+    .cone-sticky-table tbody tr:target td,
+    .cone-sticky-table tbody tr.cone-row-match th,
+    .cone-sticky-table tbody tr.cone-row-match td {
+      background: var(--gc-success-bg);
+      color: var(--gc-text);
+    }
+    .cone-cell-tag {
+      display: inline-block;
+      margin-inline-start: 0.25rem;
+      font-size: 0.8rem;
+      font-weight: 400;
+      color: var(--gc-muted);
+    }
+    .cone-legacy-details {
       margin-top: 1rem;
       padding-top: 0.75rem;
-      border-top: 1px solid var(--border);
+      border-top: 1px solid var(--gc-border);
+    }
+    .cone-legacy-details summary {
+      cursor: pointer;
+      font-weight: 600;
+      padding: 0.25rem 0;
+    }
+    .cone-reading-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+      gap: 1rem 1.5rem;
+      align-items: center;
+    }
+    .cone-pack-figure {
+      margin: 0;
+      padding: 0.75rem;
+      background: var(--gc-surface-2);
+      border: 1px solid var(--gc-border);
+      border-radius: 8px;
+    }
+    .cone-pack-svg {
+      display: block;
+      width: 100%;
+      max-width: 22.5rem;
+      height: auto;
+      margin: 0 auto;
+    }
+    .svg-plaque {
+      fill: var(--gc-surface);
+      stroke: var(--gc-border);
+      stroke-width: 1.5;
+    }
+    .svg-shelf {
+      stroke: var(--gc-muted);
+      stroke-width: 2;
+    }
+    .svg-cone-muted {
+      fill: var(--gc-muted);
+      opacity: 0.75;
+    }
+    .svg-cone-target {
+      fill: var(--gc-primary);
+    }
+    .svg-target-line {
+      stroke: var(--gc-primary);
+      stroke-width: 1.25;
+      stroke-dasharray: 4 3;
+    }
+    .svg-label {
+      fill: var(--gc-text);
+      font-size: 12px;
+      font-family: var(--gc-font);
+    }
+    .svg-label-strong {
+      font-weight: 700;
+    }
+    .cone-reading-notes p:last-child {
+      margin-bottom: 0;
     }
     .cone-bands {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
       gap: 1rem;
       margin: 1rem 0;
     }
     .cone-band-card {
       padding: 1rem;
-      border: 1px solid var(--border);
+      border: 1px solid var(--gc-border);
       border-radius: 0.5rem;
     }
     .cone-band-card h3 {
@@ -479,12 +974,35 @@ export function resolveConeLookup(raw: string, preferFahrenheit: boolean): Looku
     .cone-explore {
       margin-bottom: 0;
     }
+    @media (max-width: 399.98px) {
+      .cone-toolbar {
+        padding: 0.85rem 0.75rem;
+      }
+      .cone-jump-links {
+        margin-inline-start: 0;
+      }
+    }
+    @media print {
+      .guide-table-scroll {
+        overflow: visible;
+      }
+      .cone-sticky-table th[scope='row'],
+      .cone-sticky-table thead th:first-child {
+        position: static;
+      }
+      .panel {
+        box-shadow: none;
+        border: 0;
+        padding: 0.4rem 0;
+      }
+    }
   `
 })
 export class ConesPage {
   private readonly locale = inject(LocaleService);
   private readonly location = inject(Location);
   private readonly router = inject(Router);
+  private readonly transloco = inject(TranslocoService, { optional: true });
   private readonly auth = inject(AuthService);
   private readonly pending = inject(PendingRecipeService);
 
@@ -495,8 +1013,9 @@ export class ConesPage {
   protected readonly orton = ORTON.chart;
   protected readonly published = ORTON.published;
   protected readonly sk = SK;
-  protected readonly mediumRate = RATE_60;
-  protected readonly mediumRateF = RATE_60_F;
+  protected readonly lastWindowC = LAST_WINDOW_C;
+  protected readonly lastWindowF = LAST_WINDOW_F;
+  protected readonly quickCones = COMMON_STUDIO_CONES;
 
   /** The charts' notes, which carry the advice to set a witness cone, in the page's language (cones/). */
   private readonly noteOf = (text: string) => referenceText(text, 'cones', this.language, this.referenceLanguages);
@@ -507,6 +1026,9 @@ export class ConesPage {
   protected readonly ortonRateF = Math.round((ORTON.chart.rate * 9) / 5);
 
   protected readonly lookupQuery = signal('');
+  protected readonly rowScope = signal<ConeRowScope>('all');
+  protected readonly unitMode = signal<ConeUnitMode>('both');
+  protected readonly showLarge = signal(false);
   protected readonly starting = signal(false);
 
   protected readonly zeroNoteParams = (() => {
@@ -601,17 +1123,18 @@ export class ConesPage {
     }
   ];
 
-  protected readonly ortonRows = ORTON.chart.cones.map((cone) => ({
-    cone: coneLabel(cone.cone),
-    slug: coneSlug(cone.cone),
-    ...bothScales(cone.celsius)
-  }));
-
-  protected readonly skRows = SK.cones.map((cone) => ({
-    cone: coneLabel(cone.cone),
-    slug: coneSlug(cone.cone),
-    ...bothScales(cone.celsius)
-  }));
+  protected readonly bandCardsView = computed(() => {
+    const dict = this.language !== 'en' ? (this.transloco?.getTranslation(this.language) ?? {}) : {};
+    return this.bandCards.map((card) => ({
+      ...card,
+      examples: card.examples.map((example) => {
+        if (!example.path.startsWith('/famous-glazes/')) return example;
+        const slug = example.path.slice('/famous-glazes/'.length);
+        const loc = dict['cones.famous.' + slug] as string | undefined;
+        return loc ? { ...example, label: loc } : example;
+      })
+    }));
+  });
 
   /** The Orton cones with no temperature: the ones the chart does not reach. */
   protected readonly ortonAbove = coneChoices('orton')
@@ -626,49 +1149,211 @@ export class ConesPage {
     this.locale.cones() === 'sk' ? ['sk', 'orton'] : ['orton', 'sk']
   );
 
-  protected readonly commonMediumHeading = computed(() => {
-    const fFirst = this.fahrenheitFirst();
-    return translate('reference.cones.commonMedium', {
-      rate: fFirst ? `${RATE_60_F} °F` : `${RATE_60} °C`,
-      rateF: fFirst ? `${RATE_60} °C` : `${RATE_60_F} °F`
-    });
+  protected readonly dualUnitLabel = computed(() => (this.fahrenheitFirst() ? '°F / °C' : '°C / °F'));
+
+  protected readonly activeUnitCaption = computed(() => {
+    const mode = this.unitMode();
+    if (mode === 'F') return translate('reference.cones.fahrenheit');
+    if (mode === 'C') return translate('reference.cones.celsius');
+    return this.dualUnitLabel();
   });
 
-  protected readonly commonFastHeading = computed(() => {
+  private formatRateAnHour(perHourC: number): string {
+    const mode = this.unitMode();
     const fFirst = this.fahrenheitFirst();
-    return translate('reference.cones.commonFast', {
-      rate: fFirst ? `${this.ortonRateF} °F` : `${ORTON.chart.rate} °C`,
-      rateF: fFirst ? `${ORTON.chart.rate} °C` : `${this.ortonRateF} °F`
-    });
+    const fRate = `${upTo(Math.round((perHourC * 9) / 5), 0)} °F`;
+    const cRate = `${perHourC} °C`;
+    const rate = mode === 'F' ? fRate : mode === 'C' ? cRate : fFirst ? `${fRate} / ${cRate}` : `${cRate} / ${fRate}`;
+    return translate('reference.cones.rate', { rate });
+  }
+
+  protected readonly mediumRateText = computed(() => this.formatRateAnHour(RATE_60));
+  protected readonly fastRateText = computed(() => this.formatRateAnHour(ORTON.chart.rate));
+
+  protected readonly masterCaptionText = computed(() =>
+    translate('reference.cones.masterCaption', {
+      minCone: '022',
+      maxCone: '15',
+      unit: this.activeUnitCaption()
+    })
+  );
+
+  protected readonly masterColumns = computed(() => {
+    if (this.showLarge()) {
+      return [
+        {
+          key: 'ss15',
+          heading: translate('reference.cones.selfSupporting', { rate: this.formatRateAnHour(15) }),
+          benchmark: false
+        },
+        {
+          key: 'ss60',
+          heading: translate('reference.cones.selfSupporting', { rate: this.formatRateAnHour(60) }),
+          benchmark: true
+        },
+        {
+          key: 'ss150',
+          heading: translate('reference.cones.selfSupporting', { rate: this.formatRateAnHour(150) }),
+          benchmark: false
+        },
+        {
+          key: 'lg60',
+          heading: translate('reference.cones.large', { rate: this.formatRateAnHour(60) }),
+          benchmark: false
+        },
+        {
+          key: 'lg150',
+          heading: translate('reference.cones.large', { rate: this.formatRateAnHour(150) }),
+          benchmark: false
+        }
+      ];
+    }
+    return [
+      {
+        key: 'ss15',
+        heading: translate('reference.cones.slowRate', { rate: this.formatRateAnHour(15) }),
+        benchmark: false
+      },
+      {
+        key: 'ss60',
+        heading: translate('reference.cones.mediumRate', { rate: this.formatRateAnHour(60) }),
+        benchmark: true
+      },
+      {
+        key: 'ss150',
+        heading: translate('reference.cones.fastRate', { rate: this.formatRateAnHour(150) }),
+        benchmark: false
+      }
+    ];
   });
 
-  protected readonly commonRows = computed(() => {
+  protected readonly parsedLookup = computed(() => resolveConeLookup(this.lookupQuery(), this.fahrenheitFirst()));
+
+  protected readonly activeConeChip = computed(() => {
+    const res = this.parsedLookup();
+    return res?.kind === 'cone' && COMMON_CONE_SET.has(res.cone) ? res.cone : null;
+  });
+
+  /** All 39 Orton rows formatted in the active unit & column mode before row-scope/search filtering. */
+  protected readonly allMasterRows = computed(() => {
+    const mode = this.unitMode();
     const fFirst = this.fahrenheitFirst();
-    return (
-      [
-        ['06', marker('reference.cones.common06')],
-        ['04', marker('reference.cones.common04')],
-        ['5', marker('reference.cones.common5')],
-        ['6', marker('reference.cones.common6')],
-        ['10', marker('reference.cones.common10')]
-      ] as const
-    ).map(([cone, useKey]) => {
-      const mediumC = ORTON.published.cones.find((entry) => entry.cone === cone)!.selfSupporting[60]!;
-      const fastC = ORTON.chart.cones.find((entry) => entry.cone === cone)!.celsius;
+    const includeLarge = this.showLarge();
+    const lookup = this.parsedLookup();
+    const matchedCones = new Set<string>(
+      lookup?.kind === 'cone' ? [lookup.cone] : lookup?.kind === 'temperature' ? lookup.matches.map((m) => m.cone) : []
+    );
+
+    return MASTER_ORTON_SOURCE.map((row) => {
+      const useText = translate(row.useKey);
+      const cells = includeLarge
+        ? [
+            { text: formatTemperature(row.slowC, mode, fFirst), benchmark: false, legacyLargeTag: false },
+            { text: formatTemperature(row.mediumC, mode, fFirst), benchmark: true, legacyLargeTag: false },
+            { text: formatTemperature(row.fastC, mode, fFirst), benchmark: false, legacyLargeTag: false },
+            { text: formatTemperature(row.large60C, mode, fFirst), benchmark: false, legacyLargeTag: false },
+            { text: formatTemperature(row.large150C, mode, fFirst), benchmark: false, legacyLargeTag: false }
+          ]
+        : [
+            { text: formatTemperature(row.slowC, mode, fFirst), benchmark: false, legacyLargeTag: false },
+            { text: formatTemperature(row.mediumC, mode, fFirst), benchmark: true, legacyLargeTag: false },
+            {
+              text: formatTemperature(row.isCone15Legacy ? row.large150C : row.fastC, mode, fFirst),
+              benchmark: false,
+              legacyLargeTag: row.isCone15Legacy
+            }
+          ];
+      const haystack = folded([row.cone, row.label, useText, ...cells.map((c) => c.text)].join(' '));
       return {
-        cone,
-        label: coneLabel(cone),
-        slug: coneSlug(cone),
-        mediumText: scalePair(mediumC, fFirst),
-        fastText: scalePair(fastC, fFirst),
-        useKey
+        ...row,
+        useText,
+        cells,
+        haystack,
+        isExactMatch: matchedCones.has(row.cone)
       };
     });
   });
 
+  /** Filtered Master Orton rows reacting live to rowScope ('all' | 'common') and lookupQuery(). */
+  protected readonly filteredMasterRows = computed(() => {
+    const rows = this.allMasterRows();
+    const raw = this.lookupQuery().trim();
+    if (!raw) {
+      return this.rowScope() === 'common' ? rows.filter((row) => row.isCommon) : rows;
+    }
+    const lookup = this.parsedLookup();
+    if (lookup?.kind === 'cone') {
+      // Keep the target cone and its leading-zero counterpart (e.g. 06 vs 6) or witness neighbors visible when typed.
+      const counterpart = lookup.cone.startsWith('0') ? lookup.cone.slice(1) : '0' + lookup.cone;
+      const witnessSet = new Set([lookup.cone, counterpart]);
+      return rows.filter((row) => witnessSet.has(row.cone));
+    }
+    if (lookup?.kind === 'temperature') {
+      const matched = new Set(lookup.matches.map((m) => m.cone));
+      return rows.filter((row) => {
+        if (matched.has(row.cone)) return true;
+        const refC = row.mediumC ?? row.large150C;
+        return refC !== undefined && Math.abs(refC - lookup.tempC) <= 30;
+      });
+    }
+    if (lookup?.kind === 'sk') {
+      return rows;
+    }
+    const words = folded(raw).split(/\s+/).filter(Boolean);
+    return rows.filter((row) => words.every((w) => row.haystack.includes(w)));
+  });
+
+  protected readonly singleTableScaleHeadings = computed(() => {
+    const mode = this.unitMode();
+    if (mode === 'F') return [translate('reference.cones.fahrenheit')];
+    if (mode === 'C') return [translate('reference.cones.celsius')];
+    return this.fahrenheitFirst()
+      ? [translate('reference.cones.fahrenheit'), translate('reference.cones.celsius')]
+      : [translate('reference.cones.celsius'), translate('reference.cones.fahrenheit')];
+  });
+
+  private formatSingleTableValues(celsius: number): string[] {
+    const { c, f } = bothScales(celsius);
+    const mode = this.unitMode();
+    if (mode === 'F') return [f];
+    if (mode === 'C') return [c];
+    return this.fahrenheitFirst() ? [f, c] : [c, f];
+  }
+
+  protected readonly legacyOrtonRows = computed(() =>
+    ORTON.chart.cones.map((cone) => ({
+      cone: coneLabel(cone.cone),
+      values: this.formatSingleTableValues(cone.celsius)
+    }))
+  );
+
+  protected readonly filteredSkRows = computed(() => {
+    const lookup = this.parsedLookup();
+    const raw = this.lookupQuery().trim();
+    const all = SK.cones.map((entry) => {
+      const values = this.formatSingleTableValues(entry.celsius);
+      return {
+        rawCone: entry.cone,
+        cone: coneLabel(entry.cone),
+        slug: coneSlug(entry.cone),
+        celsius: entry.celsius,
+        values,
+        isExactMatch: lookup?.kind === 'sk' && lookup.cone === entry.cone,
+        haystack: folded([entry.cone, coneLabel(entry.cone), ...values].join(' '))
+      };
+    });
+    if (!raw) return all;
+    if (lookup?.kind === 'sk') return all.filter((row) => row.rawCone === lookup.cone);
+    if (lookup?.kind === 'temperature') return all.filter((row) => Math.abs(row.celsius - lookup.tempC) <= 35);
+    const words = folded(raw).split(/\s+/).filter(Boolean);
+    const matches = all.filter((row) => words.every((w) => row.haystack.includes(w)));
+    return matches.length > 0 ? matches : all;
+  });
+
   protected readonly lookupView = computed(() => {
+    const mode = this.unitMode();
     const fFirst = this.fahrenheitFirst();
-    const res = resolveConeLookup(this.lookupQuery(), fFirst);
+    const res = this.parsedLookup();
     if (!res) return null;
     if (res.kind === 'cone') {
       return {
@@ -679,30 +1364,46 @@ export class ConesPage {
         band: res.band,
         bandName: translate(BAND_LABELS[res.band]),
         ratesText: translate('reference.cones.lookupRates', {
-          slow: res.slow !== undefined ? scalePair(res.slow, fFirst) : '–',
-          medium: res.medium !== undefined ? scalePair(res.medium, fFirst) : '–',
-          fast: res.fast !== undefined ? scalePair(res.fast, fFirst) : '–'
+          slow: formatTemperature(res.slow, mode, fFirst),
+          medium: formatTemperature(res.medium, mode, fFirst),
+          fast: formatTemperature(res.fast, mode, fFirst)
         }),
+        witnessText: translate('reference.cones.witnessPack', res.witness),
         largeText:
           res.chart150 !== undefined
             ? translate('reference.cones.lookupLarge', {
-                rate: fFirst ? `${this.ortonRateF} °F` : `${ORTON.chart.rate} °C`,
-                temp: scalePair(res.chart150, fFirst)
+                rate: this.fastRateText(),
+                temp: formatTemperature(res.chart150, mode, fFirst)
               })
             : '',
         jumpHref: `#cone-${res.slug}`
       };
     }
+    if (res.kind === 'sk') {
+      return {
+        kind: 'sk' as const,
+        cone: res.cone,
+        label: res.label,
+        slug: res.slug,
+        band: res.band,
+        tempText: formatTemperature(res.celsius, mode, fFirst),
+        jumpHref: `#sk-${res.slug}`
+      };
+    }
     if (res.kind === 'temperature') {
       return {
         kind: 'temperature' as const,
-        queryText: scalePair(res.tempC, fFirst),
+        queryText: formatTemperature(res.tempC, mode, fFirst),
         matches: res.matches.map((match) => ({
           ...match,
           bandName: translate(BAND_LABELS[match.band]),
-          tempText: scalePair(match.mediumC, fFirst)
+          tempText: formatTemperature(match.mediumC, mode, fFirst)
         }))
       };
+    }
+    const matchingRows = this.filteredMasterRows().length;
+    if (matchingRows > 0) {
+      return { kind: 'filtered' as const, count: matchingRows };
     }
     return {
       kind: 'empty' as const,
@@ -718,35 +1419,30 @@ export class ConesPage {
     };
   });
 
-  /** Orton's published figures in the reader's scale only, with the rates in it as well. */
-  protected readonly scale = computed(() => (this.locale.temperature() === 'F' ? 'F' : 'C'));
-  /** The columns: self-supporting cones at 15, 60 and 150 °C an hour, large cones at 60 and 150. */
-  protected readonly publishedHeadings = computed(() => {
-    const rate = (perHour: number) =>
-      translate('reference.cones.rate', {
-        rate: this.scale() === 'F' ? `${upTo(Math.round((perHour * 9) / 5), 0)} °F` : `${perHour} °C`
-      });
-    return [
-      translate('reference.cones.selfSupporting', { rate: rate(15) }),
-      translate('reference.cones.selfSupporting', { rate: rate(60) }),
-      translate('reference.cones.selfSupporting', { rate: rate(150) }),
-      translate('reference.cones.large', { rate: rate(60) }),
-      translate('reference.cones.large', { rate: rate(150) })
-    ];
-  });
-  protected readonly publishedRows = computed(() =>
-    ORTON.published.cones.map((cone) => ({
-      cone: coneLabel(cone.cone),
-      halfAnchor: HALF_CONES.has(cone.cone) ? `cone-${coneSlug(cone.cone)}` : null,
-      values: [
-        cone.selfSupporting[15],
-        cone.selfSupporting[60],
-        cone.selfSupporting[150],
-        cone.large?.[60],
-        cone.large?.[150]
-      ].map((celsius) => (celsius === undefined ? '–' : upTo(inScale(celsius, this.scale()), 0)))
-    }))
-  );
+  protected setQuery(value: string): void {
+    this.lookupQuery.set(value);
+  }
+
+  protected clearQuery(): void {
+    this.lookupQuery.set('');
+  }
+
+  protected setRowScope(scope: ConeRowScope): void {
+    this.rowScope.set(scope);
+    if (this.lookupQuery()) this.lookupQuery.set('');
+  }
+
+  protected toggleConeChip(cone: string): void {
+    if (this.activeConeChip() === cone) {
+      this.lookupQuery.set('');
+    } else {
+      this.lookupQuery.set(cone);
+    }
+  }
+
+  protected printChart(): void {
+    globalThis.print?.();
+  }
 
   protected recipeHref(band: FiringBand, cone: string): string {
     return this.location.prepareExternalUrl(
@@ -757,7 +1453,12 @@ export class ConesPage {
   /**
    * Starts a zero-popup guest trial if needed and opens a new recipe pre-configured for the chosen firing band and cone.
    */
-  protected async openInCalculator(event: MouseEvent, band: FiringBand, cone: string): Promise<void> {
+  protected async openInCalculator(
+    event: MouseEvent,
+    band: FiringBand,
+    cone: string,
+    scale: 'orton' | 'sk' = 'orton'
+  ): Promise<void> {
     if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     if (this.starting()) return;
@@ -768,11 +1469,12 @@ export class ConesPage {
     } catch {
       // The recipe page's guard sends the visitor to sign in, with the recipe waiting.
     }
+    const displayCone = scale === 'sk' ? `SK ${coneLabel(cone)}` : coneLabel(cone);
     this.pending.put({
-      title: translate('reference.cones.bandRecipeTitle', { cone: coneLabel(cone) }),
+      title: translate('reference.cones.bandRecipeTitle', { cone: displayCone }),
       materials: [],
       firing: band,
-      firedAt: { scale: 'orton', low: cone }
+      firedAt: { scale, low: cone }
     });
     try {
       await this.router.navigateByUrl('/recipe');
@@ -803,6 +1505,7 @@ export class ConesPage {
           '@type': 'Dataset',
           name,
           description,
+          url: pageAddress(this.translated ? this.language : 'en', '/cones'),
           inLanguage: this.translated ? this.language : 'en',
           isAccessibleForFree: true,
           license: 'https://opensource.org/license/mit',
@@ -811,7 +1514,8 @@ export class ConesPage {
             translate('reference.cones.cone'),
             translate('reference.cones.celsius'),
             translate('reference.cones.fahrenheit'),
-            '°C/h'
+            '°C/h',
+            '°F/h'
           ],
           citation: [ORTON.published.source, ORTON.chart.source, SK.standardUrl]
         }

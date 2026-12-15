@@ -488,6 +488,8 @@ describe('ClayInfoPage (/clays/:slug)', () => {
     const { fixture, el } = await renderInfoPage(darkOrton);
 
     expect(el.textContent).toContain('Cone 5–6');
+    expect(el.querySelector('dd a[href="/cones#cone-6"]')?.textContent?.trim()).toBe('Cone 5–6');
+    expect(el.querySelector('th a[href="/cones#cone-6"]')?.textContent?.trim()).toBe('Cone 6 (1222 °C)');
     expect(el.textContent).toContain('Dark iron or manganese body');
     expect(el.textContent).toContain('Cone 6 (1222 °C)');
     expect(el.textContent).toContain('Using published total shrinkage of 12.5%:');
@@ -589,7 +591,12 @@ describe('ClayInfoPage (/clays/:slug)', () => {
     expect(bare.el.querySelector('#clay-sheet-heading')).toBeNull();
     expect(bare.el.querySelector('#clay-analysis-heading')).toBeNull();
 
-    const topOnly = await renderInfoPage({ name: 'Top Sheet Only', sheet: { totalShrinkage: 11 } });
+    const topOnly = await renderInfoPage({
+      name: 'Top Sheet Only',
+      firedAt: { scale: 'sk', low: '6a', high: '8' },
+      sheet: { totalShrinkage: 11 }
+    });
+    expect(topOnly.el.querySelector('dd a[href="/cones#sk-8"]')?.textContent?.trim()).toBe('SK 6a–8');
     expect(topOnly.el.querySelector('#clay-sheet-heading')).not.toBeNull();
     expect(topOnly.el.querySelector('#clay-sheet-heading')?.closest('section')?.querySelector('table')).toBeNull();
   });

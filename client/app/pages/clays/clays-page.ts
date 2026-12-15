@@ -12,7 +12,14 @@ import { PAGE_LANGUAGE } from '../../i18n/language';
 import { Breadcrumb } from '../../shared/breadcrumb';
 import { GcClayPicker } from '../../shared/clay-picker';
 import { PageHeader } from '../../shared/page-header';
-import { SITE, StructuredData, type Crumb, referencePage, withoutBrand } from '../../shared/structured-data';
+import {
+  SITE,
+  StructuredData,
+  type Crumb,
+  conesLabel,
+  referencePage,
+  withoutBrand
+} from '../../shared/structured-data';
 import {
   STANDARD_CLAYS,
   clayFiringLabel,
@@ -44,6 +51,7 @@ const MAX_COMPARE = 3;
       <a class="btn btn-light border btn-sm" routerLink="/vitrification">{{ t('clay.nav.vitrification') }}</a>
       <a class="btn btn-light border btn-sm" routerLink="/materials/compare">{{ t('clay.nav.compareMaterials') }}</a>
       <a class="btn btn-light border btn-sm" routerLink="/guides/clay-and-glaze-fit">{{ t('clay.nav.fitGuide') }}</a>
+      <a class="btn btn-light border btn-sm" routerLink="/cones">{{ conesLabel(t('titles.cones')) }}</a>
     </div>
 
     <section class="panel" aria-labelledby="clays-find-heading">
@@ -228,6 +236,7 @@ const MAX_COMPARE = 3;
   `
 })
 export class ClaysPage {
+  protected readonly conesLabel = conesLabel;
   protected readonly standardClays = STANDARD_CLAYS;
   protected readonly maxCompare = MAX_COMPARE;
   protected readonly language = inject(PAGE_LANGUAGE);

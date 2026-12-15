@@ -39,6 +39,7 @@ const COUNTRY_OF = new Map([
   ['ml', 'IN'],
   ['pa', 'IN'],
   ['or', 'IN'],
+  ['as', 'IN'],
   ['ne', 'NP'],
   ['si', 'LK'],
   // Round 10, by the whole code, since bare pt and es stay Portugal's and Spain's: Brazilian Portuguese for

@@ -271,6 +271,28 @@ test.describe('the cone chart', () => {
     await page.goto('/guides/safe-mixing');
     await expect(page.locator('nav.more-guides a[href="/materials"]')).toBeVisible();
   });
+
+  test('shows the unified Master Orton Table at the top and filters rows, units and cone sizes interactively', async ({
+    page
+  }) => {
+    await page.goto('/cones');
+    await appStarted(page);
+    const ortonRows = page.locator('#orton ~ .guide-table-scroll').first().locator('tbody tr');
+    await expect(ortonRows).toHaveCount(39);
+
+    // Filter to Common cones, then switch to single-unit °F mode.
+    await page.getByRole('button', { name: 'Common cones', exact: true }).click();
+    await expect(ortonRows).toHaveCount(10);
+    await page.getByRole('button', { name: '°F', exact: true }).click();
+    await expect(page.locator('#cone-6 td.cone-col-benchmark')).toHaveText('2232 °F');
+
+    // Live text search filters by typical use ("bisque") and cone lookup shows the 3-cone witness pack.
+    await page.locator('#cone-lookup-input').fill('bisque');
+    await expect(ortonRows).toHaveCount(3);
+    await page.locator('#cone-lookup-input').fill('^6');
+    await expect(page.locator('.cone-lookup-result')).toContainText('Witness pack: guide 5 · target 6 · guard 7');
+    await expect(page.locator('svg.cone-pack-svg')).toBeVisible();
+  });
 });
 
 test.describe('on a phone, 320 px wide', () => {
