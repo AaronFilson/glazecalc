@@ -31,6 +31,8 @@ export function perMaterialFiles(): Record<string, Record<string, string>>;
 export function materialKeys(): Set<string>;
 /** The keys of the cone charts' notes in records/. */
 export function coneKeys(): Set<string>;
+/** Extra localized famous-glaze display names added to `/i18n/cones/<lang>.json`. */
+export function extraConeEntries(language: string, options?: { glazes?: unknown[] | null }): Record<string, string>;
 /** Each language's materials file, by its name ('de.json'), from records/. */
 export function materialFiles(): Record<string, string>;
 /** Each language's lightweight material-names file ('de.json') for the /materials index page. */

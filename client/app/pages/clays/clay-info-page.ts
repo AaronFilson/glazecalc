@@ -14,6 +14,7 @@ import {
   wetFromFired
 } from '../../../../lib/body';
 import { formatFormula } from '../../../../lib/chemistry';
+import { ORTON, SK } from '../../../../lib/cones';
 import { AuthService } from '../../core/auth.service';
 import type { Clay } from '../../core/models';
 import { PendingClayService } from '../../core/pending-clay.service';
@@ -22,7 +23,7 @@ import { PAGE_LANGUAGE } from '../../i18n/language';
 import { Breadcrumb } from '../../shared/breadcrumb';
 import { fixed, listOf } from '../../shared/format';
 import { PageHeader } from '../../shared/page-header';
-import { StructuredData, type Crumb, referencePage, withoutBrand } from '../../shared/structured-data';
+import { StructuredData, type Crumb, conesLabel, referencePage, withoutBrand } from '../../shared/structured-data';
 import {
   bodyClassSpecOf,
   clayDescriptionSummary,
@@ -99,7 +100,9 @@ import {
         }
         @if (firingLabel()) {
           <dt>{{ t('clay.fields.firing') }}</dt>
-          <dd>{{ firingLabel() }}</dd>
+          <dd>
+            <a routerLink="/cones" [fragment]="firingFragment()">{{ firingLabel() }}</a>
+          </dd>
         }
         @if (clay().color) {
           <dt>{{ t('clay.fields.color') }}</dt>
@@ -151,7 +154,13 @@ import {
               <tbody>
                 @for (row of firedRows(); track $index) {
                   <tr>
-                    <th scope="row">{{ row.label }}</th>
+                    <th scope="row">
+                      @if (row.fragment) {
+                        <a routerLink="/cones" [fragment]="row.fragment">{{ row.label }}</a>
+                      } @else {
+                        {{ row.label }}
+                      }
+                    </th>
                     <td class="num">{{ row.firingShrinkage }}</td>
                     <td class="num">{{ row.totalShrinkage }}</td>
                     <td class="num">{{ row.absorption }}</td>
@@ -264,6 +273,7 @@ import {
         </a>
         <a class="btn btn-light border" routerLink="/clays">{{ t('clay.info.allClaysLink') }}</a>
         <a class="btn btn-light border" routerLink="/vitrification">{{ t('clay.nav.vitrification') }}</a>
+        <a class="btn btn-light border" routerLink="/cones">{{ conesLabel(t('titles.cones')) }}</a>
       </div>
     </section>
 
@@ -342,7 +352,23 @@ export class ClayInfoPage {
     const f = this.clay().forming;
     return f ? optionLabel(FORMING_METHODS, f) : '';
   });
+  protected readonly conesLabel = conesLabel;
   protected readonly firingLabel = computed(() => clayFiringLabel(this.clay()));
+  protected readonly firingFragment = computed<string | undefined>(() => {
+    const f = this.clay().firedAt;
+    const cone = f?.high ?? f?.low;
+    if (!f || !cone) return undefined;
+    if (
+      f.scale === 'orton' &&
+      (ORTON.chart.cones.some((c) => c.cone === cone) || ORTON.published.cones.some((c) => c.cone === cone))
+    ) {
+      return 'cone-' + cone.replace(/\./g, '-');
+    }
+    if (f.scale === 'sk' && SK.cones.some((c) => c.cone === cone)) {
+      return 'sk-' + cone.replace(/\./g, '-');
+    }
+    return undefined;
+  });
   protected readonly regions = computed(() => listOf(this.clay().region ?? [], 'unit'));
   protected readonly aliasList = computed(() => (this.clay().aliases ?? []).join(', '));
   protected readonly notesList = computed(() => {
@@ -379,16 +405,23 @@ export class ClayInfoPage {
 
   protected readonly firedRows = computed(() => {
     const fired = this.clay().sheet?.fired ?? [];
-    return fired.map((r) => ({
-      label: r.cone
-        ? `Cone ${r.cone}${r.celsius ? ` (${r.celsius} °C)` : ''}`
-        : r.celsius !== undefined
-          ? `${r.celsius} °C`
-          : '—',
-      firingShrinkage: r.firingShrinkage !== undefined ? `${r.firingShrinkage}%` : '—',
-      totalShrinkage: r.totalShrinkage !== undefined ? `${r.totalShrinkage}%` : '—',
-      absorption: r.absorption !== undefined ? `${r.absorption}%` : '—'
-    }));
+    return fired.map((r) => {
+      const cone = r.cone ? String(r.cone).trim() : '';
+      const hasOrton =
+        !!cone &&
+        (ORTON.chart.cones.some((c) => c.cone === cone) || ORTON.published.cones.some((c) => c.cone === cone));
+      return {
+        label: cone
+          ? `Cone ${cone}${r.celsius ? ` (${r.celsius} °C)` : ''}`
+          : r.celsius !== undefined
+            ? `${r.celsius} °C`
+            : '—',
+        fragment: hasOrton ? 'cone-' + cone.replace(/\./g, '-') : undefined,
+        firingShrinkage: r.firingShrinkage !== undefined ? `${r.firingShrinkage}%` : '—',
+        totalShrinkage: r.totalShrinkage !== undefined ? `${r.totalShrinkage}%` : '—',
+        absorption: r.absorption !== undefined ? `${r.absorption}%` : '—'
+      };
+    });
   });
 
   protected readonly analysisRows = computed(() => {

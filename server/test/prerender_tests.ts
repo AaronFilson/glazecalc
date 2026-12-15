@@ -23,6 +23,7 @@ import { adviceFiles, adviceKeys } from '../../scripts/advice-i18n.mjs';
 import {
   coneFiles,
   coneKeys,
+  extraConeEntries,
   extraMaterialEntries,
   famousGlazesByMaterial,
   keysOf,
@@ -336,15 +337,16 @@ describe("the standard materials' and the cone charts' translations (scripts/mat
     expect(cones.size).to.equal(3);
     for (const key of cones) expect(material.has(key), key).to.equal(false);
     expect(material.size).to.be.above(250);
-    for (const [files, keys, hasExtras] of [
-      [materialFiles(), material, true],
-      [coneFiles(), cones, false]
+    const famousBySlug = famousGlazesByMaterial();
+    for (const [files, keys, extrasOf] of [
+      [materialFiles(), material, (lang: string) => extraMaterialEntries(lang, { famousBySlug })],
+      [coneFiles(), cones, (lang: string) => extraConeEntries(lang)]
     ] as const) {
       expect(Object.keys(files).sort()).to.eql(fs.readdirSync(records).sort());
       for (const [name, text] of Object.entries(files)) {
         const language = name.slice(0, -'.json'.length);
         const all = JSON.parse(fs.readFileSync(path.join(records, name), 'utf8')) as Record<string, string>;
-        const extras = hasExtras ? extraMaterialEntries(language, { famousBySlug: famousGlazesByMaterial() }) : {};
+        const extras = extrasOf(language);
         for (const [key, value] of Object.entries(JSON.parse(text) as Record<string, string>)) {
           if (key in extras) {
             expect(value, `${name} ${key}`).to.equal(extras[key]);
