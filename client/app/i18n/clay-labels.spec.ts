@@ -1,5 +1,5 @@
 import { TestBed } from '@angular/core/testing';
-import { translate } from '@jsverse/transloco';
+import { TranslocoService, translate } from '@jsverse/transloco';
 import {
   BODY_CLASSES,
   FIT_RESULTS,
@@ -47,6 +47,10 @@ describe('clay labels', () => {
   beforeEach(() => {
     formatLocale.set('en');
     TestBed.configureTestingModule({ providers: testProviders() });
+    // translate() reads the last TranslocoService made. Making this test's one runs its initializer, which
+    // loads every English part, the clay scope among them; without it the test reads whatever an earlier spec
+    // file in the worker left.
+    TestBed.inject(TranslocoService);
   });
 
   it("gives every code of every catalog list a key whose English is the catalog's label", () => {
