@@ -45,6 +45,18 @@ export interface OrtonPublishedCone {
   largeDiffers?: true;
 }
 
+/** One high-temperature cone (15 to 42) from Fred Olsen, The Kiln Book (Table A-11, after Beerman, NBS 1956, and empirical PCE data). */
+export interface OrtonHighCone {
+  /** As stored; half cones as '31.5' and '32.5'. */
+  cone: string;
+  /** Large cones heated at 60 and 150 °C an hour, where determined (15 to 36, except 31.5). */
+  large?: Readonly<{ 60: number; 150: number }>;
+  /** PCE (Pyrometric Cone Equivalent) refractory test cones heated at 150 °C an hour. */
+  pce150: number;
+  /** Marked * in Olsen's Table A-11 as approximate empirical figures outside Beerman's NBS calibration (38 to 42). */
+  approximate?: true;
+}
+
 /** The Orton charts and where they were read (lib/cones/index.js). */
 export interface OrtonCharts {
   /** What Glazecalc shows and checks by: Orton's older chart, large cones at 150 °C an hour, 022 to 15. */
@@ -75,6 +87,16 @@ export interface OrtonCharts {
     checked: string;
     note: string;
     cones: ReadonlyArray<OrtonPublishedCone>;
+  };
+  /** Historical NBS and empirical high-temperature figures for cones 15 to 42 (Fred Olsen, The Kiln Book, Table A-11). */
+  highCones: {
+    book: string;
+    author: string;
+    primarySource: string;
+    status: 'verified' | 'secondary' | 'extract' | 'unverified';
+    /** YYYY-MM-DD */
+    checked: string;
+    cones: ReadonlyArray<OrtonHighCone>;
   };
 }
 

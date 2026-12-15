@@ -269,6 +269,7 @@ export const coneAnswer = (cone: string, chart: 'orton' | 'sk') => {
   }
   const at = firingLib.approxCelsius('orton', cone);
   const published = cones.ORTON.published.cones.find((c) => c.cone === cone);
+  const highCone = cones.ORTON.highCones.cones.find((c) => c.cone === cone);
   // What the figure rests on, as the recipe page says it (approxCelsius): the older chart's for a whole cone; a half
   // cone put halfway between its neighbours on it; and for 05½, which that chart lacks, Orton's 2016 figure for
   // large cones, the one half cone it gives one.
@@ -292,9 +293,20 @@ export const coneAnswer = (cone: string, chart: 'orton' | 'sk') => {
         source: cones.ORTON.published.source
       }
     }),
+    ...(highCone && {
+      highCone: {
+        ratesAre: '°C an hour (large cones at 60 and 150 °C/h; PCE refractory cones at 150 °C/h)',
+        ...(highCone.large && { large: highCone.large }),
+        pce150: highCone.pce150,
+        ...(highCone.approximate && { approximate: true }),
+        source: `${cones.ORTON.highCones.author}, ${cones.ORTON.highCones.book} (${cones.ORTON.highCones.primarySource})`
+      }
+    }),
     note: at
       ? CONES_NOTE
-      : `Orton makes cone ${firingLib.coneLabel(cone)} but publishes no temperature for it, and no Orton chart we found has one; Glazecalc's chart stops at cone 15. Set witness cones, or give the temperature you fire to.`
+      : highCone
+        ? `Orton publishes no temperature for cone ${firingLib.coneLabel(cone)} on its current sheets (Glazecalc's limit-check chart stops at cone 15); see highCone for historical NBS and empirical large/PCE figures from ${cones.ORTON.highCones.author}, ${cones.ORTON.highCones.book}. Set witness cones.`
+        : `Orton makes cone ${firingLib.coneLabel(cone)} but publishes no temperature for it, and neither Orton's sheets nor Olsen's high-cone table gives one. Set witness cones, or give the temperature you fire to.`
   };
 };
 

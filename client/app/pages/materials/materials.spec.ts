@@ -771,7 +771,7 @@ describe('the cone chart', () => {
     return { fixture, page: fixture.nativeElement as HTMLElement };
   };
 
-  it('renders one unified Master Orton Table (022 to 15) at the top with Slow/Medium/Fast rates, typical use, and older 150 °C/h chart in details', async () => {
+  it('renders one unified Master Orton Table (022 to 42) with recent Orton data through 14, a visual break, and empirical/NBS data from 15 to 42', async () => {
     const { fixture, page } = await render();
     const ortonSection = page.querySelector('#orton')!.closest('section')!;
     const masterScroll = [...page.querySelectorAll('#orton ~ .guide-table-scroll')][0]!;
@@ -784,45 +784,85 @@ describe('the cone chart', () => {
       'Typical use'
     ]);
 
-    const rows = [...masterScroll.querySelectorAll('tbody tr')].map((tr) =>
+    const publishedRows = [...masterScroll.querySelectorAll('tbody:not(.cone-high-tbody) tr')].map((tr) =>
       [...tr.querySelectorAll('th, td')].map((cell) => cell.textContent?.replace(/\s+/g, ' ').trim())
     );
-    expect(rows).toHaveLength(39);
-    expect(rows[0]).toEqual(['022', '–', '586 °C / 1087 °F', '590 °C / 1094 °F', 'Overglaze, decals and lusters']);
-    expect(rows.find((r) => r[0] === '6')).toEqual([
+    expect(publishedRows).toHaveLength(38);
+    expect(publishedRows[0]).toEqual([
+      '022',
+      '–',
+      '586 °C / 1087 °F',
+      '590 °C / 1094 °F',
+      'Overglaze, decals and lusters'
+    ]);
+    expect(publishedRows.find((r) => r[0] === '6')).toEqual([
       '6',
       '1185 °C / 2165 °F',
       '1222 °C / 2232 °F',
       '1243 °C / 2269 °F',
       'Mid-fire stoneware and porcelain'
     ]);
-    expect(rows.find((r) => r[0] === '10')).toEqual([
+    expect(publishedRows.find((r) => r[0] === '10')).toEqual([
       '10',
       '1251 °C / 2284 °F',
       '1285 °C / 2345 °F',
       '1305 °C / 2381 °F',
       'High-fire stoneware and porcelain'
     ]);
-    expect(rows.at(-1)).toEqual(['15', '–', '–', '1431 °C / 2608 °F (large)', 'Wood-fire and high-fire porcelain']);
+    expect(publishedRows.at(-1)?.[0]).toBe('14');
+
+    // Visual break row sits directly between Cone 14 and Cone 15 inside the dedicated high-cone tbody.
+    const highBreak = masterScroll.querySelector('tbody.cone-high-tbody tr.cone-high-break')!;
+    expect(highBreak).not.toBeNull();
+    expect(highBreak.textContent).toContain('Cones 15 to 42');
+    expect(highBreak.textContent).toContain('stops at cone 14');
+    expect(highBreak.textContent).toContain('The Kiln Book, Table A-11');
+
+    const highRows = [...masterScroll.querySelectorAll('tbody.cone-high-tbody tr.cone-high-row')].map((tr) =>
+      [...tr.querySelectorAll('th, td')].map((cell) => cell.textContent?.replace(/\s+/g, ' ').trim())
+    );
+    expect(highRows).toHaveLength(26);
+    expect(highRows[0]).toEqual([
+      '15',
+      '–',
+      '1424 °C / 2595 °F (large)',
+      '1431 °C / 2608 °F (large)',
+      'Wood-fire and high-fire porcelain'
+    ]);
+    expect(highRows.find((r) => r[0] === '31½')).toEqual([
+      '31½',
+      '–',
+      '–',
+      '1699 °C / 3090 °F (PCE)',
+      'Refractory testing (firebricks, clays and castables)'
+    ]);
+    expect(highRows.at(-1)).toEqual([
+      '42',
+      '–',
+      '–',
+      '≈ 2015 °C / 3659 °F (PCE, empirical)',
+      'Refractory testing (firebricks, clays and castables)'
+    ]);
+
+    expect(masterScroll.querySelector('caption')?.textContent).toContain('022 to 42');
     expect(masterScroll.querySelector('caption')?.textContent).toContain('temperatures in °C / °F');
-    // Leading-zero boundary row 1 is visually marked.
+    // Leading-zero boundary row 1 is visually marked, and old "no chart we found" blurb is gone.
     expect(page.querySelector('#cone-1')?.classList.contains('cone-zero-flip')).toBe(true);
-    // Cones above 15 and the older 150 °C/h chart remain documented inside #orton.
-    expect(ortonSection.textContent).toContain('16, 17, 18');
-    expect(ortonSection.textContent).toContain('41, 42');
+    expect(ortonSection.textContent).not.toContain('no chart we found');
+    expect(ortonSection.textContent).toContain('Fred Olsen');
     const legacyTable = ortonSection.querySelector('details.cone-legacy-details table')!;
     expect(legacyTable.querySelector('caption')?.textContent).toContain('150 °C an hour (270 °F an hour)');
     expect(legacyTable.querySelectorAll('tbody tr')).toHaveLength(37);
     expect(skippedHeadings(fixture)).toEqual([]);
   });
 
-  it('toggles + Large cones columns, Common vs All cones row scope, °F / °C single-unit views, quick chips, and print', async () => {
+  it('toggles + Large cones (including PCE) columns, Common vs All cones row scope, °F / °C single-unit views, quick chips, and print', async () => {
     const { fixture, page } = await render();
     const toolbar = page.querySelector('.cone-toolbar')!;
     const buttonNamed = (label: string) =>
       [...toolbar.querySelectorAll('button')].find((b) => b.textContent?.trim() === label)!;
 
-    // Expand + Large cones -> 7 columns (Cone + 5 rate columns + Typical use), Cone 15 moves to Large 150 °C/h.
+    // Expand + Large cones -> 8 columns (Cone + 3 Self-supporting + 2 Large + PCE 150 + Typical use).
     buttonNamed('+ Large cones').click();
     await fixture.whenStable();
     const masterScroll = [...page.querySelectorAll('#orton ~ .guide-table-scroll')][0]!;
@@ -833,6 +873,7 @@ describe('the cone chart', () => {
       'Self-supporting, 150 °C / 270 °F an hour',
       'Large, 60 °C / 108 °F an hour',
       'Large, 150 °C / 270 °F an hour',
+      'PCE, 150 °C / 270 °F an hour',
       'Typical use'
     ]);
     const cone10Cells = [...page.querySelector('#cone-10')!.querySelectorAll('th, td')].map((c) =>
@@ -845,12 +886,35 @@ describe('the cone chart', () => {
       '1305 °C / 2381 °F',
       '1282 °C / 2340 °F',
       '1303 °C / 2377 °F',
+      '–',
       'High-fire stoneware and porcelain'
     ]);
     const cone15Large = [...page.querySelector('#cone-15')!.querySelectorAll('th, td')].map((c) =>
       c.textContent?.replace(/\s+/g, ' ').trim()
     );
-    expect(cone15Large).toEqual(['15', '–', '–', '–', '–', '1431 °C / 2608 °F', 'Wood-fire and high-fire porcelain']);
+    expect(cone15Large).toEqual([
+      '15',
+      '–',
+      '–',
+      '–',
+      '1424 °C / 2595 °F',
+      '1431 °C / 2608 °F',
+      '1430 °C / 2606 °F',
+      'Wood-fire and high-fire porcelain'
+    ]);
+    const cone42Large = [...page.querySelector('#cone-42')!.querySelectorAll('th, td')].map((c) =>
+      c.textContent?.replace(/\s+/g, ' ').trim()
+    );
+    expect(cone42Large).toEqual([
+      '42',
+      '–',
+      '–',
+      '–',
+      '–',
+      '–',
+      '≈ 2015 °C / 3659 °F (empirical)',
+      'Refractory testing (firebricks, clays and castables)'
+    ]);
 
     // Collapse back to Self-supporting only.
     buttonNamed('Self-supporting').click();
@@ -875,12 +939,13 @@ describe('the cone chart', () => {
     buttonNamed('°C / °F').click();
     await fixture.whenStable();
 
-    // Common cones filter narrows 39 rows down to the 10 common studio cones.
+    // Common cones filter narrows 64 data rows down to the 10 common studio cones and hides the 15-42 visual break.
     buttonNamed('Common cones').click();
     await fixture.whenStable();
-    expect(masterScroll.querySelectorAll('tbody tr')).toHaveLength(COMMON_STUDIO_CONES.length);
+    expect(masterScroll.querySelectorAll('tbody tr[id^="cone-"]')).toHaveLength(COMMON_STUDIO_CONES.length);
+    expect(masterScroll.querySelector('.cone-high-break')).toBeNull();
 
-    // Quick-jump cone chip selects Cone 04 and clicking it again clears the filter; switching back to All cones restores 39 rows.
+    // Quick-jump cone chip selects Cone 04 and clicking it again clears the filter; switching back to All cones restores 64 data rows.
     const chip04 = [...toolbar.querySelectorAll('.cone-chip')].find(
       (b) => b.textContent?.trim() === '04'
     ) as HTMLButtonElement;
@@ -896,7 +961,8 @@ describe('the cone chart', () => {
     await fixture.whenStable();
     buttonNamed('All cones').click();
     await fixture.whenStable();
-    expect(masterScroll.querySelectorAll('tbody tr')).toHaveLength(39);
+    expect(masterScroll.querySelectorAll('tbody tr[id^="cone-"]')).toHaveLength(64);
+    expect(masterScroll.querySelector('.cone-high-break')).not.toBeNull();
 
     // Print button invokes globalThis.print.
     const printSpy = vi.fn();
@@ -930,22 +996,26 @@ describe('the cone chart', () => {
     expect(reading.textContent).toContain('self-supporting cones sit on the shelf');
   });
 
-  it('gives stable, unique #cone-* and #sk-* row anchors across charts (including half cones and cone 15)', async () => {
+  it('gives stable, unique #cone-* and #sk-* row anchors across charts (including half cones and cones 15 to 42)', async () => {
     const { page } = await render();
     expect(page.querySelector('#cone-06 th')?.textContent?.trim()).toBe('06');
     expect(page.querySelector('#cone-6 th')?.textContent?.trim()).toBe('6');
     expect(page.querySelector('#cone-5-5 th')?.textContent?.trim()).toBe('5½');
     expect(page.querySelector('#cone-15 th')?.textContent?.trim()).toBe('15');
+    expect(page.querySelector('#cone-31-5 th')?.textContent?.trim()).toBe('31½');
+    expect(page.querySelector('#cone-42 th')?.textContent?.trim()).toBe('42');
     expect(page.querySelector('#sk-10 th')?.textContent?.trim()).toBe('10');
     expect(page.querySelectorAll('#cone-6')).toHaveLength(1);
   });
 
-  it('resolves Orton shorthands (^6, o5, 5½), SK cones (SK 8, 6a), temperatures, typical-use text filters, and witness packs', async () => {
+  it('resolves Orton shorthands (^6, o5, 5½, 42), SK cones (SK 8, 6a), high temperatures, typical-use text filters, and witness packs', async () => {
     expect(witnessPackFor('022')).toEqual({ guide: '–', target: '022', guard: '021' });
     expect(witnessPackFor('05.5')).toEqual({ guide: '06', target: '05½', guard: '05' });
     expect(witnessPackFor('01')).toEqual({ guide: '02', target: '01', guard: '1' });
     expect(witnessPackFor('5.5')).toEqual({ guide: '5', target: '5½', guard: '6' });
     expect(witnessPackFor('15')).toEqual({ guide: '14', target: '15', guard: '16' });
+    expect(witnessPackFor('31.5')).toEqual({ guide: '31', target: '31½', guard: '32' });
+    expect(witnessPackFor('42')).toEqual({ guide: '41', target: '42', guard: '–' });
 
     expect(resolveConeLookup('   ', false)).toBeNull();
     expect(resolveConeLookup('cone 5½', false)).toMatchObject({ kind: 'cone', cone: '5.5', slug: '5-5', band: 'mid' });
@@ -956,12 +1026,30 @@ describe('the cone chart', () => {
     });
     expect(resolveConeLookup('o5', false)).toMatchObject({ kind: 'cone', cone: '05', slug: '05' });
     expect(resolveConeLookup('C04', false)).toMatchObject({ kind: 'cone', cone: '04', slug: '04' });
-    expect(resolveConeLookup('15', false)).toMatchObject({ kind: 'cone', cone: '15', fast: 1431 });
+    expect(resolveConeLookup('15', false)).toMatchObject({
+      kind: 'cone',
+      cone: '15',
+      isHighEmpirical: true,
+      large60: 1424,
+      large150: 1431,
+      pce150: 1430
+    });
+    expect(resolveConeLookup('PCE 42', false)).toMatchObject({
+      kind: 'cone',
+      cone: '42',
+      isHighEmpirical: true,
+      approximate: true,
+      pce150: 2015
+    });
     expect(resolveConeLookup('SK 8', false)).toMatchObject({ kind: 'sk', cone: '8', celsius: 1250 });
     expect(resolveConeLookup('6a', false)).toMatchObject({ kind: 'sk', cone: '6a', celsius: 1200 });
     expect(resolveConeLookup('SK 99', false)).toEqual({ kind: 'empty', query: 'SK 99' });
     expect(resolveConeLookup('2,232 F', false)).toMatchObject({ kind: 'temperature', matches: [{ cone: '6' }] });
     expect(resolveConeLookup('1945', true)).toMatchObject({ kind: 'temperature', matches: [{ cone: '04' }] });
+    expect(resolveConeLookup('2015 C', false)).toMatchObject({
+      kind: 'temperature',
+      matches: [{ cone: '42', approximate: true }]
+    });
     expect(resolveConeLookup('200 C', false)).toEqual({ kind: 'empty', query: '200 C' });
     expect(resolveConeLookup('not-a-cone', false)).toEqual({ kind: 'empty', query: 'not-a-cone' });
 
@@ -979,12 +1067,22 @@ describe('the cone chart', () => {
     expect(box.textContent).toContain('Witness pack: guide 5 · target 6 · guard 7');
     expect(box.querySelector('a[href="#cone-6"]')).not.toBeNull();
     // Both 06 and 6 are shown side-by-side in the filtered table so leading-zero confusion is immediately visible.
-    expect([...masterScroll.querySelectorAll('tbody tr th')].map((th) => th.textContent?.trim())).toEqual(['06', '6']);
+    expect([...masterScroll.querySelectorAll('tbody tr[id^="cone-"] th')].map((th) => th.textContent?.trim())).toEqual([
+      '06',
+      '6'
+    ]);
 
-    // Clear button resets the search query and restores all 39 rows.
+    // High empirical cone lookup shows large/PCE figures and witness pack.
+    input.value = '42';
+    input.dispatchEvent(new Event('input'));
+    await fixture.whenStable();
+    expect(page.querySelector('.cone-lookup-result')!.textContent).toContain('≈ 2015 °C / 3659 °F');
+    expect(page.querySelector('.cone-lookup-result')!.textContent).toContain('empirical / NBS');
+
+    // Clear button resets the search query and restores all 64 Orton data rows.
     page.querySelector<HTMLButtonElement>('.cone-clear-btn')!.click();
     await fixture.whenStable();
-    expect(masterScroll.querySelectorAll('tbody tr')).toHaveLength(39);
+    expect(masterScroll.querySelectorAll('tbody tr[id^="cone-"]')).toHaveLength(64);
 
     // SK cone lookup filters the SK table and shows JIS nominal temperature + cross-system warning.
     input.value = 'SK 8';
@@ -998,13 +1096,13 @@ describe('the cone chart', () => {
     input.dispatchEvent(new Event('input'));
     await fixture.whenStable();
     expect(page.querySelector('.cone-lookup-result')!.textContent).toContain('Cone 6');
-    expect(masterScroll.querySelectorAll('tbody tr').length).toBeLessThan(10);
+    expect(masterScroll.querySelectorAll('tbody tr[id^="cone-"]').length).toBeLessThan(10);
 
     // Typical-use keyword filter ("bisque") filters rows in place and reports match count.
     input.value = 'bisque';
     input.dispatchEvent(new Event('input'));
     await fixture.whenStable();
-    expect(masterScroll.querySelectorAll('tbody tr')).toHaveLength(3);
+    expect(masterScroll.querySelectorAll('tbody tr[id^="cone-"]')).toHaveLength(3);
     expect(page.querySelector('.cone-lookup-result')!.textContent).toContain('3 matches');
 
     input.value = 'xyz';

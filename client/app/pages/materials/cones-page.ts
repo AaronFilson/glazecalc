@@ -4,7 +4,7 @@ import { Router, RouterLink } from '@angular/router';
 import { TranslocoDirective, TranslocoService, translate } from '@jsverse/transloco';
 import { marker } from '@jsverse/transloco-keys-manager/marker';
 import { ORTON, SK } from '../../../../lib/cones';
-import { Band, coneBand, coneChoices, coneLabel } from '../../../../lib/cones/firing';
+import { Band, coneBand, coneLabel } from '../../../../lib/cones/firing';
 import { FIRING, FiringBand, HESSELBERTH_ROY_LIMITS, UnityRange } from '../../../../lib/recipe/limits';
 import { celsius as toCelsius, fahrenheit } from '../../../../lib/recipe/temperature';
 import { AuthService } from '../../core/auth.service';
@@ -28,6 +28,7 @@ import { REFERENCE_LANGUAGE_LIST, referenceText } from './reference-text';
 
 export type ConeUnitMode = 'both' | 'F' | 'C';
 export type ConeRowScope = 'all' | 'common';
+type CellTagKind = 'large' | 'pce' | 'pceEmpirical' | 'empirical' | null;
 
 /** A cone's temperature in °C and °F, whole degrees: 1305 and 2381. */
 const bothScales = (celsius: number): { c: string; f: string } => ({
@@ -41,12 +42,18 @@ const scalePair = (celsius: number, fahrenheitFirst: boolean): string => {
   return fahrenheitFirst ? `${f} °F / ${c} °C` : `${c} °C / ${f} °F`;
 };
 
-/** Formats a temperature cell in dual °C/°F mode or a single selected scale. */
-const formatTemperature = (celsius: number | undefined, mode: ConeUnitMode, fahrenheitFirst: boolean): string => {
+/** Formats a temperature cell in dual °C/°F mode or a single selected scale, optionally prefixed with ≈ for empirical approximations. */
+const formatTemperature = (
+  celsius: number | undefined,
+  mode: ConeUnitMode,
+  fahrenheitFirst: boolean,
+  approximate = false
+): string => {
   if (celsius === undefined) return '–';
-  if (mode === 'F') return `${bothScales(celsius).f} °F`;
-  if (mode === 'C') return `${bothScales(celsius).c} °C`;
-  return scalePair(celsius, fahrenheitFirst);
+  const prefix = approximate ? '≈ ' : '';
+  if (mode === 'F') return `${prefix}${bothScales(celsius).f} °F`;
+  if (mode === 'C') return `${prefix}${bothScales(celsius).c} °C`;
+  return `${prefix}${scalePair(celsius, fahrenheitFirst)}`;
 };
 
 const coneSlug = (cone: string): string => cone.replace(/\./g, '-');
@@ -75,10 +82,17 @@ const formatLimitSummary = (unity: Readonly<Record<string, UnityRange>> | undefi
 };
 
 const BAND_LABELS: Record<Band, string> = {
-  low: marker('recipe.limits.bands.low'),
-  mid: marker('recipe.limits.bands.mid'),
-  high: marker('recipe.limits.bands.high'),
-  top: marker('recipe.limits.bands.top')
+  low: marker('reference.cones.bandLowLabel'),
+  mid: marker('reference.cones.bandMidLabel'),
+  high: marker('reference.cones.bandHighLabel'),
+  top: marker('reference.cones.bandTopLabel')
+};
+
+const CELL_TAG_KEYS: Record<Exclude<CellTagKind, null>, string> = {
+  large: marker('reference.cones.cone15LargeTag'),
+  pce: marker('reference.cones.pceTag'),
+  pceEmpirical: marker('reference.cones.pceEmpiricalTag'),
+  empirical: marker('reference.cones.empiricalTag')
 };
 
 /** Studio cones highlighted in the 1-tap Common filter and quick-jump chips. */
@@ -93,8 +107,10 @@ const LOW_MID_CONES = new Set(['1', '2', '3']);
 const MID_STONEWARE_CONES = new Set(['4', '5', '5.5']);
 const MID_PORCELAIN_CONES = new Set(['6', '7']);
 const HIGH_STONEWARE_CONES = new Set(['8', '9', '10', '11']);
+const WOOD_HIGH_CONES = new Set(['12', '13', '14', '15']);
+const TECHNICAL_CONES = new Set(['16', '17', '18', '19', '20']);
 
-/** Returns the localized typical-use translation key for any Orton cone from 022 to 15. */
+/** Returns the localized typical-use translation key for any cone from 022 to 42. */
 const coneUseKey = (cone: string): string => {
   if (OVERGLAZE_CONES.has(cone)) return marker('reference.cones.useOverglaze');
   if (LOW_RAKU_CONES.has(cone)) return marker('reference.cones.useLowRaku');
@@ -105,18 +121,24 @@ const coneUseKey = (cone: string): string => {
   if (MID_STONEWARE_CONES.has(cone)) return marker('reference.cones.common5');
   if (MID_PORCELAIN_CONES.has(cone)) return marker('reference.cones.common6');
   if (HIGH_STONEWARE_CONES.has(cone)) return marker('reference.cones.common10');
-  return marker('reference.cones.useWoodHigh');
+  if (WOOD_HIGH_CONES.has(cone)) return marker('reference.cones.useWoodHigh');
+  if (TECHNICAL_CONES.has(cone)) return marker('reference.cones.useTechnical');
+  return marker('reference.cones.useRefractory');
 };
 
-const WHOLE_ORTON_CONES = ORTON.chart.cones.map((entry) => entry.cone);
+/** Ordered sequence of Orton cones 022..14 (whole) followed by Olsen's 15..42 series for witness-pack neighbors. */
+const WITNESS_SEQUENCE = [
+  ...ORTON.chart.cones.filter((entry) => entry.cone !== '15').map((entry) => entry.cone),
+  ...ORTON.highCones.cones.map((entry) => entry.cone)
+];
 
-/** Computes the 3-cone witness pack (guide · target · guard) for an Orton cone from 022 to 15. */
+/** Computes the 3-cone witness pack (guide · target · guard) for any cone in the 022 to 42 chart. */
 export function witnessPackFor(cone: string): { guide: string; target: string; guard: string } {
   if (cone === '05.5') return { guide: '06', target: coneLabel(cone), guard: '05' };
   if (cone === '5.5') return { guide: '5', target: coneLabel(cone), guard: '6' };
-  const idx = WHOLE_ORTON_CONES.indexOf(cone);
-  const guide = idx > 0 ? coneLabel(WHOLE_ORTON_CONES[idx - 1]!) : '–';
-  const guard = idx >= 0 && idx + 1 < WHOLE_ORTON_CONES.length ? coneLabel(WHOLE_ORTON_CONES[idx + 1]!) : '16';
+  const idx = WITNESS_SEQUENCE.indexOf(cone);
+  const guide = idx > 0 ? coneLabel(WITNESS_SEQUENCE[idx - 1]!) : '–';
+  const guard = idx >= 0 && idx + 1 < WITNESS_SEQUENCE.length ? coneLabel(WITNESS_SEQUENCE[idx + 1]!) : '–';
   return { guide, target: coneLabel(cone), guard };
 }
 
@@ -128,9 +150,14 @@ export type LookupResult =
       slug: string;
       band: FiringBand;
       witness: { guide: string; target: string; guard: string };
+      isHighEmpirical: boolean;
+      approximate?: boolean;
       slow?: number;
       medium?: number;
       fast?: number;
+      large60?: number;
+      large150?: number;
+      pce150?: number;
       chart150?: number;
     }
   | {
@@ -144,7 +171,14 @@ export type LookupResult =
   | {
       kind: 'temperature';
       tempC: number;
-      matches: Array<{ cone: string; label: string; slug: string; mediumC: number; band: FiringBand }>;
+      matches: Array<{
+        cone: string;
+        label: string;
+        slug: string;
+        refC: number;
+        approximate: boolean;
+        band: FiringBand;
+      }>;
     }
   | { kind: 'empty'; query: string };
 
@@ -152,11 +186,30 @@ const RATE_60 = 60;
 const LAST_WINDOW_C = 100;
 const LAST_WINDOW_F = Math.round((LAST_WINDOW_C * 9) / 5);
 const MIN_LOOKUP_C = 550;
-const MAX_LOOKUP_C = 1450;
+const MAX_LOOKUP_C = 2050;
+
+const TEMPERATURE_CANDIDATES: ReadonlyArray<{
+  cone: string;
+  refC: number;
+  approximate: boolean;
+}> = [
+  ...ORTON.published.cones
+    .filter((entry) => !entry.cone.includes('.'))
+    .map((entry) => ({
+      cone: entry.cone,
+      refC: entry.selfSupporting[60]!,
+      approximate: false
+    })),
+  ...ORTON.highCones.cones.map((entry) => ({
+    cone: entry.cone,
+    refC: entry.large?.[60] ?? entry.pce150,
+    approximate: Boolean(entry.approximate)
+  }))
+];
 
 /**
- * Resolves a lookup/filter query into an Orton cone, SK cone, nearest cones for a temperature, or an empty state.
- * Accepts common studio shorthands and mobile typos (^6, Δ04, C6, o5 -> 05, 5½, SK 8, 6a, 2,232 F).
+ * Resolves a lookup/filter query into an Orton cone (022 to 42), SK cone, nearest cones for a temperature, or an empty state.
+ * Accepts common studio shorthands and mobile typos (^6, Δ04, C6, o5 -> 05, 5½, 31½, SK 8, 6a, 2,232 F, 1850 C).
  */
 export function resolveConeLookup(raw: string, preferFahrenheit: boolean): LookupResult | null {
   const trimmed = raw.trim();
@@ -182,14 +235,15 @@ export function resolveConeLookup(raw: string, preferFahrenheit: boolean): Looku
   }
 
   let cleaned = normalized
-    .replace(/^(?:orton\s+)?(?:cone|c(?=\d|[oO]\d)|[\^△Δ#])\s*/i, '')
+    .replace(/^(?:orton\s+|pce\s+)?(?:cone\s+|c(?=\d|[oO]\d)|[\^△Δ#]\s*)?/i, '')
     .trim()
     .replace(/^[oO](\d{1,2}(?:\.5)?)$/, '0$1');
 
   if (/^0?\d+(?:\.5)?$/.test(cleaned)) {
     const published = ORTON.published.cones.find((entry) => entry.cone === cleaned);
+    const high = ORTON.highCones.cones.find((entry) => entry.cone === cleaned);
     const chart = ORTON.chart.cones.find((entry) => entry.cone === cleaned);
-    if (published || chart) {
+    if (published) {
       const band = coneBand('orton', cleaned) ?? 'mid';
       return {
         kind: 'cone',
@@ -198,35 +252,50 @@ export function resolveConeLookup(raw: string, preferFahrenheit: boolean): Looku
         slug: coneSlug(cleaned),
         band,
         witness: witnessPackFor(cleaned),
-        slow: published?.selfSupporting[15],
-        medium: published?.selfSupporting[60],
-        fast: published?.selfSupporting[150] ?? chart?.celsius,
+        isHighEmpirical: false,
+        slow: published.selfSupporting[15],
+        medium: published.selfSupporting[60],
+        fast: published.selfSupporting[150],
+        chart150: chart?.celsius
+      };
+    }
+    if (high) {
+      const band = coneBand('orton', cleaned) ?? 'top';
+      return {
+        kind: 'cone',
+        cone: cleaned,
+        label: coneLabel(cleaned),
+        slug: coneSlug(cleaned),
+        band,
+        witness: witnessPackFor(cleaned),
+        isHighEmpirical: true,
+        approximate: Boolean(high.approximate),
+        large60: high.large?.[60],
+        large150: high.large?.[150],
+        pce150: high.pce150,
         chart150: chart?.celsius
       };
     }
   }
 
-  // Allow thousands grouping ("2,232 F" / "1,222 C") as well as decimal comma/point ("1222,5 C").
+  // Allow thousands grouping ("2,232 F" / "3,200 F" / "1,222 C") as well as decimal comma/point ("1222,5 C").
   cleaned = cleaned.replace(/^(\d),(\d{3})(?!\d)/, '$1$2');
   const tempMatch = /^(-?\d+(?:[.,]\d+)?)\s*(?:°\s*)?([cf])?$/i.exec(cleaned);
   if (tempMatch) {
     const parsed = Number(tempMatch[1]!.replace(',', '.'));
     const unit = tempMatch[2]?.toUpperCase();
-    const isF = unit === 'F' || (!unit && (preferFahrenheit || parsed > 1550));
+    const isF = unit === 'F' || (!unit && (preferFahrenheit || parsed > MAX_LOOKUP_C));
     const tempC = Math.round(isF ? toCelsius(parsed) : parsed);
     if (Number.isFinite(tempC) && tempC >= MIN_LOOKUP_C && tempC <= MAX_LOOKUP_C) {
-      const candidates = ORTON.chart.cones.map((entry) => {
-        const pub = ORTON.published.cones.find((p) => p.cone === entry.cone);
-        const mediumC = pub?.selfSupporting[60] ?? entry.celsius;
-        return {
-          cone: entry.cone,
-          label: coneLabel(entry.cone),
-          slug: coneSlug(entry.cone),
-          mediumC,
-          band: coneBand('orton', entry.cone) ?? 'mid',
-          diff: Math.abs(mediumC - tempC)
-        };
-      });
+      const candidates = TEMPERATURE_CANDIDATES.map((entry) => ({
+        cone: entry.cone,
+        label: coneLabel(entry.cone),
+        slug: coneSlug(entry.cone),
+        refC: entry.refC,
+        approximate: entry.approximate,
+        band: coneBand('orton', entry.cone) ?? 'top',
+        diff: Math.abs(entry.refC - tempC)
+      }));
       candidates.sort((a, b) => a.diff - b.diff);
       const top = candidates.slice(0, 2);
       const matches = top[1] && top[1].diff <= 15 ? top : top.slice(0, 1);
@@ -241,55 +310,60 @@ interface MasterConeSourceRow {
   cone: string;
   label: string;
   slug: string;
+  group: 'published' | 'high';
   isCommon: boolean;
   isZeroFlip: boolean;
-  isCone15Legacy: boolean;
+  approximate: boolean;
   slowC?: number;
   mediumC?: number;
   fastC?: number;
   large60C?: number;
   large150C?: number;
+  pce150C?: number;
   useKey: string;
 }
 
-const CONE_15_CHART = ORTON.chart.cones.find((entry) => entry.cone === '15')!;
-
-/** Unified 39-row Orton source dataset (022 to 14 from Orton 2016 + cone 15 from Orton's older 150 °C/h chart). */
+/** Orton's current 2016 figures (cones 022 to 14, 38 rows) + Olsen/Beerman/empirical high cones (15 to 42, 26 rows). */
 const MASTER_ORTON_SOURCE: readonly MasterConeSourceRow[] = [
   ...ORTON.published.cones.map((entry) => ({
     cone: entry.cone,
     label: coneLabel(entry.cone),
     slug: coneSlug(entry.cone),
+    group: 'published' as const,
     isCommon: COMMON_CONE_SET.has(entry.cone),
     isZeroFlip: entry.cone === '1',
-    isCone15Legacy: false,
+    approximate: false,
     slowC: entry.selfSupporting[15],
     mediumC: entry.selfSupporting[60],
     fastC: entry.selfSupporting[150],
     large60C: entry.large?.[60],
     large150C: entry.large?.[150],
+    pce150C: undefined,
     useKey: coneUseKey(entry.cone)
   })),
-  {
-    cone: CONE_15_CHART.cone,
-    label: coneLabel(CONE_15_CHART.cone),
-    slug: coneSlug(CONE_15_CHART.cone),
+  ...ORTON.highCones.cones.map((entry) => ({
+    cone: entry.cone,
+    label: coneLabel(entry.cone),
+    slug: coneSlug(entry.cone),
+    group: 'high' as const,
     isCommon: false,
     isZeroFlip: false,
-    isCone15Legacy: true,
+    approximate: Boolean(entry.approximate),
     slowC: undefined,
     mediumC: undefined,
     fastC: undefined,
-    large60C: undefined,
-    large150C: CONE_15_CHART.celsius,
-    useKey: coneUseKey(CONE_15_CHART.cone)
-  }
+    large60C: entry.large?.[60],
+    large150C: entry.large?.[150],
+    pce150C: entry.pce150,
+    useKey: coneUseKey(entry.cone)
+  }))
 ];
 
 /**
- * The cone chart: unified Master Orton Cone Table (022 to 15) right at the top with an integrated live filter/search
- * toolbar, unit & cone-size toggles, SK (JIS R 8101) table, visual 3-cone witness pack diagram, and firing-band bridges
- * into the recipe calculator.
+ * The cone chart: unified Master Orton Cone Table (022 to 42: Orton's current 2016 figures through cone 14, then a visual
+ * break followed by NBS and empirical large/PCE figures from Fred Olsen's The Kiln Book for cones 15 to 42) right at the
+ * top with an integrated live filter/search toolbar, SK (JIS R 8101) table, visual 3-cone witness pack diagram, and
+ * firing-band bridges into the recipe calculator.
  */
 @Component({
   selector: 'gc-cones-page',
@@ -385,7 +459,7 @@ const MASTER_ORTON_SOURCE: readonly MasterConeSourceRow[] = [
           </div>
 
           <button type="button" class="btn btn-light btn-sm cone-print-btn" (click)="printChart()">
-            {{ t('recipe.page.print') }}
+            {{ t('reference.cones.print') }}
           </button>
         </div>
       </div>
@@ -519,26 +593,58 @@ const MASTER_ORTON_SOURCE: readonly MasterConeSourceRow[] = [
                   <th scope="col">{{ t('reference.cones.commonUse') }}</th>
                 </tr>
               </thead>
-              <tbody>
-                @for (row of filteredMasterRows(); track row.cone) {
-                  <tr
-                    [id]="'cone-' + row.slug"
-                    [class.cone-zero-flip]="row.isZeroFlip"
-                    [class.cone-row-match]="row.isExactMatch"
-                  >
-                    <th scope="row">{{ row.label }}</th>
-                    @for (cell of row.cells; track $index) {
-                      <td class="num" [class.cone-col-benchmark]="cell.benchmark">
-                        {{ cell.text }}
-                        @if (cell.legacyLargeTag) {
-                          <span class="cone-cell-tag">{{ t('reference.cones.cone15LargeTag') }}</span>
-                        }
-                      </td>
-                    }
-                    <td class="cone-use-cell">{{ row.useText }}</td>
+              @if (filteredPublishedRows().length) {
+                <tbody>
+                  @for (row of filteredPublishedRows(); track row.cone) {
+                    <tr
+                      [id]="'cone-' + row.slug"
+                      [class.cone-zero-flip]="row.isZeroFlip"
+                      [class.cone-row-match]="row.isExactMatch"
+                    >
+                      <th scope="row">{{ row.label }}</th>
+                      @for (cell of row.cells; track $index) {
+                        <td class="num" [class.cone-col-benchmark]="cell.benchmark">
+                          {{ cell.text }}
+                          @if (cell.tagText) {
+                            <span class="cone-cell-tag">{{ cell.tagText }}</span>
+                          }
+                        </td>
+                      }
+                      <td class="cone-use-cell">{{ row.useText }}</td>
+                    </tr>
+                  }
+                </tbody>
+              }
+              @if (filteredHighRows().length) {
+                <tbody class="cone-high-tbody">
+                  <tr class="cone-high-break">
+                    <th scope="rowgroup" [attr.colspan]="masterColSpan()">
+                      <div class="cone-high-break-inner">
+                        <span class="cone-high-break-title">{{
+                          t('reference.cones.highBreakHeading', { fromCone: '15', toCone: '42' })
+                        }}</span>
+                        <span class="cone-high-break-note">{{
+                          t('reference.cones.highBreakNote', { ortonMax: '14', book: highCones.book })
+                        }}</span>
+                      </div>
+                    </th>
                   </tr>
-                }
-              </tbody>
+                  @for (row of filteredHighRows(); track row.cone) {
+                    <tr [id]="'cone-' + row.slug" class="cone-high-row" [class.cone-row-match]="row.isExactMatch">
+                      <th scope="row">{{ row.label }}</th>
+                      @for (cell of row.cells; track $index) {
+                        <td class="num" [class.cone-col-benchmark]="cell.benchmark">
+                          {{ cell.text }}
+                          @if (cell.tagText) {
+                            <span class="cone-cell-tag">{{ cell.tagText }}</span>
+                          }
+                        </td>
+                      }
+                      <td class="cone-use-cell">{{ row.useText }}</td>
+                    </tr>
+                  }
+                </tbody>
+              }
             </table>
           </div>
           <p class="muted">
@@ -555,7 +661,20 @@ const MASTER_ORTON_SOURCE: readonly MasterConeSourceRow[] = [
             }}
             <a [href]="published.source" rel="noopener">{{ t('reference.cones.publishedSourceLink') }}</a>
           </p>
-          <p>{{ t('reference.cones.above', { list: ortonAbove }) }}</p>
+          <p>
+            {{
+              t('reference.cones.highSource', {
+                fromCone: '15',
+                toCone: '42',
+                book: highCones.book,
+                author: highCones.author,
+                nbs: highCones.primarySource,
+                approxFrom: '38',
+                approxTo: '42',
+                unlistedCone: '21'
+              })
+            }}
+          </p>
 
           <details class="cone-legacy-details no-print">
             <summary>{{ t('reference.cones.legacyToggle', { rate: fastRateText() }) }}</summary>
@@ -880,6 +999,35 @@ const MASTER_ORTON_SOURCE: readonly MasterConeSourceRow[] = [
     .cone-zero-flip td {
       border-top: 2px solid var(--gc-primary);
     }
+    .cone-high-break th {
+      background: var(--gc-surface-2);
+      color: var(--gc-text);
+      border-top: 3px solid var(--gc-primary);
+      border-bottom: 2px solid var(--gc-border);
+      padding: 0.65rem 0.75rem;
+      text-align: start;
+      font-weight: 400;
+    }
+    .cone-high-break-inner {
+      position: sticky;
+      inset-inline-start: 0.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+      max-width: min(48rem, calc(100vw - 4.5rem));
+    }
+    .cone-high-break-title {
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+    .cone-high-break-note {
+      font-size: 0.875rem;
+      line-height: 1.4;
+    }
+    .cone-high-row th[scope='row'] {
+      border-inline-start: 3px solid var(--gc-accent);
+      padding-inline-start: 0.45rem;
+    }
     .cone-sticky-table tbody tr:target th,
     .cone-sticky-table tbody tr:target td,
     .cone-sticky-table tbody tr.cone-row-match th,
@@ -987,8 +1135,10 @@ const MASTER_ORTON_SOURCE: readonly MasterConeSourceRow[] = [
         overflow: visible;
       }
       .cone-sticky-table th[scope='row'],
-      .cone-sticky-table thead th:first-child {
+      .cone-sticky-table thead th:first-child,
+      .cone-high-break-inner {
         position: static;
+        max-width: none;
       }
       .panel {
         box-shadow: none;
@@ -1012,6 +1162,7 @@ export class ConesPage {
   protected readonly translated = this.referenceLanguages.includes(this.language);
   protected readonly orton = ORTON.chart;
   protected readonly published = ORTON.published;
+  protected readonly highCones = ORTON.highCones;
   protected readonly sk = SK;
   protected readonly lastWindowC = LAST_WINDOW_C;
   protected readonly lastWindowF = LAST_WINDOW_F;
@@ -1136,12 +1287,6 @@ export class ConesPage {
     }));
   });
 
-  /** The Orton cones with no temperature: the ones the chart does not reach. */
-  protected readonly ortonAbove = coneChoices('orton')
-    .find((group) => group.group === 'above')!
-    .cones.filter((cone) => !ORTON.chart.cones.some((known) => known.cone === cone))
-    .join(', ');
-
   /** Fahrenheit first for a reader who uses it. */
   protected readonly fahrenheitFirst = computed(() => this.locale.temperature() === 'F');
   /** The reader's cones first: SK for a reader who fires to them. */
@@ -1173,7 +1318,7 @@ export class ConesPage {
   protected readonly masterCaptionText = computed(() =>
     translate('reference.cones.masterCaption', {
       minCone: '022',
-      maxCone: '15',
+      maxCone: '42',
       unit: this.activeUnitCaption()
     })
   );
@@ -1205,6 +1350,11 @@ export class ConesPage {
           key: 'lg150',
           heading: translate('reference.cones.large', { rate: this.formatRateAnHour(150) }),
           benchmark: false
+        },
+        {
+          key: 'pce150',
+          heading: translate('reference.cones.pceColumn', { rate: this.formatRateAnHour(150) }),
+          benchmark: false
         }
       ];
     }
@@ -1227,6 +1377,8 @@ export class ConesPage {
     ];
   });
 
+  protected readonly masterColSpan = computed(() => this.masterColumns().length + 2);
+
   protected readonly parsedLookup = computed(() => resolveConeLookup(this.lookupQuery(), this.fahrenheitFirst()));
 
   protected readonly activeConeChip = computed(() => {
@@ -1234,7 +1386,7 @@ export class ConesPage {
     return res?.kind === 'cone' && COMMON_CONE_SET.has(res.cone) ? res.cone : null;
   });
 
-  /** All 39 Orton rows formatted in the active unit & column mode before row-scope/search filtering. */
+  /** All 64 Orton rows (022..14 Orton 2016 + 15..42 Olsen/Beerman/empirical) formatted in the active unit & column mode. */
   protected readonly allMasterRows = computed(() => {
     const mode = this.unitMode();
     const fFirst = this.fahrenheitFirst();
@@ -1244,26 +1396,58 @@ export class ConesPage {
       lookup?.kind === 'cone' ? [lookup.cone] : lookup?.kind === 'temperature' ? lookup.matches.map((m) => m.cone) : []
     );
 
+    const tagOf = (kind: CellTagKind): string => (kind ? translate(CELL_TAG_KEYS[kind]) : '');
+
     return MASTER_ORTON_SOURCE.map((row) => {
       const useText = translate(row.useKey);
-      const cells = includeLarge
-        ? [
-            { text: formatTemperature(row.slowC, mode, fFirst), benchmark: false, legacyLargeTag: false },
-            { text: formatTemperature(row.mediumC, mode, fFirst), benchmark: true, legacyLargeTag: false },
-            { text: formatTemperature(row.fastC, mode, fFirst), benchmark: false, legacyLargeTag: false },
-            { text: formatTemperature(row.large60C, mode, fFirst), benchmark: false, legacyLargeTag: false },
-            { text: formatTemperature(row.large150C, mode, fFirst), benchmark: false, legacyLargeTag: false }
-          ]
-        : [
-            { text: formatTemperature(row.slowC, mode, fFirst), benchmark: false, legacyLargeTag: false },
-            { text: formatTemperature(row.mediumC, mode, fFirst), benchmark: true, legacyLargeTag: false },
-            {
-              text: formatTemperature(row.isCone15Legacy ? row.large150C : row.fastC, mode, fFirst),
-              benchmark: false,
-              legacyLargeTag: row.isCone15Legacy
-            }
-          ];
-      const haystack = folded([row.cone, row.label, useText, ...cells.map((c) => c.text)].join(' '));
+      let cells: Array<{ text: string; benchmark: boolean; tagText: string }>;
+      if (includeLarge) {
+        cells = [
+          { text: formatTemperature(row.slowC, mode, fFirst), benchmark: false, tagText: '' },
+          { text: formatTemperature(row.mediumC, mode, fFirst), benchmark: true, tagText: '' },
+          { text: formatTemperature(row.fastC, mode, fFirst), benchmark: false, tagText: '' },
+          { text: formatTemperature(row.large60C, mode, fFirst), benchmark: false, tagText: '' },
+          { text: formatTemperature(row.large150C, mode, fFirst), benchmark: false, tagText: '' },
+          {
+            text: formatTemperature(row.pce150C, mode, fFirst, row.approximate),
+            benchmark: false,
+            tagText: row.pce150C !== undefined && row.approximate ? tagOf('empirical') : ''
+          }
+        ];
+      } else if (row.group === 'published') {
+        cells = [
+          { text: formatTemperature(row.slowC, mode, fFirst), benchmark: false, tagText: '' },
+          { text: formatTemperature(row.mediumC, mode, fFirst), benchmark: true, tagText: '' },
+          { text: formatTemperature(row.fastC, mode, fFirst), benchmark: false, tagText: '' }
+        ];
+      } else {
+        const hasLarge60 = row.large60C !== undefined;
+        const hasLarge150 = row.large150C !== undefined;
+        const fastValue = hasLarge150 ? row.large150C : row.pce150C;
+        const fastTag: CellTagKind = hasLarge150 ? 'large' : row.approximate ? 'pceEmpirical' : 'pce';
+        cells = [
+          { text: '–', benchmark: false, tagText: '' },
+          {
+            text: formatTemperature(row.large60C, mode, fFirst),
+            benchmark: true,
+            tagText: hasLarge60 ? tagOf('large') : ''
+          },
+          {
+            text: formatTemperature(fastValue, mode, fFirst, !hasLarge150 && row.approximate),
+            benchmark: false,
+            tagText: fastValue !== undefined ? tagOf(fastTag) : ''
+          }
+        ];
+      }
+      const haystack = folded(
+        [
+          row.cone,
+          row.label,
+          useText,
+          row.group === 'high' ? 'pce empirical nbs olsen' : '',
+          ...cells.map((c) => `${c.text} ${c.tagText}`)
+        ].join(' ')
+      );
       return {
         ...row,
         useText,
@@ -1283,7 +1467,7 @@ export class ConesPage {
     }
     const lookup = this.parsedLookup();
     if (lookup?.kind === 'cone') {
-      // Keep the target cone and its leading-zero counterpart (e.g. 06 vs 6) or witness neighbors visible when typed.
+      // Keep the target cone and its leading-zero counterpart (e.g. 06 vs 6) visible when typed.
       const counterpart = lookup.cone.startsWith('0') ? lookup.cone.slice(1) : '0' + lookup.cone;
       const witnessSet = new Set([lookup.cone, counterpart]);
       return rows.filter((row) => witnessSet.has(row.cone));
@@ -1292,7 +1476,7 @@ export class ConesPage {
       const matched = new Set(lookup.matches.map((m) => m.cone));
       return rows.filter((row) => {
         if (matched.has(row.cone)) return true;
-        const refC = row.mediumC ?? row.large150C;
+        const refC = row.mediumC ?? row.large60C ?? row.pce150C;
         return refC !== undefined && Math.abs(refC - lookup.tempC) <= 30;
       });
     }
@@ -1302,6 +1486,12 @@ export class ConesPage {
     const words = folded(raw).split(/\s+/).filter(Boolean);
     return rows.filter((row) => words.every((w) => row.haystack.includes(w)));
   });
+
+  protected readonly filteredPublishedRows = computed(() =>
+    this.filteredMasterRows().filter((row) => row.group === 'published')
+  );
+
+  protected readonly filteredHighRows = computed(() => this.filteredMasterRows().filter((row) => row.group === 'high'));
 
   protected readonly singleTableScaleHeadings = computed(() => {
     const mode = this.unitMode();
@@ -1356,6 +1546,17 @@ export class ConesPage {
     const res = this.parsedLookup();
     if (!res) return null;
     if (res.kind === 'cone') {
+      const ratesText = res.isHighEmpirical
+        ? translate('reference.cones.lookupHighRates', {
+            medium: formatTemperature(res.large60, mode, fFirst),
+            fast: formatTemperature(res.large150, mode, fFirst),
+            pce: formatTemperature(res.pce150, mode, fFirst, Boolean(res.approximate))
+          })
+        : translate('reference.cones.lookupRates', {
+            slow: formatTemperature(res.slow, mode, fFirst),
+            medium: formatTemperature(res.medium, mode, fFirst),
+            fast: formatTemperature(res.fast, mode, fFirst)
+          });
       return {
         kind: 'cone' as const,
         cone: res.cone,
@@ -1363,14 +1564,10 @@ export class ConesPage {
         slug: res.slug,
         band: res.band,
         bandName: translate(BAND_LABELS[res.band]),
-        ratesText: translate('reference.cones.lookupRates', {
-          slow: formatTemperature(res.slow, mode, fFirst),
-          medium: formatTemperature(res.medium, mode, fFirst),
-          fast: formatTemperature(res.fast, mode, fFirst)
-        }),
+        ratesText,
         witnessText: translate('reference.cones.witnessPack', res.witness),
         largeText:
-          res.chart150 !== undefined
+          !res.isHighEmpirical && res.chart150 !== undefined
             ? translate('reference.cones.lookupLarge', {
                 rate: this.fastRateText(),
                 temp: formatTemperature(res.chart150, mode, fFirst)
@@ -1397,7 +1594,7 @@ export class ConesPage {
         matches: res.matches.map((match) => ({
           ...match,
           bandName: translate(BAND_LABELS[match.band]),
-          tempText: formatTemperature(match.mediumC, mode, fFirst)
+          tempText: formatTemperature(match.refC, mode, fFirst, match.approximate)
         }))
       };
     }
@@ -1410,7 +1607,7 @@ export class ConesPage {
       params: {
         query: res.query,
         minCone: '022',
-        maxCone: '15',
+        maxCone: '42',
         minC: MIN_LOOKUP_C,
         maxC: MAX_LOOKUP_C,
         minF: Math.round(fahrenheit(MIN_LOOKUP_C)),
@@ -1517,7 +1714,12 @@ export class ConesPage {
             '°C/h',
             '°F/h'
           ],
-          citation: [ORTON.published.source, ORTON.chart.source, SK.standardUrl]
+          citation: [
+            ORTON.published.source,
+            `${ORTON.highCones.author}, ${ORTON.highCones.book} (${ORTON.highCones.primarySource})`,
+            ORTON.chart.source,
+            SK.standardUrl
+          ]
         }
       }
     );

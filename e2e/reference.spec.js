@@ -177,7 +177,10 @@ test.describe('with JavaScript off', () => {
     const sk = page.locator('#sk ~ .guide-table-scroll');
     await expect(sk.locator('tbody tr').first()).toContainText('600');
     await expect(sk.locator('caption')).toContainText('JIS R 8101');
-    await expect(page.locator('main')).toContainText('Orton publishes no temperature for them');
+    const fortyTwo = orton.locator('tbody tr', { has: page.getByRole('rowheader', { name: '42', exact: true }) });
+    await expect(fortyTwo).toContainText('2015');
+    await expect(fortyTwo).toContainText('3659');
+    await expect(page.locator('main')).toContainText('The Kiln Book, Table A-11');
   });
 });
 
@@ -272,23 +275,28 @@ test.describe('the cone chart', () => {
     await expect(page.locator('nav.more-guides a[href="/materials"]')).toBeVisible();
   });
 
-  test('shows the unified Master Orton Table at the top and filters rows, units and cone sizes interactively', async ({
+  test('shows the unified Master Orton Table (022 to 42) with visual break after cone 14 and filters interactively', async ({
     page
   }) => {
     await page.goto('/cones');
     await appStarted(page);
-    const ortonRows = page.locator('#orton ~ .guide-table-scroll').first().locator('tbody tr');
-    await expect(ortonRows).toHaveCount(39);
+    const ortonTable = page.locator('#orton ~ .guide-table-scroll').first();
+    const ortonRows = ortonTable.locator('tbody tr[id^="cone-"]');
+    await expect(ortonRows).toHaveCount(64);
+    await expect(ortonTable.locator('.cone-high-break')).toContainText('Cones 15 to 42');
 
-    // Filter to Common cones, then switch to single-unit °F mode.
+    // Filter to Common cones hides the 15-42 high-cone section, then switch to single-unit °F mode.
     await page.getByRole('button', { name: 'Common cones', exact: true }).click();
     await expect(ortonRows).toHaveCount(10);
+    await expect(ortonTable.locator('.cone-high-break')).toHaveCount(0);
     await page.getByRole('button', { name: '°F', exact: true }).click();
     await expect(page.locator('#cone-6 td.cone-col-benchmark')).toHaveText('2232 °F');
 
-    // Live text search filters by typical use ("bisque") and cone lookup shows the 3-cone witness pack.
+    // Live text search filters by typical use ("bisque") and cone lookup works up to empirical cone 42.
     await page.locator('#cone-lookup-input').fill('bisque');
     await expect(ortonRows).toHaveCount(3);
+    await page.locator('#cone-lookup-input').fill('42');
+    await expect(page.locator('.cone-lookup-result')).toContainText('≈ 3659 °F');
     await page.locator('#cone-lookup-input').fill('^6');
     await expect(page.locator('.cone-lookup-result')).toContainText('Witness pack: guide 5 · target 6 · guard 7');
     await expect(page.locator('svg.cone-pack-svg')).toBeVisible();

@@ -135,4 +135,43 @@ describe('Orton cones', () => {
       expect(ORTON.chart.cones.find((c) => c.cone === cone)?.celsius, cone).to.equal(celsius);
     }
   });
+
+  it('should give high-temperature and PCE figures from 15 to 42 (Fred Olsen, The Kiln Book, Table A-11), with 38–42 marked approximate', () => {
+    expect(ORTON.highCones).to.include({
+      book: 'The Kiln Book, Table A-11',
+      author: 'Fred Olsen',
+      status: 'secondary'
+    });
+    expect(ORTON.highCones.cones).to.have.length(26);
+    expect(ORTON.highCones.cones[0]).to.deep.equal({
+      cone: '15',
+      large: { 60: 1424, 150: 1431 },
+      pce150: 1430
+    });
+    expect(ORTON.highCones.cones.find((c) => c.cone === '31.5')).to.deep.equal({
+      cone: '31.5',
+      pce150: 1699
+    });
+    expect(ORTON.highCones.cones.find((c) => c.cone === '36')).to.deep.equal({
+      cone: '36',
+      large: { 60: 1798, 150: 1796 },
+      pce150: 1804
+    });
+    expect(ORTON.highCones.cones.at(-1)).to.deep.equal({
+      cone: '42',
+      pce150: 2015,
+      approximate: true
+    });
+    expect(ORTON.highCones.cones.filter((c) => c.approximate).map((c) => c.cone)).to.eql([
+      '38',
+      '39',
+      '40',
+      '41',
+      '42'
+    ]);
+    // PCE 150 °C/h rises monotonically across all 26 high cones from 1430 °C (15) to 2015 °C (42).
+    ORTON.highCones.cones.forEach((cone, idx) => {
+      if (idx > 0) expect(cone.pce150, cone.cone).to.be.above(ORTON.highCones.cones[idx - 1]!.pce150);
+    });
+  });
 });
