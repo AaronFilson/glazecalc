@@ -2,11 +2,51 @@
 
 Written 2026-12-14; revised the same day after review.
 
-**Status (2026-12-14):** step 0, the region data fix, is committed on `fix-clay-regions` (a187d74e). Steps 1–3
-are done on `clay-labels-i18n`, built on that fix: the code, the English (58 new messages), the tests, the
-clay completeness check, and the process files. Not pushed. Next is step 4, translating the 58 messages into
-the 104 languages by the normal process. Until then `npm run check:i18n` fails on purpose: each language
-lacks those 58.
+**Status (2026-12-15):** step 0, the region data fix, is PR #258 (`fix-clay-regions`). Steps 1–4 are done on
+`clay-labels-i18n`, built on that fix, and not pushed: the code and English (5ebb64a9), and the 58 messages in the
+104 languages by the normal process. They were translated (45 agent groups, from `make-delta-prompts.js clay`),
+reviewed by other agents (`--review 5ebb64a9`, 45 groups), and made consistent across each language's files (26
+groups). The 303 safety-tagged entries that changed (mostly material notes, in 97 languages) were back-translated
+blind and compared with the English. The comparison found nothing this work had made wrong, but for one Sindhi
+lead-frit note, and fixed about 35 older errors it came across. Among them: a Sindhi cleaning line whose "rather
+than an abrasive cleaner" read "or else", Tigrinya "nausea" written "commotion", nine Italian notes with "a little"
+for "some", and Digitalfire's barium carbonate quote in safe-mixing, which read "do not mix it with sugar" (or "table
+salt/sugar") in 16 languages instead of "do not mistake it for sugar". The fixed lines were back-translated again.
+`npm run check:i18n`, Tier 0 and Tier 2 are clean, Tier 1's 110 new suspects were triaged (108 allowlisted, 2
+typos fixed), and the server and client suites pass. Tier 3 (cross-model, run by the owner) is still to do. Step 5
+(full gates, PR) waits on #258.
+
+What the process should take from this run: a consistency pass that adds words to a `meta.*` description must
+keep it to 160 code points (eight went over); and a spec that calls `translate()` must make its own TranslocoService
+(`clay-labels.spec.ts` read whatever an earlier spec in the worker had loaded).
+
+What step 4 left open, for the owner:
+
+- **English:** the clay guide's fit-test item 2 calls IWCT "Ice-Water-to-Boiling-Water"; the catalog and Digitalfire
+  say 300 °F to ice water. Each language's guide copies it, and its line was left until the English is fixed.
+  `fitTests.iwct` shows 300 °F whatever the reader's scale. "Kyanite, pyrophyllite or refractory" reads better as
+  "…or other refractory" (the catalog's label). `materialSheet.density` says "Dry specific gravity" where
+  `sheet.density` says "Density of the solids" for the same field.
+- **The clay safety text** (`recipeFit.warn*`, `info.highIronWarning`, `info.missingCone6`) was not changed; its pass
+  is later and lower priority. Found for it: "strong ventilation" softened to "good" in many languages (nl, fr, pl,
+  sk, ru, uk, be, ja, ko, zh-Hans, zh-Hant, th), crazed worded unlike the fit result (hy, az, sq, uz, tg, ar, he,
+  bs), and single slips (pl adds "always"; ga "Cré dorcha"; ms "dark-iron or manganese body"; rw "cold" for
+  moisture; lg, ti "drinking ware" for functional ware; zh "become brittle" for weaken).
+- **Owner's choices:** Maltese and Sinhala "clay body" (settled the glossary's way in mt, the clay file's way in si;
+  either can be reversed); Assamese loanwords in Assamese or Latin script, and "." or "।"; Bambara "slip" or
+  "bɔgɔji"; Tigrinya ክለይ or ክሌይ; Croatian flameware "Vatrostalno posuđe" (the refractory word); the Malayalam
+  style sheet's "recommended range" row against its own range rule.
+- **Native checks:** Fula's boil word (now the glossary's "ndiyam wulɗam"; ɓuuɓ- read as cool); the Hausa mould word
+  (kalibi); the Latvian and Turkmen flameware labels (changed off the refractory word); Turkmen "çarh" for the
+  wheel; the terms each translator marked "check" in its style sheet's "Clay labels (2026-12)" section.
+- **Native checks on the barium carbonate quote** (safe-mixing, "do not mistake it for sugar", rewritten in 14
+  languages): ak, ff, bm, lg and ki; on the same line, Luganda's "label every cup" (container), Kikuyu's "beating
+  coffee" and Fula's "every item of equipment" are older. Also older and unchecked: Lingala "kofukama" (kneel) for
+  expansion, the Yoruba knife word for bladed kyanite, Tigrinya ንጹር ("clear") for "pure" in about ten records.
+- **Found outside this pass:** Filipino "nireklamo" (complained about) for reclaim, in 7 clay keys and the clay
+  guide; the Czech clay guide's "donutí vzbouchnout"; the Hausa reference note's "mara gubar" for lead-free;
+  Shahmukhi Punjabi records still half English; in the English home-safety guide, "a spare bowl that will be used up"
+  is unclear.
 
 Changes from the first draft, found while building:
 
