@@ -122,7 +122,7 @@ Mfuturo a ɛsi fam, apono ne ntadeɛ so san kɔ mframa mu berɛ biara a wɔha no
 ### Ntadeɛ, aduane ne nsa
 
 - **Hyɛ adwuma-bea ntadeɛ nko ara** a ɛyɛ ntoma a wɔanwene no den a ɛnkyere mfuturo, na horo wɔn mpɛn pii (Utah kyerɛ nnawɔtwe biara), soronko firi ntadeɛ foforɔ horo ho. HSE hyɛ no nso sɛ ntadeɛ a mfuturo wɔ so kɔ so de wo to mu wɔ adwuma no awieeɛ akyi, enti yɛkamfo sɛ sesa ansa na woakɔ fie no fã a aka mu.
-- **Nnidi, nnom anaa nnom sigaret wɔ adwuma-bea hɔ.** Sɛdeɛ Digitalfire ka no, “ɛnsɛ sɛ obi fra barium carbonate ne asikre bere a ɔreyɛ kɔfe”. Twerɛ din to kora-bea biara so.
+- **Nnidi, nnom anaa nnom sigaret wɔ adwuma-bea hɔ.** Sɛdeɛ Digitalfire ka no, “ɛnsɛ sɛ obi susu sɛ barium carbonate yɛ asikre bere a ɔreyɛ kɔfe”. Twerɛ din to kora-bea biara so.
 - **Hohoro wo nsa** ansa na woadidi, anom, anom sigaret anaa akɔ tiafi, na tew w’awerɛw ase. Fa nsuo hyew kakra ne samina bɔkɔɔ di dwuma mmom kyɛn adeɛ a ɛtwerew honam.
 
 Ma mfuturo ne nneɛma kora wɔ akyiri firi mmɔfra ne afie-mmoa ho, hwɛ [Mma w’abusua awuduro](/guides/home-safety).

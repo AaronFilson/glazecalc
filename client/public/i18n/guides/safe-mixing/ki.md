@@ -122,7 +122,7 @@ Rũkũngũ rũrĩa rũikaraga thĩ, metha-inĩ na nguo-inĩ rũcokaga rĩera-in�
 ### Nguo, irio na moko
 
 - **Ĩhumbe nguo cia nyũmba ya wĩra tu** cia tama ĩtumanĩtwo hakuhĩ ĩrĩa ĩtategaga rũkũngũ, na ũcithambie kaingĩ (Utah ĩtaaraga o kiumia), mwanya na nguo iria ingĩ. HSE yonania atĩ nguo irĩ na rũkũngũ ithiaga na mbere gũkũhutĩria thutha wa wĩra gũthira, kwoguo tũrataara kũgarũra mbere ya gũthiĩ mũciĩ-inĩ thĩinĩ.
-- **Gũtirĩ kũrĩa, kũnyua kana kũnyua thigara nyũmba-inĩ ya wĩra.** O ta ũrĩa Digitalfire ĩkĩgaga, "mũndũ ndagĩrĩirwo gũtukanĩria barium carbonate na cukari ya metha rĩrĩa arahũũra kahũa". Andĩka kabandi igũrũ rĩa o mũkebe.
+- **Gũtirĩ kũrĩa, kũnyua kana kũnyua thigara nyũmba-inĩ ya wĩra.** O ta ũrĩa Digitalfire ĩkĩgaga, "mũndũ ndagĩrĩirwo gwĩciria atĩ barium carbonate nĩ cukari ya metha rĩrĩa arahũũra kahũa". Andĩka kabandi igũrũ rĩa o mũkebe.
 - **Thamba moko** mbere ya kũrĩa, kũnyua, kũnyua thigara kana kũhũthĩra kĩoro, na ũtherie rungu wa ngwara ciaku. Hũthĩra maĩ marĩ na ũrugarĩ na thabuni hũthũ handũ ha kĩndũ gĩa gũthambia kĩrũmũ.
 
 Kũrĩ kũiga rũkũngũ na indo kũraiha na ciana na nyamũ cia mũciĩ, rora [Ndũkahe famĩrĩ yaku thumu](/guides/home-safety).

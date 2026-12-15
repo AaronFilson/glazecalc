@@ -265,6 +265,7 @@ sericit
 Seriya
 Servicio
 shown
+sigillata
 silicatic
 silicatică
 silicatice

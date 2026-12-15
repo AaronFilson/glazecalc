@@ -332,6 +332,7 @@ id
 ileriki
 İLİR
 Ilık
+ilmenit
 İmalathanesi’nde
 Imerys’in
 imkânsız
@@ -757,6 +758,7 @@ taşçini
 tedarikçinizinkiyle
 termokuplu
 termokuplun
+Terra
 testlerinizin
 tezgâhı
 tezgâhlara

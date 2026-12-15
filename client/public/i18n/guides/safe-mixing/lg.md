@@ -122,7 +122,7 @@ Enfuufu etebenkera wansi, ku mmeeza ne ku ngoye edda mu mpewo buli lw’ekwatibw
 ### Engoye, emmere n’engalo
 
 - **Yambala engoye z’ekikolero zokka** ez’engoye ezirukiddwa obukwafu ezitakwata nfuufu, era ozoze bulijjo (Utah eteeseza buli wiiki), zawukane n’engoye endala. HSE eraga nti engoye ezirimu enfuufu zisigala zikwolekereza ng’omulimu guwedde, kale tukusembera okukyusa nga tonnayingira mu nnyumba yonna esigadde.
-- **Tewali kulya, kunywa oba okunywa sigala mu kikolero.** Nga Digitalfire bw’ekiteeka, “omuntu tateekwa kutabulatabula barium carbonate ne ssukaali w’oku mmeeza ng’ategeka kaawa”. Lamba buli kikopo.
+- **Tewali kulya, kunywa oba okunywa sigala mu kikolero.** Nga Digitalfire bw’ekiteeka, “omuntu tateekwa kulowooza nti barium carbonate ye ssukaali w’oku mmeeza ng’ategeka kaawa”. Lamba buli kikopo.
 - **Naaba engalo zo** nga tonnalya, kunywa, kunywa sigala oba okukozesa kaabuyonjo, era oyonje wansi w’enjala zo. Kozesa amazzi agabuguma ne ssabbuuni omugonvu okusinga ekisenda ekigumu.
 
 Ku kukuuma enfuufu n’ebikozesebwa ewala n’abaana n’ebisolo by’awaka, laba [Towa maka go butwa](/guides/home-safety).

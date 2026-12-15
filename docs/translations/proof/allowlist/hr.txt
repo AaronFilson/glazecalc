@@ -511,6 +511,7 @@ tekućijom
 temmoku
 temp
 termoelementa
+Terra
 theme
 tiksotropije
 tiksotropiju

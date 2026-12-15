@@ -1282,3 +1282,8 @@ kaolinita
 kalcita
 kaolinitna
 Kaolinitna
+
+## Part E: clay labels, Tier 1 triage (checked valid)
+Livenje
+oljuštila
+Terra

@@ -209,6 +209,7 @@ kontosidan
 kontrollkäglan
 kontrolu
 Kwalis
+Kyanit
 Labor
 läckare
 läderhårt
@@ -358,6 +359,8 @@ skills
 skröjad
 skröjbränns
 skröjet
+slickerns
+slickrar
 soak
 Song
 specific
@@ -379,6 +382,7 @@ tareras
 target
 temmoku
 temperature
+Terra
 to
 Torrmalen
 träaskor

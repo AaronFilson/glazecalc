@@ -122,7 +122,7 @@ Miverina eny amin’ny rivotra isaky ny voakitika ny vovoka mipetraka eo amin’
 ### Akanjo, sakafo ary tanana
 
 - **Manaova akanjo natokana ho an’ny atrikasa ihany** vita amin’ny lamba voatenona mafy tsy mitazona vovoka, ary sasao matetika (manolotra isan-kerinandro ny Utah), mitokana amin’ny lamba hafa. Manamarika ny HSE fa mbola mampiparitaka aminao ny akanjo feno vovoka rehefa vita ny asa, ka manoro hevitra izahay hanova akanjo alohan’ny hidirana ao amin’ny sisa amin’ny trano.
-- **Tsy misy fihinanana, fisotroana na fifohana sigara ao amin’ny atrikasa.** Araka ny filazan’ny Digitalfire, "tsy tokony hafangaro amin’ny siramamy fihinana ny karibônetran’ny bariôma rehefa manomana kafe". Asio marika ny fitoerana rehetra.
+- **Tsy misy fihinanana, fisotroana na fifohana sigara ao amin’ny atrikasa.** Araka ny filazan’ny Digitalfire, "tsy tokony hoheverina ho siramamy fihinana ny karibônetran’ny bariôma rehefa manomana kafe". Asio marika ny fitoerana rehetra.
 - **Sasao ny tananao** alohan’ny hisakafoana, hisotroana, hifohana sigara na hampiasana kabone, ary diovy ao ambanin’ny hohonao. Mampiasà rano matimaty sy savony malefaka fa tsy mpanadio mikiky.
 
 Ho an’ny fitazonana ny vovoka sy ny akora lavitra ny ankizy sy biby fiompy, jereo ny [Aza manome poizina ny fianakavianao](/guides/home-safety).

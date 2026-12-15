@@ -732,6 +732,7 @@ Model
 módosíthatja
 módosíthatók
 mogusára
+molochit
 Mongo
 Monthly
 mosására
@@ -922,6 +923,7 @@ réztürkiz
 rizshéjhamu
 rögzítése
 rögzítheti
+ról
 ről
 Ron
 rövidítése

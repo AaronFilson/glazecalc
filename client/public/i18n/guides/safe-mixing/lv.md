@@ -122,7 +122,7 @@ Putekļi, kas nosēžas uz grīdas, darbgaldiem un apģērba, katru reizi, kad t
 ### Apģērbs, ēdiens un rokas
 
 - **Valkājiet drēbes, ko lietojat tikai darbnīcā,** no blīvi austa auduma, kurā neuzkrājas putekļi, un mazgājiet tās bieži (Jūtas Universitāte iesaka reizi nedēļā), atsevišķi no pārējās veļas. HSE norāda, ka putekļains apģērbs turpina jūs pakļaut putekļu iedarbībai arī pēc darba beigām, tāpēc iesakām pārģērbties, pirms ejat uz pārējām mājas telpām.
-- **Darbnīcā neēdiet, nedzeriet un nesmēķējiet.** Kā raksta Digitalfire, “gatavojot kafiju, nevajadzētu sajaukt bārija karbonātu ar galda cukuru”. Katram traukam uzlīmējiet etiķeti.
+- **Darbnīcā neēdiet, nedzeriet un nesmēķējiet.** Kā raksta Digitalfire, “gatavojot kafiju, nevajadzētu noturēt bārija karbonātu par galda cukuru”. Katram traukam uzlīmējiet etiķeti.
 - **Nomazgājiet rokas** pirms ēšanas, dzeršanas, smēķēšanas vai tualetes apmeklējuma un iztīriet zem nagiem. Lietojiet siltu ūdeni un maigas ziepes, nevis abrazīvu tīrīšanas līdzekli.
 
 Kā pasargāt bērnus un mājdzīvniekus no putekļiem un izejvielām, skatiet ceļvedī [Nesaindējiet savu ģimeni](/guides/home-safety).

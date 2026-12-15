@@ -389,3 +389,6 @@ West
 несагнутым
 Петаліт
 Стронцыяніт
+
+## Part D: clay labels, Tier 1 triage (checked valid)
+Тэра

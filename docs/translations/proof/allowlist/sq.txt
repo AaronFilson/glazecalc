@@ -91,7 +91,9 @@ Dubliko
 Dublikoni
 Dyll
 Earth
+Ekstrudim
 ekstrudimi
+ekstrudohet
 Email
 emaile
 emailet
@@ -407,8 +409,10 @@ Suvo
 Suwa
 system
 Takane
+Terra
 terrakota
 Terrakota
+terrakote
 Terrakotë
 testuara
 thajeni

@@ -308,6 +308,7 @@ Tállate
 temmoku
 temp
 temperature
+Terra
 theme
 token
 tokens

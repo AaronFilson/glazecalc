@@ -122,7 +122,7 @@ Mbulndi jooɗotoondi e leydi, taabaaji e comci ina rutta e henndu kala sahaa mo 
 ### Comci, ñaamdu e juuɗe
 
 - **Ɓoorno comci atelie tan** baɗaaɗi e comcol peewnaangol tiiɗngol ngal nanngataa mbulndi, ndeen lootaa ɗi ko heewi (Utah ina wasiyoo yontere kala), ceertuɗi e comci goɗɗi. HSE ina winnda wonde comci jogiiɗi mbulndi ina njokki waɗde ma e mbulndi caggal nde golle ɗee ngasii, ko noon min mbasiyoo waylude comci ko adii nde naatataa e heddiiɗo galle oo.
-- **Alaa ñaamde, yarde walla yarde simme e atelie oo.** No Digitalfire waɗirta ɗum nii, “neɗɗo fotaani jiiɓde carbonate de baryum e suukara taabal tuma nde feewnata kafe”. Maandu kala kaɓirgal.
+- **Alaa ñaamde, yarde walla yarde simme e atelie oo.** No Digitalfire waɗirta ɗum nii, “neɗɗo fotaani miijaade wonde carbonate de baryum ko suukara taabal tuma nde feewnata kafe”. Maandu kala kaɓirgal.
 - **Loot juuɗe maa** ko adii ñaamde, yarde, yarde simme walla yahde toodee, ndeen laaɓnaa les peɗeele maa. Huutoro ndiyam ngulɗam seeɗa e saabunde neewnde ko ɓuri laaɓnoowo ŋaañoowo (abrasif).
 
 Ngam daɗndude mbulndi e kuutorɗe e sukaaɓe e daabaaji galle, yiy [Hoto tooke ɓesngu maa](/guides/home-safety).

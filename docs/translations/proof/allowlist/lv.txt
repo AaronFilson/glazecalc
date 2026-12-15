@@ -331,6 +331,8 @@ dzēstu
 dzīvojamo
 ĒJĀS
 eksportēšanas
+ekstrudēšanas
+ekstrudēti
 ekvivalentmasu
 elpošanai
 elpošanas
@@ -617,6 +619,7 @@ izstrādāta
 izstrādātajā
 Izteikta
 iztulkota
+izturējušo
 izturēšanas
 izturēšanu
 Iztvaicēšanas
@@ -687,6 +690,7 @@ Kausēta
 kausētas
 kausētu
 khar
+Kianīts
 kilns
 klasificēta
 klasificētas
@@ -911,6 +915,7 @@ neizbēgamas
 neizkristu
 Neizmantoto
 neizmantotu
+neizturējušo
 neizvēlēta
 neizžūtu
 nekaitētu

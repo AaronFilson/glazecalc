@@ -205,6 +205,7 @@ Kašan
 katira
 Katō
 khar
+Kianit
 kianita
 kilns
 klicatelj
@@ -449,6 +450,7 @@ tečenje
 temmoku
 temp
 terakotni
+Terra
 theme
 Thôna
 tiksotropije

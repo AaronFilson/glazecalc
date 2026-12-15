@@ -1436,3 +1436,6 @@ West
 კაჟმიწა
 მინიუმი
 ფთორიდი
+
+## Part D: clay labels, Tier 1 triage (checked valid)
+ტერა

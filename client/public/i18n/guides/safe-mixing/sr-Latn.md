@@ -122,7 +122,7 @@ Prašina koja se slegne na podove, radne stolove i odeću vraća se u vazduh sva
 ### Odeća, hrana i ruke
 
 - **Nosite odeću samo za atelje** od gusto tkane tkanine koja ne zadržava prašinu i perite je često (Juta predlaže jednom nedeljno), odvojeno od ostalog veša. HSE napominje da prašnjava odeća nastavlja da vas izlaže prašini i posle završenog posla, zato predlažemo da se presvučete pre nego što uđete u ostatak kuće.
-- **Bez jela, pića i pušenja u ateljeu.** Kako kaže Digitalfire, „ne treba pomešati barijum-karbonat sa šećerom dok pravite kafu“. Označite svaku posudu.
+- **Bez jela, pića i pušenja u ateljeu.** Kako kaže Digitalfire, „ne treba pobrkati barijum-karbonat sa kuhinjskim šećerom pri pripremi kafe“. Označite svaku posudu.
 - **Operite ruke** pre jela, pića, pušenja ili odlaska u toalet i očistite ispod noktiju. Koristite toplu vodu i blagi sapun umesto abrazivnog sredstva za pranje.
 
 O držanju prašine i materijala dalje od dece i kućnih ljubimaca pogledajte [Ne otrujte svoju porodicu](/guides/home-safety).

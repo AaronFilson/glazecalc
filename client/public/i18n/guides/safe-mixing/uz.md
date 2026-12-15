@@ -122,7 +122,7 @@ Pollar, stollar va kiyimlarga oʻtiradigan chang har safar qoʻzgʻatilganda yan
 ### Kiyim, ovqat va qoʻllar
 
 - Changni ushlab qolmaydigan zich toʻqilgan matodan tikilgan **faqat ustaxona uchun kiyim kiying** va ularni boshqa kirlardan alohida, tez-tez (Yuta haftada bir marta deydi) yuving. HSE changli kiyim ish tugagandan keyin ham ta’sir koʻrsatishda davom etishini qayd etadi, shuning uchun uyning qolgan qismiga kirishdan oldin kiyimni almashtirishni tavsiya qilamiz.
-- **Ustaxonada ovqatlanmang, ichmang va chekmang.** Digitalfire ta’biri bilan aytganda, «kofe tayyorlayotganda bariy karbonatni osh tuzi/shakar bilan adashtirib yubormaslik kerak». Har bir idishga yorliq yopishtiring.
+- **Ustaxonada ovqatlanmang, ichmang va chekmang.** Digitalfire ta’biri bilan aytganda, «kofe tayyorlayotganda bariy karbonatni shakar bilan adashtirib yubormaslik kerak». Har bir idishga yorliq yopishtiring.
 - Ovqatlanishdan, ichishdan, chekishdan yoki hojatxonadan foydalanishdan oldin **qoʻlingizni yuving** va tirnoqlaringiz ostini tozalang. Qattiq qiruvchi tozalagich oʻrniga iliq suv va yumshoq sovun ishlating.
 
 Chang va materiallarni bolalar hamda uy hayvonlaridan uzoq tutish uchun [Oilangizni zaharlamang](/guides/home-safety) qoʻllanmasiga qarang.

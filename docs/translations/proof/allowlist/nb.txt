@@ -18,6 +18,7 @@ brennkurvene
 brennloggen
 brennloggene
 begitningen
+begitnings
 brennstøtter
 bøyesiden
 fargelegemer
@@ -94,6 +95,7 @@ treasken
 treasker
 tungtløselige
 tørrmalt
+Tørrstoffenes
 ubrente
 ukalsinerte
 umodifisert
@@ -110,6 +112,7 @@ veiestasjon
 albitt
 anortitt
 hematitt
+Kyanitt
 magnesitt
 muskovitt
 pegmatitt

@@ -122,7 +122,7 @@ Buguri min bɛ sigi duguma, tabaliw ani finiw kan bɛ kɔsegi fiɲɛ kɔnɔ siɲ
 ### Finiw, dumuni ni bolow
 
 - **Baarakɛyɔrɔ-dɔrɔn finiw don** fini dannen surun na min tɛ buguri mina, ani k’u ko tuma caman (Utah bɛ dɔgɔkun o dɔgɔkun laadili), danfaralen na fini-koli tɔ la. HSE b’a taamasiɲɛ kɛ ko fini bugurimaw bɛ to k’i bila kunbɛn na baara bannen kɔ, o la an b’a laadili ka falen sani i ka taa so tɔ kɔnɔ.
-- **Dumuni, minni walima sigarɛti-minni tɛ baarakɛyɔrɔ kɔnɔ.** I n’a fɔ Digitalfire b’a bila cogo min na, "mɔgɔ man kan ka barium carbonate ni tabali sukɔrɔ ɲagami ni a bɛ kafe labɛn". Taamasiɲɛ kɛ maralan bɛɛ kan.
+- **Dumuni, minni walima sigarɛti-minni tɛ baarakɛyɔrɔ kɔnɔ.** I n’a fɔ Digitalfire b’a bila cogo min na, "mɔgɔ man kan ka miiri ko barium carbonate ye tabali sukɔrɔ ye ni a bɛ kafe labɛn". Taamasiɲɛ kɛ maralan bɛɛ kan.
 - **I bolow ko** sani i ka dumuni kɛ, ka min, ka sigarɛti min walima ka taa ɲɛgɛn na, ani ka sɔniw kɔrɔ saniyali kɛ. Ji sumalen-kalaman ni safunɛ nɔgɔman kɛ sanni ka gɛrɛntɛli saniyalan kɛ.
 
 Buguri ni baarakɛminɛnw marali ko la kɛnɛma denmisɛnw ni baganw la, [I kana i ka denbaya baga](/guides/home-safety) lajɛ.

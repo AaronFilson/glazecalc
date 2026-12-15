@@ -1216,3 +1216,8 @@ West
 Хадгалахыг
 харьцахыг
 Корунд
+
+# --- Part E: clay labels, Tier 1 triage (checked valid) ---
+муруйлтын
+Хэвэнд
+Ширхэгийн
