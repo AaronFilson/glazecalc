@@ -104,6 +104,46 @@ describe('GcClayPicker', () => {
     expect(host.querySelector('select.clay-picker-region')).toBeNull();
   });
 
+  it("puts clays sold in the reader's region first: Britain by GB, and an EU member's clays sold across the EU", async () => {
+    vi.spyOn(TestBed.inject(LocaleService), 'region').mockReturnValue('GB');
+    const valentine = clayBySlug('valentine-v9a-stoneware')!;
+    const witgert = clayBySlug('witgert-nr-11')!;
+    const laguna = STANDARD_CLAYS.find((clay) => clay.name === 'Laguna B-Mix 5 (WC-401)')!;
+
+    const fixture = TestBed.createComponent(GcClayPicker);
+    fixture.componentRef.setInput('standardClays', [valentine, witgert, laguna]);
+    await fixture.whenStable();
+
+    const host = fixture.nativeElement as HTMLElement;
+    const group = (heading: string) =>
+      [...host.querySelectorAll('.clay-picker-group')]
+        .find((el) => el.querySelector('.clay-picker-group-head')?.textContent?.trim() === heading)
+        ?.querySelectorAll('.clay-picker-name');
+    const namesIn = (heading: string) => [...(group(heading) ?? [])].map((el) => el.textContent?.trim());
+
+    expect(namesIn('Popular in your region')).toEqual([valentine.name]);
+
+    // France is in the EU: Witgert is sold across it (DE, AT, CH, NL, BE and EU).
+    fixture.componentRef.setInput('preferredRegion', 'fr');
+    await fixture.whenStable();
+    expect(namesIn('Popular in your region')).toEqual([witgert.name]);
+
+    // The region filter finds the same clays.
+    fixture.componentRef.setInput('preferredRegion', null);
+    fixture.componentRef.setInput('standardClays', [...STANDARD_CLAYS]);
+    fixture.componentRef.setInput('cap', 300);
+    await fixture.whenStable();
+    const regionSelect = host.querySelector<HTMLSelectElement>('select.clay-picker-region')!;
+    expect([...regionSelect.options].map((o) => o.value)).toContain('GB');
+    expect([...regionSelect.options].map((o) => o.value)).not.toContain('UK');
+    regionSelect.value = 'GB';
+    regionSelect.dispatchEvent(new Event('change'));
+    await fixture.whenStable();
+    const names = [...host.querySelectorAll('.clay-picker-name')].map((el) => el.textContent?.trim());
+    expect(names).toContain(valentine.name);
+    expect(names).not.toContain(witgert.name);
+  });
+
   it('filters by region dropdown, bodyClass chips, cone band chips, and search fields, and renders empty state', async () => {
     const fixture = TestBed.createComponent(GcClayPicker);
     const bareMine: Clay = { name: 'Unlisted Studio Mix' };

@@ -33,6 +33,12 @@ Notable changes to Glazecalc. Versions before 0.3.0 were numbered afterwards, fr
 
 ### Fixed
 
+- **Clays popular in your region find you in Britain and the EU:** the standard clays said where they are sold with
+  the library's codes UK and EU, which no potter's region is, so the clay picker's "Popular in your region" never
+  listed a British clay for a potter in Britain (GB) or a clay sold across the EU for one in France. Britain is now
+  GB, and a clay sold across the EU counts as sold in each member's region, in the picker's region filter and in the
+  MCP tool `search_clays` too (which still takes UK, as GB). A test holds every code to a region, EU, or a country
+  with no region yet (Canada, Switzerland).
 - **Cautions show the decimal that agrees with their limits:** raw clay and whiting as 20.3%, not 20%; a small
   amount as 0.96%, not 1.0%; silica to alumina as 4.99:1, not 5.0:1; expansion as 6.06 to 6.27. A caution no longer
   shows a number that seems to be within its limit.

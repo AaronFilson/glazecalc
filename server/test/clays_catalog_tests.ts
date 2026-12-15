@@ -1,6 +1,7 @@
 import { expect } from 'chai';
 import standardData from '../../data/index.js';
 import body from '../../lib/body/index.js';
+import regions from '../../lib/regions/index.js';
 import languages from '../../lib/regions/languages.js';
 import Clay from '../models/clay.ts';
 
@@ -46,5 +47,40 @@ describe('standard clays catalog (data/clays.ndjson)', () => {
 
       await new Clay(record).validate();
     }
+  });
+
+  // A clay's region list says where it is sold, in lib/regions' codes (so Britain is GB, not UK), with EU for the
+  // European Union; a country lib/regions has no region for yet is named in COUNTRIES_WITHOUT_REGION, so a code
+  // no reader's region can match is never there by mistake.
+  it('names where each clay is sold by region code, EU, or a country with no region yet', () => {
+    const known = new Set<string>([...regions.REGION_CODES, body.EU_CODE, ...body.COUNTRIES_WITHOUT_REGION]);
+    for (const code of body.COUNTRIES_WITHOUT_REGION) {
+      expect(regions.REGION_CODES, `${code} has a region now: take it out of COUNTRIES_WITHOUT_REGION`).to.not.include(
+        code
+      );
+    }
+    for (const record of clays) {
+      for (const code of (record.region as string[] | undefined) ?? []) {
+        expect(known.has(code), `${record.name}: region ${code}`).to.equal(true);
+      }
+    }
+  });
+
+  it('finds a clay in each region it is sold in, an EU member among them for a clay sold across the EU', () => {
+    const potclays = { region: ['GB', 'IE'] };
+    expect(body.claySoldIn(potclays, 'GB')).to.equal(true);
+    expect(body.claySoldIn(potclays, 'uk'), 'UK is read as GB').to.equal(true);
+    expect(body.claySoldIn(potclays, 'IE')).to.equal(true);
+    expect(body.claySoldIn(potclays, 'EU'), 'sold in Ireland, an EU member').to.equal(true);
+    expect(body.claySoldIn(potclays, 'FR')).to.equal(false);
+
+    const sio2 = { region: ['ES', 'EU'] };
+    expect(body.claySoldIn(sio2, 'FR'), 'an EU member').to.equal(true);
+    expect(body.claySoldIn(sio2, 'GB'), 'not in the EU').to.equal(false);
+    expect(body.claySoldIn(sio2, 'US')).to.equal(false);
+
+    expect(body.claySoldIn({ region: ['US'] }, 'EU')).to.equal(false);
+    expect(body.claySoldIn({ region: ['US'] }, '')).to.equal(false);
+    expect(body.claySoldIn({}, 'US')).to.equal(false);
   });
 });

@@ -846,7 +846,13 @@ export const registerPublicTools = (server: McpServer, caller: Caller): void => 
           .enum(body.BODY_CLASSES.map((c) => c.value) as [BodyClass, ...BodyClass[]])
           .optional()
           .describe('Filter by body class (e.g. stoneware, porcelain, terra cotta).'),
-        region: z.string().max(16).optional().describe('Region code such as US, CA, UK, DE, FR, JP, AU, KR, BR, TR.'),
+        region: z
+          .string()
+          .max(16)
+          .optional()
+          .describe(
+            'Where the clay is sold: a country code (ISO 3166-1, such as US, CA, GB, DE, FR, JP, AU, KR, BR, TR), or EU. A country in the EU also finds clays sold across the EU.'
+          ),
         limit: z.number().int().min(1).max(50).optional().describe('How many matches to return (default 20).')
       }),
       annotations: READ_ONLY
@@ -854,10 +860,9 @@ export const registerPublicTools = (server: McpServer, caller: Caller): void => 
     async ({ query, bodyClass, region, limit }) =>
       guarded(async () => {
         const words = query ? nameKey(query).split(' ').filter(Boolean) : [];
-        const regionUpper = region?.trim().toUpperCase();
         const matches = standardClays().filter((c: StandardClayRecord) => {
           if (bodyClass && c.bodyClass !== bodyClass) return false;
-          if (regionUpper && !(c.region ?? []).some((r) => r.toUpperCase() === regionUpper)) return false;
+          if (region?.trim() && !body.claySoldIn(c, region)) return false;
           if (!words.length) return true;
           const hay = nameKey(
             [c.name, c.slug, c.manufacturer, ...(c.aliases ?? []), c.color, c.grog, ...(c.region ?? [])]
