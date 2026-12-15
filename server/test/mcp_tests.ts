@@ -963,11 +963,18 @@ describe('MCP: the public tools', () => {
     });
     const fifteen = await data('convert_cone_temperature', { cone: '15' });
     expect(fifteen).to.include({ celsius: 1431, fahrenheit: 2608 });
-    // Orton publishes nothing for cone 15 today.
+    // Orton publishes nothing for cone 15 today, while highCone carries Olsen's large & PCE figures.
     expect(fifteen).to.not.have.property('ortonCurrent');
+    expect(fifteen.highCone).to.deep.include({ large: { 60: 1424, 150: 1431 }, pce150: 1430 });
     const sixteen = await data('convert_cone_temperature', { cone: '16' });
     expect(sixteen).to.include({ cone: '16', celsius: null, fahrenheit: null });
     expect(sixteen.note).to.include('publishes no temperature');
+    expect(sixteen.highCone).to.deep.include({ large: { 60: 1455, 150: 1473 }, pce150: 1491 });
+    const fortyTwo = await data('convert_cone_temperature', { cone: '42' });
+    expect(fortyTwo.highCone).to.deep.include({ pce150: 2015, approximate: true });
+    const twentyOne = await data('convert_cone_temperature', { cone: '21' });
+    expect(twentyOne).to.not.have.property('highCone');
+    expect(twentyOne.note).to.include('publishes no temperature');
     const half = await data('convert_cone_temperature', { cone: '14½' });
     expect(half).to.include({ cone: '14.5', celsius: 1399 });
     expect(half.basis).to.include('halfway');

@@ -152,7 +152,7 @@ export const routes: Routes = [
     path: 'cones',
     title: marker('titles.cones'),
     data: { description: marker('meta.cones') },
-    providers: [provideTranslocoScope('reference', 'cones', 'recipe')],
+    providers: [provideTranslocoScope('reference', 'cones')],
     resolve: { messages: scopeTranslations },
     loadComponent: () => import('./pages/materials/cones-page').then((m) => m.ConesPage)
   },
