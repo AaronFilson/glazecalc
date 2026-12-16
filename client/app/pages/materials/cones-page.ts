@@ -25,6 +25,7 @@ import {
   withoutBrand
 } from '../../shared/structured-data';
 import { REFERENCE_LANGUAGE_LIST, referenceText } from './reference-text';
+import { SectionLinks } from '../guides/guide-contents';
 
 export type ConeUnitMode = 'both' | 'F' | 'C';
 export type ConeRowScope = 'all' | 'common';
@@ -476,9 +477,11 @@ const MASTER_ORTON_SOURCE: readonly MasterConeSourceRow[] = [
           </button>
         }
         <span class="cone-jump-links">
-          <a href="#orton">{{ t('reference.cones.ortonHeading') }}</a>
+          <a [href]="links.href('orton')" (click)="links.go($event, 'orton')">{{
+            t('reference.cones.ortonHeading')
+          }}</a>
           <span aria-hidden="true">·</span>
-          <a href="#sk">{{ t('reference.cones.skHeading') }}</a>
+          <a [href]="links.href('sk')" (click)="links.go($event, 'sk')">{{ t('reference.cones.skHeading') }}</a>
         </span>
       </div>
 
@@ -503,7 +506,11 @@ const MASTER_ORTON_SOURCE: readonly MasterConeSourceRow[] = [
               >
                 {{ t('reference.cones.bandAction', { cone: result.label }) }}
               </a>
-              <a class="btn btn-light btn-sm" [href]="result.jumpHref">
+              <a
+                class="btn btn-light btn-sm"
+                [href]="links.href(result.jumpId)"
+                (click)="links.go($event, result.jumpId)"
+              >
                 {{ t('reference.cones.lookupJump', { cone: result.label }) }}
               </a>
             </p>
@@ -528,7 +535,11 @@ const MASTER_ORTON_SOURCE: readonly MasterConeSourceRow[] = [
               >
                 {{ t('reference.cones.bandAction', { cone: 'SK ' + result.label }) }}
               </a>
-              <a class="btn btn-light btn-sm" [href]="result.jumpHref">
+              <a
+                class="btn btn-light btn-sm"
+                [href]="links.href(result.jumpId)"
+                (click)="links.go($event, result.jumpId)"
+              >
                 {{ t('reference.cones.lookupJump', { cone: 'SK ' + result.label }) }}
               </a>
             </p>
@@ -539,7 +550,7 @@ const MASTER_ORTON_SOURCE: readonly MasterConeSourceRow[] = [
             <ul class="cone-lookup-list">
               @for (match of result.matches; track match.cone) {
                 <li>
-                  <a [href]="'#cone-' + match.slug">{{
+                  <a [href]="links.href('cone-' + match.slug)" (click)="links.go($event, 'cone-' + match.slug)">{{
                     t('reference.cones.lookupResultCone', { cone: match.label, band: match.bandName })
                   }}</a>
                   {{ match.tempText }} —
@@ -566,7 +577,7 @@ const MASTER_ORTON_SOURCE: readonly MasterConeSourceRow[] = [
     @for (system of order(); track system) {
       @if (system === 'orton') {
         <section class="panel" aria-labelledby="orton">
-          <h2 id="orton">{{ t('reference.cones.ortonHeading') }}</h2>
+          <h2 id="orton" tabindex="-1">{{ t('reference.cones.ortonHeading') }}</h2>
           <p>
             {{
               t('reference.cones.masterIntro', {
@@ -598,6 +609,7 @@ const MASTER_ORTON_SOURCE: readonly MasterConeSourceRow[] = [
                   @for (row of filteredPublishedRows(); track row.cone) {
                     <tr
                       [id]="'cone-' + row.slug"
+                      tabindex="-1"
                       [class.cone-zero-flip]="row.isZeroFlip"
                       [class.cone-row-match]="row.isExactMatch"
                     >
@@ -630,7 +642,12 @@ const MASTER_ORTON_SOURCE: readonly MasterConeSourceRow[] = [
                     </th>
                   </tr>
                   @for (row of filteredHighRows(); track row.cone) {
-                    <tr [id]="'cone-' + row.slug" class="cone-high-row" [class.cone-row-match]="row.isExactMatch">
+                    <tr
+                      [id]="'cone-' + row.slug"
+                      tabindex="-1"
+                      class="cone-high-row"
+                      [class.cone-row-match]="row.isExactMatch"
+                    >
                       <th scope="row">{{ row.label }}</th>
                       @for (cell of row.cells; track $index) {
                         <td class="num" [class.cone-col-benchmark]="cell.benchmark">
@@ -719,7 +736,7 @@ const MASTER_ORTON_SOURCE: readonly MasterConeSourceRow[] = [
         </section>
       } @else {
         <section class="panel" aria-labelledby="sk">
-          <h2 id="sk">{{ t('reference.cones.skHeading') }}</h2>
+          <h2 id="sk" tabindex="-1">{{ t('reference.cones.skHeading') }}</h2>
           <p>{{ t('reference.cones.skIntro', { standard: sk.standard }) }}</p>
           <p>{{ t('reference.cones.skCrossNote', { skExample: 'SK 12', ortonExample: 'Orton 10', rate: 100 }) }}</p>
           <div class="guide-table-scroll" tabindex="0" role="region" [attr.aria-label]="t('reference.cones.skCaption')">
@@ -739,7 +756,7 @@ const MASTER_ORTON_SOURCE: readonly MasterConeSourceRow[] = [
               </thead>
               <tbody>
                 @for (row of filteredSkRows(); track row.cone) {
-                  <tr [id]="'sk-' + row.slug" [class.cone-row-match]="row.isExactMatch">
+                  <tr [id]="'sk-' + row.slug" tabindex="-1" [class.cone-row-match]="row.isExactMatch">
                     <th scope="row">{{ row.cone }}</th>
                     @for (val of row.values; track $index) {
                       <td class="num">{{ val }}</td>
@@ -1155,6 +1172,7 @@ export class ConesPage {
   private readonly transloco = inject(TranslocoService, { optional: true });
   private readonly auth = inject(AuthService);
   private readonly pending = inject(PendingRecipeService);
+  protected readonly links = new SectionLinks();
 
   protected readonly language = inject(PAGE_LANGUAGE);
   private readonly referenceLanguages = inject(REFERENCE_LANGUAGE_LIST);
@@ -1573,7 +1591,7 @@ export class ConesPage {
                 temp: formatTemperature(res.chart150, mode, fFirst)
               })
             : '',
-        jumpHref: `#cone-${res.slug}`
+        jumpId: `cone-${res.slug}`
       };
     }
     if (res.kind === 'sk') {
@@ -1584,7 +1602,7 @@ export class ConesPage {
         slug: res.slug,
         band: res.band,
         tempText: formatTemperature(res.celsius, mode, fFirst),
-        jumpHref: `#sk-${res.slug}`
+        jumpId: `sk-${res.slug}`
       };
     }
     if (res.kind === 'temperature') {

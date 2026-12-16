@@ -1,3 +1,4 @@
+import { APP_BASE_HREF, Location, PlatformLocation } from '@angular/common';
 import { Component } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import {
@@ -768,6 +769,7 @@ describe('the cone chart', () => {
     localStorage.setItem('temperature', 'C');
     localStorage.setItem('cones', 'orton');
     TestBed.configureTestingModule({ providers: [...testProviders(), provideRouter([])] });
+    TestBed.inject(Location).replaceState('/cones');
   });
 
   const render = async () => {
@@ -1070,7 +1072,7 @@ describe('the cone chart', () => {
     expect(box.textContent).toContain('1185 °C / 2165 °F');
     expect(box.textContent).toContain('1222 °C / 2232 °F');
     expect(box.textContent).toContain('Witness pack: guide 5 · target 6 · guard 7');
-    expect(box.querySelector('a[href="#cone-6"]')).not.toBeNull();
+    expect(box.querySelector('a[href="/cones#cone-6"]')).not.toBeNull();
     // Both 06 and 6 are shown side-by-side in the filtered table so leading-zero confusion is immediately visible.
     expect([...masterScroll.querySelectorAll('tbody tr[id^="cone-"] th')].map((th) => th.textContent?.trim())).toEqual([
       '06',
@@ -1199,6 +1201,77 @@ describe('the cone chart', () => {
     expect(page.querySelectorAll('#orton ~ .guide-table-scroll')[0]?.querySelector('caption')?.textContent).toContain(
       'temperatures in °F / °C'
     );
+  });
+
+  it('links section and cone anchors to the cones page address (not /) and moves focus in place', async () => {
+    const { fixture, page } = await render();
+    const jumpLinks = [...page.querySelectorAll<HTMLAnchorElement>('.cone-jump-links a')];
+    expect(jumpLinks.map((a) => a.getAttribute('href'))).toEqual(['/cones#orton', '/cones#sk']);
+
+    // Ctrl-click leaves opening in a new tab to the browser.
+    let leftToBrowser = false;
+    jumpLinks[1]!.addEventListener('click', (event) => {
+      leftToBrowser = !event.defaultPrevented;
+      event.preventDefault();
+    });
+    jumpLinks[1]!.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, ctrlKey: true }));
+    expect(leftToBrowser).toBe(true);
+
+    // Plain click stays on /cones, updates the hash, and focuses the heading.
+    jumpLinks[1]!.click();
+    expect(document.activeElement).toBe(page.querySelector('#sk'));
+    expect(TestBed.inject(Location).path(true)).toBe('/cones#sk');
+
+    jumpLinks[0]!.click();
+    expect(document.activeElement).toBe(page.querySelector('#orton'));
+    expect(TestBed.inject(Location).path(true)).toBe('/cones#orton');
+
+    // Lookup jump links (Orton, SK, and temperature match) also resolve under /cones and focus the row.
+    const input = page.querySelector<HTMLInputElement>('#cone-lookup-input')!;
+    input.value = '6';
+    input.dispatchEvent(new Event('input'));
+    await fixture.whenStable();
+    const coneJump = page.querySelector<HTMLAnchorElement>('.cone-lookup-actions a.btn-light')!;
+    expect(coneJump.getAttribute('href')).toBe('/cones#cone-6');
+    coneJump.click();
+    expect(document.activeElement).toBe(page.querySelector('#cone-6'));
+    expect(TestBed.inject(Location).path(true)).toBe('/cones#cone-6');
+
+    input.value = 'SK 8';
+    input.dispatchEvent(new Event('input'));
+    await fixture.whenStable();
+    const skJump = page.querySelector<HTMLAnchorElement>('.cone-lookup-actions a.btn-light')!;
+    expect(skJump.getAttribute('href')).toBe('/cones#sk-8');
+    skJump.click();
+    expect(document.activeElement).toBe(page.querySelector('#sk-8'));
+    expect(TestBed.inject(Location).path(true)).toBe('/cones#sk-8');
+
+    input.value = '1220';
+    input.dispatchEvent(new Event('input'));
+    await fixture.whenStable();
+    const tempJump = page.querySelector<HTMLAnchorElement>('.cone-lookup-list a')!;
+    expect(tempJump.getAttribute('href')).toBe('/cones#cone-6');
+    tempJump.click();
+    expect(document.activeElement).toBe(page.querySelector('#cone-6'));
+    expect(TestBed.inject(Location).path(true)).toBe('/cones#cone-6');
+
+    // Under a localized base href (/de/), the anchors keep the language prefix too.
+    TestBed.resetTestingModule();
+    TestBed.configureTestingModule({
+      providers: [
+        ...testProviders(),
+        provideRouter([]),
+        { provide: APP_BASE_HREF, useValue: '/de/' },
+        { provide: PAGE_LANGUAGE, useValue: 'de' }
+      ]
+    });
+    TestBed.inject(Location).replaceState('/cones');
+    const localized = await render();
+    const deLinks = [...localized.page.querySelectorAll<HTMLAnchorElement>('.cone-jump-links a')];
+    expect(deLinks.map((a) => a.getAttribute('href'))).toEqual(['/de/cones#orton', '/de/cones#sk']);
+    deLinks[1]!.click();
+    expect(document.activeElement).toBe(localized.page.querySelector('#sk'));
+    expect(TestBed.inject(PlatformLocation).pathname + TestBed.inject(PlatformLocation).hash).toBe('/de/cones#sk');
   });
 
   describe('in German', () => {
