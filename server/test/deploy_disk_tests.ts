@@ -85,6 +85,14 @@ describe('disk safety on the instance', () => {
 
     // Failed staging deploys remove the newly pulled image on exit, and stop removes local staging images.
     expect(staging).to.include('docker image rm -f "$image:$tag"');
+    // Only a staging-<sha> one: a sha-<sha> image is production's build (the Deploy staging workflow stages
+    // master's published image), which production may be running.
+    const exitBlock = staging.slice(
+      staging.indexOf('cleanup_on_exit() {'),
+      staging.indexOf('trap cleanup_on_exit EXIT')
+    );
+    expect(exitBlock).to.include('[[ "${tag:-}" == staging-* ]]');
+    expect(exitBlock).to.include('docker image rm -f "$image:$tag"');
     const stopBlock = staging.slice(staging.indexOf('  stop)'), staging.indexOf('  reset-db)'));
     expect(stopBlock).to.include('xargs -r docker image rm');
 

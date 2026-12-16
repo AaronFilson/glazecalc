@@ -86,7 +86,9 @@ cleanup_on_exit() {
   if [ -n "$installer" ]; then rm -f "$installer"; fi
   rm -f "$env_file.new"
   put_back_compose
-  if [ "$pulled_staging" = yes ] && [ -n "${tag:-}" ] && [ "$tag" != "${previous:-}" ]; then
+  # Only a staging-<sha> image: a sha-<sha> one is production's build, which
+  # production may be running; the next prune clears it once nothing uses it.
+  if [ "$pulled_staging" = yes ] && [[ "${tag:-}" == staging-* ]] && [ "$tag" != "${previous:-}" ]; then
     docker image rm -f "$image:$tag" > /dev/null 2>&1 || true
   fi
 }

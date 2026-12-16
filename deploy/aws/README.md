@@ -130,8 +130,9 @@ or `sha-<40 hex characters>`, so even an approved workflow run cannot run other 
 **Staging** (the Deploy staging workflow, deploy/README.md, "Staging"): a second role, which only
 runs in the repository's `staging` environment can assume, and which may only run the
 `glazecalc-staging-deploy` document. That runs `staging.sh` with a tag AWS checks to be
-`staging-<40 hex>` or `sha-<40 hex>` (a master build from CI), so the role may stage either, but
-the workflow only ever sends `staging-<commit>`. The role cannot run production's document or
+`staging-<40 hex>` or `sha-<40 hex>` (a master build from CI), so the role may stage either: the
+workflow sends `staging-<commit>` for a branch it built and `sha-<commit>` for a master commit
+Publish image published. The role cannot run production's document or
 any other command. But `staging.sh` runs as root on the instance production shares, and takes its own
 scripts from the commit it stages: approving a staging run trusts that branch's `deploy/` as
 much as running it by hand would. The workflow stages only commits on this repository's branches

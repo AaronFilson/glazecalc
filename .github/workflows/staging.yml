@@ -1,24 +1,40 @@
 name: Deploy staging
 
-# Puts any branch or commit on https://staging.glazecalcapp.com: builds its
-# image natively for arm64 (the t4g instance), pushes it to GHCR as
-# staging-<commit>, runs /opt/glazecalc/staging.sh with it through SSM Run
-# Command, as Deploy does for production, then checks the site from outside
-# (Live checks). staging.sh takes its own files, its Compose file and
-# staging's nginx site from the same commit.
+# Puts a commit on https://staging.glazecalcapp.com: runs
+# /opt/glazecalc/staging.sh with its image through SSM Run Command, as Deploy
+# does for production, then checks the site from outside (Live checks).
+# staging.sh takes its own files, its Compose file and staging's nginx site
+# from the same commit.
 #
-# Run it from master (Actions → Deploy staging → Run workflow) and type the
+# It starts by itself beside Deploy: once Publish image has published a master
+# commit (named in that run's title), it stages that same image, sha-<commit>,
+# with no build of its own, and waits for the staging environment's reviewer.
+# So a merge leaves two deploys waiting for approval, staging's and
+# production's: approve staging, try the commit there, then approve production
+# (one at a time: both run on the one instance). One staging deploy runs at a
+# time; while one waits for approval, the next waits behind it, and a third
+# replaces that one (GitHub keeps one pending), so reject an older one to move
+# on, as for Deploy. One waiting here holds back a run by hand too.
+#
+# Or run it from master (Actions → Deploy staging → Run workflow) and type the
 # branch or commit: the branch need not have this file, but it must be pushed
-# to a branch here. Only people who can push here can start it, and the deploy
-# waits for the staging environment's reviewer. The role it assumes may only run
-# the glazecalc-staging-deploy document (deploy/aws/staging-deploy-document.json),
-# never production's. That runs the branch's staging.sh as root on the instance
-# production shares, so approve only branches whose deploy/ changes you trust.
+# to a branch here. A master commit Publish image has published is staged from
+# that image; any other is built natively for arm64 (the t4g instance) and
+# pushed to GHCR as staging-<commit>, once. Only people who can push here can
+# start it, and the deploy waits for the staging environment's reviewer. The
+# role it assumes may only run the glazecalc-staging-deploy document
+# (deploy/aws/staging-deploy-document.json), never production's. That runs the
+# branch's staging.sh as root on the instance production shares, so approve
+# only branches whose deploy/ changes you trust.
 #
 # Setup (once): deploy/aws/README.md, section 5, "Staging", then in the
 # repository settings an environment named "staging" (add yourself as a
 # required reviewer) with variables AWS_STAGING_ROLE_ARN and AWS_REGION.
 on:
+  workflow_run:
+    workflows: [Publish image]
+    types: [completed]
+    branches: [master]
   workflow_dispatch:
     inputs:
       ref:
@@ -28,16 +44,46 @@ on:
 
 permissions: {}
 
-concurrency:
-  group: deploy-staging
-  cancel-in-progress: false
-
 env:
   IMAGE: ghcr.io/aaronfilson/glazecalc
 
 jobs:
+  # After Publish image: the image it published, the one Deploy waits to put
+  # on production, read as Deploy reads it (deploy.yml says why each condition
+  # is here). A run after a failed CI, or any but this repository's own run of
+  # publish.yml, is skipped, and holds no place in the deploy job's group.
+  published:
+    name: The published image
+    if: >-
+      github.event_name == 'workflow_run' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'workflow_run' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      github.event.workflow_run.path == '.github/workflows/publish.yml'
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    permissions: {}
+    outputs:
+      sha: ${{ steps.commit.outputs.sha }}
+      tag: ${{ steps.commit.outputs.tag }}
+    steps:
+      - name: The commit
+        id: commit
+        env:
+          PUBLISHED: ${{ github.event.workflow_run.display_title }}
+        run: |
+          if [[ ! "$PUBLISHED" =~ ^Publish\ image\ ([0-9a-f]{40})$ ]]; then
+            echo "Publish image's run is titled '$PUBLISHED', which names no commit; nothing staged."
+            exit 1
+          fi
+          sha=${BASH_REMATCH[1]}
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "tag=sha-$sha" >> "$GITHUB_OUTPUT"
+          echo "Staging master's published image sha-$sha" >> "$GITHUB_STEP_SUMMARY"
+
   build:
     name: Build the arm64 image
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-26.04-arm
     # The image's build prerenders about 11,500 pages.
     timeout-minutes: 35
@@ -46,7 +92,7 @@ jobs:
       packages: write
     outputs:
       sha: ${{ steps.commit.outputs.sha }}
-      tag: ${{ steps.commit.outputs.tag }}
+      tag: ${{ steps.exists.outputs.tag }}
     steps:
       # A pull request's ref (refs/pull/<n>/head or /merge) is refused before
       # anything is fetched: GitHub serves a fork's pull requests under this
@@ -85,7 +131,6 @@ jobs:
           fi
           sha=$(git rev-parse HEAD)
           echo "sha=$sha" >> "$GITHUB_OUTPUT"
-          echo "tag=staging-$sha" >> "$GITHUB_OUTPUT"
           echo "Staging $(git log -1 --format='%h %s')" >> "$GITHUB_STEP_SUMMARY"
 
       - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
@@ -94,16 +139,23 @@ jobs:
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
 
-      # Staging the same commit again (after a staging reset, say) needs no new build.
+      # No new build for a master commit Publish image has published (sha-<commit>,
+      # production's image, arm64 among its platforms), nor for a commit staged
+      # before (staging-<commit>, after a staging reset, say).
       - name: Built already?
         id: exists
         env:
-          TAG: ${{ steps.commit.outputs.tag }}
+          SHA: ${{ steps.commit.outputs.sha }}
         run: |
-          if docker buildx imagetools inspect "$IMAGE:$TAG" > /dev/null 2>&1; then
-            echo "found=true" >> "$GITHUB_OUTPUT"
-            echo "$IMAGE:$TAG is built already."
-          fi
+          for tag in "sha-$SHA" "staging-$SHA"; do
+            if docker buildx imagetools inspect "$IMAGE:$tag" > /dev/null 2>&1; then
+              echo "found=true" >> "$GITHUB_OUTPUT"
+              echo "tag=$tag" >> "$GITHUB_OUTPUT"
+              echo "$IMAGE:$tag is built already." | tee -a "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+          done
+          echo "tag=staging-$SHA" >> "$GITHUB_OUTPUT"
 
       - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
         if: steps.exists.outputs.found != 'true'
@@ -118,7 +170,7 @@ jobs:
           platforms: linux/arm64
           push: true
           provenance: false
-          tags: ${{ env.IMAGE }}:${{ steps.commit.outputs.tag }}
+          tags: ${{ env.IMAGE }}:${{ steps.exists.outputs.tag }}
           labels: |
             org.opencontainers.image.source=https://github.com/${{ github.repository }}
             org.opencontainers.image.revision=${{ steps.commit.outputs.sha }}
@@ -129,9 +181,18 @@ jobs:
             type=gha,scope=linux/arm64
           cache-to: type=gha,mode=max,scope=staging-arm64
 
+  # The image from whichever of the two jobs above ran (the other is skipped).
+  # The group is on this job, as in Deploy, so a run skipped above never takes
+  # a place in it, nor replaces one waiting.
   deploy:
     name: Run staging.sh on the instance
-    needs: build
+    needs: [published, build]
+    if: >-
+      ${{ !cancelled() &&
+      (needs.published.result == 'success' || needs.build.result == 'success') }}
+    concurrency:
+      group: deploy-staging
+      cancel-in-progress: false
     runs-on: ubuntu-26.04
     timeout-minutes: 20
     environment: staging
@@ -149,16 +210,20 @@ jobs:
           role-to-assume: ${{ vars.AWS_STAGING_ROLE_ARN }}
           aws-region: ${{ vars.AWS_REGION }}
 
+      # staging-<commit> from the build, or sha-<commit>, a master build from
+      # Publish image; the staging document's own pattern allows the same two.
       - name: Run staging.sh
         env:
-          TAG: ${{ needs.build.outputs.tag }}
-        run: .github/scripts/ssm-run.sh glazecalc-staging-deploy '^staging-[0-9a-f]{40}$' "$TAG"
+          TAG: ${{ needs.published.outputs.tag || needs.build.outputs.tag }}
+        run: .github/scripts/ssm-run.sh glazecalc-staging-deploy '^(staging|sha)-[0-9a-f]{40}$' "$TAG"
 
+  # Its own condition: a job skipped earlier in the chain would otherwise skip this one too.
   check:
-    needs: [build, deploy]
+    needs: [published, build, deploy]
+    if: ${{ !cancelled() && needs.deploy.result == 'success' }}
     permissions:
       contents: read
     uses: ./.github/workflows/live-checks.yml
     with:
       url: https://staging.glazecalcapp.com
-      ref: ${{ needs.build.outputs.sha }}
+      ref: ${{ needs.published.outputs.sha || needs.build.outputs.sha }}

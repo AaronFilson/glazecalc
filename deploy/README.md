@@ -11,8 +11,9 @@ GitHub: Publish image on master ─► Deploy (or Actions → Deploy <tag> by ha
           ─OIDC─► AWS role ─SSM Run Command─► /opt/glazecalc/deploy.sh <tag>
           deploy.sh: backup.sh ─► new image, healthy, indexes built ─► nginx files from the same commit
         └─► Live checks: health, headers, every language's home page, pages in a browser, /mcp
-GitHub: Actions → Deploy staging <branch> ─► arm64 image :staging-<commit> ─► (approved)
-          ─OIDC─► staging role ─SSM Run Command─► /opt/glazecalc/staging.sh staging-<commit> ─► Live checks
+GitHub: Publish image on master ─► Deploy staging, beside Deploy: the same :sha-<commit> ─► (approved)
+        Actions → Deploy staging <branch> ─► arm64 image :staging-<commit> ─► (approved)
+          ─OIDC─► staging role ─SSM Run Command─► /opt/glazecalc/staging.sh <tag> ─► Live checks
 
 EC2 (Debian 13, t4g.micro):
   nginx :80/:443 ─► 127.0.0.1:3000 app container ─► mongo:9.0 container (named volume)
@@ -98,7 +99,8 @@ Day to day:
   (`install-nginx.sh`; `nginx -t` first, and the old ones back if they fail).
 - **Restore a dump:** `sudo /opt/glazecalc/restore.sh mongodump/glazecalc-<time>.archive.gz`; see below.
 - **Staging:** a branch on https://staging.glazecalcapp.com: Actions → Deploy staging, with the
-  branch's name; see "Staging" below.
+  branch's name; see "Staging" below. Each master commit Publish image publishes is also waiting
+  there for approval, beside its production deploy.
 - **Rate limits** (sign-in, sign-up, resets, second steps; `server/lib/rate_limit.ts`) count per
   client address or per account in the app's memory, so every deploy or restart starts them again.
 - **Memory:** the app's container is held to 512 MB and its Node heap to 256 MB (`compose.prod.yaml`
@@ -605,10 +607,14 @@ To go back, deploy the previous `sha-<commit>` tag: its Compose file starts Mong
 
 A second copy of the app on the same instance, at **https://staging.glazecalcapp.com**, for testing
 a branch in real browsers (a phone's authenticator app, real passkeys, real email) before it is
-merged ([docs/mfa-plan.md](../docs/mfa-plan.md), "Phase 2"). The **Deploy staging** workflow
-puts a branch there (or it is done by hand, below); production's deploys are unchanged.
+merged ([docs/mfa-plan.md](../docs/mfa-plan.md), "Phase 2"), and for trying each merged commit
+before production gets it. The **Deploy staging** workflow puts a branch there (or it is done by
+hand, below), and starts by itself for each master commit Publish image publishes, with that same
+image; production's deploys are unchanged.
 
 ```
+GitHub: Publish image on master ─► Deploy staging: the published ghcr.io/aaronfilson/glazecalc:sha-<sha>
+          ─► (approved) SSM Run Command: /opt/glazecalc/staging.sh sha-<sha> ─► Live checks
 GitHub: Actions → Deploy staging <branch> ─► arm64 image ghcr.io/aaronfilson/glazecalc:staging-<sha>
           ─► (approved) SSM Run Command: /opt/glazecalc/staging.sh staging-<sha> ─► Live checks
 or by hand: PC scripts/build-staging.sh <branch>, then in Session Manager staging.sh staging-<sha>
@@ -830,9 +836,10 @@ operator profile (copper-bell). The instance role already reads `/glazecalc/*`
 
 1. **Actions → Deploy staging → Run workflow**, from master, with the branch's name (or a commit)
    in "Branch or commit". The branch must be pushed; it need not have the workflow. The workflow
-   builds the arm64 image on GitHub (a commit built before is reused), waits for your approval,
-   runs `staging.sh` on the instance through SSM, then runs the Live checks against staging. The
-   run's log shows `staging.sh`'s output.
+   builds the arm64 image on GitHub (a commit built before is reused, and a master commit Publish
+   image has published is staged from that image), waits for your approval, runs `staging.sh` on
+   the instance through SSM, then runs the Live checks against staging. The run's log shows
+   `staging.sh`'s output.
 
 2. **Test** on the phone and the PC at https://staging.glazecalcapp.com, then **repeat** from 1
    with the next commit.
@@ -865,8 +872,15 @@ starts the app and waits for `/api/health` on 3001, checks that it built its ind
 standard materials, then installs staging's nginx site from the commit. If the new version does not
 become healthy, the staging version that was running is started again (or staging is left stopped)
 and it says so. A master build from CI works too: `staging.sh sha-<sha>`. The staging role's command
-document accepts that tag as well, but the Deploy staging workflow only ever sends `staging-<sha>`,
-so a master build is staged by hand.
+document accepts that tag as well, and the Deploy staging workflow sends it for a master commit.
+
+**After a merge.** Once Publish image has published a master commit, two runs wait for your
+approval: Deploy (production) and Deploy staging, both with that commit's `sha-<sha>` image, so
+staging builds nothing. Approve staging, try the commit there, then approve production; approve
+one at a time, as both run on the one instance. Reject either to leave that site as it is. As for
+production, one staging deploy waiting for approval holds back the next (a run by hand too), and
+a third replaces that one: reject an older one to move on to the newest. A staging copy of a
+branch is replaced only when you approve.
 
 Also:
 
