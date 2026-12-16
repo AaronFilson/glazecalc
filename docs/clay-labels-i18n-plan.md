@@ -2,19 +2,24 @@
 
 Written 2026-12-14; revised the same day after review.
 
-**Status (2026-12-15):** step 0, the region data fix, is PR #258 (`fix-clay-regions`). Steps 1–4 are done on
-`clay-labels-i18n`, built on that fix, and not pushed: the code and English (5ebb64a9), and the 58 messages in the
-104 languages by the normal process. They were translated (45 agent groups, from `make-delta-prompts.js clay`),
-reviewed by other agents (`--review 5ebb64a9`, 45 groups), and made consistent across each language's files (26
-groups). The 303 safety-tagged entries that changed (mostly material notes, in 97 languages) were back-translated
-blind and compared with the English. The comparison found nothing this work had made wrong, but for one Sindhi
-lead-frit note, and fixed about 35 older errors it came across. Among them: a Sindhi cleaning line whose "rather
-than an abrasive cleaner" read "or else", Tigrinya "nausea" written "commotion", nine Italian notes with "a little"
-for "some", and Digitalfire's barium carbonate quote in safe-mixing, which read "do not mix it with sugar" (or "table
-salt/sugar") in 16 languages instead of "do not mistake it for sugar". The fixed lines were back-translated again.
-`npm run check:i18n`, Tier 0 and Tier 2 are clean, Tier 1's 110 new suspects were triaged (108 allowlisted, 2
-typos fixed), and the server and client suites pass. Tier 3 (cross-model, run by the owner) is still to do. Step 5
-(full gates, PR) waits on #258.
+**Status (2026-12-15):** step 0, the region data fix, merged as PR #258. Steps 1–4 are done on `clay-labels-i18n`,
+rebased onto master after #258–#260: the code and English (4d190b88; 5ebb64a9 before the rebase), and the 58 messages in
+the 104 languages by the normal process. They were translated (45 agent groups, from `make-delta-prompts.js clay`),
+reviewed by other agents (`--review 5ebb64a9`, 45 groups), and made consistent across each language's files (26 groups).
+The 303 safety-tagged entries that changed (mostly material notes, in 97 languages) were back-translated blind and
+compared with the English. The comparison found nothing this work had made wrong, but for one Sindhi lead-frit note, and
+fixed about 35 older errors it came across. Among them: a Sindhi cleaning line whose "rather than an abrasive cleaner"
+read "or else", Tigrinya "nausea" written "commotion", nine Italian notes with "a little" for "some", and Digitalfire's
+barium carbonate quote in safe-mixing, which read "do not mix it with sugar" (or "table salt/sugar") in 16 languages
+instead of "do not mistake it for sugar". The fixed lines were back-translated again. `npm run check:i18n`, Tier 0 and
+Tier 2 are clean, Tier 1's 110 new suspects were triaged (108 allowlisted, 2 typos fixed), and the server and client
+suites pass. Tier 3 (cross-model, run by the owner) is still to do. Step 5: the branch is pushed and its PR opened, with
+the end-to-end tests left to CI.
+
+The rebase met #259, which links the clay pages' cone ranges to the cone chart, and #259 and #260, which added
+cone-chart messages to `reference`. The clay pages keep both: the translated labels, linked. In the 24 reference files
+where both had changed a message, this branch's wording was kept. Some of their new translations use a stoneware word
+the consistency pass had replaced (Afrikaans "klipwerk" beside "steengoed"): a consistency check for a later pass.
 
 What the process should take from this run: a consistency pass that adds words to a `meta.*` description must
 keep it to 160 code points (eight went over); and a spec that calls `translate()` must make its own TranslocoService
