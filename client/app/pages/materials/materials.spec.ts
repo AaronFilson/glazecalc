@@ -997,7 +997,16 @@ describe('the cone chart', () => {
     expect(sk.querySelector('caption')?.textContent).toContain('nominal melt-down temperatures');
 
     const reading = page.querySelector('#reading-cones')!.closest('section')!;
-    expect(reading.querySelector('svg.cone-pack-svg')).not.toBeNull();
+    const img = reading.querySelector<HTMLImageElement>('img.cone-pack-img');
+    expect(img).not.toBeNull();
+    expect(img?.getAttribute('src')).toBe('/images/cone-pack-reading-1200.webp');
+    expect(img?.getAttribute('alt')).toContain('guide cone 5');
+    expect(img?.getAttribute('alt')).toContain('target cone 6');
+    expect(img?.getAttribute('alt')).toContain('guard cone 7');
+    const legendLabels = [...reading.querySelectorAll('.cone-pack-legend .cone-pack-label')].map((el) =>
+      el.textContent?.trim()
+    );
+    expect(legendLabels).toEqual(['Guide (5)', 'Target (6)', 'Guard (7)']);
     expect(reading.textContent).toContain('Leading zero (06 vs 6)');
     expect(reading.textContent).toContain('Heating rate & hold');
     expect(reading.textContent).toContain('self-supporting cones sit on the shelf');
