@@ -31,7 +31,7 @@ export const OUT = path.join(ROOT, 'dist', 'i18n-generated');
 const require = createRequire(import.meta.url);
 
 /** Localized "Compare side by side" button label from `clay/<language>.json`, or undefined if missing. */
-export function clayCompareLink(language) {
+function clayCompareLink(language) {
   if (language === 'en') return undefined;
   try {
     const raw = JSON.parse(readFileSync(path.join(CLAY, `${language}.json`), 'utf8'));
