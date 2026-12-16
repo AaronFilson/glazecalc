@@ -49,6 +49,12 @@ Notable changes to Glazecalc. Versions before 0.3.0 were numbered afterwards, fr
   kiln-sitter warnings, Kikuyu frit softening, and Cebuano swallowing/firing verbs), and blindly re-verified every
   edited safety entry to zero critical or major findings.
 
+- **A merge waits on staging and production together, with one image:** once Publish image has published a master
+  commit, Deploy staging starts by itself beside Deploy and waits for its own approval, with the same `sha-<commit>`
+  image, so staging no longer builds its own: approve staging, try the commit there, then approve production. Run by
+  hand, Deploy staging also stages a published master commit from its image instead of building it again. A failed
+  staging deploy no longer removes the local tag of a `sha-<commit>` image it pulled, which production may be running.
+
 ### Fixed
 
 - **Clays popular in your region find you in Britain and the EU:** the standard clays said where they are sold with

@@ -15,7 +15,9 @@ name: Deploy
 # deploy runs at a time; while one waits for approval, the next commit's waits
 # behind it, and a third replaces that one (GitHub keeps one pending), so
 # reject an older one to move on to the newest. Run it by hand to deploy
-# another tag (a rollback).
+# another tag (a rollback). Deploy staging starts beside it with the same
+# image and waits for its own approval (staging.yml), so the commit can be
+# tried on staging first, with nothing built again.
 #
 # Setup (once): the AWS side in deploy/aws/README.md, then in the repository
 # settings an environment named "production" (add yourself as a required
