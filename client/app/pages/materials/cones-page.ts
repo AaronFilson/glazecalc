@@ -779,45 +779,35 @@ const MASTER_ORTON_SOURCE: readonly MasterConeSourceRow[] = [
       <h2 id="reading-cones">{{ t('reference.cones.readingHeading') }}</h2>
       <div class="cone-reading-grid">
         <figure class="cone-pack-figure">
-          <svg
-            class="cone-pack-svg"
-            viewBox="0 0 360 156"
-            role="img"
-            aria-labelledby="cone-pack-svg-title"
-            focusable="false"
-          >
-            <title id="cone-pack-svg-title">
-              {{
-                t('reference.cones.diagramTitle', {
-                  guide: '5',
-                  target: '6',
-                  angle: '80–90°',
-                  guard: '7'
-                })
-              }}
-            </title>
-            <rect x="20" y="108" width="320" height="18" rx="4" class="svg-plaque" />
-            <line x1="20" y1="126" x2="340" y2="126" class="svg-shelf" />
-            <!-- Guide cone (5): bent past -->
-            <path d="M 56 108 L 74 108 C 80 86, 98 84, 118 103 C 102 96, 82 96, 56 108 Z" class="svg-cone-muted" />
-            <!-- Target cone (6): 80-90° bend (3-4 o'clock), tip near shoulder level -->
-            <path
-              d="M 154 108 L 173 108 C 178 66, 205 56, 226 92 C 206 72, 184 78, 154 108 Z"
-              class="svg-cone-target"
-            />
-            <line x1="150" y1="92" x2="234" y2="92" class="svg-target-line" />
-            <!-- Guard cone (7): upright at 8° -->
-            <polygon points="270,108 288,108 292,30" class="svg-cone-muted" />
-            <text x="76" y="145" text-anchor="middle" class="svg-label">
-              {{ t('reference.cones.diagramGuide', { cone: '5' }) }}
-            </text>
-            <text x="184" y="145" text-anchor="middle" class="svg-label svg-label-strong">
-              {{ t('reference.cones.diagramTarget', { cone: '6' }) }}
-            </text>
-            <text x="284" y="145" text-anchor="middle" class="svg-label">
-              {{ t('reference.cones.diagramGuard', { cone: '7' }) }}
-            </text>
-          </svg>
+          <img
+            class="cone-pack-img"
+            src="/images/cone-pack-reading-1200.webp"
+            srcset="/images/cone-pack-reading-640.webp 640w, /images/cone-pack-reading-1200.webp 1200w"
+            sizes="(min-width: 768px) 30rem, 100vw"
+            width="1200"
+            height="800"
+            loading="lazy"
+            decoding="async"
+            [alt]="
+              t('reference.cones.diagramTitle', {
+                guide: '5',
+                target: '6',
+                angle: '80–90°',
+                guard: '7'
+              })
+            "
+          />
+          <figcaption class="cone-pack-legend" dir="ltr">
+            <span class="cone-pack-label">
+              <bdi>{{ t('reference.cones.diagramGuide', { cone: '5' }) }}</bdi>
+            </span>
+            <span class="cone-pack-label cone-pack-label-target">
+              <bdi>{{ t('reference.cones.diagramTarget', { cone: '6' }) }}</bdi>
+            </span>
+            <span class="cone-pack-label">
+              <bdi>{{ t('reference.cones.diagramGuard', { cone: '7' }) }}</bdi>
+            </span>
+          </figcaption>
         </figure>
         <div class="cone-reading-notes">
           <p>{{ t('reference.cones.zeroNote', zeroNoteParams) }}</p>
@@ -1077,45 +1067,34 @@ const MASTER_ORTON_SOURCE: readonly MasterConeSourceRow[] = [
     }
     .cone-pack-figure {
       margin: 0;
-      padding: 0.75rem;
+      padding: 0.6rem;
       background: var(--gc-surface-2);
       border: 1px solid var(--gc-border);
       border-radius: 8px;
     }
-    .cone-pack-svg {
+    .cone-pack-img {
       display: block;
       width: 100%;
-      max-width: 22.5rem;
       height: auto;
-      margin: 0 auto;
+      aspect-ratio: 1200 / 800;
+      object-fit: cover;
+      border-radius: 6px;
     }
-    .svg-plaque {
-      fill: var(--gc-surface);
-      stroke: var(--gc-border);
-      stroke-width: 1.5;
+    .cone-pack-legend {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.35rem;
+      margin-top: 0.55rem;
+      text-align: center;
     }
-    .svg-shelf {
-      stroke: var(--gc-muted);
-      stroke-width: 2;
+    .cone-pack-label {
+      color: var(--gc-text);
+      font-size: 0.875rem;
+      line-height: 1.3;
+      overflow-wrap: anywhere;
     }
-    .svg-cone-muted {
-      fill: var(--gc-muted);
-      opacity: 0.75;
-    }
-    .svg-cone-target {
-      fill: var(--gc-primary);
-    }
-    .svg-target-line {
-      stroke: var(--gc-primary);
-      stroke-width: 1.25;
-      stroke-dasharray: 4 3;
-    }
-    .svg-label {
-      fill: var(--gc-text);
-      font-size: 12px;
-      font-family: var(--gc-font);
-    }
-    .svg-label-strong {
+    .cone-pack-label-target {
+      color: var(--gc-primary);
       font-weight: 700;
     }
     .cone-reading-notes p:last-child {

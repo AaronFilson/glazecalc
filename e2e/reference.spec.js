@@ -299,7 +299,10 @@ test.describe('the cone chart', () => {
     await expect(page.locator('.cone-lookup-result')).toContainText('≈ 3659 °F');
     await page.locator('#cone-lookup-input').fill('^6');
     await expect(page.locator('.cone-lookup-result')).toContainText('Witness pack: guide 5 · target 6 · guard 7');
-    await expect(page.locator('svg.cone-pack-svg')).toBeVisible();
+    const coneImg = page.locator('img.cone-pack-img');
+    await expect(coneImg).toBeVisible();
+    await expect.poll(() => coneImg.evaluate((el) => el.complete && el.naturalWidth > 0)).toBe(true);
+    await expect(page.locator('.cone-pack-legend')).toBeVisible();
   });
 });
 
