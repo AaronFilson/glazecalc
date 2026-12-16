@@ -58,6 +58,7 @@ Catarina
 cementación
 Centar
 centrs
+Chamota
 changes
 Charentes
 chart
@@ -113,6 +114,7 @@ Est
 estabilizantes
 Eti
 Express
+extruidas
 extruirse
 Fann
 Fast
@@ -316,6 +318,7 @@ tarrinas
 temmoku
 temp
 temperature
+Terra
 theme
 tixotrópica
 token

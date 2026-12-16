@@ -39,7 +39,79 @@
     "dryingShrinkage": "Raguwar girma wajen bushewa",
     "firingShrinkage": "Raguwar girma wajen gasa",
     "totalShrinkage": "Jimillar raguwar girma",
-    "absorption": "Shanye ruwa"
+    "absorption": "Shanye ruwa",
+    "firedAtCone": "Cone da aka gasa",
+    "waterOfPlasticity": "Ruwan taushi",
+    "finer1um": "Ƙwayoyi ƙasa da 1 µm",
+    "finer2um": "Ƙwayoyi ƙasa da 2 µm",
+    "mesh": "Girman ƙwaya",
+    "dryStrength": "Ƙarfi idan ya bushe",
+    "density": "Density na daskararru",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terra cotta ko jan earthenware",
+    "whiteEarthenware": "Farin earthenware",
+    "stoneware": "Stoneware",
+    "porcelain": "Porcelain",
+    "flameware": "Flameware",
+    "sculptureOrRaku": "Sassaƙa ko raku",
+    "paperClay": "Yumɓun takarda"
+  },
+  "forming": {
+    "throwing": "Ginawa a kan keken tukwane",
+    "handbuilding": "Ginawa da hannu",
+    "casting": "Zuba slip",
+    "pressing": "Dannawa",
+    "jiggering": "Jiggering ko jollying",
+    "extruding": "Matsawa (extruding)",
+    "sculpture": "Sassaƙa"
+  },
+  "kinds": {
+    "clayBody": "Nauʼin yumɓu",
+    "slip": "Slip",
+    "engobe": "Engobe",
+    "castingSlip": "Casting slip",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g a kowane 100 g busasshe",
+    "wet": "% na ɗanyen yumɓu"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Fireclay",
+    "stonewareClay": "Yumɓun stoneware",
+    "earthenwareClay": "Yumɓun earthenware ko jan yumɓu",
+    "plasticizer": "Bentonite ko wani mai ƙara taushi",
+    "feldspar": "Feldspar",
+    "nephelineSyenite": "Nepheline syenite",
+    "silica": "Silica",
+    "talc": "Talc",
+    "wollastonite": "Wollastonite",
+    "grog": "Grog ko molochite",
+    "refractory": "Kyanite, pyrophyllite ko abu mai jure zafi",
+    "deflocculant": "Deflocculant",
+    "flocculant": "Flocculant",
+    "other": "Sauran"
+  },
+  "fitTests": {
+    "iwct": "Daga 300 °F zuwa ruwan ƙanƙara (IWCT)",
+    "bwiw": "Daga ruwan tafasa zuwa ruwan ƙanƙara (BWIW)",
+    "pressure": "Tukunyar matsi ko autoclave",
+    "gbbt": "Gwajin lanƙwasawar glaze da yumɓu (GBBT)",
+    "other": "Wani gwaji"
+  },
+  "fitResults": {
+    "passed": "Ya ci nasara",
+    "crazed": "Ya yi crazing",
+    "shivered": "Ya yi shivering"
+  },
+  "summary": {
+    "shrinkage": "raguwar girma {value}%",
+    "absorption": "shanye ruwa {value}%"
   },
   "materialSheet": {
     "heading": "Siffofin zahiri (takardar bayanan yumɓu / maʼadini)",
@@ -52,7 +124,7 @@
     "firingShrinkage": "Raguwar girma wajen gasa (%)",
     "totalShrinkage": "Jimillar raguwar girma (%)",
     "absorption": "Shanye ruwa (%)",
-    "waterOfPlasticity": "Ruwan taushi / lanƙwasawa (%)",
+    "waterOfPlasticity": "Ruwan taushi (%)",
     "density": "SG na busasshen kaya"
   },
   "picker": {
@@ -89,7 +161,8 @@
     "compareBtn": "Kwatanta",
     "comparing": "Ana kwatantawa",
     "removeCompare": "Cire {name} daga kwatantawa",
-    "catalogHeading": "Duba dukkan yumɓu {count} ta ajin yumɓu"
+    "catalogHeading": "Duba dukkan yumɓu {count} ta ajin yumɓu",
+    "otherClass": "Sauran"
   },
   "info": {
     "overviewHeading": "Taƙaitaccen bayani",
@@ -175,7 +248,6 @@
     "lead": "Duba ko gasasshen yumɓu ya zama kamar gilashi (vitrified) don kofunan sha da gwajin tafasa mai nauyi 2, cikakken lissafin sandar ASTM C373 da SG na casting slip.",
     "boilHeading": "Gwajin tafasa mai sauri mai nauyi 2",
     "boilHelp": "Auna busasshen yanki da aka gasa ba tare da glaze ba, tafasa shi awa 2 (ko tafasa awa 1 sannan ya huce a cikin ruwan), share ruwan saman da rigar jiki mai ɗan danshi, sannan a sake aunawa.",
-    "bodyClassLabel": "Ajin yumɓu",
     "dryWeight": "Busasshen nauyi bayan gasa (g)",
     "boiledWeight": "Nauyi bayan tafasa / jika (g)",
     "soakedWeight": "Nauyi bayan jika (g)",
@@ -186,7 +258,7 @@
       "porous": "Yana da ramuka / bai yi vitrification sosai ba don kofuna ko tukwanen ruwa — dole glaze ya kasance babu crazing kuma ƙasan da ba glaze na iya yoyon ruwa."
     },
     "shabHeading": "Cikakkiyar sandar gwajin SHAB / ASTM C373",
-    "shabHelp": "Shigar da alamomin raguwar girma, nauyin busasshe/jika/rataye a ruwa, da lanƙwasawa (na zaɓi) don lissafa raguwar girma, yawan ramuka (porosity), yawa da lanƙwasawa.",
+    "shabHelp": "Shigar da alamomin raguwar girma, nauyin busasshe/jika/rataye a ruwa, da lanƙwasawa (na zaɓi) don lissafa raguwar girma, yawan ramuka (porosity), bulk density da lanƙwasawa.",
     "markMm": "Alamar ɗanye (mm)",
     "dryMm": "Alamar busasshe (mm)",
     "firedMm": "Alamar gasasshe (mm)",
@@ -197,11 +269,8 @@
     "suspendedWeight": "Rataye (g)",
     "bowMm": "Lanƙwasawa (mm)",
     "sagMm": "Sunkuyawa (mm)",
-    "dryingShrinkage": "Raguwar girma wajen bushewa",
-    "firingShrinkage": "Raguwar girma wajen gasa",
-    "totalShrinkage": "Jimillar raguwar girma",
     "porosity": "Yawan ramuka na zahiri",
-    "bulkDensity": "Jimillar yawa (bulk density)",
+    "bulkDensity": "Bulk density (yawan nauyi)",
     "deformation": "Canjin siffa",
     "slipHeading": "SG na casting slip (yumɓu mai ruwa)",
     "slipHelp": "Canza tsakanin SG na casting slip da ake so da ruwa a kowane 100 g na busasshen yumɓu.",
@@ -290,7 +359,8 @@
     "saveFailed": "Ba a iya ajiye wannan yumɓu ba.",
     "trashed": "An mayar da yumɓun zuwa Kwandon shara.",
     "deleteFailed": "Ba a iya mayar da wannan yumɓu zuwa Kwandon shara ba.",
-    "unsavedConfirm": "Kuna da canje-canjen da ba a ajiye ba a wannan yumɓu. A fita ba tare da ajiyewa ba?"
+    "unsavedConfirm": "Kuna da canje-canjen da ba a ajiye ba a wannan yumɓu. A fita ba tare da ajiyewa ba?",
+    "standardClay": "{name} (na yau da kullum)"
   },
   "shared": {
     "kicker": "Nauʼin yumɓun da aka raba",

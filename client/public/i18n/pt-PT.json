@@ -225,7 +225,7 @@
     "clays": "Pastas cerâmicas comerciais e barbotinas mundiais: retração, absorção de água, gamas de cozedura, dilatação térmica e dados de fichas técnicas.",
     "clayInfo": "{name}: retração, absorção de água, gama de cozedura e notas da pasta a partir da ficha técnica primária na biblioteca de argilas padrão do Glazecalc.",
     "shrinkage": "Calculadora gratuita de retração de argila para ceramistas: converta dimensões em cru para cozido, medidas de torneamento e folgas de tampas.",
-    "vitrification": "Vitrificação da argila e canecas que vertem: absorção por fervura, retração SHAB, porosidade ASTM C373, densidade aparente e SG da barbotina.",
+    "vitrification": "Vitrificação da argila e canecas que vertem: absorção por fervura, retração SHAB, porosidade ASTM C373, densidade aparente e SG da barbotina de enchimento.",
     "materialsCompare": "Compare matérias-primas cerâmicas e argilas: retração TDS, absorção, plasticidade, granulometria, densidade, óxidos e perda ao fogo (PF).",
     "clayAndGlazeFit": "Guia claro de retração da argila, vitrificação, canecas que vertem, fendilhamento (BWIW, IWCT) e cozedura de argila escura com ferro ou manganês.",
     "imageAlt": "O logótipo do Glazecalc e o seu título, química de vidrados gratuita para ceramistas, ao lado de uma fotografia de conjuntos de cones depois da cozedura."
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Abrir e ajustar na calculadora"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "cone {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "cone {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} a {high}"
+    }
   }
 }

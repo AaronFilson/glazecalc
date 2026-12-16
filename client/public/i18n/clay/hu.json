@@ -39,7 +39,79 @@
     "dryingShrinkage": "Száradási zsugorodás",
     "firingShrinkage": "Égetési zsugorodás",
     "totalShrinkage": "Teljes zsugorodás",
-    "absorption": "Vízfelvétel"
+    "absorption": "Vízfelvétel",
+    "firedAtCone": "Égetési gúla",
+    "waterOfPlasticity": "Képlékenységi víz",
+    "finer1um": "1 µm-nél finomabb",
+    "finer2um": "2 µm-nél finomabb",
+    "mesh": "Szemcseméret",
+    "dryStrength": "Száraz szilárdság",
+    "density": "Szilárdanyag-sűrűség",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terrakotta vagy vörös fazekasáru",
+    "whiteEarthenware": "Fehér fazekasáru",
+    "stoneware": "Kőagyag",
+    "porcelain": "Porcelán",
+    "flameware": "Lángálló massza",
+    "sculptureOrRaku": "Szobrász- vagy rakumassza",
+    "paperClay": "Papíragyag"
+  },
+  "forming": {
+    "throwing": "Korongozás",
+    "handbuilding": "Kézi építés",
+    "casting": "Iszapöntés",
+    "pressing": "Préselés",
+    "jiggering": "Sablonozás",
+    "extruding": "Extrudálás",
+    "sculpture": "Szobrászat"
+  },
+  "kinds": {
+    "clayBody": "Agyagmassza",
+    "slip": "Agyagiszap",
+    "engobe": "Engób",
+    "castingSlip": "Öntőiszap",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g 100 g száraz agyagra",
+    "wet": "A nedves agyag %-a"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Tűzálló agyag",
+    "stonewareClay": "Kőagyaghoz való agyag",
+    "earthenwareClay": "Fazekasagyag vagy vörös agyag",
+    "plasticizer": "Bentonit vagy más képlékenyítő",
+    "feldspar": "Földpát",
+    "nephelineSyenite": "Nefelinszienit",
+    "silica": "Kvarc",
+    "talc": "Talkum",
+    "wollastonite": "Wollastonit",
+    "grog": "Samott vagy molochit",
+    "refractory": "Kianit, pirofillit vagy más tűzálló anyag",
+    "deflocculant": "Folyósítószer",
+    "flocculant": "Flokkuláló szer",
+    "other": "Egyéb"
+  },
+  "fitTests": {
+    "iwct": "300 °F-ról jeges vízbe (IWCT)",
+    "bwiw": "Forrásban lévő vízből jeges vízbe (BWIW)",
+    "pressure": "Kukta vagy autokláv",
+    "gbbt": "Máz–cserép hajlítási próba (GBBT)",
+    "other": "Egyéb próba"
+  },
+  "fitResults": {
+    "passed": "Megfelelt",
+    "crazed": "Hajszálrepedezett",
+    "shivered": "Lepattogzott"
+  },
+  "summary": {
+    "shrinkage": "{value}% zsugorodás",
+    "absorption": "{value}% vízfelvétel"
   },
   "materialSheet": {
     "heading": "Fizikai tulajdonságok (agyag / ásvány műszaki adatlap)",
@@ -89,7 +161,8 @@
     "compareBtn": "Összehasonlítás",
     "comparing": "Összehasonlításban",
     "removeCompare": "A(z) {name} eltávolítása az összehasonlításból",
-    "catalogHeading": "Mind a(z) {count} agyag böngészése masszaosztály szerint"
+    "catalogHeading": "Mind a(z) {count} agyag böngészése masszaosztály szerint",
+    "otherClass": "Egyéb"
   },
   "info": {
     "overviewHeading": "Áttekintés",
@@ -175,7 +248,6 @@
     "lead": "Ellenőrizze 2 méréses forralásos próbával, teljes ASTM C373 próbarúd-számítással és öntőiszap-fajsúllyal, hogy egy égetett agyagmassza tömörre égett-e használati ivóedényekhez.",
     "boilHeading": "Gyors 2 méréses forralásos próba",
     "boilHelp": "Mérjen le egy száraz, mázatlan, kiégetett darabot, forralja 2 órán át (vagy forralja 1 órán át és hagyja a vízben kihűlni), törölje le a felületi vizet, majd mérje le újra.",
-    "bodyClassLabel": "Masszaosztály",
     "dryWeight": "Égetett száraz tömeg (g)",
     "boiledWeight": "Forralt / átitatott tömeg (g)",
     "soakedWeight": "Átitatott tömeg (g)",
@@ -197,19 +269,16 @@
     "suspendedWeight": "Vízben (g)",
     "bowMm": "Görbület (mm)",
     "sagMm": "Behajlás (mm)",
-    "dryingShrinkage": "Száradási zsugorodás",
-    "firingShrinkage": "Égetési zsugorodás",
-    "totalShrinkage": "Teljes zsugorodás",
     "porosity": "Látszólagos porozitás",
     "bulkDensity": "Térfogatsűrűség",
     "deformation": "Alakváltozás",
     "slipHeading": "Öntőiszap fajsúlya",
     "slipHelp": "Számítson át a cél öntőiszap-fajsúly és a 100 g száraz agyagra jutó vízmennyiség között.",
-    "targetSg": "Cél iszapfajsúly",
+    "targetSg": "Cél öntőiszap-fajsúly",
     "solidsSg": "Száraz agyag szilárdanyag-fajsúlya",
     "waterPer100": "Víz 100 g száraz agyagra (g)",
     "waterNeeded": "Kb. szükséges víz",
-    "sgFromWater": "Becsült iszapfajsúly",
+    "sgFromWater": "Becsült öntőiszap-fajsúly",
     "castingRange": "Jellemző öntőiszap-fajsúly tartomány: {min}–{max}",
     "ctaText": "Mentse el ezt a próbarudat, hogy gúlákon és égetéseken át követhesse agyagja tömörödési görbéjét.",
     "ctaButton": "Próbarúd mentése a saját agyagjaimhoz",
@@ -217,7 +286,7 @@
   },
   "workspace": {
     "title": "Agyagok és agyagmasszák",
-    "lead": "Kövesse nyomon kereskedelmi masszáit, műhelybeli újrahasznosított agyagjait, SHAB próbarudait, forralásos próbáit és opcionális massza- vagy öntőiszap-receptjeit.",
+    "lead": "Kövesse nyomon kereskedelmi masszáit, műhelybeli újrahasznosított agyagjait, SHAB próbarudait, forralásos próbáit és opcionális massza- vagy agyagiszap-receptjeit.",
     "newClay": "Új műhelyagyag",
     "newClayHeading": "Új agyagmassza",
     "addFromStandard": "Hozzáadás a beépített agyagokból",
@@ -231,7 +300,7 @@
     "reclaimEstimateNote": "A súlyozott becslések csak kiindulópontok – műhelybeli újrahasznosított keverékeknél mindig készítsen zsugorodási próbarudat és forralásos próbát.",
     "useReclaimMix": "Új agyag indítása ebből a keverékből",
     "openBlends": "Próbasorok / háromszög-próbák",
-    "openImport": "Massza- / öntőiszap-recept beillesztése",
+    "openImport": "Massza- / agyagiszap-recept beillesztése",
     "myClays": "Saját agyagok ({count})",
     "filterMyClays": "Saját agyagok szűrése…",
     "noClaysYet": "Még nincs mentett agyag. Adjon hozzá egyet név szerint, vagy másoljon a beépített agyagokból.",
@@ -260,7 +329,7 @@
     "vitrificationSummary": "Tömörödési összegzés gúlánként",
     "maturityWindow": "A céltartományon belül: {low}–{high} gúla",
     "barsCount": "Rudak",
-    "tier3Heading": "Recept, oxidos kémia, víz / öntőiszap-fajsúly és megosztás (opcionális)",
+    "tier3Heading": "Recept, oxidos kémia, víz / agyagiszap-fajsúly és megosztás (opcionális)",
     "baseClayLabel": "Alap agyagmassza (agyagiszap / engób zsugorodásának illesztéséhez)",
     "materialsHeading": "Nyersanyagok",
     "batchGrams": "Adag (g)",
@@ -271,7 +340,7 @@
     "gramsCol": "Bemérés",
     "chemistryHeading": "Számított masszakémia",
     "makeupLine": "Összetétel: {plastic}% képlékeny · {nonPlastic}% soványító · {silica}% szabad kvarc",
-    "waterHeading": "Képlékenységi víz és öntőiszap-fajsúly",
+    "waterHeading": "Képlékenységi víz és agyagiszap-fajsúly",
     "waterAmount": "Víz (%)",
     "waterBasis": "Vízszámítás alapja",
     "sgTarget": "Cél fajsúly",
@@ -290,7 +359,8 @@
     "saveFailed": "Ezt az agyagot nem sikerült menteni.",
     "trashed": "Az agyag a Lomtárba került.",
     "deleteFailed": "Ezt az agyagot nem sikerült a Lomtárba helyezni.",
-    "unsavedConfirm": "Mentetlen módosításai vannak ennél az agyagnál. Kilép mentés nélkül?"
+    "unsavedConfirm": "Mentetlen módosításai vannak ennél az agyagnál. Kilép mentés nélkül?",
+    "standardClay": "{name} (beépített)"
   },
   "shared": {
     "kicker": "Megosztott agyagmassza",
@@ -316,10 +386,10 @@
     "warnHighIron": "Sötét vas- vagy mangántartalmú agyag: zsengéljen lassan, erős szellőztetéssel, és ellenőrizze a tűszúrásokat, hólyagosodást vagy színeltolódásokat.",
     "benchmark": {
       "above-crazed": "Tapasztalati illeszkedési megjegyzés ({peers} tesztelt összehasonlító máz ezen az agyagon): ennek a máznak a hőtágulása eléri vagy meghaladja egy itt hajszálrepedezett mázét.",
-      "within-passed": "Tapasztalati illeszkedési megjegyzés ({peers} tesztelt összehasonlító máz ezen az agyagon): ennek a máznak a hőtágulása az Ön ezen az agyagon bevált tartományán belül van.",
+      "within-passed": "Tapasztalati illeszkedési megjegyzés ({peers} tesztelt összehasonlító máz ezen az agyagon): ennek a máznak a hőtágulása az Ön ezen az agyagon megfelelt mázainak tartományán belül van.",
       "below-shivered": "Tapasztalati illeszkedési megjegyzés ({peers} tesztelt összehasonlító máz ezen az agyagon): ennek a máznak a hőtágulása megegyezik egy itt lepattogzott mázéval vagy alacsonyabb annál.",
-      "between": "Tapasztalati illeszkedési megjegyzés ({peers} tesztelt összehasonlító máz ezen az agyagon): ennek a máznak a hőtágulása a bevált és a hibás próbák közé esik – végezzen BWIW-próbát.",
-      "mixed": "Tapasztalati illeszkedési megjegyzés ({peers} tesztelt összehasonlító máz ezen az agyagon): a bevált és a hibás próbák hőtágulása átfedi egymást – tesztelje közvetlenül ezen az agyagon."
+      "between": "Tapasztalati illeszkedési megjegyzés ({peers} tesztelt összehasonlító máz ezen az agyagon): ennek a máznak a hőtágulása a megfelelt és a hibás próbák közé esik – végezzen BWIW-próbát.",
+      "mixed": "Tapasztalati illeszkedési megjegyzés ({peers} tesztelt összehasonlító máz ezen az agyagon): a megfelelt és a hibás próbák hőtágulása átfedi egymást – tesztelje közvetlenül ezen az agyagon."
     },
     "caveats": {
       "matte-crystalline": "Megjegyzés: a matt és kristálymázakban kristályok válnak ki, amelyek valódi hőtágulása eltér az oxidokból számított COE-értéktől.",
@@ -330,18 +400,18 @@
   "blends": {
     "modeLabel": "Keverés tárgya",
     "modeGlazes": "Mázak",
-    "modeClays": "Agyagok és öntőiszapok",
+    "modeClays": "Agyagok és agyagiszapok",
     "backToClays": "Vissza az agyagokhoz",
-    "needTwoClays": "Próbasor, kéttengelyes vagy háromszög-próba létrehozásához mentsen el legalább két agyagot vagy öntőiszapot nyersanyagrecepttel.",
+    "needTwoClays": "Próbasor, kéttengelyes vagy háromszög-próba létrehozásához mentsen el legalább két agyagot vagy agyagiszapot nyersanyagrecepttel.",
     "openClays": "Ugrás a saját agyagokhoz",
-    "chooseClay": "Válasszon agyagot vagy öntőiszapot",
+    "chooseClay": "Válasszon agyagot vagy agyagiszapot",
     "chemistryHeading": "Masszakémia próbalaponként",
     "plasticCol": "Képlékeny"
   },
   "import": {
     "saveAsLabel": "Beillesztett receptek mentése mint",
     "saveAsGlaze": "Mázrecept",
-    "saveAsClay": "Agyagmassza / öntőiszap"
+    "saveAsClay": "Agyagmassza / agyagiszap"
   },
   "firing": {
     "claysHeading": "Agyagok és próbarudak ebben az égetésben"

@@ -39,7 +39,79 @@
     "dryingShrinkage": "ଶୁଖିବା ସଙ୍କୁଚନ",
     "firingShrinkage": "ପୋଡ଼ିବା ସଙ୍କୁଚନ",
     "totalShrinkage": "ମୋଟ ସଙ୍କୁଚନ",
-    "absorption": "ପାଣି ଶୋଷଣ"
+    "absorption": "ପାଣି ଶୋଷଣ",
+    "firedAtCone": "କୋନରେ ପୋଡ଼ା",
+    "waterOfPlasticity": "ନମନୀୟତା ପାଇଁ ପାଣି",
+    "finer1um": "1 µmରୁ ସରୁ",
+    "finer2um": "2 µmରୁ ସରୁ",
+    "mesh": "କଣିକା ଆକାର",
+    "dryStrength": "ଶୁଖିଲା ଶକ୍ତି",
+    "density": "କଠିନ ଅଂଶର ଘନତ୍ୱ",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "ଟେରାକୋଟା ବା ଲାଲ ଆର୍ଥେନୱେୟାର୍",
+    "whiteEarthenware": "ଧଳା ଆର୍ଥେନୱେୟାର୍",
+    "stoneware": "ଷ୍ଟୋନୱେୟାର୍",
+    "porcelain": "ପୋର୍ସେଲିନ୍",
+    "flameware": "ଫ୍ଲେମୱେୟାର୍",
+    "sculptureOrRaku": "ଭାସ୍କର୍ଯ୍ୟ ବା ରାକୁ",
+    "paperClay": "ପେପର୍ କ୍ଲେ"
+  },
+  "forming": {
+    "throwing": "ଚକରେ ଗଢ଼ିବା",
+    "handbuilding": "ହାତରେ ଗଢ଼ିବା",
+    "casting": "ସ୍ଲିପ୍ କାଷ୍ଟିଂ",
+    "pressing": "ଛାଞ୍ଚରେ ଚାପି ଗଢ଼ିବା",
+    "jiggering": "ଜିଗରିଂ ବା ଜଲିଇଂ",
+    "extruding": "ଏକ୍ସଟ୍ରୁଡ୍ କରିବା",
+    "sculpture": "ଭାସ୍କର୍ଯ୍ୟ"
+  },
+  "kinds": {
+    "clayBody": "କ୍ଲେ ବଡି",
+    "slip": "ସ୍ଲିପ୍",
+    "engobe": "ଏଙ୍ଗୋବ୍",
+    "castingSlip": "କାଷ୍ଟିଂ ସ୍ଲିପ୍",
+    "terraSigillata": "ଟେରା ସିଗିଲାଟା"
+  },
+  "waterBases": {
+    "dry": "ପ୍ରତି 100 g ଶୁଖିଲା ମାଟି ପାଇଁ g",
+    "wet": "ଓଦା ମାଟିର %"
+  },
+  "materialClasses": {
+    "ballClay": "ବଲ୍ କ୍ଲେ",
+    "kaolin": "କାଓଲିନ୍",
+    "fireClay": "ଫାୟାର୍ କ୍ଲେ",
+    "stonewareClay": "ଷ୍ଟୋନୱେୟାର୍ କ୍ଲେ",
+    "earthenwareClay": "ଆର୍ଥେନୱେୟାର୍ ବା ଲାଲ କ୍ଲେ",
+    "plasticizer": "ବେଣ୍ଟୋନାଇଟ୍ ବା ଅନ୍ୟ ପ୍ଲାଷ୍ଟିସାଇଜର୍",
+    "feldspar": "ଫେଲ୍ଡସ୍ପାର୍",
+    "nephelineSyenite": "ନେଫେଲିନ୍ ସାଇନାଇଟ୍",
+    "silica": "ସିଲିକା",
+    "talc": "ଟାଲ୍କ",
+    "wollastonite": "ୱୋଲାଷ୍ଟୋନାଇଟ୍",
+    "grog": "ଗ୍ରଗ୍ ବା Molochite",
+    "refractory": "କାୟାନାଇଟ୍, ପାଇରୋଫାଇଲାଇଟ୍ ବା ରିଫ୍ରାକ୍ଟୋରି ଉପାଦାନ",
+    "deflocculant": "ଡିଫ୍ଲକ୍ୟୁଲାଣ୍ଟ",
+    "flocculant": "ଫ୍ଲକ୍ୟୁଲାଣ୍ଟ",
+    "other": "ଅନ୍ୟ"
+  },
+  "fitTests": {
+    "iwct": "300 °Fରୁ ବରଫ ପାଣିକୁ (IWCT)",
+    "bwiw": "ଫୁଟନ୍ତା ପାଣିରୁ ବରଫ ପାଣିକୁ (BWIW)",
+    "pressure": "ପ୍ରେସର୍ କୁକର୍ ବା ଅଟୋକ୍ଲେଭ୍",
+    "gbbt": "ଗ୍ଲେଜ୍-ବଡି ବଙ୍କା ହେବା ପରୀକ୍ଷା (GBBT)",
+    "other": "ଅନ୍ୟ ପରୀକ୍ଷା"
+  },
+  "fitResults": {
+    "passed": "ପାସ୍ ହେଲା",
+    "crazed": "କ୍ରେଜିଂ ହେଲା",
+    "shivered": "ଶିଭରିଂ ହେଲା"
+  },
+  "summary": {
+    "shrinkage": "ସଙ୍କୁଚନ {value}%",
+    "absorption": "ପାଣି ଶୋଷଣ {value}%"
   },
   "materialSheet": {
     "heading": "ଭୌତିକ ଗୁଣ (ମାଟି / ଖଣିଜ ଡାଟା ସିଟ୍)",
@@ -89,7 +161,8 @@
     "compareBtn": "ତୁଳନା କରନ୍ତୁ",
     "comparing": "ତୁଳନା ହେଉଛି",
     "removeCompare": "ତୁଳନାରୁ {name} ହଟାନ୍ତୁ",
-    "catalogHeading": "ବଡି ଶ୍ରେଣୀ ଅନୁସାରେ ସବୁ {count}ଟି ମାଟି ଦେଖନ୍ତୁ"
+    "catalogHeading": "ବଡି ଶ୍ରେଣୀ ଅନୁସାରେ ସବୁ {count}ଟି ମାଟି ଦେଖନ୍ତୁ",
+    "otherClass": "ଅନ୍ୟ"
   },
   "info": {
     "overviewHeading": "ସଂକ୍ଷିପ୍ତ ବିବରଣୀ",
@@ -175,7 +248,6 @@
     "lead": "2-ଓଜନ ଫୁଟାଇବା ପରୀକ୍ଷା, ସମ୍ପୂର୍ଣ୍ଣ ASTM C373 ଟେଷ୍ଟ ବାର୍ ହିସାବ ଓ କାଷ୍ଟିଂ ସ୍ଲିପ୍ SG ଦ୍ୱାରା ପୋଡ଼ା କ୍ଲେ ବଡି ଖାଇବା-ପିଇବା ପାତ୍ର ପାଇଁ ଭିଟ୍ରିଫାଏଡ୍ କି ନାହିଁ ଯାଞ୍ଚ କରନ୍ତୁ.",
     "boilHeading": "ତ୍ୱରିତ 2-ଓଜନ ଫୁଟାଇବା ପରୀକ୍ଷା",
     "boilHelp": "ଗ୍ଲେଜ୍ ନଥିବା ଶୁଖିଲା ପୋଡ଼ା ଖଣ୍ଡଟିଏ ଓଜନ କରନ୍ତୁ, 2 ଘଣ୍ଟା ଫୁଟାନ୍ତୁ (କିମ୍ବା 1 ଘଣ୍ଟା ଫୁଟାଇ ପାଣିରେ ଥଣ୍ଡା କରନ୍ତୁ), ଓଦା କପଡ଼ାରେ ପୋଛି ପୁଣି ଓଜନ କରନ୍ତୁ.",
-    "bodyClassLabel": "ବଡି ଶ୍ରେଣୀ",
     "dryWeight": "ପୋଡ଼ା ଶୁଖିଲା ଓଜନ (g)",
     "boiledWeight": "ଫୁଟା / ଭିଜା ଓଜନ (g)",
     "soakedWeight": "ଭିଜା ଓଜନ (g)",
@@ -197,9 +269,6 @@
     "suspendedWeight": "ଝୁଲା ଓଜନ (g)",
     "bowMm": "ବକ୍ରତା (mm)",
     "sagMm": "ନଇଁଯିବା (mm)",
-    "dryingShrinkage": "ଶୁଖିବା ସଙ୍କୁଚନ",
-    "firingShrinkage": "ପୋଡ଼ିବା ସଙ୍କୁଚନ",
-    "totalShrinkage": "ମୋଟ ସଙ୍କୁଚନ",
     "porosity": "ଦୃଶ୍ୟମାନ ଛିଦ୍ରଯୁକ୍ତତା",
     "bulkDensity": "ବଲ୍କ୍ ଘନତ୍ୱ",
     "deformation": "ଆକାର ବିକୃତି",
@@ -271,7 +340,7 @@
     "gramsCol": "ଓଜନ କରନ୍ତୁ",
     "chemistryHeading": "ହିସାବ ହୋଇଥିବା ବଡି ରସାୟନ",
     "makeupLine": "ଗଠନ: {plastic}% ନମନୀୟ · {nonPlastic}% ଅନମନୀୟ · {silica}% ମୁକ୍ତ ସିଲିକା",
-    "waterHeading": "ନମନୀୟ ପାଣି ଓ ସ୍ଲିପ୍ ଆପେକ୍ଷିକ ଘନତ୍ୱ",
+    "waterHeading": "ନମନୀୟତା ପାଇଁ ପାଣି ଓ ସ୍ଲିପ୍ ଆପେକ୍ଷିକ ଘନତ୍ୱ",
     "waterAmount": "ପାଣି (%)",
     "waterBasis": "ପାଣିର ଆଧାର",
     "sgTarget": "ଲକ୍ଷ୍ୟ SG",
@@ -290,7 +359,8 @@
     "saveFailed": "ଏହି ମାଟି ସଞ୍ଚୟ କରିହେଲା ନାହିଁ.",
     "trashed": "ମାଟି ଟ୍ରାସକୁ ପଠାଗଲା.",
     "deleteFailed": "ଏହି ମାଟି ଟ୍ରାସକୁ ପଠାଇହେଲା ନାହିଁ.",
-    "unsavedConfirm": "ଏହି ମାଟିରେ ଆପଣଙ୍କର ଅସଞ୍ଚିତ ପରିବର୍ତ୍ତନ ରହିଛି. ସଞ୍ଚୟ ନ କରି ଛାଡ଼ିବେ କି?"
+    "unsavedConfirm": "ଏହି ମାଟିରେ ଆପଣଙ୍କର ଅସଞ୍ଚିତ ପରିବର୍ତ୍ତନ ରହିଛି. ସଞ୍ଚୟ ନ କରି ଛାଡ଼ିବେ କି?",
+    "standardClay": "{name} (ମାନକ)"
   },
   "shared": {
     "kicker": "ସେୟାର୍ ହୋଇଥିବା କ୍ଲେ ବଡି",

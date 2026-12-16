@@ -23,7 +23,7 @@ Don **tukwane masu murfi da tukwanen shayi**, auna faɗin ciki na bakin tukunya 
 
 ### Auna taku sandar raguwar girma (SHAB)
 
-Lambar jimillar raguwar girma ta kamfani tana ɗauka cewa akwai wani takamaiman yawan ruwa, hanyar ginawa da cone. Ginawa a kan keken tukwane yana miƙa ƙwayoyin yumɓu zuwa wajen juyawar keken; kayan da aka matse ko aka zuba (cast) na iya raguwa daban a tsayi da faɗi. Don auna ainihin raguwar girman ɗakin aikinku:
+Lambar jimillar raguwar girma ta kamfani tana ɗauka cewa akwai wani takamaiman yawan ruwa, hanyar ginawa da cone. Ginawa a kan keken tukwane yana miƙa ƙwayoyin yumɓu zuwa wajen juyawar keken; kayan da aka matsa (extruded) ko aka zuba (cast) na iya raguwa daban a tsayi da faɗi. Don auna ainihin raguwar girman ɗakin aikinku:
 
 1. Naɗe sanda mai daidaiton kauri kuma ku buga alama biyu bayyanannu a tazarar **100 mm** daidai yayin da yake ɗan tauri kamar fata ko ɗanye.
 2. Auna tsakanin alamomin da zarar ya bushe ƙaf (`drying shrinkage = (wet - dry) / wet * 100`).
@@ -40,7 +40,7 @@ Label: Matsakaicin shanye ruwa ta ajin yumɓu
 | ----------------- | ----------------------: | ----------------------------------------------------------------- |
 | Porcelain         |                  0–0.5% | Cikakken vitrification, mai nauyi, yana nuna haske idan siriri    |
 | Stoneware         |                0.5–2.5% | Ya yi vitrification; ƙasa da ~2% ya dace da kofunan yau da kullum |
-| White earthenware |                   8–15% | Mai ramuka; ya dogara gaba ɗaya ga glaze lafiyayye marar crazing  |
+| Farin earthenware |                   8–15% | Mai ramuka; ya dogara gaba ɗaya ga glaze lafiyayye marar crazing  |
 | Terra cotta       |                   6–15% | Mai ramuka; tukwanen shuka da kayan ƙarancin zafi                 |
 
 ### Tarkon yumɓun cone 5–10
@@ -67,7 +67,7 @@ Kuna iya yin gwajin tafasa mai sauri mai nauyi 2 da cikakken lissafin ASTM C373 
 
 Takardun bayanan yumɓu a Turai da wasu sassan Asiya sau da yawa suna wallafa **WAK** (adadin faɗaɗawa saboda zafi, yawanci `×10⁻⁶ / °C` a 20–400 °C ko 20–500 °C), kuma kalkuletar glaze tana lissafa COE na glaze ta haɗa ƙimar oxide. Yana da shaʼawa a cire lambobin biyu a ce glaze "ya dace". **Kada ku dogara ga wannan cirewar ita kaɗai.**
 
-- Dabarun lissafin COE na oxide (Appen, English & Turner) ƙiyasi ne da aka daidaita don gilashi masu haske masu sauƙi, ba don glaze marar sheƙi mai ƙwayoyin crystals, glaze mai yawan boron, ko glaze mai yawan lithium ba.
+- Dabarun lissafin COE na oxide (Appen, English & Turner) ƙiyasi ne da aka daidaita don gilashi marasa launi masu nuna ciki (clear) masu sauƙi, ba don glaze marar sheƙi mai ƙwayoyin crystals, glaze mai yawan boron, ko glaze mai yawan lithium ba.
 - Nauʼikan yumɓu suna ƙunshe da **quartz** mai zaman kansa, wanda ke fuskantar **sauyawar alpha-zuwa-beta quartz (quartz inversion)** mai ƙarfi kuma mai komawa a 573 °C (1063 °F), tare da sauyawar cristobalite kusa da 220 °C idan silica ta canza yayin gasa. Wannan matsewa mai sauri ba ya bayyana a sarari a cikin lambar WAK ta 20–400 °C.
 - Saurin gasa, kaurin glaze da narkewar layin haɗuwar yumɓu da glaze duka suna canza ainihin matsin ƙarfin.
 
@@ -83,7 +83,7 @@ Yumɓu mai ruwan ƙasa mai duhu, mai ɗigo-ɗigo da baƙi suna samun launinsu da
 
 - **Fitar da iskar gas da pinholing (ƙananan ramuka):** Carbon, sulfur da reduction na ƙarfe/manganese suna fitar da iskar gas a ƙarshen gasa. Yi gasar bisque a hankali ta 700–950 °C tare da kyakkyawar iska a kiln (ramukan leƙe a buɗe ko naʼurar fitar da hayaƙi tana aiki) don ƙone abubuwan halitta gaba ɗaya kafin shafa glaze.
 - **Bloating (kumbura) da wucewar zafi:** Yumɓu mai yawan ƙarfe yana da ƙaramin kewayon vitrification. Gasa rabin cone kawai fiye da ƙima — ko jira da tsawo a ƙololuwar zafi — na iya kulle kumfar iskar gas a cikin yumɓu mai laushi, wanda ke haifar da kumbura ta dindindin a samansa (**bloating**).
-- **Sauyawar launin glaze da kumfa:** Ƙarfe da manganese suna ratsa layin haɗuwa zuwa cikin glaze masu haske, suna mayar da glaze mai haske zuwa ruwan zuma ko ruwan ƙasa mai ɗumi kuma wani lokaci suna sa farin glaze na tin/zircon ya yi ɗigo-ɗigo ko kumfa. Koyaushe ku gwada glaze kai tsaye a kan yumɓunku mai duhu kafin ku cika kiln gaba ɗaya.
+- **Sauyawar launin glaze da kumfa:** Ƙarfe da manganese suna ratsa layin haɗuwa zuwa cikin glaze masu haske, suna mayar da glaze marar launi mai nuna ciki (clear) zuwa ruwan zuma ko ruwan ƙasa mai ɗumi kuma wani lokaci suna sa farin glaze na tin/zircon ya yi ɗigo-ɗigo ko kumfa. Koyaushe ku gwada glaze kai tsaye a kan yumɓunku mai duhu kafin ku cika kiln gaba ɗaya.
 
 ## Bin diddigin yumɓu a cikin Glazecalc {#tracking-clays}
 

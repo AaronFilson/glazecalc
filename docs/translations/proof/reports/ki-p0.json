@@ -1,7 +1,7 @@
 {
   "language": "ki",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-03",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:recipe:lead.iron#165",
@@ -79,17 +79,6 @@
       "translated": "Potash feldspar ya rĩĩtwa rĩrĩa inene rĩa indo cia mũthingi cia ũũmbi rĩa Spain. O na gũtuĩka rĩĩtwa rĩayo ĩkuuaga o 7.5% K2O tu hamwe na 3.75% Na2O na silica ya makĩria, kwoguo nĩ flux ĩtarĩ na hinya mũingĩ gũkĩra potash spar ya ma.",
       "proposedFix": "Potash feldspar ya rĩĩtwa rĩrĩa inene rĩa indo cia mũthingi cia ũũmbi rĩa Spain. O na gũtuĩka rĩĩtwa rĩayo nĩ ũguo, ĩkuuaga o 7.5% K2O tu hamwe na 3.75% Na2O na silica ya makĩria, kwoguo nĩ flux ĩtarĩ na hinya mũingĩ gũkĩra potash spar ya ma.",
       "rationale": "Elliptical concessive clause 'O na gũtuĩka rĩĩtwa rĩayo' omits predicate 'nĩ ũguo'."
-    },
-    {
-      "id": "i18n-json:records:dense-lead-free-zircon-opacified-white-1hgtdwo#427",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "grammar",
-      "english": "Dense, lead-free, zircon-opacified white frit (about 12% ZrO2) for white and pastel earthenware glazes at 1040-1100°C (Walker; expansion 59 x10^-7). Walker Ceramics has sold Frit 9113 in its place since 2022 (listed for a time as 9117), but no analysis of 9113 is published.",
-      "backTranslation": "Dense [typo ndĩtu] lead-free white frit opacified by zircon...",
-      "translated": "Frit njerũ ndĩtu, ĩtarĩ na lead, ĩhingĩrĩtwo ũtheri nĩ zircon (hakuhĩ 12% ZrO2) harĩ glaze njerũ na cia marangi mahũthũ cia earthenware harĩ 1040-1100°C (Walker; kũgambũka 59 x10^-7). Walker Ceramics nĩyendagia Frit 9113 ithenya rĩayo kuuma 2022 (yandĩkĩtwo kwa ihinda ta 9117), no gũtirĩ ũthuthuria wa 9113 ũcabĩtwo.",
-      "proposedFix": "Frit njerũ nditũ, ĩtarĩ na lead, ĩhingĩrĩtwo ũtheri nĩ zircon (hakuhĩ 12% ZrO2) harĩ glaze njerũ na cia marangi mahũthũ cia earthenware harĩ 1040-1100°C (Walker; kũgambũka 59 x10^-7). Walker Ceramics nĩyendagia Frit 9113 ithenya rĩayo kuuma 2022 (yandĩkĩtwo kwa ihinda ta 9117), no gũtirĩ ũthuthuria wa 9113 ũcabĩtwo.",
-      "rationale": "Tilde placement typo: 'ndĩtu' instead of 'nditũ' ('dense/heavy')."
     },
     {
       "id": "i18n-json:records:historical-potters-made-their-own-by-1uwnwyu#436",

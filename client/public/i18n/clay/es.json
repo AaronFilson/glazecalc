@@ -39,7 +39,79 @@
     "dryingShrinkage": "Contracción de secado",
     "firingShrinkage": "Contracción de cocción",
     "totalShrinkage": "Contracción total",
-    "absorption": "Absorción de agua"
+    "absorption": "Absorción de agua",
+    "firedAtCone": "Cocido a cono",
+    "waterOfPlasticity": "Agua de plasticidad",
+    "finer1um": "Partículas de menos de 1 µm",
+    "finer2um": "Partículas de menos de 2 µm",
+    "mesh": "Granulometría",
+    "dryStrength": "Resistencia en seco",
+    "density": "Densidad de los sólidos",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terracota o barro rojo",
+    "whiteEarthenware": "Loza blanca",
+    "stoneware": "Gres",
+    "porcelain": "Porcelana",
+    "flameware": "Pasta para fuego directo",
+    "sculptureOrRaku": "Escultura o raku",
+    "paperClay": "Arcilla de papel"
+  },
+  "forming": {
+    "throwing": "Torneado",
+    "handbuilding": "Modelado a mano",
+    "casting": "Colada en molde",
+    "pressing": "Prensado",
+    "jiggering": "Calibrado",
+    "extruding": "Extrusión",
+    "sculpture": "Escultura"
+  },
+  "kinds": {
+    "clayBody": "Pasta cerámica",
+    "slip": "Barbotina",
+    "engobe": "Engobe",
+    "castingSlip": "Barbotina de colada",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g por 100 g en seco",
+    "wet": "% de la arcilla húmeda"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Caolín",
+    "fireClay": "Arcilla refractaria",
+    "stonewareClay": "Arcilla de gres",
+    "earthenwareClay": "Arcilla de baja temperatura o barro rojo",
+    "plasticizer": "Bentonita u otro plastificante",
+    "feldspar": "Feldespato",
+    "nephelineSyenite": "Nefelina sienita",
+    "silica": "Sílice",
+    "talc": "Talco",
+    "wollastonite": "Wollastonita",
+    "grog": "Chamota o molochite",
+    "refractory": "Cianita, pirofilita o material refractario",
+    "deflocculant": "Defloculante",
+    "flocculant": "Floculante",
+    "other": "Otro"
+  },
+  "fitTests": {
+    "iwct": "De 300 °F a agua helada (IWCT)",
+    "bwiw": "De agua hirviendo a agua helada (BWIW)",
+    "pressure": "Olla a presión o autoclave",
+    "gbbt": "Ensayo de flexión esmalte-pasta (GBBT)",
+    "other": "Otro ensayo"
+  },
+  "fitResults": {
+    "passed": "Correcto",
+    "crazed": "Cuarteado",
+    "shivered": "Desconchado"
+  },
+  "summary": {
+    "shrinkage": "contracción {value} %",
+    "absorption": "absorción {value} %"
   },
   "materialSheet": {
     "heading": "Propiedades físicas (ficha técnica de arcilla / mineral)",
@@ -89,7 +161,8 @@
     "compareBtn": "Comparar",
     "comparing": "Comparando",
     "removeCompare": "Quitar {name} de la comparación",
-    "catalogHeading": "Explorar las {count} arcillas por tipo de pasta"
+    "catalogHeading": "Explorar las {count} arcillas por tipo de pasta",
+    "otherClass": "Otras"
   },
   "info": {
     "overviewHeading": "Resumen",
@@ -175,7 +248,6 @@
     "lead": "Compruebe si una pasta cocida está vitrificada para recipientes de bebida con una prueba de hervido de 2 pesos, el cálculo completo ASTM C373 y la densidad de la barbotina de colada.",
     "boilHeading": "Prueba rápida de hervido de 2 pesos",
     "boilHelp": "Pese una pieza cocida seca sin esmaltar, hiérvala 2 horas (o hiérvala 1 hora y déjela enfriar en el agua), seque la superficie con un paño húmedo y vuelva a pesarla.",
-    "bodyClassLabel": "Tipo de pasta",
     "dryWeight": "Peso seco cocido (g)",
     "boiledWeight": "Peso hervido / saturado (g)",
     "soakedWeight": "Peso saturado (g)",
@@ -197,9 +269,6 @@
     "suspendedWeight": "Suspendida (g)",
     "bowMm": "Alabeo (mm)",
     "sagMm": "Flecha (mm)",
-    "dryingShrinkage": "Contracción de secado",
-    "firingShrinkage": "Contracción de cocción",
-    "totalShrinkage": "Contracción total",
     "porosity": "Porosidad aparente",
     "bulkDensity": "Densidad aparente",
     "deformation": "Deformación",
@@ -290,7 +359,8 @@
     "saveFailed": "No se pudo guardar esta arcilla.",
     "trashed": "Arcilla movida a la papelera.",
     "deleteFailed": "No se pudo mover esta arcilla a la papelera.",
-    "unsavedConfirm": "Tiene cambios sin guardar en esta arcilla. ¿Salir sin guardar?"
+    "unsavedConfirm": "Tiene cambios sin guardar en esta arcilla. ¿Salir sin guardar?",
+    "standardClay": "{name} (estándar)"
   },
   "shared": {
     "kicker": "Pasta cerámica compartida",

@@ -207,7 +207,7 @@ Label: Air untuk berat jenis target
 
 ### Cari berat jenis kering glasir Anda sendiri saat mencampur
 
-Angka 2,6 di atas adalah tebakan. Angka glasir Anda sendiri, yaitu massa jenis bubuk keringnya, dapat dihitung dari tiga angka yang dapat Anda ambil saat mencampur. Dengan angka itu, kelak Anda dapat menghitung dari berat jenis berapa banyak bubuk dalam ember mana pun berisi glasir itu, dan air untuk batch berikutnya. Ini hitungan kami, bukan dari sumber:
+Angka 2,6 di atas adalah tebakan. Angka glasir Anda sendiri, yaitu kerapatan bubuk keringnya, dapat dihitung dari tiga angka yang dapat Anda ambil saat mencampur. Dengan angka itu, kelak Anda dapat menghitung dari berat jenis berapa banyak bubuk dalam ember mana pun berisi glasir itu, dan air untuk batch berikutnya. Ini hitungan kami, bukan dari sumber:
 
 1. Catat berat bubuk kering dalam batch: jumlah total resep.
 2. Timbang ember kosong sebelum Anda mulai, atau tandai beratnya pada ember.

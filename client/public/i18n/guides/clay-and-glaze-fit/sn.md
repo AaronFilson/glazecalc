@@ -23,7 +23,7 @@ Kune **makani nezvipoti zvetii zvine zvivharo**, yerai hupamhi hwemukati hwenzvi
 
 ### Kuyera bhari rako rekudzikira (SHAB)
 
-Nhamba yekudzikira kwese yemugadziri inofungidzira huwandu hwemvura, nzira yekuumba necone imwe chete. Kuumba pavhiri kunotambanudza zvidimbu zvedongo nenzira yevhiri; midziyo yakadzvanywa kana yakadirwa inogona kudzikira zvakasiyana pahurefu nehupamhi. Kuti muyere kudzikira kwedongo renyu mustudio:
+Nhamba yekudzikira kwese yemugadziri inofungidzira huwandu hwemvura, nzira yekuumba necone imwe chete. Kuumba pavhiri kunotambanudza zvidimbu zvedongo nenzira yevhiri; midziyo yakaextrudwa kana yakadirwa inogona kudzikira zvakasiyana pahurefu nehupamhi. Kuti muyere kudzikira kwedongo renyu mustudio:
 
 1. Kungurutsai bhari rakaenzana modzvanya zviratidzo zviviri zvakajeka zvakatarangana chaizvo **100 mm** richiri leather-hard kana plastic.
 2. Yerai pakati pezviratidzo kana raoma zvachose (bone dry) (`drying shrinkage = (wet - dry) / wet * 100`).
@@ -36,12 +36,12 @@ Nhamba yekudzikira kwese yemugadziri inofungidzira huwandu hwemvura, nzira yekuu
 Table: Mahwindo akajairika ekunwa mvura neboka redongo
 Label: Kunwa mvura kwakajairika neboka redongo
 
-| Boka redongo      | Kunwa mvura kwakajairika | Zvazvinoreva pamidziyo yekushandisa                                  |
-| ----------------- | -----------------------: | -------------------------------------------------------------------- |
-| Porcelain         |                   0–0.5% | Yakanyatsoita vitrification, yakakora, inopenya kana iri nhete       |
-| Stoneware         |                 0.5–2.5% | Yakaita vitrification; pasi pe ~2% ndiyo mwero wemakapu ezuva nezuva |
-| White earthenware |                    8–15% | Ine maburi; inovimba zvachose neglaze yakakwana isina crazing        |
-| Terra cotta       |                    6–15% | Ine maburi; hari dzemaruva nemidziyo yekupisa kwakaderera            |
+| Boka redongo      | Kunwa mvura kwakajairika | Zvazvinoreva pamidziyo yekushandisa                                                    |
+| ----------------- | -----------------------: | -------------------------------------------------------------------------------------- |
+| Porcelain         |                   0–0.5% | Yakanyatsoita vitrification, yakakora, inopfuudza chiedza (translucent) kana iri nhete |
+| Stoneware         |                 0.5–2.5% | Yakaita vitrification; pasi pe ~2% ndiyo mwero wemakapu ezuva nezuva                   |
+| Earthenware chena |                    8–15% | Ine maburi; inovimba zvachose neglaze yakakwana isina crazing                          |
+| Terra cotta       |                    6–15% | Ine maburi; hari dzemaruva nemidziyo yekupisa kwakaderera                              |
 
 ### Musungo wedongo reCone 5–10
 

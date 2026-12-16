@@ -277,26 +277,26 @@ Israel is not an EU member state; Israeli food-contact standards (**ת"י 1003**
 
 ### 2.5 Defects and glaze fit
 
-| English                     | Hebrew                                  | Notes                                      |
-| --------------------------- | --------------------------------------- | ------------------------------------------ |
-| glaze fit (fit)             | התאמת גלזורה לגוף הכלי                  | **show English**. No source. Native check. |
-| defect                      | פגם                                     | Standard term.                             |
-| crazing (craze)             | סדקי גלזורה (קרייזינג)                  | **show English**. No source. Native check. |
-| crackle                     | קרקל                                    | Standard studio term.                      |
-| shivering                   | התבקעות והתקלפות (Shivering)            | **show English**. No source. Native check. |
-| crawling (crawl)            | התכווצות והיפרדות (Crawling)            | **show English**. No source. Native check. |
-| pinholing (pinholes)        | חרירים (Pinholes)                       | **show English**. No source. Native check. |
-| blistering (blisters)       | שלפוחיות (בועות)                        | No source. Native check.                   |
-| running (run, runny)        | נזילה                                   | No source. Native check.                   |
-| devitrification             | איבוד שקיפות (התגבשות, Devitrification) | **show English**. No source. Native check. |
-| dunting                     | סדיקת קירור/חימום (Dunting)             | **show English**. No source. Native check. |
-| leaching (leach, leachable) | זליגת מתכות (דליפה)                     | **show English**. SII / OSH («זליגה»).     |
-| specks                      | נקודות (כתמים זעירים)                   | No source.                                 |
-| milky, clouding             | חלבי; עכירות                            | Standard terms.                            |
-| dry, chalky                 | יבש; גירי                               | Standard terms.                            |
-| breaks (over edges)         | שינוי גוון בקצוות (שובר צבע)            | No source. Native check.                   |
-| flashing (flash)            | העברת אדים וצבע (Flashing)              | No source. Native check.                   |
-| thermal shock               | הלם תרמי                                | Standard physics/ceramics term.            |
+| English                     | Hebrew                                  | Notes                                                                                               |
+| --------------------------- | --------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| glaze fit (fit)             | התאמת גלזורה לגוף הכלי                  | **show English**. No source. Native check.                                                          |
+| defect                      | פגם                                     | Standard term.                                                                                      |
+| crazing (craze)             | סדקי גלזורה (קרייזינג)                  | **show English**. No source. Native check.                                                          |
+| crackle                     | קרקל                                    | Standard studio term.                                                                               |
+| shivering                   | התבקעות והתקלפות (Shivering)            | **show English**. No source. Native check. Short form, for a fit result: שיברינג («פיתחה שיברינג»). |
+| crawling (crawl)            | התכווצות והיפרדות (Crawling)            | **show English**. No source. Native check.                                                          |
+| pinholing (pinholes)        | חרירים (Pinholes)                       | **show English**. No source. Native check.                                                          |
+| blistering (blisters)       | שלפוחיות (בועות)                        | No source. Native check.                                                                            |
+| running (run, runny)        | נזילה                                   | No source. Native check.                                                                            |
+| devitrification             | איבוד שקיפות (התגבשות, Devitrification) | **show English**. No source. Native check.                                                          |
+| dunting                     | סדיקת קירור/חימום (Dunting)             | **show English**. No source. Native check.                                                          |
+| leaching (leach, leachable) | זליגת מתכות (דליפה)                     | **show English**. SII / OSH («זליגה»).                                                              |
+| specks                      | נקודות (כתמים זעירים)                   | No source.                                                                                          |
+| milky, clouding             | חלבי; עכירות                            | Standard terms.                                                                                     |
+| dry, chalky                 | יבש; גירי                               | Standard terms.                                                                                     |
+| breaks (over edges)         | שינוי גוון בקצוות (שובר צבע)            | No source. Native check.                                                                            |
+| flashing (flash)            | העברת אדים וצבע (Flashing)              | No source. Native check.                                                                            |
+| thermal shock               | הלם תרמי                                | Standard physics/ceramics term.                                                                     |
 
 ### 2.6 Making and applying glaze
 
@@ -466,3 +466,34 @@ From [terms.md](terms.md), unchanged:
 - **Materials by trade name:** Ferro and Vibrantz frits (3110, 3124, 3134, 3195, 3249), Fusion frits (F-19 and others), Potterycrafts P3124 and P3195, Custer feldspar (Custer Spar), G-200, G-200 EU, G-200 HP, Mahavir, Minspar 200, Kona F-4, Norflux, FFF, Gerstley Borate, Gillespie Borate, Laguna Borate, Portabor, EPK, Grolleg, Eckalite, Eckaglas, TWVA, HVAR, Zircopax, Superpax, Excelopax, Ultrox, Zircosil, Darvan, Volclay, Bentone, Vansil, NYAD, Alberta Slip, Albany slip, Bayferrox, Mason stains, AMACO.
 - **Sources, agencies and suppliers:** Glazy, Digitalfire, Ceramic Arts Network, Ceramics Monthly, HSE, OSHA, NIOSH, IARC, ECHA, FDA, CDC, EPA, NHS, COSHH, NEPSI, Safe Work Australia, WorkSafe New Zealand; Laguna, Potclays, Potterycrafts, Valentine Clays, Sibelco, Imerys, Walker Ceramics; poison services in `safety/en.json`.
 - **Placeholders and tags:** `{name}`, `{count}`, `{region}` and the rest, and `<b>`, `<settings>` and other tags.
+
+## Clay labels (2026-12)
+
+| English                                    | Hebrew                                     | Note                                                                        |
+| ------------------------------------------ | ------------------------------------------ | --------------------------------------------------------------------------- |
+| fired at cone (data sheet)                 | קונוס השריפה                               | Data-sheet heading. No source. Native check.                                |
+| water of plasticity                        | מי פלסטיות                                 | As the clay file already writes it.                                         |
+| finer than 1 µm                            | חלקיקים קטנים מ-1 µm                       | Particle-size heading. No source. Native check.                             |
+| particle size                              | גודל חלקיקים                               | As the root file's meta text.                                               |
+| dry strength                               | חוזק יבש                                   | As the records. No source. Native check.                                    |
+| density of the solids                      | צפיפות המוצקים                             | In g/cm³; not משקל סגולי (SG). Native check.                                |
+| terra cotta, red earthenware               | טרקוטה; חרס אדום                           | The clay guide writes טרקוטה. Native check.                                 |
+| white earthenware                          | חרס לבן                                    | As the clay guide.                                                          |
+| flameware                                  | חימר לאש ישירה                             | As the records. No source. Native check.                                    |
+| paper clay                                 | חימר נייר                                  | No source. Native check.                                                    |
+| throwing                                   | עבודה על האובניים                          | As the clay file.                                                           |
+| handbuilding                               | בנייה ידנית                                | No source. Native check.                                                    |
+| slip casting, casting slip                 | יציקת סליפ; סליפ יציקה                     | The clay file already writes סליפ יציקה.                                    |
+| pressing (press molding)                   | כבישה                                      | No source. Native check.                                                    |
+| jiggering, jollying                        | עיצוב בג׳יגר; עיצוב בג׳ולי                 | No source. Native check.                                                    |
+| extruding (extrusion)                      | שיחול                                      | As the records; the clay guide writes «כלים משוחלים». Native check.         |
+| sculpture                                  | פיסול                                      | Standard term.                                                              |
+| terra sigillata                            | טרה סיגילטה                                | Loanword. Native check.                                                     |
+| fire clay                                  | חרסית חסינת אש                             | As the records.                                                             |
+| stoneware clay, earthenware clay, red clay | חימר אבנית; חימר חרס; חימר אדום            | Minerco: חימר אבנית. Native check.                                          |
+| plasticizer                                | חומר להגברת הפלסטיות                       | Not «חומר פלסטי» (a plastic), nor מגמיש. As the records. Native check.      |
+| grog, molochite                            | שמוט (גרוג); מולוכיט                       | The clay file writes שמוט (גרוג). Native check.                             |
+| kyanite, pyrophyllite                      | קיאניט; פירופיליט                          | As the records.                                                             |
+| pressure cooker, autoclave                 | סיר לחץ; אוטוקלב                           | The clay guide writes אוטוקלב.                                              |
+| glaze-body bend test (GBBT)                | בדיקת כיפוף גלזורה-גוף (GBBT)              | Keep GBBT. No source. Native check.                                         |
+| passed, crazed, shivered (fit results)     | עברה בהצלחה; פיתחה קרייזינג; פיתחה שיברינג | Feminine, agreeing with תוצאה, בדיקה and גלזורה; as the clay guide's words. |

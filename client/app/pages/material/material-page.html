@@ -90,7 +90,7 @@
           >
             <option value="">{{ t('clay.materialSheet.classNone') }}</option>
             @for (mc of materialClasses; track mc.value) {
-              <option [value]="mc.value">{{ mc.label }}</option>
+              <option [value]="mc.value">{{ materialClassLabel(mc.value) }}</option>
             }
           </select>
         </div>

@@ -39,7 +39,79 @@
     "dryingShrinkage": "Ho honyela ha e oma",
     "firingShrinkage": "Ho honyela ha e tjheswa",
     "totalShrinkage": "Ho honyela kaofela",
-    "absorption": "Ho monya metsi"
+    "absorption": "Ho monya metsi",
+    "firedAtCone": "E tjhesitswe ho cone",
+    "waterOfPlasticity": "Metsi a ho bopeha (plasticity)",
+    "finer1um": "E nyenyane ho feta 1 µm",
+    "finer2um": "E nyenyane ho feta 2 µm",
+    "mesh": "Boholo ba dikarolwana",
+    "dryStrength": "Matla a ommeng",
+    "density": "Density ya dintho tse tiileng",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terra cotta kapa earthenware e kgubedu",
+    "whiteEarthenware": "Earthenware e tshweu",
+    "stoneware": "Stoneware",
+    "porcelain": "Porcelain",
+    "flameware": "Flameware",
+    "sculptureOrRaku": "Ditshwantsho tse bopilweng kapa raku",
+    "paperClay": "Paper clay"
+  },
+  "forming": {
+    "throwing": "Ho bopa ka lebili",
+    "handbuilding": "Ho bopa ka matsoho",
+    "casting": "Ho tshela slip foromong",
+    "pressing": "Ho hatella ka foromo",
+    "jiggering": "Jiggering kapa jollying",
+    "extruding": "Ho bopa ka extruder (extruding)",
+    "sculpture": "Ho bopa ditshwantsho"
+  },
+  "kinds": {
+    "clayBody": "Letsopa",
+    "slip": "Slip",
+    "engobe": "Engobe",
+    "castingSlip": "Casting slip",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g ka 100 g e ommeng",
+    "wet": "% ya letsopa le metsi"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Fire clay",
+    "stonewareClay": "Letsopa la stoneware",
+    "earthenwareClay": "Letsopa la earthenware kapa le lefubedu",
+    "plasticizer": "Bentonite kapa plasticizer e nngwe",
+    "feldspar": "Feldspar",
+    "nephelineSyenite": "Nepheline syenite",
+    "silica": "Silica",
+    "talc": "Talc",
+    "wollastonite": "Wollastonite",
+    "grog": "Grog kapa molochite",
+    "refractory": "Kyanite, pyrophyllite kapa motswako o mamellang motjheso",
+    "deflocculant": "Deflocculant",
+    "flocculant": "Flocculant",
+    "other": "Tse ding"
+  },
+  "fitTests": {
+    "iwct": "Ho tloha ho 300 °F ho ya metsing a leqhwa (IWCT)",
+    "bwiw": "Metsi a belang ho ya metsing a leqhwa (BWIW)",
+    "pressure": "Pressure cooker kapa autoclave",
+    "gbbt": "Teko ya ho kobeha ya glaze le letsopa (GBBT)",
+    "other": "Teko e nngwe"
+  },
+  "fitResults": {
+    "passed": "E atlehile",
+    "crazed": "E bile le crazing",
+    "shivered": "E bile le shivering"
+  },
+  "summary": {
+    "shrinkage": "ho honyela {value}%",
+    "absorption": "ho monya metsi {value}%"
   },
   "materialSheet": {
     "heading": "Dimelo tsa mmele (leqephe la dintlha tsa letsopa / menerale)",
@@ -52,7 +124,7 @@
     "firingShrinkage": "Ho honyela ha e tjheswa (%)",
     "totalShrinkage": "Ho honyela kaofela (%)",
     "absorption": "Ho monya metsi (%)",
-    "waterOfPlasticity": "Metsi a bonolo (plasticity) (%)",
+    "waterOfPlasticity": "Metsi a ho bopeha (plasticity) (%)",
     "density": "Dry specific gravity"
   },
   "picker": {
@@ -89,7 +161,8 @@
     "compareBtn": "Bapisa",
     "comparing": "E a bapisa",
     "removeCompare": "Tlosa {name} papisong",
-    "catalogHeading": "Sheba matsopa ohle a {count} ka sehlopha sa letsopa"
+    "catalogHeading": "Sheba matsopa ohle a {count} ka sehlopha sa letsopa",
+    "otherClass": "Tse ding"
   },
   "info": {
     "overviewHeading": "Kakaretso",
@@ -175,7 +248,6 @@
     "lead": "Lekola hore na letsopa le tjhesitsweng le fetohile vitrified bakeng sa dipitsa tsa dino ka teko ya ho bedisa ya boima ba 2, dipalo tse feletseng tsa bara ya teko ya ASTM C373 le SG ya casting slip.",
     "boilHeading": "Teko e potlakileng ya ho bedisa ya boima ba 2",
     "boilHelp": "Lekanya pitsa e ommeng e tjhesitsweng e se nang glaze, e bedise dihora tse 2 (kapa o e bedise hora e 1 mme o e phodise metsing), hlakola metsi a hodimo ka lesela le mongobo, mme o lekanye hape.",
-    "bodyClassLabel": "Sehlopha sa letsopa",
     "dryWeight": "Boima bo ommeng bo tjhesitsweng (g)",
     "boiledWeight": "Boima bo bedisitsweng / bo kolobiseditsweng (g)",
     "soakedWeight": "Boima bo kolobiseditsweng (g)",
@@ -197,19 +269,16 @@
     "suspendedWeight": "E leketlile (g)",
     "bowMm": "Ho kobeha (mm)",
     "sagMm": "Ho theoha (mm)",
-    "dryingShrinkage": "Ho honyela ha e oma",
-    "firingShrinkage": "Ho honyela ha e tjheswa",
-    "totalShrinkage": "Ho honyela kaofela",
     "porosity": "Apparent porosity",
     "bulkDensity": "Bulk density",
     "deformation": "Ho fetoha sebopeho",
     "slipHeading": "Specific gravity ya casting slip",
     "slipHelp": "Fetola pakeng tsa SG ya sepheo ya casting slip le metsi ka 100 g ya letsopa le ommeng.",
-    "targetSg": "SG ya sepheo ya slip",
+    "targetSg": "SG ya sepheo ya casting slip",
     "solidsSg": "SG ya letsopa le ommeng",
     "waterPer100": "Metsi ka 100 g e ommeng (g)",
     "waterNeeded": "Metsi a ka bang a hlokahalang",
-    "sgFromWater": "SG ya slip e hakanyetswang",
+    "sgFromWater": "SG ya casting slip e hakanyetswang",
     "castingRange": "Sekgahla se tlwaelehileng sa SG ya casting slip: {min}–{max}",
     "ctaText": "Boloka bara ena ya teko ho latedisa mothati wa vitrification ya letsopa la hao ho phatlalla le di-cone le ho tjhesa.",
     "ctaButton": "Boloka bara ya teko matsopeng a ka",
@@ -290,7 +359,8 @@
     "saveFailed": "Ha ya kgona ho boloka letsopa lena.",
     "trashed": "Letsopa le isitswe ho Tse lahlilweng.",
     "deleteFailed": "Ha ya kgona ho isa letsopa lena ho Tse lahlilweng.",
-    "unsavedConfirm": "O na le diphetoho tse sa bolokwang letsopeng lena. O batla ho tswa ntle le ho boloka?"
+    "unsavedConfirm": "O na le diphetoho tse sa bolokwang letsopeng lena. O batla ho tswa ntle le ho boloka?",
+    "standardClay": "{name} (le tlwaelehileng)"
   },
   "shared": {
     "kicker": "Letsopa le arolelanwang",

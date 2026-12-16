@@ -39,7 +39,79 @@
     "dryingShrinkage": "Tkurrja në tharje",
     "firingShrinkage": "Tkurrja në pjekje",
     "totalShrinkage": "Tkurrja totale",
-    "absorption": "Thithja e ujit"
+    "absorption": "Thithja e ujit",
+    "firedAtCone": "Pjekur në konin",
+    "waterOfPlasticity": "Uji i plasticitetit",
+    "finer1um": "Grimca më të imëta se 1 µm",
+    "finer2um": "Grimca më të imëta se 2 µm",
+    "mesh": "Madhësia e grimcave",
+    "dryStrength": "Forca e thatë",
+    "density": "Dendësia e lëndëve të ngurta",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terrakotë ose qeramikë e kuqe me pjekje të ulët",
+    "whiteEarthenware": "Qeramikë e bardhë me pjekje të ulët",
+    "stoneware": "Gres",
+    "porcelain": "Porcelan",
+    "flameware": "Enë zjarri",
+    "sculptureOrRaku": "Skulpturë ose raku",
+    "paperClay": "Argjilë me letër"
+  },
+  "forming": {
+    "throwing": "Punim në rrotë",
+    "handbuilding": "Modelim me dorë",
+    "casting": "Derdhje në kallëp",
+    "pressing": "Shtypje në kallëp",
+    "jiggering": "Formësim me shabllon",
+    "extruding": "Ekstrudim",
+    "sculpture": "Skulpturë"
+  },
+  "kinds": {
+    "clayBody": "Masë argjilore",
+    "slip": "Argjilë e lëngshme",
+    "engobe": "Angobë",
+    "castingSlip": "Argjilë e lëngshme për derdhje",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g për 100 g të thatë",
+    "wet": "% e argjilës së njomë"
+  },
+  "materialClasses": {
+    "ballClay": "Argjilë plastike (ball clay)",
+    "kaolin": "Kaolinë",
+    "fireClay": "Argjilë zjarrduruese",
+    "stonewareClay": "Argjilë gresi",
+    "earthenwareClay": "Argjilë me pjekje të ulët ose argjilë e kuqe",
+    "plasticizer": "Bentonit ose plastifikues tjetër",
+    "feldspar": "Feldspat",
+    "nephelineSyenite": "Sienit nefeline",
+    "silica": "Silicë",
+    "talc": "Talk",
+    "wollastonite": "Volastonit",
+    "grog": "Shamot ose molochite",
+    "refractory": "Cianit, pirofilit ose material zjarrdurues",
+    "deflocculant": "Deflokulant",
+    "flocculant": "Flokulant",
+    "other": "Tjetër"
+  },
+  "fitTests": {
+    "iwct": "Nga 300 °F në ujë me akull (IWCT)",
+    "bwiw": "Nga uji i valuar në ujë me akull (BWIW)",
+    "pressure": "Tenxhere me presion ose autoklavë",
+    "gbbt": "Test i përkuljes glazurë-masë (GBBT)",
+    "other": "Test tjetër"
+  },
+  "fitResults": {
+    "passed": "I suksesshëm",
+    "crazed": "Me rrjetë krisjesh",
+    "shivered": "Me shkëputje në luspa"
+  },
+  "summary": {
+    "shrinkage": "tkurrje {value}%",
+    "absorption": "thithje {value}%"
   },
   "materialSheet": {
     "heading": "Vetitë fizike (fleta teknike e argjilës / mineralit)",
@@ -89,7 +161,8 @@
     "compareBtn": "Krahasoni",
     "comparing": "Në krahasim",
     "removeCompare": "Hiqni {name} nga krahasimi",
-    "catalogHeading": "Shfletoni të gjitha {count} argjilat sipas klasës së masës"
+    "catalogHeading": "Shfletoni të gjitha {count} argjilat sipas klasës së masës",
+    "otherClass": "Të tjera"
   },
   "info": {
     "overviewHeading": "Përmbledhje",
@@ -175,7 +248,6 @@
     "lead": "Kontrolloni nëse një masë argjilore e pjekur është e qelqëzuar për enë pijesh funksionale me një test zierjeje me 2 peshime, llogaritjen e plotë ASTM C373 dhe SG-në e argjilës së lëngshme për derdhje.",
     "boilHeading": "Test i shpejtë me zierje me 2 peshime",
     "boilHelp": "Peshoni një copë të pjekur të thatë e të paglazuruar, zieni 2 orë (ose zieni 1 orë dhe lëreni të ftohet në ujë), thajeni sipërfaqen me leckë të lagësht dhe peshoni përsëri.",
-    "bodyClassLabel": "Klasa e masës",
     "dryWeight": "Pesha e thatë pas pjekjes (g)",
     "boiledWeight": "Pesha pas zierjes / njomjes (g)",
     "soakedWeight": "Pesha e njomur (g)",
@@ -197,19 +269,16 @@
     "suspendedWeight": "Në ujë (g)",
     "bowMm": "Shtrembërim (mm)",
     "sagMm": "Përkulje (mm)",
-    "dryingShrinkage": "Tkurrja në tharje",
-    "firingShrinkage": "Tkurrja në pjekje",
-    "totalShrinkage": "Tkurrja totale",
     "porosity": "Poroziteti i dukshëm",
     "bulkDensity": "Dendësia vëllimore",
     "deformation": "Deformimi",
     "slipHeading": "Pesha specifike e argjilës së lëngshme për derdhje",
     "slipHelp": "Ktheni ndërmjet SG-së së synuar të argjilës së lëngshme për derdhje dhe ujit për 100 g argjilë të thatë.",
-    "targetSg": "SG e synuar e argjilës së lëngshme",
+    "targetSg": "SG e synuar e argjilës së lëngshme për derdhje",
     "solidsSg": "SG e argjilës së thatë",
     "waterPer100": "Ujë për 100 g të thatë (g)",
     "waterNeeded": "Ujë i nevojshëm afërsisht",
-    "sgFromWater": "SG e vlerësuar e argjilës së lëngshme",
+    "sgFromWater": "SG e vlerësuar e argjilës së lëngshme për derdhje",
     "castingRange": "Diapazoni tipik i SG-së së argjilës së lëngshme për derdhje: {min}–{max}",
     "ctaText": "Ruani këtë shufër prove për të ndjekur kurbën e qelqëzimit të argjilës suaj nëpër kone dhe pjekje.",
     "ctaButton": "Ruani shufrën e provës te argjilat e mia",
@@ -231,7 +300,7 @@
     "reclaimEstimateNote": "Vlerësimet e peshuara janë vetëm pikënisje — bëni gjithmonë një shufër tkurrjeje dhe një test me zierje për përzierjet e ricikluara të studios.",
     "useReclaimMix": "Filloni argjilë të re nga kjo përzierje",
     "openBlends": "Përzierje lineare / triaksiale",
-    "openImport": "Ngjisni recetë argjile / slip-i",
+    "openImport": "Ngjisni recetë argjile / argjile të lëngshme",
     "myClays": "Argjilat e mia ({count})",
     "filterMyClays": "Filtroni argjilat e mia…",
     "noClaysYet": "Nuk ka argjila të ruajtura ende. Shtoni njërën me emër ose kopjoni nga Argjilat standarde.",
@@ -261,7 +330,7 @@
     "maturityWindow": "Brenda dritares së synuar: koni {low}–{high}",
     "barsCount": "Shufra",
     "tier3Heading": "Receta, kimia e oksideve, uji / SG e argjilës së lëngshme dhe ndarja (opsionale)",
-    "baseClayLabel": "Masa argjilore bazë (për përputhjen e tkurrjes së slip-it / angobës)",
+    "baseClayLabel": "Masa argjilore bazë (për përputhjen e tkurrjes së argjilës së lëngshme / angobës)",
     "materialsHeading": "Lëndët e para",
     "batchGrams": "Përzierja (g)",
     "chooseMaterial": "Zgjidhni një material për të shtuar…",
@@ -290,7 +359,8 @@
     "saveFailed": "Kjo argjilë nuk mund të ruhej.",
     "trashed": "Argjila u zhvendos në Kosh.",
     "deleteFailed": "Kjo argjilë nuk mund të zhvendosej në Kosh.",
-    "unsavedConfirm": "Keni ndryshime të paruajtura te kjo argjilë. Të largoheni pa i ruajtur?"
+    "unsavedConfirm": "Keni ndryshime të paruajtura te kjo argjilë. Të largoheni pa i ruajtur?",
+    "standardClay": "{name} (standarde)"
   },
   "shared": {
     "kicker": "Masë argjilore e ndarë",
@@ -309,15 +379,15 @@
     "resultUnset": "Rezultati i përshtatshmërisë…",
     "testUnset": "Testi…",
     "removeFit": "Hiqni hyrjen e përshtatshmërisë me argjilën",
-    "emptyHint": "Lidhni një argjilë komerciale ose studioje për të regjistruar testet e krisjeve/copëzimit dhe për të parë paralajmërimet për enët funksionale.",
+    "emptyHint": "Lidhni një argjilë komerciale ose studioje për të regjistruar testet e krisjeve/shkëputjes në luspa dhe për të parë paralajmërimet për enët funksionale.",
     "warnHighAbsorption": "Kujdes për sipërfaqen e ushqimit: thithja e kësaj argjile ({abs}%) është mbi 3%, prandaj enët funksionale mund të kullojnë ose të krijojnë krisje.",
     "warnMissingCone6": "Kujdes për sipërfaqen e ushqimit: kjo argjilë me diapazon të gjerë nuk publikon shifër thithjeje në konin 5/6 — bëni një test me zierje para përdorimit për enë ushqimi.",
     "warnFoodCrazed": "Kujdes për sipërfaqen e ushqimit: kjo glazurë krijoi rrjetë krisjesh në këtë argjilë. Enët funksionale me krisje mund të mbajnë lagështi dhe të dobësohen me kalimin e kohës.",
     "warnHighIron": "Argjilë e errët me hekur/mangan: piqeni pjekjen e parë (bisque) ngadalë me ajrim të fortë dhe kontrolloni për vrima gjilpëre, fryrje ose ndryshime ngjyre.",
     "benchmark": {
-      "above-crazed": "Shënim empirik i përshtatshmërisë ({peers} glazura të testuara në këtë argjilë): zgjerimi i kësaj glazure është i barabartë ose më i lartë se një glazurë që krijoi krisje këtu.",
+      "above-crazed": "Shënim empirik i përshtatshmërisë ({peers} glazura të testuara në këtë argjilë): zgjerimi i kësaj glazure është i barabartë ose më i lartë se një glazurë që krijoi rrjetë krisjesh këtu.",
       "within-passed": "Shënim empirik i përshtatshmërisë ({peers} glazura të testuara në këtë argjilë): zgjerimi i kësaj glazure gjendet brenda diapazonit tuaj të suksesshëm në këtë argjilë.",
-      "below-shivered": "Shënim empirik i përshtatshmërisë ({peers} glazura të testuara në këtë argjilë): zgjerimi i kësaj glazure është i barabartë ose më i ulët se një glazurë që u copëzua këtu.",
+      "below-shivered": "Shënim empirik i përshtatshmërisë ({peers} glazura të testuara në këtë argjilë): zgjerimi i kësaj glazure është i barabartë ose më i ulët se një glazurë që u shkëput në luspa këtu.",
       "between": "Shënim empirik i përshtatshmërisë ({peers} glazura të testuara në këtë argjilë): zgjerimi i kësaj glazure gjendet mes provave tuaja të suksesshme dhe të dështuara — bëni një test BWIW.",
       "mixed": "Shënim empirik i përshtatshmërisë ({peers} glazura të testuara në këtë argjilë): provat e suksesshme dhe të dështuara mbivendosen në zgjerim — testoni drejtpërdrejt në këtë argjilë."
     },

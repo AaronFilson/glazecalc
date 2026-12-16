@@ -1,7 +1,7 @@
 {
   "language": "bm",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-03",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:guides:silica.recommendedBy#70",
@@ -178,6 +178,17 @@
       "translated": "Baarakɛminɛn kɛnɛ bɛɛ ni feere-yɔrɔ glaze bɛɛ ka kan ka kɛ ni kelen ye; fɛn ɲɛ lajɛ walima feerekɛla ɲininka.",
       "proposedFix": "Baarakɛminɛn kɛnɛ bɛɛ ni feere-yɔrɔ glaze bɛɛ ka fisa ka kɛ ni kelen ye; fɛn ɲɛ lajɛ walima feerekɛla ɲininka.",
       "rationale": "Slightly strengthens 'should have one' to 'ka kan ka kɛ ni kelen ye' ('must have one') in the safe direction."
+    },
+    {
+      "id": "i18n-json:records:the-standard-kaolin-of-carl-ja-4uwzzt#379",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "The standard ''Kaolin'' of Carl Jäger, a large German pottery supplier in the Westerwald. Carl Jäger describes it as very white-firing, for glazes and bodies, raising scratch hardness, chemical resistance and glaze viscosity. Glazy entries show it is also sold in Belgium (Argilières Hins), and Silica Nordic in Denmark sells a kaolin with the same figures.",
+      "backTranslation": "Carl Jäger's plain/generic \"Kaolin\", a major German pottery/clay-work seller/supplier in Westerwald. Carl Jäger says that it burns/fires to become very white, for glazes [English \"glaze\" + Bambara plural -w] and real/true clays [lit. \"bɔgɔ sɛbɛw\", where \"sɛbɛ\" = real/true/genuine (or paper/document)], and raises/increases scratch hardness [in English] (hardness/difficulty), chemical endurance/resistance, and glaze [in English] viscosité [in French] (hardness/difficulty). Glazy documents/records show that it is sold Belgium also [no locative postposition] (Argilières Hins), and Silica Nordic in Denmark sells a/some kaolin [in English/French] with the same numbers/figures/values.",
+      "translated": "Carl Jäger ka \"Kaolin\" gansan, Alemaɲi bɔgɔbaara feerekɛla bonba Westerwald kɔnɔ. Carl Jäger b’a fɔ ko a bɛ jɛni ka jɛ kosɛbɛ, glazew ni bɔgɔ sɛbɛw ye, ka scratch hardness (gɛlɛya), simi-muɲu ani glaze viscosité (gɛlɛya) kɔrɔta. Glazy sɛbɛnw b’a jira ko a bɛ feere Bɛliziki fana (Argilières Hins), ani Silica Nordic Danɛmariki kɔnɔ bɛ kaolin dɔ feere ni jate kelenw ye.",
+      "proposedFix": "Carl Jäger ka \"Kaolin\" gansan, Alemaɲi bɔgɔbaara feerekɛla bonba Westerwald kɔnɔ. Carl Jäger b’a fɔ ko a bɛ jɛni ka jɛ kosɛbɛ, glazew ni bɔgɔ sɛbɛw ye, ka scratch hardness (gɛlɛya), simi-muɲu ani glaze viscosité (gɛlɛya) kɔrɔta. Glazy sɛbɛnw b’a jira ko a bɛ feere Bɛliziki kɔnɔ fana (Argilières Hins), ani Silica Nordic Danɛmariki kɔnɔ bɛ kaolin dɔ feere ni jate kelenw ye.",
+      "rationale": "Missing locative postposition kɔnɔ after Bɛliziki ('a bɛ feere Bɛliziki fana' reads 'sold Belgium also' rather than 'sold in Belgium also'; compare Westerwald kɔnɔ and Danɛmariki kɔnɔ in the same entry)."
     }
   ]
 }

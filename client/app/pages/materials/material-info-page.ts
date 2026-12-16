@@ -5,14 +5,15 @@ import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { TranslocoDirective, TranslocoService, translate } from '@jsverse/transloco';
 import { marker } from '@jsverse/transloco-keys-manager/marker';
 import { map } from 'rxjs';
-import { MATERIAL_CLASSES, SHEET_FIELDS, optionLabel } from '../../../../lib/body';
 import { OXIDE_GROUPS, formatFormula, materialWeights, oxidesGivenIn } from '../../../../lib/chemistry';
 import type { MaterialWeights } from '../../../../lib/chemistry';
 import { AuthService } from '../../core/auth.service';
+import { LocaleService } from '../../core/locale.service';
 import { Material } from '../../core/models';
 import { PendingRecipeService } from '../../core/pending-recipe.service';
 import { ShelfService } from '../../core/shelf.service';
 import { isClayScopeTranslated } from '../../i18n/clay-i18n';
+import { firedRows, materialClassLabel, readerOf, sheetRows } from '../../i18n/clay-labels';
 import { PAGE_LANGUAGE } from '../../i18n/language';
 import { RichText } from '../../i18n/rich-text';
 import { fixed, listOf, upTo } from '../../shared/format';
@@ -292,7 +293,7 @@ const NO_FLUX_NOTES = {
           <dl class="facts">
             @for (row of sheetRows(); track row.field) {
               <dt>{{ row.label }}</dt>
-              <dd>{{ row.value }}</dd>
+              <dd [attr.lang]="row.printed ? 'en' : null">{{ row.value }}</dd>
             }
           </dl>
         }
@@ -500,36 +501,10 @@ export class MaterialInfoPage {
   });
   protected readonly regions = computed(() => listOf(this.material().region ?? [], 'unit'));
   protected readonly showClaySheet = computed(() => isClayScopeTranslated(this.language));
-  protected readonly materialClassLabel = computed(() => {
-    const cls = this.material().traits?.materialClass;
-    return cls ? optionLabel(MATERIAL_CLASSES, cls) : '';
-  });
-  protected readonly sheetRows = computed(() => {
-    const sheet = this.material().sheet;
-    if (!sheet) return [];
-    const out: Array<{ field: string; label: string; value: string }> = [];
-    for (const meta of SHEET_FIELDS) {
-      if (meta.field === 'fired') continue;
-      const raw = sheet[meta.field];
-      if (raw === undefined || raw === null || raw === '') continue;
-      const value = meta.unit ? `${raw} ${meta.unit}` : String(raw);
-      out.push({ field: String(meta.field), label: meta.label, value });
-    }
-    return out;
-  });
-  protected readonly firedRows = computed(() => {
-    const fired = this.material().sheet?.fired ?? [];
-    return fired.map((r) => ({
-      label: r.cone
-        ? `Cone ${r.cone}${r.celsius ? ` (${r.celsius} °C)` : ''}`
-        : r.celsius !== undefined
-          ? `${r.celsius} °C`
-          : '—',
-      firingShrinkage: r.firingShrinkage !== undefined ? `${r.firingShrinkage}%` : '—',
-      totalShrinkage: r.totalShrinkage !== undefined ? `${r.totalShrinkage}%` : '—',
-      absorption: r.absorption !== undefined ? `${r.absorption}%` : '—'
-    }));
-  });
+  protected readonly materialClassLabel = computed(() => materialClassLabel(this.material().traits?.materialClass));
+  private readonly locale = inject(LocaleService);
+  protected readonly sheetRows = computed(() => sheetRows(this.material().sheet));
+  protected readonly firedRows = computed(() => firedRows(this.material().sheet, readerOf(this.locale)));
   private readonly textOf = (text: string) => referenceText(text, 'materials', this.language, this.referenceLanguages);
   protected readonly notes = computed(() => {
     const notes = this.material().notes;

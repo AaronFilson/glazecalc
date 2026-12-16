@@ -75,7 +75,7 @@ En Europe et dans une partie de l’Asie, les fiches techniques de terres publie
 
 1. **Test de choc thermique eau bouillante / eau glacée (BWIW) :** plongez un tesson émaillé 5–10 minutes dans l’eau bouillante, puis plongez-le aussitôt dans l’eau glacée. Répétez plusieurs cycles et frottez de l’encre ou du thé fort sur la surface pour révéler les fines craquelures.
 2. **Test eau glacée / eau bouillante (IWCT) ou autoclave :** alternez cycles froids et chauds (ou vapeur sous pression) pour détecter plus tôt le tressaillage différé.
-3. **Repères empiriques sur votre propre terre :** dès que vous avez testé 3–4 émaux sur une terre donnée à votre cône, Glazecalc compare la dilatation calculée de tout nouvel émail à vos propres références **validées**, **tressaillées** et **écaillées** sur cette même terre, tout en signalant explicitement les émaux mats, riches en bore ou au lithium où le COE calculé prédit moins bien.
+3. **Repères empiriques sur votre propre terre :** dès que vous avez testé 3–4 émaux sur une terre donnée à votre cône, Glazecalc compare la dilatation calculée de tout nouvel émail à vos propres références **réussies**, **tressaillées** et **écaillées** sur cette même terre, tout en signalant explicitement les émaux mats, riches en bore ou au lithium où le COE calculé prédit moins bien.
 
 ## Terres sombres riches en fer et en manganèse {#dark-clays}
 

@@ -73,7 +73,7 @@ Ba recette mingi etángaka biloko oyo etɛkamaka na mboka moko kasi na mosusu te
 ::local-equivalents
 
 > [!NOTE]
-> Glazecalc ekokanisaka biloko na oyo ememaka na émail oyo etumbami, kasi na nkombo te. [Recette](/recipe) oyo ezali na eloko oyo esalemaka lisusu te elobaka nini esalelamaka sikawa. **Pesa toli ya mituya mpe kokanisa** esalaka mituya lisusu mpo na eloko ya kokitanya, mpe **Kokanisa na oyo nazali na yango** esalaka recette lisusu uta na biloko oyo ezali na etagɛrɛ na yo. Mibale ekokanisaka kaka ba oxyde oyo etumbami, yango wana meka lot moke liboso.
+> Glazecalc ekokanisaka biloko na oyo ememaka na émail oyo etumbami, kasi na nkombo te. [Recette](/recipe) oyo ezali na eloko oyo esalemaka lisusu te elobaka nini esalelamaka sikawa. **Pesa toli ya mituya mpe kokanisá** esalaka mituya lisusu mpo na eloko ya kokitanya, mpe **Kokanisá na oyo nazali na yango** esalaka recette lisusu uta na biloko oyo ezali na etagɛrɛ na yo. Mibale ekokanisaka kaka ba oxyde oyo etumbami, yango wana meka lot moke liboso.
 
 ## Kobomba biloko mpe ba émail {#storing}
 
@@ -85,7 +85,7 @@ Bomba baputulu ya kokauka, na biloko ya kobomba oyo ezali na ezipeli oyo etikala
 
 Émail na kati ya katini ekobaka kobongwana. Biloko oyo enyangwaka mwa moke (syénite néphélinique, carbonate ya lithium, Gerstley Borate, colémanite, carbonate ya strontium, mpe ba frits na mobimba) ebongolaka ndenge etambolaka na ntango mpe ekoki kobimisa ba cristaux ya mike, mingi koleka na shambre ya mɔtɔ. Gerstley Borate ekangaka pɔtɔpɔtɔ ({{en: slurry}}) lokola gel, «ata na ba pourcentages ya mike». Mai ya langi ya kafe likolo ya émail oyo efandi ezali ebende oyo enyangwi: sopa yango mpe tia mai ya pɛtɛɛ na esika na yango. Zela mpe:
 
-- **Kokangama makasi na nse (hard-panning)**: émail oyo esangisami monene ekoki kozanga biloko ya kobakisa mbala mingi efandaka na libenga ya makasi. Kosala yango pɛtɛɛ mpe kokanga yango lokola gel esalisaka (tala Densité relative).
+- **Kokangama makasi na nse (hard-panning)**: émail oyo esangisami monene ekoki kozanga biloko ya kobakisa mbala mingi efandaka na couche ya makasi. Kosala yango pɛtɛɛ mpe kokanga yango lokola gel esalisaka (tala Densité relative).
 - **Nsolo**, uta na bamikrobe oyo elyaka ba gommes lokola CMC. Émail oyo ezali na nsolo ekoki kaka kosalelama soki epakolami malamu.
 - **Kogela na malili**: batela bakatini mosika na yango. Nyangwisa oyo ekangami na malili na molunge ya shambre, mpe tala yango mpo na mipaso.
 
@@ -143,7 +143,7 @@ Mai ekeseni mpe, mpe Digitalfire emonisi ete ebongolaka ndenge pɔtɔpɔtɔ etam
 4. **Slake (pɔlisa)** yango: tika putulu epɔla kozanga kobalola. Digitalfire ezelaka pene na miniti 20. Baputulu oyo ezali na gomme to eloko ya kokanga esengeli kotɛlɛma butu mobimba.
 5. Sangisa kino biteni ya kokauka to mabanga ezala te.
 6. Tamisa yango mbala mibale (tala na nse).
-7. Zipa yango mpe tika yango epema butu mobimba, na nsima sangisa lisusu mpe tala na nse mpo na libenga ya makasi.
+7. Zipa yango mpe tika yango epema butu mobimba, na nsima sangisa lisusu mpe tala na nse mpo na couche ya makasi.
 8. Meka densité relative, mpe bakisa mai moke moke mpo na kokóma na oyo olingi. Mpo na koyekola SG ya kokauka ya émail na yo moko, meka kilo ya pɔtɔpɔtɔ esili kosalama mpe (tala na nse).
 9. Tia étiquette na katini, mpe koma oyo osali.
 10. Pɛtola na mai: pangusa nse na torpilleur mpe pangusa bisika nyonso, na kati na yango libanda ya biloko ya kobomba biloko.
@@ -165,7 +165,7 @@ Label: Mesh ya tamis
 
 ## Densité relative (specific gravity) {#specific-gravity}
 
-**Densité relative** ({{en: specific gravity}}, SG) eyebisaka yo putulu boni ezali na kati ya pɔtɔpɔtɔ na yo. Ezali kilo ya bonene (volume) ya émail ekabolami na kilo ya bonene kaka moko ya mai. Mai ezali 1,00, mpe émail na {{SG 1.45}} ezali na kilo ya 145 g na 100 mL. Kosangisa na SG emekami ezali ndenge ozwi bozito kaka moko, mpe libenga kaka moko, mbala nyonso. Ezali na unité te, yango wana ezali ndenge moko na gramme to na onces.
+**Densité relative** ({{en: specific gravity}}, SG) eyebisaka yo putulu boni ezali na kati ya pɔtɔpɔtɔ na yo. Ezali kilo ya bonene (volume) ya émail ekabolami na kilo ya bonene kaka moko ya mai. Mai ezali 1,00, mpe émail na {{SG 1.45}} ezali na kilo ya 145 g na 100 mL. Kosangisa na SG emekami ezali ndenge ozwi bozito kaka moko, mpe couche kaka moko, mbala nyonso. Ezali na unité te, yango wana ezali ndenge moko na gramme to na onces.
 
 ### Meka yango na komeka kilo ya 100 mL
 
@@ -178,18 +178,18 @@ Digitalfire etyaka mpe elembo na kɔpɔ na nivo ya 500 g ya mai, etondisaka yang
 
 ### Nini ya koluka
 
-Mikanda eyokani te, koleka nyonso mpo na kopakola na pinceau mpe kopupula (spraying), esika motɛkisi ya UK Potclays apesaka mituya ya likolo mingi koleka (oyo ya ye ezali «kaka mpo na kolakisa nzela»). Talela motuya nyonso lokola esika ya kobanda. Toli ya ntina ya Digitalfire ezali koluka SG mpe kokangama ya gel oyo esalaka mpo na émail moko na moko, na nsima kozongela yango mpe kokoma yango.
+Mikanda eyokani te, koleka nyonso mpo na kopakola na pinceau mpe pulvérisation (spraying), esika motɛkisi ya UK Potclays apesaka mituya ya likolo mingi koleka (oyo ya ye ezali «kaka mpo na kolakisa nzela»). Talela motuya nyonso lokola esika ya kobanda. Toli ya ntina ya Digitalfire ezali koluka SG mpe kokangama ya gel oyo esalaka mpo na émail moko na moko, na nsima kozongela yango mpe kokoma yango.
 
 Table: Ba SG oyo olingi, esika mikanda eyokani te
 Label: Ba SG oyo olingi
 
-| Bosaleli            | Digitalfire mpe Glazy                                                                                                                                                                  | Potclays (UK)                                    | Ebandeli ya bokɛngi                                               |
-| ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ | ----------------------------------------------------------------- |
-| Kozindisa (dipping) | {{SG 1.40}} (mpo na kozindisa segɔnde 5) kino {{SG 1.50}} (mpo na kozindisa segɔnde 1); ba émail esangisami na ndako oyo ekangami lokola gel esalaka malamu koleka na {{SG 1.43–1.45}} | Ya polele {{SG 1.46–1.48}}; ya langi {{SG 1.61}} | {{SG 1.45}}; sala pɛtɛɛ tii {{SG 1.43}} mpe kanga gel soki etangi |
-| Kopakola na pinceau | {{SG 1.25}} (ya polele ya pɛtɛɛ) kino {{SG 1.55}} (makambo ya moindo)                                                                                                                  | {{SG 1.71–1.81}}                                 | Landa eloko yango; salela gomme CMC to eloko ya pinceau           |
-| Kopupula (spraying) | Motuya te; Hopper, ntango azali kokoma mpo na Ceramic Arts Network, alobi pɛtɛɛ mingi koleka, na **déflocculant** ({{en: deflocculant}}) (eloko oyo esalaka pɔtɔpɔtɔ etambola noki)    | {{SG 1.71}}                                      | Motuya ya kotyela motema te; pupula kaka na cabine ya kopupula    |
+| Bosaleli                 | Digitalfire mpe Glazy                                                                                                                                                                  | Potclays (UK)                                    | Ebandeli ya bokɛngi                                                             |
+| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ | ------------------------------------------------------------------------------- |
+| Kozindisa (dipping)      | {{SG 1.40}} (mpo na kozindisa segɔnde 5) kino {{SG 1.50}} (mpo na kozindisa segɔnde 1); ba émail esangisami na ndako oyo ekangami lokola gel esalaka malamu koleka na {{SG 1.43–1.45}} | Ya polele {{SG 1.46–1.48}}; ya langi {{SG 1.61}} | {{SG 1.45}}; sala pɛtɛɛ tii {{SG 1.43}} mpe kanga gel soki etangi               |
+| Kopakola na pinceau      | {{SG 1.25}} (ya polele ya pɛtɛɛ) kino {{SG 1.55}} (détails ya langi ya moindo)                                                                                                         | {{SG 1.71–1.81}}                                 | Landa eloko yango; salela gomme CMC to eloko ya pinceau                         |
+| Pulvérisation (spraying) | Motuya te; Hopper, ntango azali kokoma mpo na Ceramic Arts Network, alobi pɛtɛɛ mingi koleka, na **défloculant** ({{en: deflocculant}}) (eloko oyo esalaka pɔtɔpɔtɔ etambola noki)     | {{SG 1.71}}                                      | Motuya ya kotyela motema te; salá pulvérisation kaka na cabine ya pulvérisation |
 
-Mpo na kotala émail ya kozindisa na liso, AMACO ezindisaka segɔnde 5 mpe elukaka libenga pene na bozito ya dime ya Amerika. Digitalfire etumbaka biteni oyo ezindisami segɔnde 5 mpo na kotala.
+Mpo na kotala émail ya kozindisa na liso, AMACO ezindisaka segɔnde 5 mpe elukaka couche pene na bozito ya dime ya Amerika. Digitalfire etumbaka biteni oyo ezindisami segɔnde 5 mpo na kotala.
 
 ### Mai mpo na SG oyo olingi: kokanisa na biso
 
@@ -230,7 +230,7 @@ Meka kilo ya pɔtɔpɔtɔ mobimba na nsuka, kasi te mai ntango ozali kosopa yang
 
 **Mungwa ya Epsom** esalaka ete émail ekangama mwa moke lokola gel ntango etɛlɛmi kimya mpe etambola lisusu ntango ebalolami. Yango ebengami **floculation** ({{en: flocculant}}), mpe émail oyo etambolaka bongo ezali **thixotropique** ({{en: thixotropy}}): ekendaka na ndenge moko koleka, etangaka moke mpe efandaka na nse moke. Digitalfire epesi toli ya kobanda na pene na 2 g na gallon soki SG ezali malamu (pene na 0,5 g na litre, kobongola na biso) mpe kobongisa motuya mbala nyonso oyo osangisi, mpamba te recette moko te esengeli kokanga dose. Topesi toli ya konyangwisa yango na mwa mai ya mɔtɔ liboso. Na ndakisa moko ya Digitalfire, émail na {{SG 1.45}} etangaki, yango wana mai ekitisaki yango tii {{SG 1.43}} mpe mungwa ya Epsom ekangaki yango lisusu lokola crɛmɛ, mpe ekendaki na ndenge moko. Kotala ya mbangu: balola, tɛlɛma mpe tala. Émail oyo ekangami gel etambolaka pene na segɔnde 2 to 3, na nsima etɛlɛmaka mpe ezongaka mwa moke.
 
-**Gomme CMC** (carboxyméthylcellulose) esalaka pɔtɔpɔtɔ ekangama makasi koleka mpe ekauka malɛmbɛ, mpe etikaka libenga ya makasi koleka oyo ekangamaka na mbɛki. Ezali na ntina koleka mpo na ba émail ya kopakola na pinceau mpe ba émail ya frit mingi. Ndakisa ya Digitalfire esangisaka 3,75 g na kati ya 1000 g ya pɔtɔpɔtɔ, mpe esengeli kokɔta na mixeur (blender). Émail oyo ezali na CMC ekokangama gel te na mungwa ya Epsom, mpe mpamba te bamikrobe elyaka gomme, ekoki kobongwana na katini mpe kobanda kobimisa nsolo.
+**Gomme CMC** (carboxyméthylcellulose) esalaka pɔtɔpɔtɔ ekangama makasi koleka mpe ekauka malɛmbɛ, mpe etikaka couche ya makasi koleka oyo ekangamaka na mbɛki. Ezali na ntina koleka mpo na ba émail ya kopakola na pinceau mpe ba émail ya frit mingi. Ndakisa ya Digitalfire esangisaka 3,75 g na kati ya 1000 g ya pɔtɔpɔtɔ, mpe esengeli kokɔta na mixeur (blender). Émail oyo ezali na CMC ekokangama gel te na mungwa ya Epsom, mpe mpamba te bamikrobe elyaka gomme, ekoki kobongwana na katini mpe kobanda kobimisa nsolo.
 
 **Bentonite**, mabele ya lima ya pɛtɛɛ mpenza, esalisaka kokanga biteni mosusu etɛpa na mai. Ba émail ya kozindisa esalelaka mingi mingi 15 kino 25% ya mabele ya lima ya mobesu mpo na yango. Mpo na recette oyo ezangi mabele ya lima, pene na 1 kino 3% ya bentonite esalisaka; Digitalfire elobi ete émail oyo ezali na koleka 15% ya mabele ya lima esengeli te kozala na mposa ya bentonite koleka 1% ya kilo ya émail ya kokauka.
 
@@ -242,13 +242,13 @@ Derek Au asalaka na bitambe misato: komeka ya 50 to 100 g, komeka ya 1 kino 2 kg
 
 ### Meka na mabele na yo moko ya lima
 
-Émail ekoki komonana ekeseni mpenza likolo ya mabele mosusu ya lima to na four mosusu: Clay Art Center emekaki émail na yango moko na moko oyo esalami lisusu likolo ya banzoto ya mabele ya lima minei, na cône 6 mpe na cône 10. Mokanda ya ebandeli ya Potclays mpo na komeka émail epesi toli ya:
+Émail ekoki komonana ekeseni mpenza likolo ya mabele mosusu ya lima to na four mosusu: Clay Art Center emekaki émail na yango moko na moko oyo esalami lisusu likolo ya ba-pâtes ya mabele ya lima minei, na cône 6 mpe na cône 10. Mokanda ya ebandeli ya Potclays mpo na komeka émail epesi toli ya:
 
 - 6 kino 10 **biteni ya komeka** ({{en: test tile}}) (biteni mike mpo na komeka émail) ya mabele ya lima oyo okosalela mpenza, kokomaka soki etumbami na biscuit ({{en: bisque}}) to ekauki lokola libanga (bone-dry)
 - mbongwana moko na mbala moko
 - kozindisa mbala moko mpe kozindisa mbala mibale, mpo na komona émail pɛtɛɛ mpe monene
 - eteni moko na moko na kati ya botumbi ya four kaka moko
-- elembo likolo ya eteni moko na moko liboso ya kotumba, na kache, kokata to krayo ya engobe (underglaze). Biteni oyo etumbami emonanaka ndenge moko, mpe elembo oyo esalami liboso ya kotumba eumelaka na kati ya four, yango wana okoki ntango nyonso koyeba recette nini eteni moko na moko ezali.
+- elembo likolo ya eteni moko na moko liboso ya kotumba, na kache, kokata to krayo ya sous-émail (underglaze). Biteni oyo etumbami emonanaka ndenge moko, mpe elembo oyo esalami liboso ya kotumba eumelaka na kati ya four, yango wana okoki ntango nyonso koyeba recette nini eteni moko na moko ezali.
 
 Topesi toli ya biteni oyo etɛlɛmaka semba, mpamba te eteni ya patatalu ebombaka mosika boni émail etambolaka, na nzela ya mikɔlɔ mpo na kolakisa ndenge émail ebukaka likolo ya bansuka, mpe lokolo ya mpamba. Tia moko na moko likolo ya sani moke to eteni ya biscuit, to likolo ya etagɛrɛ oyo epakolami kiln wash, mpo na kokanga matanga. Tia **cône témoin** ({{en: witness cone}}), cône moke ya céramique oyo egumbamaka ntango ezwaki molunge ekoki, pembeni ya biteni mpo na kolakisa oyo ezwaki; [mokanda ya kotumba](/guides/firing) elimboli ba cônes. Pesa eteni moko na moko code ya mokuse, mpe koma yango pembeni ya recette na mikanda na yo. Willers, ntango azali kokoma mpo na Ceramic Arts Network, asalelaka mituya mpe balɛtɛlɛ, mpe akomaka ebongiseli yango moko na ebandeli ya kaye.
 
@@ -281,7 +281,7 @@ Mayele yango esɛngaka mituya ya bokɛngi, bansuka oyo esangisami malamu ya SG y
 
 ## Kobomba mikanda {#records}
 
-Willers alobi mokano yango malamu: «makambo ekoki mpo na kokoka kozongela, to kokima, matomba oyo omonaki». Koma oyo okani komeka liboso ya kobanda, mpe matomba ntango ozali kolongola na four. Potclays ebakisi bopako, bozito, nzoto ya mabele ya lima ({{en: clay body}}) mpe botumbi mobimba, na kati na yango ba-rampe, ba-paliers mpe kopɔla. **Rampe** ({{en: ramp}}) ezali mbangu ya kopesa mɔtɔ to kopɔlisa, lokola {{60 °C; 108 °F}} na ngonga moko, mpe **palier (hold)** ({{en: hold}}) ekangaka four na molunge moko mpo na ntango etiami. Koma ba nimero ya lot, mai oyo osalelaki mpe kokitanya nyonso: kobongola ya feldspath ya Clay Art Center elingaki koloba kobongisa pene na katikati ya ba émail na yango.
+Willers alobi mokano yango malamu: «makambo ekoki mpo na kokoka kozongela, to kokima, matomba oyo omonaki». Koma oyo okani komeka liboso ya kobanda, mpe matomba ntango ozali kolongola na four. Potclays ebakisi bopako, bozito, pâte ya mabele ya lima ({{en: clay body}}) mpe botumbi mobimba, na kati na yango ba-rampe, ba-paliers mpe kopɔla. **Rampe** ({{en: ramp}}) ezali mbangu ya kopesa mɔtɔ to kopɔlisa, lokola {{60 °C; 108 °F}} na ngonga moko, mpe **palier (hold)** ({{en: hold}}) ekangaka four na molunge moko mpo na ntango etiami. Koma ba nimero ya lot, mai oyo osalelaki mpe kokitanya nyonso: kobongola ya feldspath ya Clay Art Center elingaki koloba kobongisa pene na katikati ya ba émail na yango.
 
 Table: Oyo esengeli kokoma mpo na lot moko na moko ya émail (modèle na biso)
 Label: Modèle ya mikanda
@@ -290,7 +290,7 @@ Label: Modèle ya mikanda
 | --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Recette   | Recette mpe version na yango; bamarque ya biloko mpe ba nimero ya lot; kokitanya nyonso                                                                                                                                                                                                 |
 | Kosangisa | Dati; bonene ya lot; mai ebakisami, mpe lolenge na yango (robinet, osmose inverse to distillé); SG nsima ya kosangisa mpe SG ya nsuka; kilo ya pɔtɔpɔtɔ esili kosalama, mpo na SG na yango ya kokauka; mungwa ya Epsom, CMC mpe bentonite ebakisami; mesh ya tamis mpe motuya ya koleka |
-| Bopako    | Nzoto ya mabele ya lima; cône ya biscuit ({{en: bisque}}); kozindisa, kopakola na pinceau to kosopa; ntango ya kozindisa to motuya ya mabenga; bozito ya kokauka                                                                                                                        |
+| Bopako    | Pâte ya mabele ya lima; cône ya biscuit ({{en: bisque}}); kozindisa, kopakola na pinceau to kosopa; ntango ya kozindisa to motuya ya ba-couches; bozito ya kokauka                                                                                                                      |
 | Botumbi   | Four mpe esika na etagɛrɛ; programme ya botumbi, na ba-rampe, ba-paliers mpe kopɔla na yango; mopepe ya kati (**oxydation** ({{en: oxidation}}) to **réduction** ({{en: reduction}})); oyo cône témoin elakisaki, kaka te oyo four etiamaki na yango                                    |
 | Matomba   | Likolo mpe langi; kotambola, bamikɔlɔ ({{en: crazing}}) to madusu mike (**pinholes** ({{en: pinholing}})); bafɔtɔ ya liboso, nsima mpe mopanzi; code ya eteni                                                                                                                           |
 

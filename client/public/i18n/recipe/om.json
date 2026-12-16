@@ -725,7 +725,7 @@
       "semi-matte": "semi-matte",
       "bright": "calaqqisaa (bright)",
       "underfired": "hir’inaan gubame (underfired)",
-      "crazed": "crazed"
+      "crazed": "crazing uume"
     },
     "at": "Glaze kun, SiO₂ {silica} fi Al₂O₃ {alumina} (reeshoo {ratio}), naannoo {region} keessa jira.",
     "inCrazed": "Bakka glaze Stull itti crazed ta’an keessa jira.",
@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Hoo’a {min} hanga {max} kennaa.",
     "rateProblem": "Saffisa akka lakkoofsa guutuu digirii sa’aatiitti kennaa.",
     "holdProblem": "Tursiisuu daqiiqaa guutuudhaan kennaa, hanga guyyaa tokkoo.",
-    "one": {
-      "orton": "cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} hanga {high}"
-    },
     "testedAt": "{cones} irratti qorameera",
     "testedOne": "Kana {cone} irratti qorannoodhaan gubeera",
     "statedUntested": "Ibsame {cone}; akka qorametti hin mallatteeffamne",

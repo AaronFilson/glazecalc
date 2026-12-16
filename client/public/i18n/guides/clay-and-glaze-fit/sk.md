@@ -23,7 +23,7 @@ Pri **dózach s viečkom a čajníkoch** zmerajte vnútorný priemer osadenia a 
 
 ### Meranie vlastnej tyčinky zmrštenia (SHAB)
 
-Údaj o celkovom zmrštení od výrobcu predpokladá určitý obsah vody, spôsob tvarovania a kužeľ. Točenie na kruhu naťahuje častice hliny v smere otáčania; ťahané alebo liate výrobky sa môžu zmršťovať inak na výšku než na šírku. Ak chcete zmerať skutočné dielenské zmrštenie:
+Údaj o celkovom zmrštení od výrobcu predpokladá určitý obsah vody, spôsob tvarovania a kužeľ. Točenie na kruhu naťahuje častice hliny v smere otáčania; vytláčané alebo liate výrobky sa môžu zmršťovať inak na výšku než na šírku. Ak chcete zmerať skutočné dielenské zmrštenie:
 
 1. Vyvaľkajte rovnomernú tyčinku a v kožovitom stave alebo za plasticka vyrazte dve ostré značky presne **100 mm** od seba.
 2. Odmerajte vzdialenosť medzi značkami po úplnom vysušení (`zmrštenie pri sušení = (mokrý - suchý) / mokrý * 100`).
@@ -91,7 +91,7 @@ Na používanie nástrojov pre hliny v aplikácii Glazecalc nepotrebujete recept
 
 - Prezerajte zverejnené technické údaje v [Katalógu štandardných hlín](/clays) alebo porovnajte surové ílové minerály vedľa seba v časti [Porovnať suroviny](/materials/compare).
 - Začnite zo štandardnej komerčnej hmoty alebo pridajte vlastnú dielenskú/recyklovanú hlinu len podľa názvu, zapisujte skúšobné tyčinky SHAB a skúšky varom a priraďte testované glazúry priamo k hmote, na ktorej boli vypálené.
-- Ak si miešate vlastné keramické hmoty, liace hmoty alebo engoby zo surovín, rozbaľte voliteľné nastavenia receptu a vody šlikru na výpočet oxidovej chémie, pomeru plastických/neplastických zložiek a cieľovej relatívnej hustoty.
+- Ak si miešate vlastné keramické hmoty, liace hmoty alebo engoby zo surovín, rozbaľte voliteľné nastavenia receptu a vody šlikeru na výpočet oxidovej chémie, pomeru plastických/neplastických zložiek a cieľovej relatívnej hustoty.
 
 ## Zdroje {#sources}
 

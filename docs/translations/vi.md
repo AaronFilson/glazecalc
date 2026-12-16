@@ -767,3 +767,36 @@ Added for Vietnamese:
 - **Shops:** LaTacita, Vườn Nhà Gốm, Ceragroup.
 - **Japanese names** in the firing guide and region notes: Hepburn romanization with the English gloss the guide gives,
   never Japanese script (the owner's decision for Korean applies here too).
+
+## Clay labels (2026-12)
+
+| English                                         | Vietnamese                                         | Note                                                                                                                       |
+| ----------------------------------------------- | -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| fired at cone (data-sheet heading)              | nung ở côn                                         | The cone the sheet's figures were fired at; not côn nung, the firing cone (2.4).                                           |
+| water of plasticity                             | lượng nước tạo dẻo                                 | As `materialSheet.waterOfPlasticity`.                                                                                      |
+| finer than 1 µm                                 | hạt nhỏ hơn 1 µm                                   | Data-sheet heading, a percent of the particles.                                                                            |
+| particle size                                   | cỡ hạt                                             | As the root file's `meta.materialsCompare` and the records.                                                                |
+| dry strength                                    | độ bền khô                                         | As the records (lignosulfonate). No source.                                                                                |
+| density of the solids (g/cm³)                   | khối lượng riêng của chất rắn                      | A density with a unit, so khối lượng riêng (the pitfall above); not tỷ trọng, which `materialSheet.density` (dry SG) uses. |
+| terra cotta; red earthenware; white earthenware | đất nung đỏ; gốm đất nung đỏ; gốm đất nung trắng   | As the clay guide's table ("Đất nung đỏ", "Gốm đất nung trắng").                                                           |
+| flameware                                       | gốm chịu lửa trực tiếp                             | Body class: ware that takes a direct flame, as the records' kyanite note. No source; Native check.                         |
+| sculpture                                       | điêu khắc                                          | Body class ("Điêu khắc hoặc raku") and forming method, as the records.                                                     |
+| paper clay                                      | đất sét trộn bột giấy                              | Clay with paper pulp. No source; Native check.                                                                             |
+| throwing                                        | vuốt trên bàn xoay                                 | As the clay guide ("Vuốt bàn xoay") and the clay file's vuốt.                                                              |
+| handbuilding                                    | nặn tay                                            | Forming method. No source; Native check.                                                                                   |
+| slip casting; casting slip                      | rót khuôn; hồ đất rót khuôn                        | As the clay file, the clay guide, the notebook, the chemistry file and the records.                                        |
+| pressing (forming)                              | ép khuôn                                           | Press moulding. No source; Native check.                                                                                   |
+| jiggering; jollying                             | tạo hình bằng jigger hoặc jolly                    | Loanwords kept, like engobe. No source; Native check.                                                                      |
+| extruding                                       | ép đùn                                             | As the records and the clay guide ("sản phẩm ép đùn").                                                                     |
+| terra sigillata                                 | terra sigillata                                    | Loanword kept, like engobe. No source.                                                                                     |
+| fire clay                                       | đất sét chịu lửa                                   | As the records; chịu lửa as 2.2.                                                                                           |
+| stoneware clay; earthenware clay; red clay      | đất sét gốm sành; đất sét gốm đất nung; đất sét đỏ | As the records and the recipe file.                                                                                        |
+| plasticizer                                     | chất hóa dẻo                                       | As the chemistry file and the records.                                                                                     |
+| grog                                            | sa mốt                                             | As the clay file's `fields.grog`.                                                                                          |
+| molochite                                       | Molochite                                          | Imerys' trade name, in Latin letters: "Sa mốt hoặc Molochite".                                                             |
+| kyanite; pyrophyllite; refractory (a material)  | kyanit; pyrophylit; vật liệu chịu lửa              | As the records and 2.2: "Kyanit, pyrophylit hoặc vật liệu chịu lửa".                                                       |
+| ice water; boiling water                        | nước đá; nước sôi                                  | As the clay guide: "300 °F sang nước đá (IWCT)", "Nước sôi sang nước đá (BWIW)". IWCT, BWIW and GBBT kept.                 |
+| pressure cooker; autoclave                      | nồi áp suất; nồi hấp tiệt trùng                    | Fit test. The clay guide's IWCT item writes "nồi hấp áp suất" for its autoclave; it waits for that item's English.         |
+| glaze-body bend test (GBBT)                     | thử nghiệm độ cong men–xương (GBBT)                | độ cong as `vitrification.bowMm`, men–xương as 2.5. No source.                                                             |
+| fit result: passed, crazed, shivered            | đạt; rạn nứt men; bong tróc men                    | Agree with "Kết quả độ khớp" (`workspace.fitResultCol`), as the clay guide and 2.5.                                        |
+| (standard), one clay                            | (tiêu chuẩn)                                       | "{name} (tiêu chuẩn)", as the clay file's "Đất sét tiêu chuẩn"; 2.8's "Có sẵn" names the standard materials.               |

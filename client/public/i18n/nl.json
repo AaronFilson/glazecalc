@@ -192,7 +192,7 @@
       "oceania": "Oceanië",
       "southAsia": "Zuid-Azië",
       "southeastAsia": "Zuidoost-Azië",
-      "other": "Overig"
+      "other": "Overige"
     }
   },
   "numbers": {
@@ -222,7 +222,7 @@
     "materialInfoLong": "{name} in de standaardbibliotheek van glazuurgrondstoffen van Glazecalc: oxideanalyse, bijdrage aan de Segerformule, gloeiverlies en gevaren.",
     "famousGlazes": "Beroemde keramiekglazuren (Seger-porseleinglazuur, celadon, Shino, Oribe): recept of analyse, Segerformule (UMF) en versie met uw lokale grondstoffen.",
     "famousGlaze": "Glazuur {name} ({native}): het traditionele recept of de historische analyse, de stook, de Segerformule en de bronnen, en een versie met de grondstoffen die verkocht worden waar u bent.",
-    "clays": "Commerciële kleimassa’s en gietkleien wereldwijd: krimp, waterabsorptie, stookbereiken, thermische uitzetting en primaire TDS-gegevens.",
+    "clays": "Commerciële kleimassa’s en slib wereldwijd: krimp, waterabsorptie, stookbereiken, thermische uitzetting en primaire TDS-gegevens.",
     "clayInfo": "{name}: krimp, waterabsorptie, stookbereik en kleimassanotities uit de primaire TDS in de standaardkleibibliotheek van Glazecalc.",
     "shrinkage": "Gratis kleikrimpcalculator voor keramisten: reken natte naar gebakken maten om en bereken draaimaten en deksels met speling.",
     "vitrification": "Controleer het dichtsinteren van klei en zwetende mokken: bereken kookabsorptie, SHAB-krimp, ASTM C373-porositeit, bulkdichtheid en SG van gietklei.",
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Openen en aanpassen in calculator"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "kegel {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "kegel {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} tot {high}"
+    }
   }
 }

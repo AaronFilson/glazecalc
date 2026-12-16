@@ -23,7 +23,7 @@ En **tarros con tapa y teteras**, mida el diámetro interior del asiento y añad
 
 ### Medir su propia probeta de contracción (SHAB)
 
-La cifra de contracción total de un fabricante supone un contenido de agua, un método de conformado y un cono concretos. El torneado orienta las partículas de arcilla en la dirección de giro; las piezas extrusionadas o de colada pueden contraer distinto en altura y en anchura. Para medir la contracción real de su taller:
+La cifra de contracción total de un fabricante supone un contenido de agua, un método de conformado y un cono concretos. El torneado orienta las partículas de arcilla en la dirección de giro; las piezas extruidas o de colada pueden contraer distinto en altura y en anchura. Para medir la contracción real de su taller:
 
 1. Estire una barra uniforme y marque dos líneas nítidas exactamente a **100 mm** de distancia en estado plástico o dureza de cuero.
 2. Mida entre las marcas cuando esté totalmente seca (`drying shrinkage = (wet - dry) / wet * 100`).

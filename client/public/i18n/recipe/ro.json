@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Indicați o temperatură între {min} și {max}.",
     "rateProblem": "Indicați viteza ca număr întreg de grade pe oră.",
     "holdProblem": "Indicați menținerea în minute întregi, cel mult o zi.",
-    "one": {
-      "orton": "conul {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "conul {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} până la {high}"
-    },
     "testedAt": "Testată la {cones}",
     "testedOne": "Am testat-o arzând la {cone}",
     "statedUntested": "Indicat {cone}; nebifat ca testat",

@@ -496,7 +496,7 @@ describe('SharedPage (?kind=clay)', () => {
     const facts = text(fixture, '.shared-facts');
     expect(facts).toContain('Porcelain');
     expect(facts).toContain('Throwing');
-    expect(facts).toContain('Cone 5–6');
+    expect(facts).toContain('cone 5–6');
     expect(facts).toContain('Translucent warm white');
     expect(facts).toContain('Smooth (no grog)');
     expect(facts).toContain('12.5 %');

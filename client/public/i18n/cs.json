@@ -222,7 +222,7 @@
     "materialInfoLong": "{name} ve standardní knihovně surovin na glazury Glazecalc: oxidový rozbor, příspěvek do Segerova vzorce, ztráta žíháním a nebezpečí.",
     "famousGlazes": "Slavné keramické glazury světa: tradiční recepty a historické rozbory, Segerův vzorec (UMF) a verze ze surovin prodávaných ve vašem regionu.",
     "famousGlaze": "Glazura {name} ({native}): její tradiční recept nebo historický rozbor, výpal, Segerův vzorec a zdroje a verze ze surovin, které se prodávají tam, kde jste.",
-    "clays": "Komerční keramické a licí hmoty výrobců z celého světa: smrštění, nasákavost, rozsahy výpalu, teplotní roztažnost a údaje z technických listů.",
+    "clays": "Komerční keramické hmoty a šlikry výrobců z celého světa: smrštění, nasákavost, rozsahy výpalu, teplotní roztažnost a údaje z technických listů.",
     "clayInfo": "{name}: smrštění, nasákavost, rozsah výpalu a poznámky z původního technického listu ve standardní knihovně hlín Glazecalc.",
     "shrinkage": "Bezplatná kalkulačka smrštění hlíny pro keramiky: převádějte rozměry za syrova a po výpalu, snadno spočítejte míry pro točení i víčka s vůlí.",
     "vitrification": "Ověřte slinování hlíny a prosakující hrnky: nasákavost varem, smrštění SHAB, pórovitost a objemová hmotnost podle ASTM C373 i hustota licí hmoty.",
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Otevřít a upravit v kalkulačce"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "žároměrka {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "žároměrka {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} až {high}"
+    }
   }
 }

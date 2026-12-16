@@ -725,7 +725,7 @@
       "semi-matte": "pusiau matinė",
       "bright": "blizgi",
       "underfired": "nepakankamai išdegta",
-      "crazed": "su įtrūkimais"
+      "crazed": "sutrūkinėjusi"
     },
     "at": "Ši glazūra, SiO₂ {silica} ir Al₂O₃ {alumina} (santykis {ratio}), yra srityje „{region}“.",
     "inCrazed": "Ji yra srityje, kurioje Stullo glazūros trūkinėjo.",
@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Nurodykite temperatūrą nuo {min} iki {max}.",
     "rateProblem": "Nurodykite greitį kaip sveiką laipsnių per valandą skaičių.",
     "holdProblem": "Nurodykite išlaikymą sveikomis minutėmis, ne ilgiau kaip para.",
-    "one": {
-      "orton": "piroskopas {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "piroskopai {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "nuo {low} iki {high}"
-    },
     "testedAt": "Išbandyta: {cones}",
     "testedOne": "Išbandyta degant iki {cone}",
     "statedUntested": "Nurodyta {cone}; nepažymėta kaip išbandyta",

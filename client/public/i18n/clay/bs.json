@@ -39,7 +39,79 @@
     "dryingShrinkage": "Skupljanje pri sušenju",
     "firingShrinkage": "Skupljanje pri pečenju",
     "totalShrinkage": "Ukupno skupljanje",
-    "absorption": "Upijanje vode"
+    "absorption": "Upijanje vode",
+    "firedAtCone": "Pečeno na kupi",
+    "waterOfPlasticity": "Voda plastičnosti",
+    "finer1um": "Čestice sitnije od 1 µm",
+    "finer2um": "Čestice sitnije od 2 µm",
+    "mesh": "Veličina čestica",
+    "dryStrength": "Čvrstoća u suhom stanju",
+    "density": "Gustoća suhe materije",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terakota ili crvena zemljana keramika",
+    "whiteEarthenware": "Bijela zemljana keramika",
+    "stoneware": "Kamenina",
+    "porcelain": "Porcelan",
+    "flameware": "Posuđe za otvoreni plamen",
+    "sculptureOrRaku": "Skulptura ili raku",
+    "paperClay": "Papirna glina"
+  },
+  "forming": {
+    "throwing": "Oblikovanje na kolu",
+    "handbuilding": "Ručno oblikovanje",
+    "casting": "Livenje u kalupe",
+    "pressing": "Presovanje",
+    "jiggering": "Oblikovanje kalupom i šablonom",
+    "extruding": "Ekstrudiranje",
+    "sculpture": "Skulptura"
+  },
+  "kinds": {
+    "clayBody": "Keramička masa",
+    "slip": "Šliker",
+    "engobe": "Engoba",
+    "castingSlip": "Masa za livenje",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g na 100 g suhe gline",
+    "wet": "% vlažne gline"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Vatrostalna glina",
+    "stonewareClay": "Glina za kameninu",
+    "earthenwareClay": "Glina za zemljanu keramiku ili crvena glina",
+    "plasticizer": "Bentonit ili drugi plastifikator",
+    "feldspar": "Feldspat",
+    "nephelineSyenite": "Nefelinski sijenit",
+    "silica": "Kvarc",
+    "talc": "Talk",
+    "wollastonite": "Volastonit",
+    "grog": "Šamot ili molochite",
+    "refractory": "Kijanit, pirofilit ili vatrostalna sirovina",
+    "deflocculant": "Deflokulant",
+    "flocculant": "Flokulant",
+    "other": "Ostalo"
+  },
+  "fitTests": {
+    "iwct": "Sa 300 °F u ledenu vodu (IWCT)",
+    "bwiw": "Iz kipuće u ledenu vodu (BWIW)",
+    "pressure": "Ekspres lonac ili autoklav",
+    "gbbt": "Test savijanja glazure i mase (GBBT)",
+    "other": "Drugi test"
+  },
+  "fitResults": {
+    "passed": "Uspješan",
+    "crazed": "Pucanje glazure",
+    "shivered": "Ljuštenje glazure"
+  },
+  "summary": {
+    "shrinkage": "skupljanje {value}%",
+    "absorption": "upijanje {value}%"
   },
   "materialSheet": {
     "heading": "Fizička svojstva (tehnički list gline / minerala)",
@@ -89,7 +161,8 @@
     "compareBtn": "Uporedi",
     "comparing": "U poređenju",
     "removeCompare": "Ukloni glinu {name} iz poređenja",
-    "catalogHeading": "Pregledajte svih {count} glina po klasi mase"
+    "catalogHeading": "Pregledajte svih {count} glina po klasi mase",
+    "otherClass": "Ostalo"
   },
   "info": {
     "overviewHeading": "Pregled",
@@ -140,7 +213,7 @@
   },
   "shrinkage": {
     "title": "Kalkulator skupljanja gline i dimenzija poklopca",
-    "lead": "Izračunajte vlažne dimenzije za oblikovanje iz željenih pečenih mjera, pečene dimenzije iz vlažnih mjerenja i zazore za poklopce – bez računa.",
+    "lead": "Izračunajte vlažne dimenzije za oblikovanje na kolu iz željenih pečenih mjera, pečene dimenzije iz vlažnih mjerenja i zazore za ležište i poklopac – bez korisničkog računa.",
     "rateHeading": "Stopa ukupnog skupljanja",
     "rateLabel": "Ukupno skupljanje (%)",
     "unitLabel": "Jedinice",
@@ -175,7 +248,6 @@
     "lead": "Provjerite da li je pečena keramička masa dovoljno sinterovana za upotrebno posuđe za piće pomoću 2-masenog testa kuhanja, punog ASTM C373 proračuna i RG mase za livenje.",
     "boilHeading": "Brzi 2-maseni test kuhanja",
     "boilHelp": "Izvagajte suh neglaziran pečeni komad, kuhajte 2 sata (ili kuhajte 1 sat i ohladite u vodi), obrišite površinu vlažnom krpom i ponovo izvagajte.",
-    "bodyClassLabel": "Klasa mase",
     "dryWeight": "Pečena suha masa (g)",
     "boiledWeight": "Kuhana / natopljena masa (g)",
     "soakedWeight": "Natopljena masa (g)",
@@ -197,9 +269,6 @@
     "suspendedWeight": "U vodi (g)",
     "bowMm": "Savijanje (mm)",
     "sagMm": "Progib (mm)",
-    "dryingShrinkage": "Skupljanje pri sušenju",
-    "firingShrinkage": "Skupljanje pri pečenju",
-    "totalShrinkage": "Ukupno skupljanje",
     "porosity": "Prividna poroznost",
     "bulkDensity": "Zapreminska gustoća",
     "deformation": "Deformacija",
@@ -240,7 +309,7 @@
     "coneHigh": "Gornja kupa",
     "targetAbsMax": "Ciljno maks. upijanje",
     "highIronLabel": "Masa s visokim udjelom željeza ili mangana (upozorenja za tamnu / tačkastu glinu)",
-    "sizingHeading": "Dimenzije za oblikovanje i poklopce",
+    "sizingHeading": "Dimenzije za oblikovanje na kolu i poklopce",
     "shrinkFromBars": "Koriste se vaši izmjereni probni štapići ({rate}% prosječno ukupno skupljanje)",
     "shrinkFromSheet": "Koristi se objavljeno / kataloško ukupno skupljanje ({rate}%)",
     "lidFiredCm": "Ciljni pečeni otvor ležišta (cm)",
@@ -275,7 +344,7 @@
     "waterAmount": "Voda (%)",
     "waterBasis": "Osnova za vodu",
     "sgTarget": "Ciljna RG",
-    "addSlipStep": "Dodaj korak deflokulacije / šlikera",
+    "addSlipStep": "Dodaj korak deflokulacije / mase za livenje",
     "stepDate": "Datum",
     "stepDefloc": "Deflokulant",
     "stepWater": "Dodana voda",
@@ -290,7 +359,8 @@
     "saveFailed": "Nije moguće sačuvati ovu glinu.",
     "trashed": "Glina je premještena u korpu za otpatke.",
     "deleteFailed": "Nije moguće premjestiti ovu glinu u korpu za otpatke.",
-    "unsavedConfirm": "Imate nesačuvane izmjene za ovu glinu. Napustiti stranicu bez čuvanja?"
+    "unsavedConfirm": "Imate nesačuvane izmjene za ovu glinu. Napustiti stranicu bez čuvanja?",
+    "standardClay": "{name} (standardna)"
   },
   "shared": {
     "kicker": "Podijeljena keramička masa",
@@ -315,9 +385,9 @@
     "warnFoodCrazed": "Upozorenje za površinu u dodiru s hranom: ova glazura je popucala na ovoj glini. Ispucalo upotrebno posuđe može zadržavati vlagu i vremenom slabiti.",
     "warnHighIron": "Tamna glina sa željezom/manganom: pecite biskvitno sporo uz jaku ventilaciju i provjerite ima li sitnih rupica, napuhavanja ili promjene boje.",
     "benchmark": {
-      "above-crazed": "Empirijska napomena ({peers} ispitanih uzoraka na ovoj glini): širenje ove glazure jednako je ili veće od glazure koja je ovdje popucala.",
+      "above-crazed": "Empirijska napomena ({peers} ispitanih uzoraka na ovoj glini): širenje ove glazure jednako je ili veće od glazure koja je ovdje ispucala.",
       "within-passed": "Empirijska napomena ({peers} ispitanih uzoraka na ovoj glini): širenje ove glazure nalazi se unutar vašeg uspješnog raspona na ovoj glini.",
-      "below-shivered": "Empirijska napomena ({peers} ispitanih uzoraka na ovoj glini): širenje ove glazure jednako je ili manje od glazure koja se ovdje ljuštila.",
+      "below-shivered": "Empirijska napomena ({peers} ispitanih uzoraka na ovoj glini): širenje ove glazure jednako je ili manje od glazure koja se ovdje oljuštila.",
       "between": "Empirijska napomena ({peers} ispitanih uzoraka na ovoj glini): širenje ove glazure nalazi se između uspješnih i neuspješnih uzoraka – uradite BWIW test.",
       "mixed": "Empirijska napomena ({peers} ispitanih uzoraka na ovoj glini): uspješni i neuspješni uzorci preklapaju se po širenju – ispitajte direktno na ovoj glini."
     },

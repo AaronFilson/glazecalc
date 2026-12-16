@@ -565,3 +565,31 @@ For page titles (`titles.landing`) and the `meta.*` descriptions, from Google su
   - Kept in English, as Italian suppliers keep them: **ball clay**, **raku**, **tenmoku**, **celadon**, **craquelé**
     (French), **kiln sitter**, **mesh**, **CMC**, **matt** (only where a supplier's product name has it).
   - **«cono»** before a number is translated; the number never is.
+
+## Clay labels (2026-12)
+
+| English                                        | Italiano                                       | Note                                                                                    |
+| ---------------------------------------------- | ---------------------------------------------- | --------------------------------------------------------------------------------------- |
+| water of plasticity                            | l’acqua di plasticità (f.)                     | Data-sheet heading, as `materialSheet.waterOfPlasticity` already says.                  |
+| finer than 1 µm, finer than 2 µm               | particelle inferiori a 1 µm, a 2 µm            | Data-sheet headings: the % of particles finer than that size.                           |
+| particle size                                  | la granulometria                               | Data-sheet heading; the sheet's own words beside it stay as printed.                    |
+| dry strength                                   | la resistenza a secco                          | The strength of the dry, unfired clay.                                                  |
+| density of the solids                          | il peso specifico dei solidi secchi            | As `vitrification.solidsSg`, the same quantity.                                         |
+| red earthenware                                | l’argilla rossa                                | Body class «Terracotta o argilla rossa»; not «terraglia rossa» (terraglia is white).    |
+| flameware                                      | l’impasto pirofilo                             | A body that stands a flame or a stove top. _Reviewer check._                            |
+| paper clay                                     | l’argilla con carta                            | Italian potters also say «paperclay». _Reviewer check._                                 |
+| throwing                                       | la tornitura                                   | A forming method, as in the clay guide.                                                 |
+| handbuilding                                   | la modellazione a mano                         | Pinching, coils, slabs.                                                                 |
+| pressing (press moulding)                      | lo stampaggio                                  | Not pressatura (industrial dust pressing of tiles).                                     |
+| jiggering, jollying                            | la calibratura                                 | One Italian word for both.                                                              |
+| extruding                                      | l’estrusione (f.)                              |                                                                                         |
+| terra sigillata                                | la terra sigillata                             |                                                                                         |
+| stoneware clay                                 | l’argilla da gres                              | A material class, as in `records`.                                                      |
+| earthenware clay, red clay                     | l’argilla da terracotta; l’argilla rossa       | A material class, as in `records`.                                                      |
+| plasticizer                                    | il plastificante                               | «Bentonite o altro plastificante».                                                      |
+| grog                                           | la chamotte                                    | As `fields.grog`. Molochite keeps its name.                                             |
+| kyanite, pyrophyllite                          | la cianite, la pirofillite                     | As in `records`.                                                                        |
+| wet clay (water basis)                         | l’argilla umida                                | "% of the wet clay" → «% dell’argilla umida»; «cruda» would read as unfired.            |
+| pressure cooker                                | la pentola a pressione                         | A glaze-fit test.                                                                       |
+| glaze-body bend test (GBBT)                    | la prova di incurvamento smalto-impasto (GBBT) | The glazed bar curves as it cools, as `vitrification.bowMm` «Incurvamento»; GBBT stays. |
+| passed, crazed, shivered (a fit test's result) | Superato, Cavillato, Scagliato                 | Masculine singular, agreeing with «esito», the same everywhere.                         |

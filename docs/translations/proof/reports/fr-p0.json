@@ -1,7 +1,7 @@
 {
   "language": "fr",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-04",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:records:danger-contains-2-8-crystalline-silica-1ujj7v4#442",

@@ -483,3 +483,34 @@ From [terms.md](terms.md), unchanged:
 - **Materials by trade name:** Ferro and Vibrantz frits (3110, 3124, 3134, 3195, 3249), Fusion frits (F-19 and others), Potterycrafts P3124 and P3195, Custer feldspar (Custer Spar), G-200, G-200 EU, G-200 HP, Mahavir, Minspar 200, Kona F-4, Norflux, FFF, Gerstley Borate, Gillespie Borate, Laguna Borate, Portabor, EPK, Grolleg, Eckalite, Eckaglas, TWVA, HVAR, Zircopax, Superpax, Excelopax, Ultrox, Zircosil, Darvan, Volclay, Bentone, Vansil, NYAD, Alberta Slip, Albany slip, Bayferrox, Mason stains, AMACO.
 - **Sources, agencies and suppliers:** Glazy, Digitalfire, Ceramic Arts Network, Ceramics Monthly, HSE, OSHA, NIOSH, IARC, ECHA, FDA, CDC, EPA, NHS, COSHH, NEPSI, Safe Work Australia, WorkSafe New Zealand; Laguna, Potclays, Potterycrafts, Valentine Clays, Sibelco, Imerys, Walker Ceramics; poison services in `safety/en.json`.
 - **Placeholders and tags:** `{name}`, `{count}`, `{region}` and the rest, and `<b>`, `<settings>` and other tags.
+
+## Clay labels (2026-12)
+
+| English                                    | Pashto                                  | Note                                                                 |
+| ------------------------------------------ | --------------------------------------- | -------------------------------------------------------------------- |
+| fired at cone (data sheet)                 | پر مخروط پخ شوی                         | Not د پخون مخروط (the firing cone of a cone pack). Native check.     |
+| water of plasticity                        | د شکل‌پذیرۍ اوبه                        | As the clay file already writes it.                                  |
+| finer than 1 µm                            | تر 1 µm نرۍ ذرې                         | Particle-size heading. Native check.                                 |
+| particle size                              | د ذرو کچه                               | As the root file's meta text.                                        |
+| dry strength                               | د وچ حالت پیاوړتیا                      | As the records.                                                      |
+| density of the solids                      | د جامدو موادو کثافت                     | In g/cm³; not مخصوصه وزن (SG).                                       |
+| terra cotta, red earthenware               | ټېراکوټا؛ سور ټیټ‌تودوخې خټین لوښی      | The clay guide writes ټېراکوټا (سره خټه). Native check.              |
+| white earthenware                          | سپین ټیټ‌تودوخې خټین لوښی               | As the clay guide.                                                   |
+| flameware                                  | اورزغم لوښی                             | As the records (اورزغمو لوښو). Native check.                         |
+| paper clay                                 | کاغذی خټه                               | No source. Native check.                                             |
+| throwing                                   | چرخ‌کاری                                | As the clay file and guide.                                          |
+| handbuilding                               | په لاس جوړونه                           | No source. Native check.                                             |
+| slip casting                               | د شیرې ریخته‌ګری                        | Casting slip is د ریخته‌ګرۍ شیره (clay file). Native check.          |
+| pressing                                   | پرس کول                                 | No source. Native check.                                             |
+| jiggering, jollying                        | په جیګر شکل ورکول؛ په جولی شکل ورکول    | No source. Native check.                                             |
+| extruding (extrusion)                      | اکستروژن                                | The clay guide and records now write it too. Native check.           |
+| sculpture                                  | مجسمه‌جوړونه                            | As the records.                                                      |
+| terra sigillata                            | ټېرا سیګیلاټا                           | No source. Native check.                                             |
+| fire clay                                  | نسوز خټه                                | As the records.                                                      |
+| stoneware clay, earthenware clay, red clay | سټون‌ویر خټه؛ د ټیټ‌تودوخې خټه؛ سره خټه | As the records.                                                      |
+| plasticizer                                | شکل‌پذیروونکی                           | As the chemistry file.                                               |
+| grog, molochite                            | شاموټ؛ مولوکایټ                         | The clay file writes شاموټ (ګراګ). Native check.                     |
+| kyanite, pyrophyllite                      | کیانایټ؛ پایروفیلایټ                    | As the records.                                                      |
+| pressure cooker, autoclave                 | د بخار دېګ (پرېشر ککر)؛ اوټوکلیو        | The clay guide writes اوټوکلیو. Native check.                        |
+| glaze-body bend test (GBBT)                | د لعاب او خټې د کږېدو آزمایش (GBBT)     | Keep GBBT. Native check.                                             |
+| passed, crazed, shivered (fit results)     | بریالۍ؛ درز لرونکې؛ توږل شوې            | Feminine, agreeing with پایله; the clay guide's words. Native check. |

@@ -1,5 +1,5 @@
 ---
-title: Hoto tooke ɓesngu maa
+title: Woto tooknu ɓesngu maa
 lead: Ko foti waɗeede so suka walla daaba galle moɗii kuutorgal émail, e no hisnirtee kuutorɗe, mbulndi e four oo gila e maɓɓe ngam ɗum woto waɗde.
 ---
 

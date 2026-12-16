@@ -32,7 +32,7 @@ Recept uvádza suroviny, napríklad živec, kriedu a kaolín. V peci časť kaž
 
 ### Povlaky a sušenie
 
-**Šlikr** je hlina rozmiešaná vo vode na liatie, spájanie alebo zdobenie. **Engoba** je povlak podobný šlikru, často farebný, s väčším podielom nehlinitých surovín. **Podglazúrna farba** je farebná hlinka alebo dekor z oxidov, zvyčajne prekrytý transparentnou glazúrou.
+**Šliker** je hlina rozmiešaná vo vode na liatie, spájanie alebo zdobenie. **Engoba** je povlak podobný šlikeru, často farebný, s väčším podielom nehlinitých surovín. **Podglazúrna farba** je farebná hlinka alebo dekor z oxidov, zvyčajne prekrytý transparentnou glazúrou.
 
 Nevypálené výrobky sú **surové výrobky**{{en: greenware}} (zdroje sa nezhodujú, či tento výraz zahŕňa všetky nevypálené výrobky, alebo len suché). Pri sušení sa dostanú do **kožovitého stavu**{{en: leather-hard}}, tuhé, ale ešte mierne vlhké, keď sa obtáčajú a nasadzujú uchá; potom sú **úplne suché**{{en: bone dry}}, bez voľnej vody, veľmi krehké a pripravené na výpal.
 
@@ -446,8 +446,8 @@ Oxid kremičitý (SiO₂)
 Pomer SiO₂ : Al₂O₃
 : Oxid kremičitý vydelený oxidom hlinitým v Segerovom vzorci: vyšší smeruje k lesku, nižší k matnosti.
 
-Šlikr a engoba
-: Hlina vo vode; engoba je povlak podobný šlikru s väčším podielom nehlinitých surovín.
+Šliker a engoba
+: Hlina vo vode; engoba je povlak podobný šlikeru s väčším podielom nehlinitých surovín.
 
 Relatívna hustota
 : Hmotnosť rozmiešanej glazúry v porovnaní s rovnakým objemom vody.

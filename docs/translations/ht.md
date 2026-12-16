@@ -225,3 +225,32 @@ Rows marked **show English** carry `{{en: ...}}` in guides (at first use per sec
 ## 3. Never translated
 
 Formulas (`SiO₂`, `Al₂O₃`, `B₂O₃`, etc.), cone numbers (`022` to `42`), mesh numbers (`80 mesh`, `200 mesh`, `-325 mesh`), units (`°C`, `°F`, `°Bé`, `g`, `kg`, `mg`, `µg`, `mL`, `L`, `mg/m³`, `%`, `ppm`, `kWh`, `lb`, `oz`), codes (`GHS`, `H350`, `H360FD`, `CAS`, `CLP`, `JIS R 8101`, `ISO 6486`), respirator classes (`N95`, `P100`, `FFP2`, `FFP3`, `HEPA`), trade names (`Orton`, `Seger`, `SK`, `Ferro 3134`, `Gerstley Borate`, `Kiln-Sitter`, `Glazecalc`), placeholders (`{name}`), tags (`<b>`, `<settings>`), and guide marks (`{{SG 1.45}}`, `{{2232 °F; 1222 °C}}`, `{#id}`, `:::orton`, `::poison-lines`, etc.).
+
+## Clay labels (2026-12)
+
+| English                                    | Kreyòl ayisyen                      | Note                                                                                                       |
+| ------------------------------------------ | ----------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| terra cotta, white earthenware             | terakota; tè kuit blan ba tanperati | Body classes, as the clay guide's table. Native check.                                                     |
+| flameware                                  | veso flanm                          | Body class, as records/ht.json. Native check.                                                              |
+| sculpture                                  | eskilti                             | As records/ht.json.                                                                                        |
+| paper clay                                 | ajil papye                          | No source / Native check.                                                                                  |
+| throwing, handbuilding                     | tounen sou tou; fòme ak men         | Forming methods; throwing as the clay guide and the clay file's _tounen_. Native check.                    |
+| slip, casting slip                         | ajil likid; ajil likid pou koule    | As the clay file; chemistry, records and guides follow (2026-12). Native check.                            |
+| slip casting, pressing                     | koule nan moul; peze nan moul       | Forming methods; _moul_ = mould, as records and glazing-basics (2026-12); _mwazi_ is mildew. Native check. |
+| jiggering, jollying                        | kalibraj                            | French _calibrage_ (both). No source / Native check.                                                       |
+| extruding                                  | ekstrisyon                          | As records; the clay guide writes _ekstride_. Native check.                                                |
+| engobe                                     | angòb                               | As the clay file and guides.                                                                               |
+| terra sigillata                            | terra sigillata                     | The Latin name.                                                                                            |
+| fire clay, refractory                      | ajil refraktè; refraktè             | As records.                                                                                                |
+| stoneware clay, earthenware clay, red clay | ajil grè; ajil tè kuit; ajil wouj   | As records and `recipe` (_ajil wouj_).                                                                     |
+| plasticizer                                | plastifyan                          | As chemistry and records.                                                                                  |
+| grog, molochite                            | chamòt; molochite                   | Chamòt as the clay file's `fields.grog`; molochite a trade name.                                           |
+| kyanite, pyrophyllite                      | kyanit; piwofilit                   | As records.                                                                                                |
+| water of plasticity                        | dlo plastisite                      | As the clay file's `materialSheet`.                                                                        |
+| particle size, finer than                  | gwosè patikil; pi fen pase          | As records and the root file's `meta.materialsCompare`. Native check.                                      |
+| dry strength                               | fòs sèk                             | As records.                                                                                                |
+| density of the solids                      | dansite matyè solid yo              | Data-sheet heading (g/cm³). Native check.                                                                  |
+| boiling water, ice water                   | dlo bouyi; dlo glas                 | Fit tests, as the clay guide. IWCT, BWIW, GBBT kept.                                                       |
+| pressure cooker, autoclave                 | chodyè presyon; otoklav             | Otoklav as the clay guide. Native check.                                                                   |
+| glaze-body bend test                       | tès koube emay-kò ajil              | _Koube_ as the clay file's "Bow". No source / Native check.                                                |
+| fit result: passed, crazed, shivered       | reyisi; fann fen; ekale             | Agree with _Rezilta adaptasyon_; as the clay guide and `recipeFit.benchmark`.                              |

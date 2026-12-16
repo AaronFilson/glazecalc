@@ -39,7 +39,79 @@
     "dryingShrinkage": "Skurcz suszenia",
     "firingShrinkage": "Skurcz wypalania",
     "totalShrinkage": "Skurcz całkowity",
-    "absorption": "Nasiąkliwość"
+    "absorption": "Nasiąkliwość",
+    "firedAtCone": "Wypał do stożka",
+    "waterOfPlasticity": "Woda zarobowa",
+    "finer1um": "Frakcja poniżej 1 µm",
+    "finer2um": "Frakcja poniżej 2 µm",
+    "mesh": "Uziarnienie",
+    "dryStrength": "Wytrzymałość w stanie suchym",
+    "density": "Gęstość suchej substancji",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terakota lub czerwona ceramika porowata",
+    "whiteEarthenware": "Biała ceramika porowata",
+    "stoneware": "Kamionka",
+    "porcelain": "Porcelana",
+    "flameware": "Ceramika na otwarty ogień",
+    "sculptureOrRaku": "Masa rzeźbiarska lub do raku",
+    "paperClay": "Glina papierowa"
+  },
+  "forming": {
+    "throwing": "Toczenie",
+    "handbuilding": "Lepienie ręczne",
+    "casting": "Odlewanie z masy lejnej",
+    "pressing": "Odciskanie w formach",
+    "jiggering": "Kalibrowanie",
+    "extruding": "Wyciskanie",
+    "sculpture": "Rzeźba"
+  },
+  "kinds": {
+    "clayBody": "Masa ceramiczna",
+    "slip": "Szlikier",
+    "engobe": "Angoba",
+    "castingSlip": "Masa lejna",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g na 100 g suchej masy",
+    "wet": "% mokrej gliny"
+  },
+  "materialClasses": {
+    "ballClay": "Glina ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Glina ogniotrwała",
+    "stonewareClay": "Glina kamionkowa",
+    "earthenwareClay": "Glina niskotopliwa lub czerwona",
+    "plasticizer": "Bentonit lub inny plastyfikator",
+    "feldspar": "Skaleń",
+    "nephelineSyenite": "Sjenit nefelinowy",
+    "silica": "Krzemionka",
+    "talc": "Talk",
+    "wollastonite": "Wollastonit",
+    "grog": "Szamot lub molochite",
+    "refractory": "Cyjanit, pirofilit lub inny surowiec ogniotrwały",
+    "deflocculant": "Deflokulant",
+    "flocculant": "Flokulant",
+    "other": "Inne"
+  },
+  "fitTests": {
+    "iwct": "Z 300 °F do wody z lodem (IWCT)",
+    "bwiw": "Z wrzątku do wody z lodem (BWIW)",
+    "pressure": "Szybkowar lub autoklaw",
+    "gbbt": "Próba zginania szkliwo–czerep (GBBT)",
+    "other": "Inna próba"
+  },
+  "fitResults": {
+    "passed": "Wynik pozytywny",
+    "crazed": "Pęknięcia włoskowate",
+    "shivered": "Odpryskiwanie szkliwa"
+  },
+  "summary": {
+    "shrinkage": "skurcz {value} %",
+    "absorption": "nasiąkliwość {value} %"
   },
   "materialSheet": {
     "heading": "Właściwości fizyczne (karta techniczna gliny / minerału)",
@@ -89,7 +161,8 @@
     "compareBtn": "Porównaj",
     "comparing": "W porównaniu",
     "removeCompare": "Usuń „{name}” z porównania",
-    "catalogHeading": "Przegląd wszystkich {count} glin według klasy masy"
+    "catalogHeading": "Przegląd wszystkich {count} glin według klasy masy",
+    "otherClass": "Inne"
   },
   "info": {
     "overviewHeading": "Przegląd",
@@ -175,7 +248,6 @@
     "lead": "Sprawdzanie, czy wypalony czerep jest dostatecznie spieczony na naczynia do napojów, za pomocą próby gotowania z 2 ważeniami, pełnych obliczeń ASTM C373 oraz SG masy lejnej.",
     "boilHeading": "Szybka próba gotowania z 2 ważeniami",
     "boilHelp": "Zważyć suchy nieszkliwiony wypalony wyrób, gotować 2 godziny (lub gotować 1 godzinę i ostudzić w wodzie), osuszyć powierzchnię wilgotną ściereczką i zważyć ponownie.",
-    "bodyClassLabel": "Klasa masy",
     "dryWeight": "Masa sucha po wypale (g)",
     "boiledWeight": "Masa po gotowaniu / nasyceniu (g)",
     "soakedWeight": "Masa po nasyceniu (g)",
@@ -197,9 +269,6 @@
     "suspendedWeight": "W wodzie (g)",
     "bowMm": "Wygięcie (mm)",
     "sagMm": "Ugięcie (mm)",
-    "dryingShrinkage": "Skurcz suszenia",
-    "firingShrinkage": "Skurcz wypalania",
-    "totalShrinkage": "Skurcz całkowity",
     "porosity": "Porowatość pozorna",
     "bulkDensity": "Gęstość objętościowa",
     "deformation": "Odkształcenie",
@@ -290,7 +359,8 @@
     "saveFailed": "Nie udało się zapisać tej gliny.",
     "trashed": "Przeniesiono glinę do Kosza.",
     "deleteFailed": "Nie udało się przenieść tej gliny do Kosza.",
-    "unsavedConfirm": "W tej glinie są niezapisane zmiany. Opuścić bez zapisywania?"
+    "unsavedConfirm": "W tej glinie są niezapisane zmiany. Opuścić bez zapisywania?",
+    "standardClay": "{name} (standardowa)"
   },
   "shared": {
     "kicker": "Udostępniona masa ceramiczna",

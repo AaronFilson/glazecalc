@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Bay yon tanperati soti nan {min} pou rive {max}.",
     "rateProblem": "Bay vitès la kòm yon nonm antye degre pa èdtan.",
     "holdProblem": "Bay tan poz la an minit antye, jiska yon jou.",
-    "one": {
-      "orton": "kòn {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "kòn {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} rive {high}"
-    },
     "testedAt": "Teste nan {cones}",
     "testedOne": "Mwen te teste sa nan fou a nan {cone}",
     "statedUntested": "Deklare {cone}; pa koche kòm teste",

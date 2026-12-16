@@ -1069,15 +1069,6 @@
     "temperatureProblem": "{min} থেকে {max}-এর মধ্যে একটি তাপমাত্রা দিন।",
     "rateProblem": "হারটি প্রতি ঘণ্টায় ডিগ্রির একটি পূর্ণসংখ্যা হিসেবে দিন।",
     "holdProblem": "হোল্ড পূর্ণ মিনিটে দিন, সর্বোচ্চ এক দিন পর্যন্ত।",
-    "one": {
-      "orton": "শঙ্কু {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "শঙ্কু {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} থেকে {high}"
-    },
     "testedAt": "পরীক্ষিত: {cones}",
     "testedOne": "আমি এটি {cone}-এ পুড়িয়ে পরীক্ষা করেছি",
     "statedUntested": "উল্লেখিত {cone}; পরীক্ষিত হিসেবে টিক দেওয়া নেই",

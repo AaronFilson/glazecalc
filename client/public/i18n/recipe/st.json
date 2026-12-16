@@ -725,17 +725,17 @@
       "semi-matte": "semi-matte",
       "bright": "e benyang",
       "underfired": "ha ya tjheswa ho lekana",
-      "crazed": "e petsohileng (crazed)"
+      "crazed": "e bileng le crazing"
     },
     "at": "Glaze ena, SiO₂ {silica} le Al₂O₃ {alumina} (karo {ratio}), e ka hara sebaka sa {region}.",
-    "inCrazed": "E sebakeng seo di-glaze tsa Stull di ileng tsa petsoha (craze) ho sona.",
+    "inCrazed": "E sebakeng seo di-glaze tsa Stull di ileng tsa ba le crazing ho sona.",
     "offChart": "Glaze ena, SiO₂ {silica} le Al₂O₃ {alumina} (karo {ratio}), e ka ntle ho tjhate.",
     "unclassified": "Glaze ena, SiO₂ {silica} le Al₂O₃ {alumina} (karo {ratio}), e na le alumina e nyenyane ho feta sebaka sefe kapa sefe sa Stull, ka jwalo tjhate ha e bolele hore na bokahodimo ba yona bo tla ba jwang.",
     "noPoint": "Ha ho ntlha e ka torowang ntle le silica le alumina ka bobedi.",
     "keyPoint": "Letheba: glaze ena.",
     "keyBright": "Mola wa matheba: moo di-glaze tsa Stull di neng di benya ka ho fetisisa.",
     "keyLimits": "Mela e kgaohang le moriti: meedi ya silica le alumina ya {name}.",
-    "keyCrazed": "Mela e tshekalletseng: moo di ileng tsa petsoha (craze).",
+    "keyCrazed": "Mela e tshekalletseng: moo di ileng tsa ba le crazing.",
     "note": "Tataiso, eseng bolepi. R. T. Stull (Transactions of the American Ceramic Society, 1912) o tjhesitse hoo e ka bang ho cone 11 ka di-flux tse beilweng ho 0.3 K₂O le 0.7 CaO; di-flux tse ding le ho tjhesa ho hong ho sutisa dibaka, mme glaze e leng matte feela hobane e sa tjheswa ho lekana e ntse e ka hlahiswa e le e benyang. Dibaka di jwaloka ha Glazy e di torowa."
   },
   "slurry": {
@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Fana ka motjheso ho tloha ho {min} ho isa ho {max}.",
     "rateProblem": "Fana ka lebelo e le palo e feletseng ya dikgato ka hora.",
     "holdProblem": "Fana ka ho tshwara ka metsotso e feletseng, ho fihla ho letsatsi.",
-    "one": {
-      "orton": "cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} ho isa ho {high}"
-    },
     "testedAt": "E lekilwe ho {cones}",
     "testedOne": "Ke e lekile ka ho e tjhesa ho {cone}",
     "statedUntested": "E boletswe {cone}; ha ya tshwaywa e le e lekilweng",

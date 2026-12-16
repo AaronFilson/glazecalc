@@ -1,7 +1,7 @@
 {
   "language": "de",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-04",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:records:natural-hydrous-aluminum-silicate-ore-vanderbilt-ccnuwy#443",

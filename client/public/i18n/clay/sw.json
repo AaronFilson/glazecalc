@@ -39,7 +39,79 @@
     "dryingShrinkage": "Kusinyaa kwa kukauka",
     "firingShrinkage": "Kusinyaa kwa kuchoma",
     "totalShrinkage": "Jumla ya kusinyaa",
-    "absorption": "Ufyonzaji wa maji"
+    "absorption": "Ufyonzaji wa maji",
+    "firedAtCone": "Imechomwa hadi koni",
+    "waterOfPlasticity": "Maji ya unyumbufu",
+    "finer1um": "Chembe laini kuliko 1 µm",
+    "finer2um": "Chembe laini kuliko 2 µm",
+    "mesh": "Ukubwa wa chembe",
+    "dryStrength": "Uimara mkavu",
+    "density": "Msongamano wa chembechembe",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terra cotta au earthenware nyekundu",
+    "whiteEarthenware": "Earthenware nyeupe",
+    "stoneware": "Stoneware",
+    "porcelain": "Porcelaini",
+    "flameware": "Flameware",
+    "sculptureOrRaku": "Uchongaji au raku",
+    "paperClay": "Udongo wa karatasi"
+  },
+  "forming": {
+    "throwing": "Kufinyanga kwenye gurudumu",
+    "handbuilding": "Kufinyanga kwa mkono",
+    "casting": "Kumimina slip",
+    "pressing": "Kubonyeza",
+    "jiggering": "Jiggering au jollying",
+    "extruding": "Kusukuma kupitia kizio (extruding)",
+    "sculpture": "Uchongaji"
+  },
+  "kinds": {
+    "clayBody": "Mchanganyiko wa udongo",
+    "slip": "Slip",
+    "engobe": "Engobe",
+    "castingSlip": "Slip ya kumimina",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g kwa kila 100 g kavu",
+    "wet": "% ya udongo mbichi"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolini",
+    "fireClay": "Fire clay",
+    "stonewareClay": "Udongo wa stoneware",
+    "earthenwareClay": "Udongo wa earthenware au udongo mwekundu",
+    "plasticizer": "Bentonite au kiongeza unyumbufu kingine",
+    "feldspar": "Feldspar",
+    "nephelineSyenite": "Nepheline syenite",
+    "silica": "Silika",
+    "talc": "Talc",
+    "wollastonite": "Wollastonite",
+    "grog": "Grog au molochite",
+    "refractory": "Kyanite, pyrophyllite au malighafi ya kuhimili joto kali",
+    "deflocculant": "Kimiminisha (deflocculant)",
+    "flocculant": "Kigandisha (flocculant)",
+    "other": "Nyingine"
+  },
+  "fitTests": {
+    "iwct": "300 °F kwenda maji ya barafu (IWCT)",
+    "bwiw": "Maji yanayochemka kwenda maji ya barafu (BWIW)",
+    "pressure": "Sufuria ya shinikizo au autoclave",
+    "gbbt": "Jaribio la kupinda la glaze na udongo (GBBT)",
+    "other": "Jaribio jingine"
+  },
+  "fitResults": {
+    "passed": "Imefaulu",
+    "crazed": "Imepata nyufa ndogo",
+    "shivered": "Imebanduka"
+  },
+  "summary": {
+    "shrinkage": "kusinyaa {value}%",
+    "absorption": "ufyonzaji {value}%"
   },
   "materialSheet": {
     "heading": "Sifa za kimaumbile (karatasi ya data ya udongo / madini)",
@@ -89,7 +161,8 @@
     "compareBtn": "Linganisha",
     "comparing": "Inalinganisha",
     "removeCompare": "Ondoa {name} kwenye ulinganisho",
-    "catalogHeading": "Vinjari udongo wote {count} kwa kundi la udongo"
+    "catalogHeading": "Vinjari udongo wote {count} kwa kundi la udongo",
+    "otherClass": "Nyingine"
   },
   "info": {
     "overviewHeading": "Muhtasari",
@@ -175,7 +248,6 @@
     "lead": "Kagua kama udongo uliochomwa umegeuka kioo (vitrified) vya kutosha kwa vyombo vya vinywaji kwa kipimo cha kuchemsha cha uzito 2, hesabu kamili ya pau ya ASTM C373 na SG ya slip ya kumimina.",
     "boilHeading": "Kipimo cha haraka cha kuchemsha cha uzito 2",
     "boilHelp": "Pima uzito wa kipande kilichochomwa kikavu kisicho na glaze, kichemshe saa 2 (au chemsha saa 1 kisha kiache kipoe ndani ya maji), kausha maji ya juu kwa kitambaa chenye unyevu, kisha upime tena.",
-    "bodyClassLabel": "Kundi la udongo",
     "dryWeight": "Uzito mkavu baada ya kuchoma (g)",
     "boiledWeight": "Uzito baada ya kuchemsha / kuloweka (g)",
     "soakedWeight": "Uzito uliolowekwa (g)",
@@ -197,19 +269,16 @@
     "suspendedWeight": "Ilioelea (g)",
     "bowMm": "Kupinda (mm)",
     "sagMm": "Kuinama (mm)",
-    "dryingShrinkage": "Kusinyaa kwa kukauka",
-    "firingShrinkage": "Kusinyaa kwa kuchoma",
-    "totalShrinkage": "Jumla ya kusinyaa",
     "porosity": "Vinyweleo vinavyoonekana",
     "bulkDensity": "Msongamano wa jumla",
     "deformation": "Mabadiliko ya umbo",
     "slipHeading": "Uzito linganishi (SG) wa slip ya kumimina",
     "slipHelp": "Badilisha kati ya SG lengwa ya slip ya kumimina na maji kwa kila 100 g ya udongo mkavu.",
-    "targetSg": "SG lengwa ya slip",
+    "targetSg": "SG lengwa ya slip ya kumimina",
     "solidsSg": "SG ya chembechembe kavu za udongo",
     "waterPer100": "Maji kwa kila 100 g kavu (g)",
     "waterNeeded": "Makadirio ya maji yanayohitajika",
-    "sgFromWater": "SG inayokadiriwa ya slip",
+    "sgFromWater": "SG inayokadiriwa ya slip ya kumimina",
     "castingRange": "Masafa ya kawaida ya SG ya slip ya kumimina: {min}–{max}",
     "ctaText": "Hifadhi pau hii ya majaribio ili kufuatilia mkondo wa vitrification wa udongo wako katika koni na uchomaji mbalimbali.",
     "ctaButton": "Hifadhi pau ya majaribio kwenye udongo wangu",
@@ -235,12 +304,12 @@
     "myClays": "Udongo wangu ({count})",
     "filterMyClays": "Chuja udongo wangu…",
     "noClaysYet": "Hakuna udongo uliohifadhiwa bado. Ongeza mmoja kwa jina au nakili kutoka Udongo wa kawaida.",
-    "namePlaceholder": "mf., B-Mix 5, Udongo wa kurejesha, Porcelain #2",
+    "namePlaceholder": "mf., B-Mix 5, Udongo wa kurejesha, Porcelaini #2",
     "coneLow": "Koni ya chini",
     "coneHigh": "Koni ya juu",
     "targetAbsMax": "Ufyonzaji wa juu lengwa",
     "highIronLabel": "Udongo wenye chuma au manganisi nyingi (tahadhari za udongo mweusi / wenye madoadoa)",
-    "sizingHeading": "Ukubwa wa kufinyanga na mfuniko",
+    "sizingHeading": "Ukubwa wa kufinyanga kwenye gurudumu na mfuniko",
     "shrinkFromBars": "Inatumia pau zako za majaribio zilizopimwa (wastani wa jumla ya kusinyaa {rate}%)",
     "shrinkFromSheet": "Inatumia jumla ya kusinyaa iliyochapishwa / ya karatasi ({rate}%)",
     "lidFiredCm": "Ukingo lengwa baada ya kuchoma (cm)",
@@ -290,7 +359,8 @@
     "saveFailed": "Haikuwezekana kuhifadhi udongo huu.",
     "trashed": "Udongo umehamishiwa Tupioni.",
     "deleteFailed": "Haikuwezekana kuhamishia udongo huu Tupioni.",
-    "unsavedConfirm": "Una mabadiliko ambayo hayajahifadhiwa kwenye udongo huu. Ondoka bila kuhifadhi?"
+    "unsavedConfirm": "Una mabadiliko ambayo hayajahifadhiwa kwenye udongo huu. Ondoka bila kuhifadhi?",
+    "standardClay": "{name} (udongo wa kawaida)"
   },
   "shared": {
     "kicker": "Mchanganyiko wa udongo ulioshirikiwa",

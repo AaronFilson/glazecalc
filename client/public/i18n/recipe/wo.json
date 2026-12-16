@@ -180,7 +180,7 @@
     "swapUndone": "Wuutu bi delloo na: rëset bi mi ngi ni mu meloon.",
     "toolsLabel": "Yeneen yoon ngir defar rëset yi",
     "pasteIn": "Taf rëset yi",
-    "blends": "Njaxase ngir tuwóo nattu yi",
+    "blends": "Njaxase ngir kaaro nattu yi",
     "solve": "Seet rëset ngir ab jubluwaay",
     "handedOpened": "Ubbi nañu “{title}” ni rëset bu bees, dencuwul agul.",
     "shelfSolve": "Am nga formil bu benn walla xooltu ngir jublu ci ci bérabam? <solve>Seet rëset ngir ab jubluwaay</solve>.",
@@ -192,7 +192,7 @@
     "quickStart": "Nattu ab misaal:"
   },
   "analysis": {
-    "oldCopy": "{name} denc na ko sumb bu màgget bu Glazecalc, te amul LOIam, kon génne nañu ko. Yokk ko ci rëset bi beneen yoon ngir lim ko.",
+    "oldCopy": "{name} denc na ko sumb bu màgget bu Glazecalc, te amul LOI bi mu am, kon génne nañu ko. Yokk ko ci rëset bi beneen yoon ngir lim ko.",
     "noAnalysis": "{name} amul benn xooltu oksid bu formil bu benn bi mëna jëfandikoo, kon génne nañu ko.",
     "parts": "{amount} {count, plural, other {pàcc}}"
   },
@@ -221,7 +221,7 @@
     "reopen": "Naka la xaymaatu rëset bi di doxee",
     "heading": "Naka lañuy jëfandikoo xaymaatu rëset bi",
     "hide": "Nëbb ndigal yii",
-    "intro": "Xaymaatu bi dafay soppi ab rësetu emay, diisaayu jumtukaay yu bees yi ngay jaxase, mu nekk formil molekiléer bu bennam: oksid yi emay bi di nekk ci biir fuur bi, xayma ba flux yi àgg ci 1. Dafay yeesal bi ngay bind.",
+    "intro": "Xaymaatu bi dafay soppi ab rësetu emay, diisaayu matiyer yu ñu soppiwul yi ngay jaxase, mu nekk formil molekiléer bu bennam: oksid yi emay bi di nekk ci biir fuur bi, xayma ba flux yi àgg ci 1. Dafay yeesal bi ngay bind.",
     "name": {
       "heading": "Jox rëset bi tur",
       "text": "Jox ko ab tur. Bis bi ak karmat yi sa tànneef lañu; karmat yi bérab bu baax lañu ngir cone bi, jawwu lakk bi ak naka la nattu bi génnee."
@@ -276,20 +276,20 @@
     "numbers": {
       "heading": "Jàng xooltu bi ak dig yi",
       "analysis": "<b>Xooltu ak dig yi</b>, ci suufu rëset bi, dafay wone moli oksid bu nekk, mol % ak diisaay % ginnaaw lakk, ñàkk ci lakk gi ak yaatuwaay ci tàngoor bi ñu xayma, ab nattu ngir méngale emay yi.",
-      "limits": "<b>Dig yi</b> dañuy teg formil bu benn bi ci ab mbooloo dig: diggi emay yu wóor yu Hesselberth & Roy ba keroog ngay tànn bu Glazecalc boppam (tànneef bi dencu na ak sa tëraliin yi). Dafay seet bàngu lakk bi <b>Lakk</b> gi ci rëset bi di joxe: coneam, walla digganteem. Diggante buy jàll bàng yi, mel ni cone 6 ba 10, dafay wone seet yi ci ñaari bàng yi wet ci wet. Ngir seet benn bàng rekk, tànn ko ci boytu <b>Dig yi ngir</b> bu dig yi boppam, bi di jàll lakk gi ci rëset bi te dencu ak rëset bi. Limi Hesselberth & Roy ñu ngi ngir cone 6 ak cone 10, kon ci tàngoor bu suufe dafay wax ne doxuñu. Tërëliin lañu, duñu jàll walla daanu. Ci kow, benn rëdd dafay méngale bor, silis ak alimin yu emay bi ak lakkam, ci sàrtu bor bu Katz ak limi Hesselberth & Roy ban mbooloo dig bu nga tànn: dafay joxe ab karmat saa ñu àndee ne emay bi dafa mel ni beneen lakk rekk, dafay wax kañ la mënul àtte (plon, litiyòm, raku ak yu ni mel), te ab gidd la, du ab nattu.",
+      "limits": "<b>Dig yi</b> dañuy teg formil bu benn bi ci ab mbooloo dig: diggi emay yu wóor yu Hesselberth & Roy ba keroog ngay tànn bu Glazecalc boppam (tànneef bi dencu na ak sa tëraliin yi). Dafay seet diiwaanu lakk bi <b>Lakk</b> gi ci rëset bi di joxe: coneam, walla digganteem. Diggante buy jàll diiwaan yi, mel ni cone 6 ba 10, dafay wone seet yi ci ñaari diiwaan yi wet ci wet. Ngir seet benn diiwaan rekk, tànn ko ci boytu <b>Dig yi ngir</b> bu dig yi boppam, bi di jàll lakk gi ci rëset bi te dencu ak rëset bi. Limi Hesselberth & Roy ñu ngi ngir cone 6 ak cone 10, kon ci tàngoor bu suufe dafay wax ne doxuñu. Tërëliin lañu, duñu jàll walla daanu. Ci kow, benn rëdd dafay méngale bor, silis ak alimin yu emay bi ak lakkam, ci sàrtu bor bu Katz ak limi Hesselberth & Roy ban mbooloo dig bu nga tànn: dafay joxe ab karmat saa ñu àndee ne emay bi dafa mel ni beneen lakk rekk, dafay wax kañ la mënul àtte (plon, litiyòm, raku ak yu ni mel), te ab gidd la, du ab nattu.",
       "stull": "<b>Taabalu Stull</b> dafay tëgg silisu emay bi jëme ci aliminam, ak diiwaan yi mat, digg-matte ak melax yu Stull ak diggantey mbooloo dig bi. Ab gidd la ci melokaanu kow bi, du wax bu wóor.",
-      "slurry": "<b>Diisaay bu xam ak ndox</b> dafay jëfandikoo formilu Brongniart: peese ab rëyaay bu nattu bu emay bi, gannaaw booba gis emay bu wow bi ci biir siyo bi, ndox mi koy yóbbu ci SG bi nga bëgg, walla ndox mi ngir lo bu bees. Diisaay yi dañuy topp sa tëraliin ngir diisaay bu xam, Baumé walla diisaayu pent."
+      "slurry": "<b>Dànsite (SG) ak ndox</b> dafay jëfandikoo formilu Brongniart: peese ab rëyaay bu nattu bu emay bi, gannaaw booba gis emay bu wow bi ci biir siyo bi, ndox mi koy yóbbu ci SG bi nga bëgg, walla ndox mi ngir lo bu bees. Diisaay yi dañuy topp sa tëraliin ngir dànsite (SG), Baumé walla diisaayu pent."
     },
     "print": {
       "heading": "Móol ko ngir néegu emay bi",
-      "text": "<b>Móol</b>, ci wetu Denc walla ci ab rëset bu dencu, dafay tëral ko ngir kayit. Móolal rëset bi yépp ak formil bu bennam ak xooltuam, walla ab limu lo rekk: li nga war a peese ngir lo bu rëyaay bu nekk, ab mbooleem buy dox ngir peese ci benn siyo, ak boyt ngir màndarga. Diisaay yi ñu ngi ci garaam, ba benn fukkeel walla ci lu mat, walla ci liibar ak ons: tànnal ci suufu Tëraliin ci xëtu sa kont."
+      "text": "<b>Móol</b>, ci wetu Denc walla ci ab rëset bu dencu, dafay tëral ko ngir kayit. Móolal rëset bi yépp ak formil bu bennam ak xooltuwam, walla ab limu lo rekk: li nga war a peese ngir lo bu rëyaay bu nekk, ab mbooleem buy dox ngir peese ci benn siyo, ak boyt ngir màndarga. Diisaay yi ñu ngi ci garaam, ba benn fukkeel walla ci lu mat, walla ci liibar ak ons: tànnal ci suufu Tëraliin ci xëtu sa kont."
     },
     "tips": "<b>Xalaat:</b> ab jumtukaay bu nekkul ci lim bi ñu xam mën na yokku ci <materials>Xëtu jumtukaay yi</materials> jóge ci formil simikam walla xooltu jaaykat bi. Te nattu bala ngay gëm: lim yi dañuy wone melokaan, du li sa fuur di def."
   },
   "print": {
     "heading": "Móol ab rëset",
     "what": "Li ñuy móol",
-    "whole": "Rëset bi yépp, ak formil bu bennam ak xooltuam",
+    "whole": "Rëset bi yépp, ak formil bu bennam ak xooltuwam",
     "batchList": "Ab limu lo rekk: li nga war a peese, ak boyt ngir màndarga",
     "batchSize": "Rëyaayu lo: jumtukaayi baas yi",
     "batchHelp": "{unit, select, lb {Ci liibar, mel ni {example}.} other {Ci garaam, mel ni {example}.}} Koloran yi ñu joxe ni % bu baas bi ñoo di % boobu ci moom. Bàyyi ko wéet ngir móol dayoo yi ni ñu leen binde.",
@@ -372,7 +372,7 @@
     "intro": "Ni karmatu jumtukaay bu nekk di leen joxee; yi ci dencukaay bi ñu xam ñu ngi jóge ci kayiti xibaaru karange yu jaaykat yi.",
     "line": "<b>{names}:</b> {hazards}",
     "unknown": "{count, plural, other {Amul njàqare yu ñu joxe ngir {list}: xoolal kayitu xibaaru karange bi ñëw ak moom.}}",
-    "safety": "Jumtukaayi emay yu wow dañuy def pënd, te fàww nga génne ko ci sa xëtër yi, ba pënd bu jóge ci jumtukaay yi ñu ràññee gul ni yu am njàqare. Xoolal <mixing>Jaxase bu wóor ak génnekaayu ngelaw</mixing>. Su xale walla rab yi nekkee ci wet gi, xoolal <home>Bul tooke sa njaboot</home> itam. Fu kayitu xibaaru karange bu ab jumtukaay di wax lu ëpp, topp ko."
+    "safety": "Jumtukaayi emay yu wow dañuy def pënd, te fàww nga génne ko ci sa xëtër yi, ba pënd bu jóge ci jumtukaay yi ñu ràññeewul ni yu am njàqare. Xoolal <mixing>Jaxase bu wóor ak génnekaayu ngelaw</mixing>. Su xale walla rab yi nekkee ci wet gi, xoolal <home>Bul tooke sa njaboot</home> itam. Fu kayitu xibaaru karange bu ab jumtukaay di wax lu ëpp, topp ko."
   },
   "compare": {
     "heading": "Méngale ñaari rëset",
@@ -419,7 +419,7 @@
     "baseDoingLittle": "Méngale bi dafay jëfandikoo {percent}% rekk ci {base}: ci lakk gii yeneen jumtukaay yi ñoo di def li ci ëpp ci seey bi, kon tànn fritu baas bi amul solo bu bari fii.",
     "antimony": "Antimuwan dafay joxe mboq bu Naples ak plon doŋŋ: su amul plon mboq bi du sosu. Jëfandikool pigman seramik bu mboq bu yaxantu bu am dig ngir sa cone.",
     "chrome": "Xonq, orans walla mboq jóge ci korom dafay jóge ci plon; su amul plon korom day soppiku wert. Jëfandikool pigman seramik bu am dig ngir sa cone ngir melo yooyu.",
-    "copper": "Kuwiyër day soppiku bëlo, jëm tirkuwaas, su amul plon.",
+    "copper": "Xànjar (Cu) day soppiku bëlo, jëm tirkuwaas, su amul plon.",
     "manganese": "Maŋganes day soppiku wiyole ci bérabu maroŋ.",
     "iron": "Emay bu weñ bu mel ni lem, meloom dafa gëna sedd tuuti (yees melo bu tàng) su amul plon, te mën na soppiku oliw."
   },
@@ -435,19 +435,19 @@
     "boronMidFireTends": "Emay yu mel nii dañuy faral di daw, dem meew walla rëdd-rëdd, te mën nañu am xar yu sew walla yàggul bu baax.",
     "boronMidFireFix": "Jëfandikool bor bi doy ngir seey rekk; kew ak silis dañu koy dëgërël.",
     "boronShort": "Bii am na bor bu yees ({boron}) li emay yi tam a soxla ci lakk gii (lu jege {needed}).",
-    "boronShortEffects": "Mën na seeyul bu mat, génn ni bu dëgër, wow walla am bënn yu sew. Nattu ko; su lakkuwul bu doy, lakk bu gëna tàng walla tuuti fritu baas bu ci topp dafay dimbali.",
+    "boronShortEffects": "Mën na bañ a seey bu mat, génn ni bu dëgër, wow walla am bënn yu sew. Nattu ko; su lakkuwul bu doy, lakk bu gëna tàng walla tuuti fritu baas bu ci topp dafay dimbali.",
     "aluminaLow": "Alimin bu néew lool moo nekk fii ({alumina}).",
     "aluminaLowProbably": "Xéyna dafay nekk emay bu melax buy daw, mën na saxal kiristaal walla lëndëm bi muy sedd, te dafa nooy te yàggul bu baax.",
     "aluminaLowTends": "Dafay faral di nekk emay bu melax buy daw, mën na saxal kiristaal walla lëndëm bi muy sedd, te dafa nooy te yàggul bu baax.",
     "aluminaLowFix": "Kew bu ci topp, walla ab frit bu am alimin bu bari, dafay faral di faj ko.",
     "aluminaHigh": "Alimin bu bari moo nekk ngir silis bi (silis ci alimin {ratio}:1).",
-    "aluminaHighEffects": "Mën na seeyul bu mat te mën na génn wow walla mat, ak bënn yu sew walla bérab yu wéet.",
+    "aluminaHighEffects": "Mën na bañ a seey bu mat te mën na génn wow walla mat, ak bënn yu sew walla bérab yu wéet.",
     "aluminaHighLowFire": "Ci cone 06–02 emay bu mat bu mel nii dafa faral di seeyul bu doy, kon nattu ko bala nga koy jëfandikoo ngir lekk.",
     "aluminaHighFix": "Flux bu ci topp walla kew bu néew dafay delloo melax bi.",
     "boronBlue": "Kalsiyòm bu bari ak bor bu bari dañuy faral di dem bëlo-weex bu meew fu emay bi dajalee (“bëlo bor”).",
     "boronBlueFixPink": "Kew bu ci topp walla sedd bu gaaw dafay faral di setal ko.",
     "boronBlueFix": "Kalsiyòm bu néew, kew bu ci topp walla sedd bu gaaw dafay faral di setal ko.",
-    "alkali": "Bii am na soda ak potas bu bari ({alkali}). Melo yi dañuy leer (kuwiyër day soppiku tirkuwaas).",
+    "alkali": "Bii am na soda ak potas bu bari ({alkali}). Melo yi dañuy leer (xànjar day soppiku tirkuwaas).",
     "alkaliProbably": "Waaye xéyna dafay am xar yu sew, yenn saa yi ayu-bés ginnaaw bi, te am na kow bu nooy bu mëna génne metal: baax na ngir këfi rafetal, du ngir bérabu lekk.",
     "alkaliTends": "Waaye dafay faral di am xar yu sew, yenn saa yi ayu-bés ginnaaw bi, te am na kow bu nooy bu mëna génne metal: baax na ngir këfi rafetal, du ngir bérabu lekk.",
     "alkaliFix": "Wecci yenn ngir kalsiyòm, mañesiyòm, bor walla litiyòm dafay wàññi xar yu sew yi.",
@@ -457,7 +457,7 @@
     "magnesiaNote": "Dafay wàññi xonq bu korom-etañ, doonte dafay dimbali ci xeex xar yu sew yi.",
     "zincChrome": "Senk dafay soppi wertu korom maroŋ te yàq xonq bu korom-etañ; Mason dafay wax ne amul senk ak pigman seramik yii. Génne senk bi, walla jëfandikool pigman bu ñu defar ngir emay yi am senk.",
     "zincIron": "Senk mën na tilimal meloy weñ yi. Ngir àmbar ak maroŋ lem yu set, nattu ab sumb bu amul senk.",
-    "zincCopper": "Senk dafay toxal melo kuwiyër, ci lu bari gëna bëlo walla gëna leer ci bérabu wert. Nattu bala ngay gëm ko.",
+    "zincCopper": "Senk dafay toxal melo xànjar, ci lu bari gëna bëlo walla gëna leer ci bérabu wert. Nattu ko bala nga koy wóolu.",
     "zincLowFire": "Ci suuf lu jege cone 03, senk ({zinc}) dafay seey tuuti rekk. Mën na dajale walla am bënn yu sew te joxe kow bu mat walla kiristaal; senk bu ñu lakk njëkk dafay dajale ci lu néew.",
     "barium": "Bii am na oksidu bariyòm (BaO) {barium} ci formil bu benn bi. Bariyòm am na tooke, te mën na génn jóge ci këf yi ñu lakk dem ci lekk ak naan, rawatina jóge ci emay bu mat walla bu lakkuwul bu doy.",
     "bariumLikely": "Digitalfire dafay wax ne “emay bu nekk bu am 0,4 BaO dafay weesu dig bi ci mën a génn”: jëfandikoo ko fu mu laalul lekk walla naan mukk rekk, ba keroog nattug génn metal ci laboratuwaar ci këf bi ñu lakk wone ne duko def.",
@@ -478,15 +478,15 @@
     "clayHighFix": "Wecci wàll ci moom ngir kew bu ñu lakk njëkk (lu jege 12% lu ko yees ci diisaay), di téye lu jege 15–20% bu bees ngir emay bi des ci ndox mi.",
     "soluble": "{name} dafay seey ci ndox, li koy def jumtukaayu emay bu baaxul: dafay dugg ci ndaa li te soppiku bi emay bi di taxaw. Frit yi dañuy yor benn oksid yi te seeyuñu.",
     "boronFrit": "Ab frit bu kalsiyòm borat dafa tamee nekk ab yokkug bor bu ndaw, du ab baas (benn jaaykat dafay wax 10% ci biir gën jëgg). Ni frit bu njëkk bi, xaaral ab emay buy daw bu mëna soppiku meew walla bëlo-weex te saxal kiristaal ci biir siyo bi. Jëfandikool fritu baas bu borosilikat te téye bii tuuti.",
-    "lowExpansionFrit": "Frit yi am yaatuwaay bu suufe ay faju xar yu sew lañu, ñu ngi leen di jëfandikoo ci lu jege 5–10%. Ni frit bu njëkk bi emay bi mën na seeyul bu mat ci cone 06–02 te mën na mel ni lëndëm; fu mu seeyee, mën na tàkkali ci wet yi, di sànni pàcc yu ñaw jóge ci wet yi.",
+    "lowExpansionFrit": "Frit yi am yaatuwaay bu suufe ay faju xar yu sew lañu, ñu ngi leen di jëfandikoo ci lu jege 5–10%. Ni frit bu njëkk bi emay bi mën na bañ a seey bu mat ci cone 06–02 te mën na ñàkk melax; fu mu seeyee, mën na tàqali ci wet yi, di sànni pàcc yu ñaw jóge ci wet yi.",
     "alkaliFrit": "Ab frit bu bare alkali ni flux bu njëkk bi dafay joxe melo bu leer waaye ab emay bu nooy, buy daw bu am xar yu sew ci ban bu nekk lu jege: baax na ngir karakel ak raku, du ngir bérabu lekk.",
     "expansionRises": "Yaatuwaayam bi ñu xayma mi ngi yokku jóge {was} ba {now}.",
     "expansionRisesProbably": "Su emay bu màgget bi méngoo woon ak sa ban ci jafe-jafe rekk, bii xéyna dafay am xar yu sew, yenn saa yi ayu-bés ginnaaw bi.",
     "expansionRisesMay": "Su emay bu màgget bi méngoo woon ak sa ban ci jafe-jafe rekk, bii mën na am xar yu sew, yenn saa yi ayu-bés ginnaaw bi.",
     "expansionRisesFix": "Xar yu sew dañuy néewal doole ndaa yi te digaluñu ko ci bérabi lekk. Wecci yenn soda ak potas ngir flux yu am yaatuwaay bu gëna suufe (bor, litiyòm, mañesiyòm walla kalsiyòm) dafay wàññi yaatuwaay ci tàngoor; yokk silis yenn saa yi dañu koy digal, waaye fu ñu jóge yi ànduñu ci.",
     "expansionFalls": "Yaatuwaayam bi ñu xayma mi ngi wàcc jóge {was} ba {now}. Lu gëna suufe tuuti dafay faral di xeex xar yu sew yi bu gën.",
-    "expansionFallsProbably": "Lu gëna suufe bu bari xéyna dafay tàkkali, ak pàcc yu ñaw jóge ci wet yi.",
-    "expansionFallsCan": "Lu gëna suufe bu bari mën na tàkkali, ak pàcc yu ñaw jóge ci wet yi.",
+    "expansionFallsProbably": "Lu gëna suufe bu bari xéyna dafay tàqali, ak pàcc yu ñaw jóge ci wet yi.",
+    "expansionFallsCan": "Lu gëna suufe bu bari mën na tàqali, ak pàcc yu ñaw jóge ci wet yi.",
     "expansionFallsTest": "Nattu ko ci sa ban bopp.",
     "manyMaterials": "Rëset bii am na {count, plural, other {# jumtukaayi baas}}. Li ci ëpp ci emay yi ñu siiwal am nañu 4 ba 6, te lu yees 1 ci 25 dañuy am 8 walla lu ko ëpp; kenn ku nekk beneen jumtukaay la ngir jënd, denc ak peese.",
     "smallAmount": "{name} mooy {percent}% ci lo bi, {percent} g ci nattu 100 g: peese ko ci balans buy jàng {reads} g walla lu gën, walla génne ko."
@@ -674,7 +674,7 @@
     "notInSet": "Amul diggante ci mbooloo bii ngir {oxides}.",
     "checksOnly": "Mbooloo bii dafay seet {oxides} rekk.",
     "notApply": "{name} amul lim ngir lakk gii ({band}), kon seetuwul: lim ngir beneen lakk dañuy réeral.",
-    "topNote": "Diggi emay yi ñu siiwal yi nu gis dañuy taxaw ci cone 10, te Glazecalc dafay jàng leen ba cone 11 rekk, kon lakk jóge ci cone 12 ba ci kow seetuwul ci dig yi. Sa tuwóo nattu yi ñoo di dogal.",
+    "topNote": "Diggi emay yi ñu siiwal yi nu gis dañuy taxaw ci cone 10, te Glazecalc dafay jàng leen ba cone 11 rekk, kon lakk jóge ci cone 12 ba ci kow seetuwul ci dig yi. Sa kaaro nattu yi ñoo di dogal.",
     "guidance": "Tërëliin lañu, duñu jàll walla daanu: emay bu nekk ci seen biti mën na baax, te bu nekk ci seen biir mën na am xar yu sew, génne metal walla daanu ba tey. Nattu ko.",
     "source": "Fu mu jóge:",
     "saveFailed": "Sa tànneefu mbooloo dig mënul dencu ci sa kont, kon mbooloo dig bi njëkk moo ngi jëfandikoowu ba tey.",
@@ -695,11 +695,11 @@
     "coolerAlumina": "Am na bor bu ëpp ({boron}) li emay yi ci {scale, select, band {{band, select, low {tàngoor bu suufe} mid {tàngoor bu digg} other {tàngoor bu kawe}}} sk {SK {cone}} temperature {{cone} °C} other {cone {cone}}} tam a soxla, ak alimin bu néew ({alumina}).",
     "coolerBoth": "Am na bor bu ëpp ({boron}) li emay yi ci {scale, select, band {{band, select, low {tàngoor bu suufe} mid {tàngoor bu digg} other {tàngoor bu kawe}}} sk {SK {cone}} temperature {{cone} °C} other {cone {cone}}} tam a soxla, ak silis ({silica}) ak alimin ({alumina}) yu yees li ñu tam a am.",
     "hotterSilica": "Am na bor bu néew ({boron}) ngir {scale, select, band {{band, select, low {tàngoor bu suufe} mid {tàngoor bu digg} other {tàngoor bu kawe}}} sk {SK {cone}} temperature {{cone} °C} other {cone {cone}}}, ak silis bu ëpp ({silica}) li emay yi ci lakk googu tam a am.",
-    "coolerEffect": "Ci lakk googu mën na daw walla seey bu ëpp: lakk tuwóo nattu ci asiyet bu jàpp njëkk.",
+    "coolerEffect": "Ci lakk googu mën na daw walla seey bu ëpp: lakk kaaro nattu ci asiyet bu jàpp njëkk.",
     "hotterEffect": "Ci lakk googu mën na génn lakkuwul bu doy: wow, ñàkk melax walla tëjuwul bu mat. Nattu-lakk ko bala nga koy jëfandikoo ci ndaa yi, te rawatina bala nga koy jëfandikoo fu lekk walla naan di laal.",
-    "hotterEffectSoft": "Yenn emay yi dañuy seey ci lakk googu te amul bor, kon lii ab xalaat rekk la: seet ci tuwóo nattu ne dafay seey bu mat.",
+    "hotterEffectSoft": "Yenn emay yi dañuy seey ci lakk googu te amul bor, kon lii ab xalaat rekk la: seet ci kaaro nattu ne dafay seey bu mat.",
     "gerstley": "Yenn ci boram ñu ngi jóge ci Gerstley borate, bi di wuute ci lo ba lo, kon lim boobu gëna wóorut.",
-    "guide": "Lii dafay méngale simi bi ak lim yi ñu siiwal: ab gidd la, du ab nattu. Su emay bi lakkee bu baax ngir yaw ci cone bii, gëmal sa tuwóo yi.",
+    "guide": "Lii dafay méngale simi bi ak lim yi ñu siiwal: ab gidd la, du ab nattu. Su emay bi lakkee bu baax ngir yaw ci cone bii, gëmal sa kaaro yi.",
     "fits": "Boram, silisam ak aliminam jëmewuñu sori {scale, select, band {{band, select, low {tàngoor bu suufe} mid {tàngoor bu digg} other {tàngoor bu kawe}}} sk {SK {cone}} temperature {{cone} °C} other {cone {cone}}}. Lii ab gidd la, du ab nattu: waxul dara ci ndax emay bi wóor na walla wóor na ngir lekk.",
     "sources": "Fu ñu jóge:",
     "skip": {
@@ -739,8 +739,8 @@
     "note": "Ab gidd la, du wax bu wóor. R. T. Stull (Transactions of the American Ceramic Society, 1912) lakk na lu jege cone 11 ak flux yi tëral ci 0,3 K₂O ak 0,7 CaO; yeneen flux yi ak lakk yi dañuy toxal diiwaan yi, te ab emay bu mat ndax lakkuwul bu doy rekk mën na tëggu ni melax ba tey. Diiwaan yi ñu ngi ni Glazy di leen rëddee."
   },
   "slurry": {
-    "heading": "Diisaay bu xam ak ndox",
-    "intro": "Peese ab rëyaay bu nattu bu emay bi ngir gis diisaay bu xam (SG) bi, gannaaw booba gis li siyo bi yor, ndox mi koy yóbbu ci SG bi nga bëgg, walla ndox mi ngir lo bu bees. Dafay jëfandikoo formilu Brongniart.",
+    "heading": "Dànsite (SG) ak ndox",
+    "intro": "Peese ab rëyaay bu nattu bu emay bi ngir gis dànsite (SG) bi, gannaaw booba gis li siyo bi yor, ndox mi koy yóbbu ci SG bi nga bëgg, walla ndox mi ngir lo bu bees. Dafay jëfandikoo formilu Brongniart.",
     "volume": "Emay ci biir siyo bi",
     "volumeUnit": "Benn-benn bu rëyaay",
     "units": {
@@ -754,7 +754,7 @@
       "imperialGallon": "{amount} imperial gal"
     },
     "measured": {
-      "sg": "SGam léegi",
+      "sg": "SG bi mu am léegi",
       "baume": "Diisaayam léegi, °Bé",
       "pint": "Diisaayu pentam léegi, oz ci pent bu imperiyaal bu nekk"
     },
@@ -859,8 +859,8 @@
     "firingRead": "Lakk gi ñu jàng ci karmat yi: {firing}"
   },
   "blends": {
-    "title": "Njaxase ngir tuwóo nattu yi",
-    "lead": "Jaxase ñaar, ñett walla ñeent ci sa rëset yi ci jéego, benn tuwóo nattu kenn ku nekk. Móolal limu li ngay peese ngir tuwóo bu nekk, te denc tuwóo yi nga bëgg ni rëset.",
+    "title": "Njaxase ngir kaaro nattu yi",
+    "lead": "Jaxase ñaar, ñett walla ñeent ci sa rëset yi ci jéego, benn kaaro nattu kenn ku nekk. Móolal limu li ngay peese ngir kaaro bu nekk, te denc kaaro yi nga bëgg ni rëset.",
     "needTwo": "Ab njaxase dafay jaxase rëset yi nga denc, kon dencal bu néewul ñaar njëkk: ab baas, mel ni, ak benn baas boobu ak ab koloran bu yokku.",
     "startRecipe": "Tàmbali ab rëset",
     "pasteIn": "Taf rëset yi",
@@ -872,15 +872,15 @@
       "triaxial": "Ñetti wet (3 rëset)"
     },
     "steps": {
-      "line": "Tuwóo yi",
-      "biaxial": "Tuwóo yi ci wet bu nekk",
+      "line": "Kaaro yi",
+      "biaxial": "Kaaro yi ci wet bu nekk",
       "triaxial": "Rëdd yi"
     },
-    "tileCount": "{count, plural, other {# tuwóo}}",
+    "tileCount": "{count, plural, other {# kaaro}}",
     "cornerLabel": "{letter}: {place}",
     "corners": {
-      "lineStart": "tuwóo bu njëkk",
-      "lineEnd": "tuwóo bu mujj",
+      "lineStart": "kaaro bu njëkk",
+      "lineEnd": "kaaro bu mujj",
       "topLeft": "kow càmmooñ",
       "topRight": "kow ndijoor",
       "bottomLeft": "suuf càmmooñ",
@@ -890,26 +890,26 @@
     "chooseRecipe": "Tànn ab rëset…",
     "chooseEach": "Tànnal ab rëset ngir araf bu nekk.",
     "noAmounts": "{title} amul dayoo ngir jaxase.",
-    "diagramHeading": "Tuwóo yi",
-    "diagramLabel": "Tuwóo nattu yi, ni ñu tëggoo",
-    "chooseTile": "Tuwóo {number}: {shares}. Tànn ko ngir denc.",
+    "diagramHeading": "Kaaro yi",
+    "diagramLabel": "Kaaro nattu yi, ni ñu tëggoo",
+    "chooseTile": "Kaaro {number}: {shares}. Tànn ko ngir denc.",
     "share": "{share} {letter}",
     "listHeading": "Li ñuy peese",
-    "batchLabel": "Lou nattu ngir tuwóo bu nekk ({unit})",
+    "batchLabel": "Lou nattu ngir kaaro bu nekk ({unit})",
     "print": "Móol",
-    "printTitle": "Tuwóo bu nekk: {batch} bu baas, ak yokkam yi ci kow.",
-    "tileHeading": "Tuwóo {number}: {shares}",
+    "printTitle": "Kaaro bu nekk: {batch} bu baas, ak yokkam yi ci kow.",
+    "tileHeading": "Kaaro {number}: {shares}",
     "materialColumn": "Jumtukaay",
     "weightColumn": "Diisaay",
-    "saveHeading": "Denc tuwóo yi ni rëset",
-    "saveHelp": "Màndargal tuwóo yi nga bëgg téye, ci rëdd bi ci kow. Kenn ku nekk dencu na ni ab rëset ci pursaŋ.",
-    "nameLabel": "Tur ngir tuwóo yi dencu",
+    "saveHeading": "Denc kaaro yi ni rëset",
+    "saveHelp": "Màndargal kaaro yi nga bëgg téye, ci rëdd bi ci kow. Kenn ku nekk dencu na ni ab rëset ci pursaŋ.",
+    "nameLabel": "Tur ngir kaaro yi dencu",
     "defaultName": "njaxase {titles}",
     "chemistry": {
-      "heading": "Simi ci tuwóo bu nekk",
-      "help": "Xayma nañu ko jóge ci rëset yi, ni ab gidd. Tuwóo yi ñu lakk dañuy wax la li xew ci dëgg.",
+      "heading": "Simi ci kaaro bu nekk",
+      "help": "Xayma nañu ko jóge ci rëset yi, ni ab gidd. Kaaro yi ñu lakk dañuy wax la li xew ci dëgg.",
       "firing": "Artu yi ak méngoo cone dañuy topp lakk gi ci rëset {letter}.",
-      "tile": "Tuwóo",
+      "tile": "Kaaro",
       "cautions": "Artu yi",
       "coneFit": "Méngoo cone",
       "fits": "Dara jëmewul ci moom",
@@ -917,20 +917,20 @@
       "hotter": "Mel na gëna tàng",
       "skipped": "Àttewul"
     },
-    "chooseAll": "Tànn tuwóo bu nekk",
+    "chooseAll": "Tànn kaaro bu nekk",
     "chooseNone": "Bul tànn benn",
-    "save": "{count, plural, =0 {Denc tuwóo yi ñu tànn} other {Denc # tuwóo}}",
+    "save": "{count, plural, =0 {Denc kaaro yi ñu tànn} other {Denc # kaaro}}",
     "saving": "Mi ngi denc…",
-    "noneChosen": "Tànnal bu néewul benn tuwóo ngir denc.",
-    "nameMissing": "Joxal tuwóo yi dencu ab tur.",
-    "tileTitle": "{name}, tuwóo {number}",
-    "tileNotes": "Tuwóo njaxase: {shares} ({corners}).",
-    "stoppedTiles": "Tuwóo yi dencu: {saved}. Dencuwuñu: {rest}. {problem}",
-    "alreadySaved": "Tuwóo yi ñu tànn dencu nañu ba noppi.",
+    "noneChosen": "Tànnal bu néewul benn kaaro ngir denc.",
+    "nameMissing": "Joxal kaaro yi dencu ab tur.",
+    "tileTitle": "{name}, kaaro {number}",
+    "tileNotes": "Kaaro njaxase: {shares} ({corners}).",
+    "stoppedTiles": "Kaaro yi dencu: {saved}. Dencuwuñu: {rest}. {problem}",
+    "alreadySaved": "Kaaro yi ñu tànn dencu nañu ba noppi.",
     "tileSavedMark": "Dencu na",
-    "includeDiffers": "Rëset yii dañuy wuute ci ndax formil bu benn bi dafay lim yokk yi. Tuwóo yi dañuy topp rëset A, {title}: {counts, select, yes {limu nañu} other {limuwuñu}}.",
-    "notSavedTile": "Tuwóo {number} dencuwul: {problem}",
-    "saved": "{count, plural, other {Denc na # tuwóo ni rëset.}}"
+    "includeDiffers": "Rëset yii dañuy wuute ci ndax formil bu benn bi dafay lim yokk yi. Kaaro yi dañuy topp rëset A, {title}: {counts, select, yes {limu nañu} other {limuwuñu}}.",
+    "notSavedTile": "Kaaro {number} dencuwul: {problem}",
+    "saved": "{count, plural, other {Denc na # kaaro ni rëset.}}"
   },
   "worked": {
     "heading": "Naka lañuy xaymaa formil bu benn bi",
@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Joxe tàngoor jóge ci {min} ba {max}.",
     "rateProblem": "Joxe gaawaay bi ni lim bu mat bu degere ci waxtu.",
     "holdProblem": "Joxe téye bi ci simili yu mat, ba benn bés.",
-    "one": {
-      "orton": "cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} ba {high}"
-    },
     "testedAt": "Nattu ci {cones}",
     "testedOne": "Nattu-lakk naa lii ci {cone}",
     "statedUntested": "Wax nañu {cone}; màndargaluwul ni nattu na",

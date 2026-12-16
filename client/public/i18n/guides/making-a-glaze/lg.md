@@ -5,7 +5,7 @@ lead: Engeri y’okugula, okutereka, okupima n’okutabula glaze, okutuusa obuzi
 
 ## Nga tonnatandika {#before-you-start}
 
-Okukola glaze kitegeeza okupima enfufu **z’ebikozesebwa ebitali byokye** (`{{en: raw materials}}` — eby’obugagga by’omu ttaka ebisibiddwa, ebbumba ne **furiti** (`{{en: frits}}`), eza giraasi ekolebwa mu kkolero n’esibibwa okufuuka enfufu) okuva ku nkola, n’okuzitabula n’amazzi okufuuka **ekigango** (`{{en: slurry}}`), ekikulukuto ekikwata eky’enfufu eri mu mazzi. Oluvannyuma ogisengejja, n’otereeza obuzito bwayo obw’ekikulukuto, n’ogigezesa ku bbumba lyo ggwe kennyini nga tonnajikwesiga ku nsuwa. Buli nnamba eri mu kitabo kino ntandikwa bw’entandikwa: amazzi amatuufu, obuzito n’akasengejja akatuufu ku glaze yo bye byo okugezesa kwo bye kulaga, noolwekyo wandiika by’okola ne by’ofuna.
+Okukola glaze kitegeeza okupima enfufu **z’ebikozesebwa ebitali byokye** (`{{en: raw materials}}` — eby’obugagga by’omu ttaka ebisibiddwa, ebbumba ne **furiti** (`{{en: frits}}`), eza giraasi ekolebwa mu kkolero n’esibibwa okufuuka enfufu) okuva ku nkola, n’okuzitabula n’amazzi okufuuka **ekitabule ky’amazzi ne glaze** (`{{en: slurry}}`), ekikulukuto ekikwata eky’enfufu eri mu mazzi. Oluvannyuma ogisengejja, n’otereeza obuzito bwayo obw’ekikulukuto, n’ogigezesa ku bbumba lyo ggwe kennyini nga tonnajikwesiga ku nsuwa. Buli nnamba eri mu kitabo kino ntandikwa bw’entandikwa: amazzi amatuufu, obuzito n’akasengejja akatuufu ku glaze yo bye byo okugezesa kwo bye kulaga, noolwekyo wandiika by’okola ne by’ofuna.
 
 ### Bye weetaaga
 
@@ -83,9 +83,9 @@ Kuuma enfufu nga nkalu, mu bikopo ebirina ebibikka ebisigala bisibiddwa ng’oto
 
 ### Glaze ezitabuddwa
 
-Glaze eri mu kidebe egenda mu maaso n’okukyuka. Ebikozesebwa ebisaanuukako katono (`nepheline syenite`, `lithium carbonate`, `Gerstley Borate`, `colemanite`, `strontium carbonate`, ne furiti okutwalira awamu) bikyusa engeri gy’ekulukuta mu budde era bisobola okumeza amayinja amatono, okusingira ddala mu kisenge ekibuguma. `Gerstley Borate` egumya ekigango, "ne ku bikugero ebitono". Amazzi ag’ekitaka ku glaze etudde wansi lye kyuma ekisaanuuse: gayiweko waggulu ozzeeko amazzi amayonjo. Ate era suubira:
+Glaze eri mu kidebe egenda mu maaso n’okukyuka. Ebikozesebwa ebisaanuukako katono (`nepheline syenite`, `lithium carbonate`, `Gerstley Borate`, `colemanite`, `strontium carbonate`, ne furiti okutwalira awamu) bikyusa engeri gy’ekulukuta mu budde era bisobola okumeza amayinja amatono, okusingira ddala mu kisenge ekibuguma. `Gerstley Borate` egumya ekitabule, "ne ku bikugero ebitono". Amazzi ag’ekitaka ku glaze etudde wansi lye kyuma ekisaanuuse: gayiweko waggulu ozzeeko amazzi amayonjo. Ate era suubira:
 
-- **Okuguma wansi**: glaze etabuddwa nga nzito okutuuka awatali kyetaago ky’ebigattibwako etera okukka wansi n’ekola olubiri olugumu. Okuginafuya n’okugikwasa obuswa kiyamba (laba Obuzito bw’ekikulukuto).
+- **Okuguma wansi**: glaze etabuddwa nga nzito okutuuka awatali kyetaago ky’ebigattibwako etera okukka wansi n’ekola olubiri olugumu. Okuginafuya n’okugikwasa kiyamba (laba Obuzito bw’ekikulukuto).
 - **Ebbomboola z’olusu**, okuva ku buwuka obulya ebigatta nga CMC. Glaze ewunya ekyasobola okukozesebwa singa eteekebwako bulungi.
 - **Okukwata omuzira**: kuuma ebidebe nga birina obugumu obutakwata muzira. Sanuusa ekikutte omuzira ku bbugumu ly’ekisenge, era kikebere oba tekyatise.
 
@@ -133,7 +133,7 @@ Amazzi mangu okwongerako ate malwa okuggyamu, noolwekyo tandika wansi. Okubala k
 - **Obuuma obusekula.** "Bukola bulungi nnyo ku bibinja ebitono" (Digitalfire). Bukuume ku glaze yokka: tebulina kudda mu kiyungu n’akatono.
 - **Ekikuba ky’amagi oba omuti.** Ekirondobwa kya Zakin nga tewali kitabula.
 
-Amazzi nago gaawukana, era Digitalfire eraga nti gakyusa engeri ekigango gye keeyisaamu. Derek Au akozesa amazzi agasengejjeddwa mu `reverse osmosis` kubanga amazzi ge ag’omu muto gagumu. Kyonna ky’okozesa, kiwandiike.
+Amazzi nago gaawukana, era Digitalfire eraga nti gakyusa engeri ekitabule gye keeyisaamu. Derek Au akozesa amazzi agasengejjeddwa mu `reverse osmosis` kubanga amazzi ge ag’omu muto gagumu. Kyonna ky’okozesa, kiwandiike.
 
 ### Omutendera ku mutendera
 
@@ -144,7 +144,7 @@ Amazzi nago gaawukana, era Digitalfire eraga nti gakyusa engeri ekigango gye kee
 5. Tabula okutuusa nga tewakyali bifo bikalu oba obuwujjo.
 6. Sengejja emirundi ebiri (laba wansi).
 7. Bikka era ogireke ewummule ekiro kyonna, oluvannyuma ddamu otabule era okebere wansi oba waliwo olubiri olugumu.
-8. Pima obuzito bw’ekikulukuto, era yongerako amazzi katono ku katono okutuuka ku kigendererwa kyo. Okumanya obuzito bw’enfufu enkalu obwa glaze yo ggwe kennyini (`dry SG`), pima n’ekigango ekiwedde (laba wansi).
+8. Pima obuzito bw’ekikulukuto, era yongerako amazzi katono ku katono okutuuka ku kigendererwa kyo. Okumanya obuzito bw’enfufu enkalu obwa glaze yo ggwe kennyini (`dry SG`), pima n’ekitabule ekiwedde (laba wansi).
 9. Teeka ekipande ku kidebe, era wandiika kye wakoze.
 10. Longosa n’amazzi: simuula wansi era osangule buli kifo, ng’otwaliddemu n’ebweru w’ebikopo by’ebikozesebwa.
 
@@ -165,7 +165,7 @@ Label: Olutimbe lw’akasengejja
 
 ## Obuzito bw’ekikulukuto {#specific-gravity}
 
-**Obuzito bw’ekikulukuto** (SG) bukubuulira enfufu emeka eri mu kigango kyo. Bwe buzito bw’obunene bwa glaze nga bugabanyiziddwamu obuzito bw’obunene bwe bumu obw’amazzi. Amazzi gali 1.00, ate glaze eri ku {{SG 1.45}} ezitowa 145 g ku buli 100 mL. Okutabula okutuuka ku SG epimiddwa ye ngeri gy’ofunamu obuzito bwe bumu, n’olubiri lwe lumu, buli mulundi. Terina kipimo kyaayo, noolwekyo efaanana mu gulaamu oba aunsi.
+**Obuzito bw’ekikulukuto** (SG) bukubuulira enfufu emeka eri mu kitabule kyo. Bwe buzito bw’obunene bwa glaze nga bugabanyiziddwamu obuzito bw’obunene bwe bumu obw’amazzi. Amazzi gali 1.00, ate glaze eri ku {{SG 1.45}} ezitowa 145 g ku buli 100 mL. Okutabula okutuuka ku SG epimiddwa ye ngeri gy’ofunamu obuzito bwe bumu, n’olubiri lwe lumu, buli mulundi. Terina kipimo kyaayo, noolwekyo efaanana mu gulaamu oba aunsi.
 
 ### Kipime ng’opima 100 mL
 
@@ -174,26 +174,26 @@ Label: Olutimbe lw’akasengejja
 3. Jjuza glaze okutuuka ddala ku 100 mL, ng’osoma akabonero ku kigero ky’amaaso.
 4. Gipime ogabanye gulaamu mu 100: 145 g ye SG 1.45.
 
-Digitalfire nayo ekuba akabonero ku kikopo ku kigero kya 500 g z’amazzi, n’ekijjuza ne glaze okutuuka ku kabonero, n’egabanya obuzito mu 500; ekigero ekinene era ekijjuvu kisinga okuba ekituufu. **Hydrometer**, ekikaayi ekiseeyeeya ekisomebwa we kituula mu glaze, kyangu naye kiyinza okusoma obubi glaze enzito oba ezifunye ekigango. Ebipimo bya `hydrometer` eby’e Bungereza, nga ebya Potclays, bisoma mu digiri za Baumé (°Bé). Okusinziira ku kubala kwaffe, SG = 145 ÷ (145 − °Bé), noolwekyo 46 °Bé eri nga 1.46. Ebitabo ebikadde eby’e Bungereza biwa **obuzito bwa payinti** (`{{en: pint weight}}`), aunsi eziri mu payinti emu ey’obwakabaka eya glaze: zigabanyemu 20, noolwekyo 29 oz eri nga SG 1.45 (nako kubala kwaffe).
+Digitalfire nayo ekuba akabonero ku kikopo ku kigero kya 500 g z’amazzi, n’ekijjuza ne glaze okutuuka ku kabonero, n’egabanya obuzito mu 500; ekigero ekinene era ekijjuvu kisinga okuba ekituufu. **Hydrometer**, ekikaayi ekiseeyeeya ekisomebwa we kituula mu glaze, kyangu naye kiyinza okusoma obubi glaze enzito oba ezikwase. Ebipimo bya `hydrometer` eby’e Bungereza, nga ebya Potclays, bisoma mu digiri za Baumé (°Bé). Okusinziira ku kubala kwaffe, SG = 145 ÷ (145 − °Bé), noolwekyo 46 °Bé eri nga 1.46. Ebitabo ebikadde eby’e Bungereza biwa **obuzito bwa payinti** (`{{en: pint weight}}`), aunsi eziri mu payinti emu ey’obwakabaka eya glaze: zigabanyemu 20, noolwekyo 29 oz eri nga SG 1.45 (nako kubala kwaffe).
 
 ### Ky’ogenderera
 
-Ensibuko z’amawulire tezikkaanya, okusingira ddala ku kusiiga ne bbulasi n’okufuuyira, omutunzi w’e Bungereza Potclays gy’awa ennamba eza waggulu ennyo (ezizo "za kulagirira kyokka"). Twala buli nnamba ng’entandikwa. Amagezi ga Digitalfire amakulu kwe kuzuula SG n’okukwata obuswa ebikola ku buli glaze, oluvannyuma n’obiddamu n’obiwandiika.
+Ensibuko z’amawulire tezikkaanya, okusingira ddala ku kusiiga ne bbulasi n’okufuuyira, omutunzi w’e Bungereza Potclays gy’awa ennamba eza waggulu ennyo (ezizo "za kulagirira kyokka"). Twala buli nnamba ng’entandikwa. Amagezi ga Digitalfire amakulu kwe kuzuula SG n’okukwasa ebikola ku buli glaze, oluvannyuma n’obiddamu n’obiwandiika.
 
 Table: Ebigendererwa by’obuzito bw’ekikulukuto, ensibuko gye zitaanya
 Label: Ebigendererwa by’obuzito bw’ekikulukuto
 
-| Enkozesa         | Digitalfire ne Glazy                                                                                                            | Potclays (UK)                                      | Entandikwa ey’obukuumi                                               |
-| ---------------- | ------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- | -------------------------------------------------------------------- |
-| Okunnyika        | {{SG 1.40}} (okunnyika kwa sikonda 5) okutuuka ku {{SG 1.50}} (sikonda 1); ez’awaka ezifunye obuswa zisinga ku {{SG 1.43–1.45}} | Etangala {{SG 1.46–1.48}}; eriko langi {{SG 1.61}} | {{SG 1.45}}; nafuya okutuuka ku {{SG 1.43}} okwase obuswa bw’etonnya |
-| Okusiiga bbulasi | {{SG 1.25}} (etangala ennafu) okutuuka ku {{SG 1.55}} (ebikoleddwa ebiddugavu)                                                  | {{SG 1.71–1.81}}                                   | Gobera ekikozesebwa; kozesa `CMC gum` oba ekigatta ky’okusiiga       |
-| Okufuuyira       | Tewali nnamba; Hopper, ng’awandiikira Ceramic Arts Network, agamba nnafu nnyo, nga erina `deflocculant` (ekigifuula ekulukuta)  | {{SG 1.71}}                                        | Tewali nnamba eyeesigika; fuuyira mu kifo kyokka ekifulumya empewo   |
+| Enkozesa         | Digitalfire ne Glazy                                                                                                                                             | Potclays (UK)                                      | Entandikwa ey’obukuumi                                             |
+| ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- | ------------------------------------------------------------------ |
+| Okunnyika        | {{SG 1.40}} (okunnyika kwa sikonda 5) okutuuka ku {{SG 1.50}} (sikonda 1); ez’awaka ezikwase zisinga ku {{SG 1.43–1.45}}                                         | Etangala {{SG 1.46–1.48}}; eriko langi {{SG 1.61}} | {{SG 1.45}}; nafuya okutuuka ku {{SG 1.43}} ogikwase bw’etonnya    |
+| Okusiiga bbulasi | {{SG 1.25}} (etangala ennafu) okutuuka ku {{SG 1.55}} (ebikubwa ebitono ebya langi enzikivu)                                                                     | {{SG 1.71–1.81}}                                   | Goberera ekikolebwa; kozesa `CMC gum` oba ekigatta ky’okusiiga     |
+| Okufuuyira       | Tewali nnamba; Hopper, ng’awandiikira Ceramic Arts Network, agamba nnafu nnyo, nga erina ekisaasaanya ekitabule (`deflocculant`) ekigifuula okukulukuta obulungi | {{SG 1.71}}                                        | Tewali nnamba eyeesigika; fuuyira mu kifo kyokka ekifulumya empewo |
 
 Okukebera glaze y’okunnyika n’amaaso, AMACO ennyika sikonda 5 n’enoonya olubiri olwenkana obunene bwa siringi ya US dime. Digitalfire eyokya ebipande ebinnyikiddwa sikonda 5 okukebera.
 
 ### Amazzi ag’obuzito bw’ekikulukuto obugendererwa: okubala kwaffe
 
-Olukalala luno wansi lwe kubala kwaffe ffe kennyini, so si lwa nsibuko. Lulowooza nti obutundutundu bw’enfufu bulina obuzito bwa 2.6 g buli cm³, ekiri okulowooza, so si kupima. Ebbumba, ebikozesebwa ebisaanuuka mu mazzi n’okukwata obuswa byonna bikyusa glaze ey’addala, noolwekyo gikozese okutandika, oluvannyuma opime. Ng’okukebera, eragula {{SG 1.44}} ku buzito bw’enfufu n’amazzi obwenkanankana, okuliraanye {{SG 1.46}} ya Digitalfire eyapimibwa. Era eraga nti 70 okutuuka ku 80 mL ku buli 100 g zikutandisa waggulu wa {{SG 1.50}}, enzito okusinga bw’oweetaaga.
+Olukalala luno wansi lwe kubala kwaffe ffe kennyini, so si lwa nsibuko. Lulowooza nti obutundutundu bw’enfufu bulina obuzito bwa 2.6 g buli cm³, ekiri okulowooza, so si kupima. Ebbumba, ebikozesebwa ebisaanuuka mu mazzi n’okukwasa glaze byonna bikyusa glaze ey’addala, noolwekyo gikozese okutandika, oluvannyuma opime. Ng’okukebera, eragula {{SG 1.44}} ku buzito bw’enfufu n’amazzi obwenkanankana, okuliraanye {{SG 1.46}} ya Digitalfire eyapimibwa. Era eraga nti 70 okutuuka ku 80 mL ku buli 100 g zikutandisa waggulu wa {{SG 1.50}}, enzito okusinga bw’oweetaaga.
 
 Table: Amazzi ag’obuzito bw’ekikulukuto obugendererwa (okubala kwaffe)
 Label: Amazzi ag’obuzito bw’ekikulukuto obugendererwa
@@ -212,25 +212,25 @@ Label: Amazzi ag’obuzito bw’ekikulukuto obugendererwa
 1. Wandiika obuzito bw’enfufu enkalu mu kibinja: omugatte gw’enkola.
 2. Pima ekidebe ekikalu nga tonnatandika, oba wandiika obuzito bwakyo ku kyo.
 3. Tabula, sengejja era otuuse glaze ku SG yaayo nga bulijjo. Sindika byonna okuyita mu kasengejja era osanukire mu kidebe, waleme kubaawo nfufu esigala ebweru.
-4. Pima ekidebe ekijjudde oggyeko obuzito bw’ekidebe. Obwo bwe buzito bw’ekigango.
+4. Pima ekidebe ekijjudde oggyeko obuzito bw’ekidebe. Obwo bwe buzito bw’ekitabule.
 5. Pima SG.
 
 Olwo:
 
-- **Amazzi** = obuzito bw’ekigango − obuzito bw’enfufu.
-- **Obunene bw’ekigango** mu mL = obuzito bw’ekigango mu gulaamu ÷ SG.
-- **Obunene bw’enfufu** = obunene bw’ekigango − amazzi (1 g y’amazzi ye 1 mL).
+- **Amazzi** = obuzito bw’ekitabule − obuzito bw’enfufu.
+- **Obunene bw’ekitabule** mu mL = obuzito bw’ekitabule mu gulaamu ÷ SG.
+- **Obunene bw’enfufu** = obunene bw’ekitabule − amazzi (1 g y’amazzi ye 1 mL).
 - **Dry SG** = obuzito bw’enfufu ÷ obunene bw’enfufu.
 
-Ekyokulabirako: 1000 g z’enfufu zikola 1980 g z’ekigango ku {{SG 1.45}}. Amazzi gali 980 g, ekigango kiri 1980 ÷ 1.45 = nga 1366 mL, enfufu etwala 1366 − 980 = 386 mL, ate `dry SG` eri 1000 ÷ 386 = nga 2.59.
+Ekyokulabirako: 1000 g z’enfufu zikola 1980 g z’ekitabule ku {{SG 1.45}}. Amazzi gali 980 g, ekitabule kiri 1980 ÷ 1.45 = nga 1366 mL, enfufu etwala 1366 − 980 = 386 mL, ate `dry SG` eri 1000 ÷ 386 = nga 2.59.
 
-Pima ekigango kyonna ku nkomerero, so si amazzi nga bw’ogafuka, amazzi agatonnya oba agayiika galeme kubalirwamu. Ensobi entono zikula wano: okusoma kwa SG okukyuseeko 0.01 kusindika ekiddibwamu nga 2 okutuuka ku 4%, okusingawo ku glaze ennafu. Kozesa ekibinja kya 1 kg oba okusingawo, minzaani entuufu, n’enkola y’ekikopo kya 500 g waggulu eya SG. Ebikozesebwa ebisinga ebya bulijjo biri wakati wa nga 2.5 ne 2.9, noolwekyo ennamba eri ebweru nnyo waakyo, mu glaze etalina `zircon` oba `lead` omungi, kirabika kitegeeza ensobi mu kupima. Wandiika ennamba eyo ku nkola.
+Pima ekitabule kyonna ku nkomerero, so si amazzi nga bw’ogafuka, amazzi agatonnya oba agayiika galeme kubalirwamu. Ensobi entono zikula wano: okusoma kwa SG okukyuseeko 0.01 kusindika ekiddibwamu nga 2 okutuuka ku 4%, okusingawo ku glaze ennafu. Kozesa ekibinja kya 1 kg oba okusingawo, minzaani entuufu, n’enkola y’ekikopo kya 500 g waggulu eya SG. Ebikozesebwa ebisinga ebya bulijjo biri wakati wa nga 2.5 ne 2.9, noolwekyo ennamba eri ebweru nnyo waakyo, mu glaze etalina `zircon` oba `lead` omungi, kirabika kitegeeza ensobi mu kupima. Wandiika ennamba eyo ku nkola.
 
 ### Epsom salts, CMC gum ne bentonite
 
-**Epsom salts** zikwasa glaze katono bw’eyimirira era n’ekulukuta nate bw’etabulwa. Kino kiyitibwa **okugikwasa obuswa** (`{{en: flocculating}}`), ate glaze eyeeyisa bw’eti ye **thixotropic**: egendako mu kyenkanyi, etonnya kitono era ekka wansi kitono. Digitalfire eteesezza okutandikira ku nga 2 g buli ggaloni ng’amaze okutuuka ku SG entuufu (nga 0.5 g buli liita, okukyusa kwaffe) n’okutereeza obungi buli lw’otabula, kubanga tewali nkola erina kusiba kipimo. Tuteesezza okugisaanuusa mu mazzi agabuguma katono okusooka. Mu kyokulabirako kya Digitalfire, glaze ku {{SG 1.45}} yatonnya, amazzi ne gagikkakkanya okutuuka ku {{SG 1.43}} ate `Epsom salts` ne zigikwasa obuswa n’edda ku bulungi, n’egendako mu kyenkanyi. Okukebera okugumu: tabula, yimirira era olabe. Glaze erimu obuswa etambula okumala sikonda nga 2 oba 3, oluvannyuma n’eyimirira n’edda emabega katono.
+**Epsom salts** zikwasa glaze katono bw’eyimirira era n’ekulukuta nate bw’etabulwa. Kino kiyitibwa **okugikwasa** (`{{en: flocculating}}`), ate glaze eyeeyisa bw’eti ye **thixotropic**: egendako mu kyenkanyi, etonnya kitono era ekka wansi kitono. Digitalfire eteesezza okutandikira ku nga 2 g buli ggaloni ng’amaze okutuuka ku SG entuufu (nga 0.5 g buli liita, okukyusa kwaffe) n’okutereeza obungi buli lw’otabula, kubanga tewali nkola erina kusiba kipimo. Tuteesezza okugisaanuusa mu mazzi agabuguma katono okusooka. Mu kyokulabirako kya Digitalfire, glaze ku {{SG 1.45}} yatonnya, amazzi ne gagikkakkanya okutuuka ku {{SG 1.43}} ate `Epsom salts` ne zigikwasa n’edda ku bulungi, n’egendako mu kyenkanyi. Okukebera okugumu: tabula, yimirira era olabe. Glaze ekwase etambula okumala sikonda nga 2 oba 3, oluvannyuma n’eyimirira n’edda emabega katono.
 
-**CMC gum** (`carboxymethyl cellulose`) efuula ekigango okukwata ennyo n’okukala mpola, era n’ereka olubiri olugumu olukwata ku nsuwa. Kikulu nnyo ku glaze z’okusiiga ne bbulasi ne glaze ezijjudde furiti. Ekyokulabirako kya Digitalfire kitabulamu 3.75 g mu 1000 g z’ekigango, era kirina okuyingizibwamu n’obuuma obusekula. Glaze erimu CMC tejja kukwata buswa na `Epsom salts`, era olw’okuba obuwuka bulya ekigatta kino, eyinza okukyuka mu kidebe n’etandika okuwunya.
+**CMC gum** (`carboxymethyl cellulose`) efuula ekitabule okukwata ennyo n’okukala mpola, era n’ereka olubiri olugumu olukwata ku nsuwa. Kikulu nnyo ku glaze z’okusiiga ne bbulasi ne glaze ezijjudde furiti. Ekyokulabirako kya Digitalfire kitabulamu 3.75 g mu 1000 g z’ekitabule, era kirina okuyingizibwamu n’obuuma obusekula. Glaze erimu CMC tejja kukwata na `Epsom salts`, era olw’okuba obuwuka bulya ekigatta kino, eyinza okukyuka mu kidebe n’etandika okuwunya.
 
 **Bentonite**, ebbumba ery’omutindo omunnyonnyo ennyo, liyamba okukuuma obutundutundu obulala nga tebukka. Glaze z’okunnyika zitera okwesigama ku 15 okutuuka ku 25% ebbumba eritali lyokye ku kino. Ku nkola ebulamu ebbumba, nga 1 okutuuka ku 3% `bentonite` eyamba; Digitalfire egamba glaze erina okusukka 15% ebbumba teyina kwetaaga `bentonite` esukka 1% y’obuzito bwa glaze enkalu.
 
@@ -238,7 +238,7 @@ Pima ekigango kyonna ku nkomerero, so si amazzi nga bw’ogafuka, amazzi agatonn
 
 ### Tandika katono
 
-Derek Au akolera mu mitendera esatu: okugezesa kwa 50 oba 100 g, okugezaako kwa 1 okutuuka ku 2 kg singa kukola, oluvannyuma ekibinja ky’ekkolero ekya 5 okutuuka ku 10 kg. Okusinziira ku kubala kwaffe, okugezesa kwa 100 g ku {{SG 1.45}} kukola nga 135 mL (nga 4½ US fl oz) z’ekigango, ezimala okunnyika ebipande bitono eby’okugezesa mu kikopo ekifunda.
+Derek Au akolera mu mitendera esatu: okugezesa kwa 50 oba 100 g, okugezaako kwa 1 okutuuka ku 2 kg singa kukola, oluvannyuma ekibinja ky’ekkolero ekya 5 okutuuka ku 10 kg. Okusinziira ku kubala kwaffe, okugezesa kwa 100 g ku {{SG 1.45}} kukola nga 135 mL (nga 4½ US fl oz) z’ekitabule, ezimala okunnyika ebipande bitono eby’okugezesa mu kikopo ekifunda.
 
 ### Gezesa ku bbumba lyo ggwe kennyini
 
@@ -286,13 +286,13 @@ Willers agamba obulungi ekigendererwa: "amawulire agamala okusobola okuddamu, ob
 Table: Eky’okuwandiika ku buli kibinja kya glaze (ekyokulabirako kyaffe)
 Label: Ekyokulabirako ky’ebiwandiiko
 
-| Ekitundu   | Eky’okuwandiika                                                                                                                                                                                                                                                                                            |
-| ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Enkola     | Enkola n’omutindo gwayo; amannya g’amakolero g’ebikozesebwa n’ennamba z’ebibinja; okukyusakyusa kwonna                                                                                                                                                                                                     |
-| Okutabula  | Olunaku; obunene bw’ekibinja; amazzi agayongeddwako, n’ekika kyago (ag’omu muto, `reverse osmosis` oba agafumbiddwa); SG oluvannyuma lw’okutabula ne SG esembayo; obuzito bw’ekigango ekiwedde, ku `dry SG`; `Epsom salts`, CMC ne `bentonite` ebyongeddwako; `mesh` y’akasengejja n’emirundi gy’okuyitamu |
-| Okuteekako | Omubiri gw’ebbumba; kooni ya bisiki; okunnyika, okusiiga bbulasi oba okufuka; ekiseera ky’okunnyika oba omuwendo gw’ebiri; obuzito obukalu                                                                                                                                                                 |
-| Okwokya    | Ekyoto n’ekifo ku lubaawo; entereeza y’okwokya, n’okwambuka kwayo, okunywezera n’okunnyogoga; embeera y’omukka (`oxidation` oba `reduction`); kooni ejulira kye yalaga, so si ekyo ekyoto kye kyateekebwako kyokka                                                                                         |
-| Ekivuddemu | Kungulu ne langi; okukulukuta kwonna, okwatika oba obutuli; ebifaananyi by’omu maaso, emabega n’ekyabbali; koodi y’ekipande                                                                                                                                                                                |
+| Ekitundu   | Eky’okuwandiika                                                                                                                                                                                                                                                                                             |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Enkola     | Enkola n’omutindo gwayo; amannya g’amakolero g’ebikozesebwa n’ennamba z’ebibinja; okukyusakyusa kwonna                                                                                                                                                                                                      |
+| Okutabula  | Olunaku; obunene bw’ekibinja; amazzi agayongeddwako, n’ekika kyago (ag’omu muto, `reverse osmosis` oba agafumbiddwa); SG oluvannyuma lw’okutabula ne SG esembayo; obuzito bw’ekitabule ekiwedde, ku `dry SG`; `Epsom salts`, CMC ne `bentonite` ebyongeddwako; `mesh` y’akasengejja n’emirundi gy’okuyitamu |
+| Okuteekako | Omubiri gw’ebbumba; kooni ya bisiki; okunnyika, okusiiga bbulasi oba okufuka; ekiseera ky’okunnyika oba omuwendo gw’ebiri; obuzito obukalu                                                                                                                                                                  |
+| Okwokya    | Ekyoto n’ekifo ku lubaawo; entereeza y’okwokya, n’okwambuka kwayo, okunywezera n’okunnyogoga; embeera y’omukka (`oxidation` oba `reduction`); kooni ejulira kye yalaga, so si ekyo ekyoto kye kyateekebwako kyokka                                                                                          |
+| Ekivuddemu | Kungulu ne langi; okukulukuta kwonna, okwatika oba obutuli; ebifaananyi by’omu maaso, emabega n’ekyabbali; koodi y’ekipande                                                                                                                                                                                 |
 
 > [!NOTE]
 > Mu Glazecalc, [enkola](/recipe) eterekeddwa ekuuma enkola yennyini. [Ekiwandiiko ky’okwokya](/firing) kiwandiika buli kwokya: ekyoto, olunaku, obudde, ebbugumu, kooni n’ebiwandiiko. [Ebiwandiiko](/notes) bikuuma ebintu ebirala byonna, ng’ekiwandiiko ky’ekibinja waggulu ne buli kipande kye kyalaga.

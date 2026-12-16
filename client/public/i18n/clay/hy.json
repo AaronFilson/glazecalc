@@ -39,7 +39,79 @@
     "dryingShrinkage": "Չորացման կծկում",
     "firingShrinkage": "Թրծման կծկում",
     "totalShrinkage": "Ընդհանուր կծկում",
-    "absorption": "Ջրակլանում"
+    "absorption": "Ջրակլանում",
+    "firedAtCone": "Թրծման կոնուս",
+    "waterOfPlasticity": "Պլաստիկության ջուր",
+    "finer1um": "1 µm-ից մանր",
+    "finer2um": "2 µm-ից մանր",
+    "mesh": "Մասնիկների չափ",
+    "dryStrength": "Չոր ամրություն",
+    "density": "Պինդ մասնիկների խտություն",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Տերակոտա կամ կարմիր հախճապակի",
+    "whiteEarthenware": "Սպիտակ հախճապակի",
+    "stoneware": "Քարախեցի",
+    "porcelain": "Ճենապակի",
+    "flameware": "Կրակադիմացկուն խեցեղեն",
+    "sculptureOrRaku": "Քանդակ կամ ռակու",
+    "paperClay": "Թղթային կավ"
+  },
+  "forming": {
+    "throwing": "Անիվի վրա ձևավորում",
+    "handbuilding": "Ձեռքով ձևավորում",
+    "casting": "Շլիքերով ձուլում",
+    "pressing": "Մամլում",
+    "jiggering": "Շաբլոնով ձևավորում",
+    "extruding": "Էքստրուզիա",
+    "sculpture": "Քանդակագործություն"
+  },
+  "kinds": {
+    "clayBody": "Կավային զանգված",
+    "slip": "Շլիքեր",
+    "engobe": "Անգոբ",
+    "castingSlip": "Ձուլման շլիքեր",
+    "terraSigillata": "Տերա սիգիլատա"
+  },
+  "waterBases": {
+    "dry": "g 100 g չոր կավի համար",
+    "wet": "Թաց կավի %"
+  },
+  "materialClasses": {
+    "ballClay": "Պլաստիկ կավ (ball clay)",
+    "kaolin": "Կաոլին",
+    "fireClay": "Հրակավ",
+    "stonewareClay": "Քարախեցի կավ",
+    "earthenwareClay": "Հախճապակյա կամ կարմիր կավ",
+    "plasticizer": "Բենտոնիտ կամ այլ պլաստիկացնող միջոց",
+    "feldspar": "Դաշտային սպաթ",
+    "nephelineSyenite": "Նեֆելինային սիենիտ",
+    "silica": "Սիլիկահող",
+    "talc": "Տալկ",
+    "wollastonite": "Վոլաստոնիտ",
+    "grog": "Շամոտ կամ Molochite",
+    "refractory": "Կիանիտ, պիրոֆիլիտ կամ հրակայուն նյութ",
+    "deflocculant": "Դեֆլոկուլյանտ",
+    "flocculant": "Ֆլոկուլյանտ",
+    "other": "Այլ"
+  },
+  "fitTests": {
+    "iwct": "300 °F-ից սառցաջուր (IWCT)",
+    "bwiw": "Եռացող ջրից սառցաջուր (BWIW)",
+    "pressure": "Ճնշման կաթսա կամ ավտոկլավ",
+    "gbbt": "Ջնարակի և զանգվածի ծալման փորձարկում (GBBT)",
+    "other": "Այլ փորձարկում"
+  },
+  "fitResults": {
+    "passed": "Անցած",
+    "crazed": "Մազանոթային ճաքերով",
+    "shivered": "Շերտազատված"
+  },
+  "summary": {
+    "shrinkage": "կծկում {value} %",
+    "absorption": "ջրակլանում {value} %"
   },
   "materialSheet": {
     "heading": "Ֆիզիկական հատկություններ (կավի / հանքանյութի տվյալների թերթիկ)",
@@ -89,7 +161,8 @@
     "compareBtn": "Համեմատել",
     "comparing": "Համեմատվում է",
     "removeCompare": "Հեռացնել {name} կավը համեմատությունից",
-    "catalogHeading": "Դիտել բոլոր {count} կավերը ըստ զանգվածի դասի"
+    "catalogHeading": "Դիտել բոլոր {count} կավերը ըստ զանգվածի դասի",
+    "otherClass": "Այլ"
   },
   "info": {
     "overviewHeading": "Ընդհանուր տեղեկություն",
@@ -175,7 +248,6 @@
     "lead": "Ստուգեք՝ արդյոք թրծված կավային զանգվածը բավականաչափ թրծաապակեցված է խմիչքի սպասքի համար՝ 2-քաշային եռացման փորձով, ASTM C373 փորձնական ձողի ամբողջական հաշվարկով և ձուլման շլիքերի SG-ով։",
     "boilHeading": "Արագ 2-քաշային եռացման փորձ",
     "boilHelp": "Կշռեք չոր, չջնարակված թրծված իրը, եռացրեք 2 ժամ (կամ եռացրեք 1 ժամ և սառեցրեք ջրի մեջ), չորացրեք խոնավ սրբիչով և կրկին կշռեք։",
-    "bodyClassLabel": "Կավային զանգվածի դաս",
     "dryWeight": "Թրծված չոր քաշ (g)",
     "boiledWeight": "Եռացված / թրջված քաշ (g)",
     "soakedWeight": "Թրջված քաշ (g)",
@@ -197,9 +269,6 @@
     "suspendedWeight": "Կախված (g)",
     "bowMm": "Կորություն (mm)",
     "sagMm": "Կախվել / ծռվել (mm)",
-    "dryingShrinkage": "Չորացման կծկում",
-    "firingShrinkage": "Թրծման կծկում",
-    "totalShrinkage": "Ընդհանուր կծկում",
     "porosity": "Թվացյալ ծակոտկենություն",
     "bulkDensity": "Ծավալային խտություն",
     "deformation": "Դեֆորմացիա",
@@ -290,7 +359,8 @@
     "saveFailed": "Հնարավոր չեղավ պահպանել այս կավը։",
     "trashed": "Կավը տեղափոխվեց Աղբաման։",
     "deleteFailed": "Հնարավոր չեղավ տեղափոխել այս կավը Աղբաման։",
-    "unsavedConfirm": "Այս կավում ունեք չպահպանված փոփոխություններ։ Հեռանա՞լ առանց պահպանելու։"
+    "unsavedConfirm": "Այս կավում ունեք չպահպանված փոփոխություններ։ Հեռանա՞լ առանց պահպանելու։",
+    "standardClay": "{name} (ստանդարտ)"
   },
   "shared": {
     "kicker": "Համօգտագործված կավային զանգված",

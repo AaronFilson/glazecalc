@@ -923,3 +923,33 @@ Added for Korean:
   「화학물질의 분류·표시 및 물질안전보건자료에 관한 기준」, 「식품위생법」, 「기구 및 용기·포장의 기준 및 규격」, with their numbers
   (제2020-48호, 제2023-64호, 제2026-24호).
 - **Korean ware names**, where the English uses them: 청자, 백자, 분청, 옹기.
+
+## Clay labels (2026-12)
+
+| English                                     | 한국어                                                | Note                                                                                              |
+| ------------------------------------------- | ----------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| fired at cone (data-sheet heading)          | 소성 콘(오튼)                                         | The sheet's bare number is an Orton cone: name it (Style sheet, Cones), or it reads as SK.        |
+| water of plasticity                         | 가소성 수분                                           | As `materialSheet.waterOfPlasticity`.                                                             |
+| finer than 1 µm, 2 µm                       | 1 µm 미만 입자, 2 µm 미만 입자                        | "finer than" is 미만.                                                                             |
+| particle size                               | 입도                                                  | As the root `meta.materialsCompare` and the records.                                              |
+| dry strength                                | 건조 강도                                             | As the records.                                                                                   |
+| density of the solids                       | 고형분 밀도                                           | In g/cm³, so 밀도, not 비중.                                                                      |
+| terra cotta, red earthenware                | 테라코타; 붉은 도기                                   | "Terra cotta or red earthenware" → "테라코타 또는 붉은 도기"; 테라코타 as the clay guide's table. |
+| white earthenware                           | 백색 도기                                             | As the clay guide's table.                                                                        |
+| flameware                                   | 직화용 내열 도자기                                    | Usage; the kyanite record writes the same.                                                        |
+| sculpture (body class, forming)             | 조형용; 조형                                          | "Sculpture or raku" → "조형용 또는 라쿠용"; 조형 as the kyanite record.                           |
+| paper clay                                  | 페이퍼 클레이                                         | Spaced as 볼 클레이; not 종이 점토 (the craft clay). Usage.                                       |
+| throwing, handbuilding, pressing, extruding | 물레 성형, 손 성형, 프레스 성형, 압출 성형            | Forming methods; 물레 성형 as the clay file, 압출 as the clay guide and the records.              |
+| slip casting                                | 주입 성형                                             | As the clay file's 주입용 슬립 and the clay guide.                                                |
+| jiggering, jollying                         | 지거 성형, 졸리 성형                                  | "Jiggering or jollying" → "지거 성형 또는 졸리 성형". No source.                                  |
+| casting slip                                | 주입용 슬립                                           | As the clay file, the chemistry file and the records.                                             |
+| terra sigillata                             | 테라 시질라타                                         | Usage.                                                                                            |
+| fire clay                                   | 내화점토                                              | As the records.                                                                                   |
+| stoneware clay, earthenware clay, red clay  | 석기 점토, 도기 점토, 붉은 점토                       | As the records and the recipe file.                                                               |
+| plasticizer                                 | 가소제                                                | As the chemistry file and the records.                                                            |
+| grog, molochite                             | 샤모트; Molochite                                     | 샤모트 as `fields.grog`; Molochite is a trade name, kept.                                         |
+| kyanite, pyrophyllite                       | 남정석, 파이로필라이트                                | As the records.                                                                                   |
+| IWCT, BWIW                                  | 300 °F에서 얼음물로(IWCT); 끓는 물에서 얼음물로(BWIW) | The tests keep their names; 얼음물, 끓는 물 as the clay guide.                                    |
+| pressure cooker, autoclave                  | 압력솥, 오토클레이브                                  | 오토클레이브 as the clay guide.                                                                   |
+| glaze-body bend test (GBBT)                 | 유약-소지 굽힘 시험(GBBT)                             | No source.                                                                                        |
+| fit result: passed                          | 합격                                                  | With 빙렬 and 시버링, as the clay guide's "합격, 빙렬, 시버링".                                   |

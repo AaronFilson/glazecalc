@@ -34,5 +34,5 @@
   "body-porcelain-low-silica": "Posliinit, joissa on lisättyä piidioksidia alle noin {min} % ({silica} %), säröilyttävät lasitteita helposti; testaa lasitteen yhteensopivuus.",
   "body-drying-shrinkage-high": "Kuivumiskutistuma ({shrinkage} %) on yli {max} %, missä halkeilun ja kieroutumisen riski kasvaa.",
   "body-casting-plastic-range": "Plastisen saven osuus ({plastic} %) on tavanomaisen {low}–{high} %:n valusavialueen ulkopuolella.",
-  "body-casting-bentonite-high": "Turpoava plastisoiva aine ({plasticizer} %) ylittää {max} %, mikä voi tehdä valusavesta tiksotrooppisen ja hitaasti valuvan."
+  "body-casting-bentonite-high": "Turpoava plastisuutta lisäävä aine ({plasticizer} %) ylittää {max} %, mikä voi tehdä valusavesta tiksotrooppisen ja hitaasti valuvan."
 }

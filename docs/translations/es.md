@@ -637,3 +637,30 @@ Language and reference:
 [rae-atifle]: https://dle.rae.es/atifle
 [iate-glaze]: https://iate.europa.eu/entry/result/1375082
 [iate-kiln]: https://iate.europa.eu/entry/result/1413692
+
+## Clay labels (2026-12)
+
+| English                               | Spanish                                            | Note                                                                    |
+| ------------------------------------- | -------------------------------------------------- | ----------------------------------------------------------------------- |
+| throwing                              | el torneado                                        | Forming method; as _medidas de torneado_ in the clay pages.             |
+| handbuilding                          | el modelado a mano                                 | Forming method.                                                         |
+| slip casting; casting slip            | la colada en molde; la barbotina de colada         | As _barbotina de colada_ already in the clay pages.                     |
+| pressing                              | el prensado                                        | Forming method (press moulding).                                        |
+| jiggering or jollying                 | el calibrado                                       | The industry's word covers both. _review_.                              |
+| extruding                             | la extrusión                                       | Forming method.                                                         |
+| terra sigillata                       | la terra sigillata                                 | Kept as potters write it.                                               |
+| flameware                             | la pasta para fuego directo                        | A body for the hob or open flame. _review_: no Spanish shop name found. |
+| paper clay                            | la arcilla de papel                                | Not _pasta de papel_ (papier-mâché). _review_.                          |
+| fire clay                             | la arcilla refractaria                             | As in records/es.json.                                                  |
+| stoneware clay, earthenware clay      | la arcilla de gres, la arcilla de baja temperatura | Material classes.                                                       |
+| grog (grog or molochite)              | la chamota (chamota o molochite)                   | As _Chamota / textura_ in the clay pages; Molochite is a trade name.    |
+| kyanite, pyrophyllite                 | la cianita, la pirofilita                          | As in records/es.json.                                                  |
+| plasticizer                           | el plastificante                                   | _Bentonita u otro plastificante_.                                       |
+| water of plasticity                   | el agua de plasticidad                             | Data-sheet heading.                                                     |
+| particle size (data sheet)            | la granulometría                                   | Data-sheet heading; the value stays as the sheet prints it.             |
+| dry strength                          | la resistencia en seco                             | Data-sheet heading.                                                     |
+| density of the solids (g/cm³)         | la densidad de los sólidos                         | A density in g/cm³, not the slip's _densidad relativa_.                 |
+| finer than 1 µm                       | partículas de menos de 1 µm                        | Data-sheet heading.                                                     |
+| boiling to ice water; pressure cooker | de agua hirviendo a agua helada; la olla a presión | Fit tests (BWIW, IWCT); the guide says _agua helada_.                   |
+| glaze-body bend test (GBBT)           | el ensayo de flexión esmalte-pasta (GBBT)          | Fit test; the test's name GBBT stays.                                   |
+| passed (a fit test's result)          | correcto                                           | Agrees with _resultado_: _Correcto_, _Cuarteado_, _Desconchado_.        |

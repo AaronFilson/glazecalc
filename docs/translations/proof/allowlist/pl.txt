@@ -261,6 +261,7 @@ Standards
 stof
 Sumbi
 Survey
+szlikiery
 szlikru
 Taipei
 Takane
@@ -293,6 +294,7 @@ Yuan
 Zakina
 Zameka
 zaparowywać
+zarobowa
 zarobowej
 zdekantowanych
 Zehir

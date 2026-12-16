@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "कैलकुलेटर में खोलें और समायोजित करें"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "कोन {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "कोन {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} से {high}"
+    }
   }
 }

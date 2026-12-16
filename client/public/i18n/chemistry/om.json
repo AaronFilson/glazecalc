@@ -33,6 +33,6 @@
   "body-unclassified-materials": "Meeshaaleen hin ramadamne ({materials}) hanga ramaddiin meeshaa kennamuufitti akka hin bocaamneetti lakkaa’amu.",
   "body-porcelain-low-silica": "Porcelain silica dabalame gara {min}% gadi ({silica}%) qaban glaze irratti crazing fiduuf ni deemu; walsimannaa glaze qoradhaa.",
   "body-drying-shrinkage-high": "Shuntuuruun goginsaa ({shrinkage}%) {max}% irraa ol jira, bakka carraan dhoohuu fi jallachuu dabaluutti.",
-  "body-casting-plastic-range": "Qoodni suphee bocaamuu ({plastic}%) daangaa idilee {low}–{high}% kan slip dhangala’aa (casting slip) alatti argama.",
-  "body-casting-bentonite-high": "Plasticizer dhiita’u ({plasticizer}%) {max}% ni caala, kunis slip dhangala’aa (casting slip) thixotropic gochuu fi dhangala’uun isaa akka suuta jedhu taasisuu danda’a."
+  "body-casting-plastic-range": "Qoodni suphee bocaamuu ({plastic}%) daangaa idilee {low}–{high}% kan casting slip alatti argama.",
+  "body-casting-bentonite-high": "Plasticizer dhiita’u ({plasticizer}%) {max}% ni caala, kunis casting slip thixotropic gochuu fi dhangala’uun isaa akka suuta jedhu taasisuu danda’a."
 }

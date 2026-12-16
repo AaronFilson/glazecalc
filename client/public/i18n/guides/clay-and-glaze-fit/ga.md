@@ -19,11 +19,11 @@ Crapann cré faoi dhó: ar dtús nuair a imíonn uisce ó idir na cáithníní (
 
 Tabhair faoi deara an gaiste coitianta: tugann 12% a chur le sprioc 10 cm toradh 11.2 cm, a bhácálann go **9.86 cm** tar éis 12% craptha – róbheag. Tugann roinnt ar `1 - 0.12 = 0.88` toradh **11.36 cm**, a bhácálann go dtí an fíorsprioc **10.00 cm**.
 
-I gcás **prócaí le clúdach agus taephotaí**, tomhais trastomhas istigh an leaca clúdaigh agus cuir bearna bheag bhácáilte leis (2–3 mm de ghnáth) ionas nach ngreamaíonn an glónra an clúdach ná nach dteannann sé. Úsáid an [tÁireamhán Craptha Cré agus Méideanna Clúdaigh](/shrinkage) chun toisí fliucha caite ar roth a ríomh, nó tomhais do chré féin le barra tástála 100 mm san [Áireamhán Gloinithe agus Ionsúcháin](/vitrification).
+I gcás **prócaí le clúdach agus taephotaí**, tomhais trastomhas istigh an leaca clúdaigh agus cuir bearna bheag bhácáilte leis (2–3 mm de ghnáth) ionas nach ngreamaíonn an glónra an clúdach ná nach dteannann sé. Úsáid an [tÁireamhán Craptha Cré agus Méideanna Clúdaigh](/shrinkage) chun toisí fliucha múnlaithe ar roth a ríomh, nó tomhais do chré féin le barra tástála 100 mm san [Áireamhán Gloinithe agus Ionsúcháin](/vitrification).
 
 ### Do bharra craptha féin (SHAB) a thomhas
 
-Glacann figiúr craptha iomláin déantóra le cion uisce, modh múnlaithe agus cón ar leith. Síneann caitheamh ar roth cáithníní cré i dtreo an rotha; is féidir le hearraí easbhrúite nó teilgthe crapadh ar bhealaí éagsúla ar airde i gcomparáid le leithead. Chun do chrapadh stiúideo féin a thomhas:
+Glacann figiúr craptha iomláin déantóra le cion uisce, modh múnlaithe agus cón ar leith. Síneann múnlú ar roth cáithníní cré i dtreo an rotha; is féidir le hearraí easbhrúite nó teilgthe crapadh ar bhealaí éagsúla ar airde i gcomparáid le leithead. Chun do chrapadh stiúideo féin a thomhas:
 
 1. Rollaigh barra cothrom agus stampáil dhá mharc ghéara díreach **100 mm** óna chéile agus an chré leatharchrua nó plaisteach.
 2. Tomhais idir na mairc nuair a bhíonn sé cnámhthirim (`crapadh triomaithe = (fliuch - tirim) / fliuch * 100`).
@@ -75,7 +75,7 @@ Foilsíonn bileoga sonraí cré san Eoraip agus i gcodanna den Áise **WAK** go 
 
 1. **Tástáil turrainge teirmí Uisce Fiuchta go hUisce Oighir (BWIW):** Tum píosa tástála glónraithe in uisce fiuchta ar feadh 5–10 nóiméad, ansin tum go díreach in uisce oighir é. Déan arís é ar feadh roinnt timthriallta agus cuimil dúch nó tae láidir thar an dromchla chun snáithscoilteanna a nochtadh.
 2. **Tástáil Uisce Oighir go hUisce Fiuchta (IWCT) / uathchlábh:** Malartaigh timthriallta fuara agus teo (nó brú gaile) chun snáithlíonrú moillithe a ghabháil níos luaithe.
-3. **Tagarmharcáil eimpíreach ar do chré féin:** Nuair a bheidh 3–4 ghlónra tástáilte agat ar chré-ábhar ar leith ag do chón, cuireann Glazecalc forbairt ríofa aon ghlónra nua i gcomparáid le do thagarmharcanna féin a **d’éirigh leo**, a **shnáithlíonraigh** agus a **spallaigh** ar an gcré chéanna – agus tugann sé aird shonrach ar ghlónraí neamhlonracha, ard-bhóróin agus litiam nuair is lú an tuar a thugann COE ríofa.
+3. **Tagarmharcáil eimpíreach ar do chré féin:** Nuair a bheidh 3–4 ghlónra tástáilte agat ar chré-ábhar ar leith ag do chón, cuireann Glazecalc forbairt ríofa aon ghlónra nua i gcomparáid le do thagarmharcanna **rathúla**, **snáithlíonraithe** agus **spallaithe** féin ar an gcré chéanna – agus tugann sé aird shonrach ar ghlónraí neamhlonracha, ard-bhóróin agus litiam nuair is lú an tuar a thugann COE ríofa.
 
 ## Créanna dorcha iarainn agus mangainéise {#dark-clays}
 

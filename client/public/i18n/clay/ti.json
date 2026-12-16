@@ -19,7 +19,7 @@
   "links": {
     "directory": "ማህደር ስሩዓት ካይላታት",
     "guide": "መምርሒ ኣካላት ካይላን ምስምማዕ ግለይዝን",
-    "shrinkage": "ካልኩሌተር ምጭባጥን ዓቐን ክዳንን",
+    "shrinkage": "ካልኩሌተር ምጭባጥን ዓቐን መኽደኒን",
     "vitrification": "ቪትሪፊኬሽንን ፈተና ምፍላሕን"
   },
   "fields": {
@@ -39,7 +39,79 @@
     "dryingShrinkage": "ምጭባጥ ምንቃጽ",
     "firingShrinkage": "ምጭባጥ ምቅጻል",
     "totalShrinkage": "ጠቕላላ ምጭባጥ",
-    "absorption": "ምምጣጥ ማይ"
+    "absorption": "ምምጣጥ ማይ",
+    "firedAtCone": "ዝተቓጸለሉ ኮን",
+    "waterOfPlasticity": "ማይ ፕላስቲሲቲ",
+    "finer1um": "ካብ 1 µm ዝረቐቑ ቅንጣባት",
+    "finer2um": "ካብ 2 µm ዝረቐቑ ቅንጣባት",
+    "mesh": "ዓቐን ቅንጣብ",
+    "dryStrength": "ጽንዓት ንቑጽ",
+    "density": "ጽቕጥነት ቅንጣባት",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "ቴራ ኮታ ወይ ቀይሕ ኣርዝንዌር",
+    "whiteEarthenware": "ጻዕዳ ኣርዝንዌር",
+    "stoneware": "ስቶንዌር",
+    "porcelain": "ፖርሲሊን",
+    "flameware": "ተጻዋሪ-ሃልሃልታ ኣቕሑ",
+    "sculptureOrRaku": "ቅርጻቅርጺ ወይ ራኩ",
+    "paperClay": "ናይ ወረቐት ካይላ"
+  },
+  "forming": {
+    "throwing": "ብመንኮርኮር ምስራሕ",
+    "handbuilding": "ብኢድ ምስራሕ",
+    "casting": "ስሊፕ ብምፍሳስ ምስራሕ",
+    "pressing": "ብምጽቃጥ ምስራሕ",
+    "jiggering": "Jiggering ወይ jollying",
+    "extruding": "ብምድፋእ ምስራሕ",
+    "sculpture": "ቅርጻቅርጺ"
+  },
+  "kinds": {
+    "clayBody": "ኣካል ካይላ",
+    "slip": "ስሊፕ",
+    "engobe": "ኢንጎብ",
+    "castingSlip": "ካስቲንግ ስሊፕ",
+    "terraSigillata": "ቴራ ሲጊላታ"
+  },
+  "waterBases": {
+    "dry": "g ንነፍሲ ወከፍ 100 g ንቑጽ",
+    "wet": "% ካብ ርሑስ ካይላ"
+  },
+  "materialClasses": {
+    "ballClay": "ቦል ክለይ (ball clay)",
+    "kaolin": "ካኦሊን",
+    "fireClay": "ፋየር ክለይ (fire clay)",
+    "stonewareClay": "ካይላ ስቶንዌር",
+    "earthenwareClay": "ካይላ ኣርዝንዌር ወይ ቀይሕ ካይላ",
+    "plasticizer": "ቤንቶናይት ወይ ካልእ መፕላስቲኪ",
+    "feldspar": "ፌልድስፓር",
+    "nephelineSyenite": "ኔፈሊን ሳየናይት",
+    "silica": "ሲሊካ",
+    "talc": "ታልክ",
+    "wollastonite": "ዎላስቶናይት",
+    "grog": "ግሮግ ወይ molochite",
+    "refractory": "ካያናይት፣ ፓይሮፊላይት ወይ ተጻዋሪ ሙቐት ነገር",
+    "deflocculant": "ዲፍሎኩላንት",
+    "flocculant": "ፍሎኩላንት",
+    "other": "ካልእ"
+  },
+  "fitTests": {
+    "iwct": "ካብ 300 °F ናብ ማይ በረድ (IWCT)",
+    "bwiw": "ካብ ዝፈልሕ ማይ ናብ ማይ በረድ (BWIW)",
+    "pressure": "ድስቲ ጸቕጢ ወይ ኣውቶክሌቭ",
+    "gbbt": "ፈተና ምጥዋይ ግለይዝን ኣካልን (GBBT)",
+    "other": "ካልእ ፈተና"
+  },
+  "fitResults": {
+    "passed": "ሓሊፉ",
+    "crazed": "ደቀቕቲ ነቓዓት ኣውጺኡ",
+    "shivered": "ተቐርፊፉ"
+  },
+  "summary": {
+    "shrinkage": "ምጭባጥ {value}%",
+    "absorption": "ምምጣጥ ማይ {value}%"
   },
   "materialSheet": {
     "heading": "ኣካላዊ ባህርያት (ወረቐት ሓበሬታ ካይላ / ማዕድን)",
@@ -89,7 +161,8 @@
     "compareBtn": "ኣወዳድሩ",
     "comparing": "ይወዳደር ኣሎ",
     "removeCompare": "ን {name} ካብ ምውድዳር ኣልግሱ",
-    "catalogHeading": "ኩሎም {count} ካይላታት ብምድብ ኣካል ካይላ ርኣዩ"
+    "catalogHeading": "ኩሎም {count} ካይላታት ብምድብ ኣካል ካይላ ርኣዩ",
+    "otherClass": "ካልእ"
   },
   "info": {
     "overviewHeading": "ሓፈሻዊ ትርኢት",
@@ -111,7 +184,7 @@
     "throwWet": "ብርሑስ ናብ {value} cm ስርሑ / ቅረጹ።",
     "measuredWetCm": "ዝተዓቀነ ርሑስ ዓቐን (cm)",
     "expectedFired": "ዝጽበ ድሕሪ ምቅጻል ዓቐን፥ {value} cm።",
-    "fullShrinkageCalc": "ምሉእ ካልኩሌተር ምጭባጥን ዓቐን ክዳንን ክፈቱ",
+    "fullShrinkageCalc": "ምሉእ ካልኩሌተር ምጭባጥን ዓቐን መኽደኒን ክፈቱ",
     "trackHeading": "ነዚ ካይላ ኣብ ናይ ስቱድዮ ደብተርኩም ተኸታተልዎ",
     "trackLead": "ናይ ባዕልኹም ናይ SHAB ፈተና ምጭባጥ፣ ፈተናታት ምፍላሕን ዝተፈተኑ ግለይዛትን ንምምዝጋብ ዝተሓትሙ መግለጺታት ናይዚ ካይላ ቅድሑ።",
     "trackCta": "ፈተናታተይን ግለይዛተይን ኣብዚ ካይላ ተኸታተል",
@@ -139,8 +212,8 @@
     "noOxides": "ካብቶም ዝተመርጹ ጥረ ነገራት ንምውድዳር ዝኸውን ትንተና ኦክሳይድ ዘለዎ የለን።"
   },
   "shrinkage": {
-    "title": "ካልኩሌተር ምጭባጥ ካይላን ዓቐን ክዳንን",
-    "lead": "ካብ ዝድለ ድሕሪ ምቅጻል ዓቐን ርሑስ ዓቐን ምስራሕ፣ ካብ ርሑስ መዐቀኒታት ድሕሪ ምቅጻል ዓቐን፣ ከምኡውን ጋፕ ክዳንን ጋላሪን ሕሰቡ—ሕሳብ ኣየድልን።",
+    "title": "ካልኩሌተር ምጭባጥ ካይላን ዓቐን መኽደኒን",
+    "lead": "ካብ ዝድለ ድሕሪ ምቅጻል ዓቐን ርሑስ ዓቐን ምስራሕ፣ ካብ ርሑስ መዐቀኒታት ድሕሪ ምቅጻል ዓቐን፣ ከምኡውን ጋፕ መኽደኒን ጋላሪን ሕሰቡ—ሕሳብ ኣየድልን።",
     "rateHeading": "መጠን ጠቕላላ ምጭባጥ",
     "rateLabel": "ጠቕላላ ምጭባጥ (%)",
     "unitLabel": "ኣሃዱታት",
@@ -155,12 +228,12 @@
     "firedHelp": "ድሕሪ ምንቃጽን ምቅጻልን ምጭባጥ ዝርከብ ናይ መወዳእታ ዓቐን ይግምት።",
     "actualWet": "ዝተዓቀነ ርሑስ ዓቐን ({unit})",
     "willFireTo": "ዝጽበ ድሕሪ ምቅጻል ዓቐን",
-    "lidHeading": "ዓቐን ክዳንን ጋላሪን",
-    "lidHelp": "ግለይዝ ዝተለኽዩ ክዳናት ከይተላገቡ ወይ ከይተዓጽዉ ብጽሬት ምእንቲ ክቕመጡ ዝመረጽኩምዎ ድሕሪ ምቅጻል ጋፕ ይውስኽ።",
+    "lidHeading": "ዓቐን መኽደኒን ጋላሪን",
+    "lidHelp": "ግለይዝ ዝተለኽዩ መኽደኒታት ከይተላገቡ ወይ ከይተዓጽዉ ብጽሬት ምእንቲ ክቕመጡ ዝመረጽኩምዎ ድሕሪ ምቅጻል ጋፕ ይውስኽ።",
     "lidOpening": "ዕላማ ድሕሪ ምቅጻል ኣፍ ጋላሪ ({unit})",
     "lidGap": "ድሕሪ ምቅጻል ጋፕ ({unit})",
     "wetGallery": "ኣፍ ጋላሪ ብርሑስ ስርሑ",
-    "wetFlange": "ወሰን ክዳን ብርሑስ ስርሑ",
+    "wetFlange": "ወሰን መኽደኒ ብርሑስ ስርሑ",
     "measureHeading": "ካብ ናይ ፈተና ባር ምጭባጥ ዓቅኑ",
     "measureHelp": "ናይ ካይላኹም ሓቀኛ ናይ ስቱድዮ ምጭባጥ ንምሕሳብ ዝተሓትመ ርሑስ ንውሓት ምልክትን ድሕሪ ምቅጻል ንውሓት ምልክትን ኣእትዉ።",
     "barWet": "ርሑስ ንውሓት ምልክት ({unit})",
@@ -175,7 +248,6 @@
     "lead": "ዝተቓጸለ ኣካል ካይላ ንመስተ ዝውዕሉ ኣቕሑ ብቑዕ ቪትሪፊኬሽን ኣለዎ ድዩ የብሉን ብ2-ክብደት ፈተና ምፍላሕ፣ ምሉእ ሕሳብ ASTM C373 ፈተና ባርን SG ናይ ካስቲንግ ስሊፕን ኣረጋግጹ።",
     "boilHeading": "ቅልጡፍ 2-ክብደት ፈተና ምፍላሕ",
     "boilHelp": "ንቑጽ ግለይዝ ዘይተለኽየ ዝተቓጸለ ኣቕሓ መዝኑ፣ ን2 ሰዓታት ኣፍልሑ (ወይ ን1 ሰዓት ኣፍሊሕኩም ኣብቲ ማይ ኣዝሕልዎ)፣ ብርሑስ ጨርቂ ደርዙ እሞ እንደገና መዝኑ።",
-    "bodyClassLabel": "ምድብ ኣካል ካይላ",
     "dryWeight": "ዝተቓጸለ ንቑጽ ክብደት (g)",
     "boiledWeight": "ዝፈልሐ / ዝረሓሰ ክብደት (g)",
     "soakedWeight": "ዝረሓሰ ክብደት (g)",
@@ -197,19 +269,16 @@
     "suspendedWeight": "ዝተንጠልጠለ (g)",
     "bowMm": "ምጥዋይ (mm)",
     "sagMm": "ምድናን (mm)",
-    "dryingShrinkage": "ምጭባጥ ምንቃጽ",
-    "firingShrinkage": "ምጭባጥ ምቅጻል",
-    "totalShrinkage": "ጠቕላላ ምጭባጥ",
     "porosity": "ዝርአ ፖሮሲቲ",
     "bulkDensity": "ጽቕጥነት ኣካል (Bulk density)",
     "deformation": "ምብልሻው ቅርጺ",
     "slipHeading": "ፍሉይ ጽቕጥነት ካስቲንግ ስሊፕ",
     "slipHelp": "ኣብ መንጎ ዕላማ SG ካስቲንግ ስሊፕን ንነፍሲ ወከፍ 100 g ንቑጽ ካይላ ዘድሊ ማይን ቀይሩ።",
-    "targetSg": "ዕላማ SG ስሊፕ",
+    "targetSg": "ዕላማ SG ካስቲንግ ስሊፕ",
     "solidsSg": "SG ንቑጽ ካይላ",
     "waterPer100": "ማይ ንነፍሲ ወከፍ 100 g ንቑጽ (g)",
     "waterNeeded": "ግምታዊ ዘድሊ ማይ",
-    "sgFromWater": "ዝተገመተ SG ስሊፕ",
+    "sgFromWater": "ዝተገመተ SG ካስቲንግ ስሊፕ",
     "castingRange": "ልሙድ ደረጃ SG ካስቲንግ ስሊፕ፥ {min}–{max}",
     "ctaText": "ናይ ካይላኹም ከይዲ ቪትሪፊኬሽን ኣብ ዝተፈላለዩ ኮናትን ምቅጻላትን ንምክትታል ነዚ ናይ ፈተና ባር ዓቅቡ።",
     "ctaButton": "ናይ ፈተና ባር ኣብ ካይላታተይ ዓቅቡ",
@@ -240,11 +309,11 @@
     "coneHigh": "ልዑል ኮን",
     "targetAbsMax": "ዝበዝሐ ዕላማ ምምጣጥ ማይ",
     "highIronLabel": "ልዑል ሓጺን ወይ ማንጋኒዝ ዘለዎ ኣካል ካይላ (ጥንቃቐታት ጸሊም / ነጠብጣብ ዘለዎ ካይላ)",
-    "sizingHeading": "ዓቐን ምስራሕን ክዳንን",
+    "sizingHeading": "ዓቐን ብመንኮርኮር ምስራሕን መኽደኒን",
     "shrinkFromBars": "ዝተዓቀኑ ናይ ፈተና ባራትኩም ይጥቀም ኣሎ ({rate}% ማእከላይ ጠቕላላ ምጭባጥ)",
     "shrinkFromSheet": "ዝተሓትመ / ወረቐት ሓበሬታ ጠቕላላ ምጭባጥ ({rate}%) ይጥቀም ኣሎ",
     "lidFiredCm": "ዕላማ ድሕሪ ምቅጻል ጋላሪ (cm)",
-    "lidResult": "ጋላሪ {gallery} cm · ክዳን {lid} cm ብርሑስ ስርሑ (2.5 mm ድሕሪ ምቅጻል ጋፕ)",
+    "lidResult": "ጋላሪ {gallery} cm · መኽደኒ {lid} cm ብርሑስ ስርሑ (2.5 mm ድሕሪ ምቅጻል ጋፕ)",
     "noShrinkageYet": "ርሑስ ዓቐናት ምስራሕ ንምሕሳብ ናይ ወረቐት ሓበሬታ ጠቕላላ ምጭባጥ ወይ ዝተቓጸለ ናይ ፈተና ባር ወስኹ።",
     "quickBoilHeading": "ቅልጡፍ 2-ክብደት ፈተና ምፍላሕ",
     "logBoilAsBar": "ከም ናይ ፈተና ባር መዝግቡ",
@@ -290,7 +359,8 @@
     "saveFailed": "ነዚ ካይላ ምዕቃብ ኣይተኻእለን።",
     "trashed": "ካይላ ናብ ጎሓፍ ተወሲዱ።",
     "deleteFailed": "ነዚ ካይላ ናብ ጎሓፍ ምውሳድ ኣይተኻእለን።",
-    "unsavedConfirm": "ኣብዚ ካይላ ዘይተዓቀቡ ለውጥታት ኣለዉኹም። ከይዓቀብኩም ክትወጹ ዲኹም?"
+    "unsavedConfirm": "ኣብዚ ካይላ ዘይተዓቀቡ ለውጥታት ኣለዉኹም። ከይዓቀብኩም ክትወጹ ዲኹም?",
+    "standardClay": "{name} (ስሩዕ)"
   },
   "shared": {
     "kicker": "ዝተኻፈለ ኣካል ካይላ",

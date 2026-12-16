@@ -169,7 +169,7 @@
     "leadRebuiltCone": "Lead yakatsiviwa ye cone {cone} pa {base}: silica nealumina zveresipi yekare zvachengetwa, neboron nezvimwe flux zvichiita basa relead.",
     "leadRebuilt": "Lead yakatsiviwa ye {firing} pa {base}: silica nealumina zveresipi yekare zvachengetwa, neboron nezvimwe flux zvichiita basa relead.",
     "leadColour": "Lead yakatsiviwa: colorants dzakaendeswa pabase isina lead ye {base} ne {clay}, 85 kusvika 15.",
-    "leadGloss": "Haingaenzane nekupenya kwelead, nekujeka kana ruvara zvakazara: tarira kushaikwa kwekupenya, nekugona kuva nemadoro pamusoro penhongo dzitsvuku, kana crazing. Edza batch diki pachidimbu chako chedongo.",
+    "leadGloss": "Haingaenzane nekupenya kwelead, nekujeka kana ruvara zvakazara: tarira kushaikwa kwekupenya, nekugona kuita clouding pamusoro pedongo dzvuku, kana crazing. Edza batch diki pachidimbu chako chedongo.",
     "leadSafety": "Kushaikwa kwelead hakungaiti kuti glaze ive yakachengeteka nechikafu; izvozvo zvinoenderana neformula yese nekupisa.",
     "leadReplaced": "Lead yatsiviwa.",
     "shelfSaved": "Yachengetwa neakaundi yako.",
@@ -728,14 +728,14 @@
       "crazed": "crazed"
     },
     "at": "Iyi glaze, SiO₂ {silica} ne Al₂O₃ {alumina} (ratio {ratio}), iri mu nzvimbo ye {region}.",
-    "inCrazed": "Iri munzvimbo yayo maglaze aStull akagumbuka.",
+    "inCrazed": "Iri munzvimbo yayo maglaze aStull akaita crazing.",
     "offChart": "Iyi glaze, SiO₂ {silica} ne Al₂O₃ {alumina} (ratio {ratio}), iri kunze kwechati.",
     "unclassified": "Iyi glaze, SiO₂ {silica} ne Al₂O₃ {alumina} (ratio {ratio}), ine alumina shoma kupfuura dzimwe nzvimbo dzeStull, saka chati haitauri kuti pamusoro payo pachaita sei.",
     "noPoint": "Hapana chinhu chekuronga pasina silica ne alumina zvose.",
     "keyPoint": "Dot: iyi glaze.",
     "keyBright": "Mutsara wakapwanyika: ndipo pakanga pakajeka zvakanyanya pamaglaze aStull.",
     "keyLimits": "Mitsara yakasvetwa nemumvuri: ma range esilica ne alumina eye {name}.",
-    "keyCrazed": "Mitsara yakapfava: ndipo pakagumbuka.",
+    "keyCrazed": "Mitsara yakachekwa-chekwa: pakanga pane crazing.",
     "note": "Tsananguro, kwete fungidziro. R. T. Stull (Transactions of the American Ceramic Society, 1912) akapisa pacone inenge 11 nema flux akagadziriswa paK₂O 0.3 ne CaO 0.7; mamwe mafluxes nekupisa zvinofambisa nzvimbo idzi, uye glaze inogona kuronga yakajeka kunyange yava matte nekuti yakapiswa zvishoma. Nzvimbo dzakaitwa sezvaGlazy anodzirongera."
   },
   "slurry": {
@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Ipa tembiricha kubva pa {min} kusvika pa {max}.",
     "rateProblem": "Ipa kukwira sehuwandu hwakazara hwamadhigirii paawa.",
     "holdProblem": "Ipa kumira mumaminitsi akazara, kusvika pazuva rimwe.",
-    "one": {
-      "orton": "cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} kusvika ku {high}"
-    },
     "testedAt": "Yakaedzwa pa {cones}",
     "testedOne": "Ndakaedza kupisa izvi pa {cone}",
     "statedUntested": "Yakataurwa {cone}; haina kuisirwa chiteki seyakaedzwa",

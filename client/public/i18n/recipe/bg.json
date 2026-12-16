@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Посочете температура от {min} до {max}.",
     "rateProblem": "Посочете скоростта като цяло число градуси на час.",
     "holdProblem": "Посочете задържането в цели минути, най-много един ден.",
-    "one": {
-      "orton": "конус {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "конус {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} до {high}"
-    },
     "testedAt": "Изпитана при {cones}",
     "testedOne": "Изпитах я при {cone}",
     "statedUntested": "Посочено {cone}; не е отбелязано като изпитано",

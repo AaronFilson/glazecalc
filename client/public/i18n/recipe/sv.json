@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Ange en temperatur från {min} till {max}.",
     "rateProblem": "Ange stigningen som ett helt antal grader i timmen.",
     "holdProblem": "Ange hålltiden i hela minuter, högst ett dygn.",
-    "one": {
-      "orton": "kägla {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "kägla {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} till {high}"
-    },
     "testedAt": "Testad vid {cones}",
     "testedOne": "Jag har testbränt den vid {cone}",
     "statedUntested": "Angivet {cone}; inte markerat som testat",

@@ -23,7 +23,7 @@ Pange tähele levinud lõksu: kui lisate 10 cm sihtmõõdule 12%, saate 11,2 cm,
 
 ### Oma kokkutõmbepulga mõõtmine (SHAB)
 
-Tootja kogukokkutõmbe number eeldab kindlat veesisaldust, vormimisviisi ja koonust. Treimine venitab saviosakesi pöörlemissuunas; pressitud või valatud esemed võivad kõrguses ja laiuses erinevalt kokku tõmbuda. Oma töökoja tegeliku kokkutõmbe mõõtmiseks:
+Tootja kogukokkutõmbe number eeldab kindlat veesisaldust, vormimisviisi ja koonust. Treimine venitab saviosakesi pöörlemissuunas; ekstrudeeritud või valatud esemed võivad kõrguses ja laiuses erinevalt kokku tõmbuda. Oma töökoja tegeliku kokkutõmbe mõõtmiseks:
 
 1. Rullige ühtlane pulk ja vajutage plastilisse või nahkkõvasse savisse kaks selget märgist täpselt **100 mm** kaugusele.
 2. Mõõtke märgiste vahekaugus, kui pulk on täiesti kuiv (`drying shrinkage = (wet - dry) / wet * 100`).
@@ -73,9 +73,9 @@ Euroopa ja osa Aasia savi andmelehed avaldavad sageli **WAK**-i (soojuspaisumist
 
 ### Usaldusväärsed viisid glasuuri sobivuse katsetamiseks
 
-1. **Keeva ja jääkülma vee termošokikatse (BWIW):** Kastke glasuuritud proovitükk 5–10 minutiks keevasse vette ning seejärel kohe jääkülma vette. Korrake mitut tsüklit ja hõõruge pinda tindi või kange teega, et juuspraod nähtavale tuua.
+1. **Termošokikatse keevast veest jääkülma vette (BWIW):** Kastke glasuuritud proovitükk 5–10 minutiks keevasse vette ning seejärel kohe jääkülma vette. Korrake mitut tsüklit ja hõõruge pinda tindi või kange teega, et juuspraod nähtavale tuua.
 2. **Jääkülma ja keeva vee katse (IWCT) / autoklaavikatse:** Vaheldage külmi ja kuumi tsükleid (või aururõhku), et avastada hilinenud juuspragunemine varem.
-3. **Empiiriline võrdlus oma savil:** Kui olete konkreetsel savimassil oma koonusel katsetanud 3–4 glasuuri, võrdleb Glazecalc iga uue glasuuri arvutatud paisumist teie enda **sobinud**, **juuspragunenud** ja **koorunud** proovidega samal savil – märkides samal ajal selgelt ära matid, suure boorisisaldusega ja liitiumglasuurid, kus arvutatud COE ennustab vähem.
+3. **Empiiriline võrdlus oma savil:** Kui olete konkreetsel savimassil oma koonusel katsetanud 3–4 glasuuri, võrdleb Glazecalc iga uue glasuuri arvutatud paisumist teie enda **sobinud**, **juuspragunenud** ja **maha koorunud** proovidega samal savil – märkides samal ajal selgelt ära matid, suure boorisisaldusega ja liitiumglasuurid, kus arvutatud COE ennustab vähem.
 
 ## Tumedad raua- ja mangaanisavid {#dark-clays}
 
@@ -91,7 +91,7 @@ Glazecalci savitööriistade kasutamiseks ei ole vaja tooraineretsepti:
 
 - Sirvige avaldatud tehnilisi andmeid [Standardsete savide kataloogis](/clays) või võrrelge toorsavimineraale kõrvuti lehel [Võrdle tooraineid](/materials/compare).
 - Alustage standardsest kaubanduslikust massist või lisage oma töökoja-/taaskasutussavi pelgalt nime järgi, logige SHAB-proovipulki ja keetmiskatseid ning siduge katsetatud glasuurid otse savimassiga, millel need põletati.
-- Kui koostate ise savimasse, valumasse või angoobe toorainetest, avage valikulised retsepti ja valumassivee seaded, et arvutada oksiidikeemia, plastiliste ja mitteplastiliste toorainete tasakaal ning suhtelise tiheduse sihtväärtused.
+- Kui koostate ise savimasse, valumasse või angoobe toorainetest, avage valikulised retsepti ning vee ja lobri seaded, et arvutada oksiidikeemia, plastiliste ja mitteplastiliste toorainete tasakaal ning suhtelise tiheduse sihtväärtused.
 
 ## Allikad {#sources}
 

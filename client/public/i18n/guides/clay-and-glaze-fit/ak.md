@@ -23,7 +23,7 @@ Ma **ahina a mmuasoɔ wɔ so ne tii ahina**, susu ahina ano mu kɛseɛ na fa ogy
 
 ### W’ankasa ntwetweɛ bar (SHAB) nsusu
 
-Ɔyɛfoɔ ntwetweɛ nyinaa nɔma gyina nsuo dodow pɔtee, nwene kwan ne cone bi so. Wheel so nwene twe dɔteɛ nneɛma nketewa kɔ kwan baako so; nkukuo a wɔde afidie yii anaa wɔhwieiɛ bɛtumi atwetwe soronko wɔ soro ne nkyɛn. Sɛ wobɛsusu w’ankasa adwumayɛ-bea ntwetweɛ a:
+Ɔyɛfoɔ ntwetweɛ nyinaa nɔma gyina nsuo dodow pɔtee, nwene kwan ne cone bi so. Wheel so nwene twe dɔteɛ nneɛma nketewa kɔ kwan baako so; nkukuo a wɔapia afa extruder mu anaa wɔhwieiɛ bɛtumi atwetwe soronko wɔ soro ne nkyɛn. Sɛ wobɛsusu w’ankasa adwumayɛ-bea ntwetweɛ a:
 
 1. Bobɔ bar a ɛyɛ pɛ na bɔ agyirae mmienu a ɛda hɔ pefee a ntam yɛ **100 mm** pɛpɛɛpɛ bere a ɛyɛ den kakra (leather-hard) anaa mono.
 2. Susu agyirae no ntam bere a awo koraa (`drying shrinkage = (wet - dry) / wet * 100`).
@@ -73,8 +73,8 @@ Dɔteɛ data sheets wɔ Yurop ne Asia mmeaemmeae bi taa tintim **WAK** (thermal 
 
 ### Akwan a wogye di a wɔfa so sɔ glaze fit hwɛ
 
-1. **Nsuo-hyew kɔ Nsuo-nwunu (BWIW) thermal shock sɔhwɛ:** Fa sɔhwɛ adeɛ a glaze wɔ so hyɛ nsuo a ɛrehuruhuru mu simma 5–10, na afei fa hyɛ nsukyenee nsuo mu prɛko pɛ. Yɛ no mpɛn pii na fa inki anaa tii a ɛyɛ den twitwiw ani na ɛnkyerɛ crazing nketewa.
-2. **Nsuo-nwunu kɔ Nsuo-hyew (IWCT) / autoclave sɔhwɛ:** Sesa nwunu ne hyew mpɛn pii (anaa steam ahoɔden) na kyere crazing a ɛkyɛ ansa na aba ntɛm.
+1. **Nsuo a ɛrehuruhuru kɔ nsukyenee nsuo (BWIW) thermal shock sɔhwɛ:** Fa sɔhwɛ adeɛ a glaze wɔ so hyɛ nsuo a ɛrehuruhuru mu simma 5–10, na afei fa hyɛ nsukyenee nsuo mu prɛko pɛ. Yɛ no mpɛn pii na fa inki anaa tii a ɛyɛ den twitwiw ani sɛnea ɛbɛyi crazing nketewa adi.
+2. **Nsukyenee nsuo kɔ nsuo a ɛrehuruhuru (IWCT) / autoclave sɔhwɛ:** Sesa nwunu ne hyew mpɛn pii (anaa steam ahoɔden) na kyere crazing a ɛkyɛ ansa na aba ntɛm.
 3. **Nsɔhwɛ benchmarking wɔ w’ankasa dɔteɛ so:** Sɛ woasɔ glaze ahodoɔ 3–4 ahwɛ wɔ dɔteɛ pɔtee bi so wɔ wo cone so a, Glazecalc de glaze foforɔ biara trɛw a wɔabu toto w’ankasa benchmarks a **ɛtwaa mu**, **ɛnyaa crazing** ne **ɛnyaa shivering** wɔ saa dɔteɛ koro no ara so ho—bere a ɛhyɛ matte, boron pii ne lithium glaze ahodoɔ agyirae faako a COE a wɔabu no nkyerɛ pii.
 
 ## Dadeɛ (iron) ne manganese dɔteɛ tuntum {#dark-clays}

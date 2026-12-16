@@ -2,7 +2,7 @@
   "unknown-compound": "Kĩndũ gĩĩtagwo {compound} gĩtioĩkaine fomula-inĩ",
   "unknown-oxide": "Oxide ĩtoĩkaine {oxide} thĩinĩ wa kĩndũ {material}",
   "invalid-oxide-amount": "Gĩthimi kĩtarĩ kĩagĩrĩru kĩa {oxide} thĩinĩ wa kĩndũ {material}",
-  "loi-range": "LOI ya {material} no mũhaka ĩkorwo ĩrĩ o na haniini 0 na ĩnyiihĩte gũkĩra 100",
+  "loi-range": "LOI ya {material} no mũhaka ĩkorwo ĩrĩ 0 kana makĩria na ĩnyiihĩte gũkĩra 100",
   "invalid-loi": "LOI ya {material} no mũhaka ĩkorwo ĩrĩ namba",
   "invalid-molecular-weight": "Ũritũ wa molekiũli wa {material} no mũhaka ũkorwo ũrĩ namba",
   "no-oxides": "Kĩndũ {material} gĩtirĩ na oxide o na ĩmwe",
@@ -29,10 +29,10 @@
   "silica-high": "Fomula ya ũmwe ĩrĩ na {silica} SiO₂, ĩrĩa ĩrĩ igũrũ mũno harĩ glaze: recipe nĩ ya gũcina kũrĩ na ũrugarĩ mũnene mũno, ĩrĩ na flux nini mũno, kana ti glaze.",
   "loi-molecular-weight": "LOI ya {material} ({loi}%) ndĩringaine na ũritũ wayo wa molekiũli, ũrĩa ũheanaga {implied}%; LOI nĩyo ĩhũthĩrĩtwo.",
   "molecular-weight-low": "Ũritũ wa molekiũli wa {material} ({molecularWeight}) nĩmũnini gũkĩra ũritũ wa oxide ciakĩo thutha wa gũcina ({firedWeight}), kwoguo ndũheanaga LOI: rora fomula na ũritũ wa molekiũli.",
-  "body-expansion-quartz": "Kũgambũka ({expansion} × 10⁻⁶/°C) gũtaraga o oxide ta gĩcicio. Rĩũmba rĩa gũthondeka nyũngũ rĩigaga gĩcunjĩ kĩa silica yarĩo ta quartz, na no rĩkũrie cristobalite, iria cigambũkaga makĩria mũno, kwoguo kũgambũka kwarĩo kwa ma nĩ kũnene makĩria: ringithania marĩũmba narĩo, no geria kũringana kwa glaze na rĩũmba.",
-  "body-unclassified-materials": "Indo itabangĩtwo ({materials}) itaragwo ta itoomĩkaga nginya rĩrĩa ikaheo kĩbango gĩa kĩndũ.",
+  "body-expansion-quartz": "Gũtambũrũka ({expansion} × 10⁻⁶/°C) gũtaraga o oxide ta gĩcicio. Rĩũmba rĩa gũthondeka nyũngũ rĩigaga gĩcunjĩ kĩa silica yarĩo ta quartz, na no rĩkũrie cristobalite, iria citambũrũkaga makĩria mũno, kwoguo gũtambũrũka kwarĩo kwa ma nĩ kũnene makĩria: ringithania marĩũmba narĩo, no geria kũringana kwa glaze na rĩũmba.",
+  "body-unclassified-materials": "Indo itabangĩtwo ({materials}) itaragwo ta itoombĩkaga nginya rĩrĩa ikaheo kĩbango gĩa kĩndũ.",
   "body-porcelain-low-silica": "Porcelain iria irĩ na silica nyongerere nini gũkĩra hakuhĩ {min}% ({silica}%) kaingĩ nĩitũmaga glaze igĩe mĩatũka mĩnini; geria kũringana kwa glaze na rĩũmba.",
   "body-drying-shrinkage-high": "Kũnyiiha gwa kũũma ({shrinkage}%) gũkĩrĩtie {max}%, harĩa ũgwati wa gũtatũka na kũgonyoka wongerekaga.",
-  "body-casting-plastic-range": "Gĩcunjĩ kĩa rĩũmba rĩũmĩkaga ({plastic}%) kĩrĩ nja wa mũhaka wa kawaida wa {low}–{high}% wa mũtukanio wa rĩũmba rũtweku (casting slip).",
-  "body-casting-bentonite-high": "Kĩũmĩkia kĩrĩa kĩĩmbaga ({plasticizer}%) gĩkĩrĩtie {max}%, ũndũ ũrĩa ũngĩtũma mũtukanio wa rĩũmba rũtweku (casting slip) ũtuĩke thixotropic na ũhũthĩre kahinda gũitĩka."
+  "body-casting-plastic-range": "Gĩcunjĩ kĩa rĩũmba rĩũmbĩkaga ({plastic}%) kĩrĩ nja wa mũhaka wa kawaida wa {low}–{high}% wa casting slip.",
+  "body-casting-bentonite-high": "Kĩũmbĩkia (plasticizer) kĩrĩa kĩĩmbaga ({plasticizer}%) gĩkĩrĩtie {max}%, ũndũ ũrĩa ũngĩtũma casting slip ĩtuĩke thixotropic na ĩhũthĩre kahinda gũitĩka."
 }

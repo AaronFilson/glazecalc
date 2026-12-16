@@ -44,7 +44,7 @@
     "clayInfo": "{name}: 素地の収縮率、吸水率、技術資料 - Glazecalc",
     "clay": "粘土と素地 - Glazecalc",
     "shrinkage": "粘土の収縮率・ふた寸法計算ツール - Glazecalc",
-    "vitrification": "焼き締まり・煮沸吸水率・泥漿比重計算ツール - Glazecalc",
+    "vitrification": "焼き締まり・煮沸吸水率・鋳込み泥漿比重計算ツール - Glazecalc",
     "materialsCompare": "陶芸原料と粘土の比較 - Glazecalc",
     "clayAndGlazeFit": "素地、焼き締まり、釉と素地の適合 - Glazecalc"
   },
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "計算ツールで開いて調整"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "オルトンコーン {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "オルトンコーン {low}〜{high}",
+      "sk": "SK {low}〜{high}",
+      "temperature": "{low}〜{high}"
+    }
   }
 }

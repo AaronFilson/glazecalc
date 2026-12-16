@@ -2,12 +2,21 @@ import { Location } from '@angular/common';
 import { Component, computed, inject, signal } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
 import { TranslocoDirective, translate } from '@jsverse/transloco';
-import { BODY_CLASSES, SHEET_FIELDS, compareSheets, optionLabel } from '../../../../lib/body';
+import { BODY_CLASSES, compareSheets } from '../../../../lib/body';
 import { languagePrefix } from '../../../../lib/regions/languages';
 import { AuthService } from '../../core/auth.service';
+import { LocaleService } from '../../core/locale.service';
 import type { Clay } from '../../core/models';
 import { PendingClayService } from '../../core/pending-clay.service';
 import { isClayScopeTranslated } from '../../i18n/clay-i18n';
+import {
+  absorptionText,
+  bodyClassLabel,
+  clayFiringText,
+  readerOf,
+  sheetFieldHeading,
+  shrinkageText
+} from '../../i18n/clay-labels';
 import { PAGE_LANGUAGE } from '../../i18n/language';
 import { Breadcrumb } from '../../shared/breadcrumb';
 import { GcClayPicker } from '../../shared/clay-picker';
@@ -20,14 +29,7 @@ import {
   referencePage,
   withoutBrand
 } from '../../shared/structured-data';
-import {
-  STANDARD_CLAYS,
-  clayFiringLabel,
-  clayPath,
-  sheetAbsorption,
-  sheetTotalShrinkage,
-  slugOfClay
-} from './standard-clays';
+import { STANDARD_CLAYS, clayPath, sheetAbsorption, sheetTotalShrinkage, slugOfClay } from './standard-clays';
 
 const MAX_COMPARE = 3;
 
@@ -166,10 +168,10 @@ const MAX_COMPARE = 3;
                     <span> · {{ f }}</span>
                   }
                   @if (shrinkOf(clay) !== null) {
-                    <span> · {{ shrinkOf(clay) }}%</span>
+                    <span> · {{ shrinkageText(shrinkOf(clay)!) }}</span>
                   }
                   @if (absOf(clay) !== null) {
-                    <span> · {{ absOf(clay) }}% abs</span>
+                    <span> · {{ absorptionText(absOf(clay)!) }}</span>
                   }
                 </div>
                 <button
@@ -251,18 +253,22 @@ export class ClaysPage {
 
   protected readonly slugOf = slugOfClay;
   protected readonly pathOf = clayPath;
-  protected readonly firingOf = clayFiringLabel;
+  private readonly locale = inject(LocaleService);
+  protected readonly firingOf = (clay: Clay): string => clayFiringText(clay, readerOf(this.locale));
   protected readonly shrinkOf = sheetTotalShrinkage;
   protected readonly absOf = sheetAbsorption;
+  protected readonly shrinkageText = shrinkageText;
+  protected readonly absorptionText = absorptionText;
 
   protected readonly byClass = computed(() => {
     const groups: Array<{ key: string; label: string; items: Clay[] }> = [];
     for (const cls of BODY_CLASSES) {
       const items = STANDARD_CLAYS.filter((c) => c.bodyClass === cls.value);
-      if (items.length) groups.push({ key: cls.value, label: cls.label, items });
+      if (items.length) groups.push({ key: cls.value, label: bodyClassLabel(cls.value), items });
     }
     const ungrouped = STANDARD_CLAYS.filter((c) => !c.bodyClass);
-    if (ungrouped.length) groups.push({ key: 'other', label: 'Other', items: ungrouped });
+    if (ungrouped.length)
+      groups.push({ key: 'other', label: translate('clay.directory.otherClass'), items: ungrouped });
     return groups;
   });
 
@@ -306,12 +312,11 @@ export class ClaysPage {
   });
 
   protected classLabel(clay: Clay): string {
-    return clay.bodyClass ? optionLabel(BODY_CLASSES, clay.bodyClass) : '';
+    return bodyClassLabel(clay.bodyClass);
   }
 
   protected fieldLabel(field: string): string {
-    const meta = SHEET_FIELDS.find((f) => f.field === field);
-    return meta ? (meta.unit ? `${meta.label} (${meta.unit})` : meta.label) : field;
+    return sheetFieldHeading(field);
   }
 
   protected isCompared(clay: Clay): boolean {

@@ -39,7 +39,79 @@
     "dryingShrinkage": "Pengecutan pengeringan",
     "firingShrinkage": "Pengecutan pembakaran",
     "totalShrinkage": "Jumlah pengecutan",
-    "absorption": "Penyerapan air"
+    "absorption": "Penyerapan air",
+    "firedAtCone": "Dibakar pada kon",
+    "waterOfPlasticity": "Air keplastikan",
+    "finer1um": "Lebih halus daripada 1 µm",
+    "finer2um": "Lebih halus daripada 2 µm",
+    "mesh": "Saiz zarah",
+    "dryStrength": "Kekuatan kering",
+    "density": "Ketumpatan pepejal",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terakota atau tembikar tanah merah",
+    "whiteEarthenware": "Tembikar tanah putih",
+    "stoneware": "Tembikar batu",
+    "porcelain": "Porselin",
+    "flameware": "Tembikar tahan nyalaan",
+    "sculptureOrRaku": "Arca atau raku",
+    "paperClay": "Tanah liat kertas"
+  },
+  "forming": {
+    "throwing": "Melarik di roda",
+    "handbuilding": "Membina dengan tangan",
+    "casting": "Menuang slip",
+    "pressing": "Menekan ke dalam acuan",
+    "jiggering": "Jigger atau jolly",
+    "extruding": "Menyemperit",
+    "sculpture": "Membuat arca"
+  },
+  "kinds": {
+    "clayBody": "Jasad tanah liat",
+    "slip": "Slip",
+    "engobe": "Engob",
+    "castingSlip": "Slip tuangan",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g bagi setiap 100 g kering",
+    "wet": "% daripada tanah liat basah"
+  },
+  "materialClasses": {
+    "ballClay": "Tanah liat bebola",
+    "kaolin": "Kaolin",
+    "fireClay": "Tanah liat tahan api",
+    "stonewareClay": "Tanah liat tembikar batu",
+    "earthenwareClay": "Tanah liat tembikar tanah atau tanah liat merah",
+    "plasticizer": "Bentonit atau bahan pemplastik lain",
+    "feldspar": "Feldspar",
+    "nephelineSyenite": "Nefelin sienit",
+    "silica": "Silika",
+    "talc": "Talkum",
+    "wollastonite": "Wolastonit",
+    "grog": "Grog atau molochite",
+    "refractory": "Kianit, pirofilit atau bahan refraktori",
+    "deflocculant": "Penyahflokulat",
+    "flocculant": "Flokulan",
+    "other": "Lain-lain"
+  },
+  "fitTests": {
+    "iwct": "300 °F ke air ais (IWCT)",
+    "bwiw": "Air mendidih ke air ais (BWIW)",
+    "pressure": "Periuk tekanan atau autoklaf",
+    "gbbt": "Ujian lenturan sepuh-jasad (GBBT)",
+    "other": "Ujian lain"
+  },
+  "fitResults": {
+    "passed": "Lulus",
+    "crazed": "Retak halus",
+    "shivered": "Mengelupas"
+  },
+  "summary": {
+    "shrinkage": "pengecutan {value}%",
+    "absorption": "penyerapan {value}%"
   },
   "materialSheet": {
     "heading": "Sifat fizikal (helaian data tanah liat / mineral)",
@@ -89,7 +161,8 @@
     "compareBtn": "Bandingkan",
     "comparing": "Sedang membandingkan",
     "removeCompare": "Keluarkan {name} daripada perbandingan",
-    "catalogHeading": "Semak imbas semua {count} tanah liat mengikut kelas jasad"
+    "catalogHeading": "Semak imbas semua {count} tanah liat mengikut kelas jasad",
+    "otherClass": "Lain-lain"
   },
   "info": {
     "overviewHeading": "Gambaran keseluruhan",
@@ -175,7 +248,6 @@
     "lead": "Semak sama ada jasad tanah liat yang dibakar telah cukup bervitrifikasi untuk perkakas minuman dengan ujian rebusan 2-berat, pengiraan bar ujian ASTM C373 penuh dan SG slip tuangan.",
     "boilHeading": "Ujian rebusan 2-berat pantas",
     "boilHelp": "Timbang bahagian kering yang telah dibakar tanpa sepuh, rebus selama 2 jam (atau rebus 1 jam dan sejukkan di dalam air), lap permukaan dengan kain lembap dan timbang semula.",
-    "bodyClassLabel": "Kelas jasad",
     "dryWeight": "Berat kering dibakar (g)",
     "boiledWeight": "Berat direbus / direndam (g)",
     "soakedWeight": "Berat direndam (g)",
@@ -197,19 +269,16 @@
     "suspendedWeight": "Terampai (g)",
     "bowMm": "Lengkung (mm)",
     "sagMm": "Lentur (mm)",
-    "dryingShrinkage": "Pengecutan pengeringan",
-    "firingShrinkage": "Pengecutan pembakaran",
-    "totalShrinkage": "Jumlah pengecutan",
     "porosity": "Keliangan ketara",
     "bulkDensity": "Ketumpatan pukal",
     "deformation": "Ubah bentuk",
     "slipHeading": "Graviti tentu slip tuangan",
     "slipHelp": "Tukar antara sasaran SG slip tuangan dan jumlah air bagi setiap 100 g tanah liat kering.",
-    "targetSg": "Sasaran SG slip",
+    "targetSg": "Sasaran SG slip tuangan",
     "solidsSg": "SG pepejal tanah liat kering",
     "waterPer100": "Air bagi setiap 100 g kering (g)",
     "waterNeeded": "Anggaran air diperlukan",
-    "sgFromWater": "Anggaran SG slip",
+    "sgFromWater": "Anggaran SG slip tuangan",
     "castingRange": "Julat lazim SG slip tuangan: {min}–{max}",
     "ctaText": "Simpan bar ujian ini untuk menjejaki lengkung vitrifikasi tanah liat anda merentas kon dan pembakaran.",
     "ctaButton": "Simpan bar ujian ke tanah liat saya",
@@ -275,7 +344,7 @@
     "waterAmount": "Air (%)",
     "waterBasis": "Asas air",
     "sgTarget": "SG sasaran",
-    "addSlipStep": "Tambah langkah penyahflokulatan / slip",
+    "addSlipStep": "Tambah langkah penyahflokulatan / slip tuangan",
     "stepDate": "Tarikh",
     "stepDefloc": "Penyahflokulat",
     "stepWater": "Air ditambah",
@@ -290,7 +359,8 @@
     "saveFailed": "Tidak dapat menyimpan tanah liat ini.",
     "trashed": "Tanah liat dialihkan ke Tong sampah.",
     "deleteFailed": "Tidak dapat mengalihkan tanah liat ini ke Tong sampah.",
-    "unsavedConfirm": "Anda mempunyai perubahan yang belum disimpan pada tanah liat ini. Keluar tanpa menyimpan?"
+    "unsavedConfirm": "Anda mempunyai perubahan yang belum disimpan pada tanah liat ini. Keluar tanpa menyimpan?",
+    "standardClay": "{name} (standard)"
   },
   "shared": {
     "kicker": "Jasad tanah liat dikongsi",

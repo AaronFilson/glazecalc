@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Give a temperature from {min} to {max}.",
     "rateProblem": "Give the rate as a whole number of degrees an hour.",
     "holdProblem": "Give the hold in whole minutes, up to a day.",
-    "one": {
-      "orton": "cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} to {high}"
-    },
     "testedAt": "Tested at {cones}",
     "testedOne": "I've test-fired this at {cone}",
     "statedUntested": "Stated {cone}; not ticked as tested",

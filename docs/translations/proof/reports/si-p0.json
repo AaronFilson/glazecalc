@@ -1,16 +1,7 @@
 {
   "language": "si",
-  "tier": 3,
-  "priority": "P0",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-04",
-  "itemsAudited": 887,
-  "counts": {
-    "critical": 0,
-    "major": 0,
-    "minor": 2
-  },
-  "summary": "Two-stage blind back-translation P0 safety audit of 887 Sinhala items across all 5 surfaces. Fixed all critical/major defects before closing: dry wood ash mistranslated as flammable instead of caustic in sawankhalok-celadon:safety (දැවෙනසුළු -> දාහක), surgical face-mask false friend for respirator in ababi-basalt-glaze:safety, abuja-stoneware-celadon:safety, and albany-slip:safety (මුඛ ආවරණයක් -> රෙස්පිරේටරයක් (ශ්වසන ආවරණයක්)), modal inflation in ababi-basalt-glaze:safety (must -> should), forbidden oven terms for kiln across 15 famous-glaze fields and records/si.json (උදුන/උඳුන -> පෝරණුව), dissolve-vs-melt/flux false friends across 6 famous-glaze fields including harlaa-trade-porcelain:safety (කේතු -> කෝන්, දිය කරන ලද -> ෆ්ලක්ස් කළ, දිය වී -> උණු වී), ambiguous weighing phrasing in bangladesh-porcelain-clear:safety (කිරීමේදී -> කිරා මැනීමේදී), kaolin transliteration standardization (කයොලින්/කයෝලින්/කඔලින්/කැඕලින් -> කෙයොලින්), and typos/leaks across i18n-json and guides (එක් එක්කේ -> එක් එක, Cone -> කෝන්, ක්වාට්ස් -> ක්වාර්ට්ස්, නොයෑ -> නොයා, මල්ලවලින් -> මලුවලින්, බැගයක් -> බෑගයක්, අඳිය -> ඇඳිය). Preserved =1 singular ICU plural protection, valid Sinhala ZWJ conjuncts only, NFC, and ASCII 0-9 digits.",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:records:lead-frit-about-65-lead-oxide-1r8qgke#426",

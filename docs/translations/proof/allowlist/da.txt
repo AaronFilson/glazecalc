@@ -213,6 +213,7 @@ kroppen
 krybning
 kubikfod
 Kwalis
+Kyanit
 Labor
 læderhårdt
 Lâm
@@ -279,6 +280,7 @@ oxidets
 Padilla
 palette
 paletterne
+Papirler
 pending
 petalit
 Pinatubos
@@ -355,6 +357,7 @@ standardråvare
 stavform
 stikket
 stk
+støbelers
 Stricks
 Strontiumcarbonat
 Stulls
@@ -372,9 +375,11 @@ telekom
 temmoku
 Temp
 temperature
+Terra
 theme
 tinoxid
 tinversion
+Tørstoffets
 toværdigt
 træasker
 Transactions

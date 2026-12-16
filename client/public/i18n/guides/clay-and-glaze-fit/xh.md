@@ -12,7 +12,7 @@ Imbiza egqityiweyo asiyiyo i-glaze ehleli nje phezu kwesitena. Ngexesha lokutshi
 
 ## Ukucutheka, ukoma, nokulinganisa iziciko {#shrinkage-and-sizing}
 
-Udongo lucutheka kabini: okokuqala xa amanzi ephuma phakathi kweengqumba (**ukucutheka kokoma**), nakwesibini xa ii-flux zinyibilika zitsale iingqumba kunye kwi-kiln (**ukucutheka kokutshisa**). **Ukucutheka okupheleleyo** lutshintsho lwepesenti oluthe ngqo ukusuka kumanzi ukuya kutshiswe:
+Udongo lucutheka kabini: okokuqala xa amanzi ephuma phakathi kwamasuntswana (**ukucutheka kokoma**), nakwesibini xa ii-flux zinyibilika zitsale amasuntswana kunye kwi-kiln (**ukucutheka kokutshisa**). **Ukucutheka okupheleleyo** lutshintsho lwepesenti oluthe ngqo ukusuka kumanzi ukuya kutshiswe:
 
 - **Ubungakanani obumanzi ukusuka kobufunekayo obutshisiweyo:** `wet = fired / (1 - totalShrinkage / 100)`
 - **Ubungakanani obutshisiweyo ukusuka kobumanzi obulinganisiweyo:** `fired = wet * (1 - totalShrinkage / 100)`
@@ -23,7 +23,7 @@ Kwiimbiza **ezineziciko neetiphoti**, linganisa ububanzi bangaphakathi bendawo y
 
 ### Ukulinganisa eyakho ibha yokucutheka (SHAB)
 
-Inani lokucutheka okupheleleyo lomvelisi lithatha amanzi athile, indlela yokwenza ne-cone. Ukubumba ngevili kutsalela iingqumba zodongo kwicala levili; iimbiza ezikrolwayo okanye ezigalelwayo zingacutheka ngokwahlukileyo kubude xa kuthelekiswa nobubanzi. Ukulinganisa ukucutheka kwe-studio yakho:
+Inani lokucutheka okupheleleyo lomvelisi lithatha amanzi athile, indlela yokwenza ne-cone. Ukubumba ngevili kutsalela amasuntswana odongo kwicala levili; iimbiza ezikhutshwe nge-extruder okanye ezigalelwayo zingacutheka ngokwahlukileyo kubude xa kuthelekiswa nobubanzi. Ukulinganisa ukucutheka kwe-studio yakho:
 
 1. Qengqa ibha elinganayo uze ushicilele iimpawu ezimbini ezicacileyo ezahlulwe ngqo nge-**100 mm** ngoxa ilukhuni njengesikhumba okanye ithambile.
 2. Linganisa phakathi kweempawu yakuba yome qha (`drying shrinkage = (wet - dry) / wet * 100`).
@@ -36,12 +36,12 @@ Inani lokucutheka okupheleleyo lomvelisi lithatha amanzi athile, indlela yokwenz
 Table: Uluhlu oluqhelekileyo lokufunxa amanzi ngodidi lodongo
 Label: Ukufunxa amanzi okuqhelekileyo ngodidi lodongo
 
-| Udidi lodongo     | Ukufunxa amanzi okuqhelekileyo | Intsingiselo yokusebenza kwiimbiza zokutya                             |
-| ----------------- | -----------------------------: | ---------------------------------------------------------------------- |
-| Porcelain         |                         0–0.5% | Ivitrified ngokupheleleyo, ixinene, iyagqithisa ukukhanya xa ibhityile |
-| Stoneware         |                       0.5–2.5% | Ivitrified; ngaphantsi kwe-~2% ngumgangatho weemagi zemihla ngemihla   |
-| White earthenware |                          8–15% | Inemingxuma; ixhomekeke ngokupheleleyo kwi-glaze engena-crazing        |
-| Terra cotta       |                          6–15% | Inemingxuma; iimbiza zezityalo neembiza zobushushu obuphantsi          |
+| Udidi lodongo          | Ukufunxa amanzi okuqhelekileyo | Intsingiselo yokusebenza kwiimbiza zokutya                             |
+| ---------------------- | -----------------------------: | ---------------------------------------------------------------------- |
+| I-porcelain            |                         0–0.5% | Ivitrified ngokupheleleyo, ixinene, iyagqithisa ukukhanya xa ibhityile |
+| I-stoneware            |                       0.5–2.5% | Ivitrified; ngaphantsi kwe-~2% ngumgangatho weemagi zemihla ngemihla   |
+| I-earthenware emhlophe |                          8–15% | Inemingxuma; ixhomekeke ngokupheleleyo kwi-glaze engena-crazing        |
+| I-terra cotta          |                          6–15% | Inemingxuma; iimbiza zezityalo neembiza zobushushu obuphantsi          |
 
 ### Umgibe wodongo lwe-Cone 5–10
 

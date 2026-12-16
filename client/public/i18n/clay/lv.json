@@ -39,7 +39,79 @@
     "dryingShrinkage": "Žūšanas rukums",
     "firingShrinkage": "Apdedzināšanas rukums",
     "totalShrinkage": "Kopējais rukums",
-    "absorption": "Ūdens uzsūktspēja"
+    "absorption": "Ūdens uzsūktspēja",
+    "firedAtCone": "Apdedzināts līdz konusam",
+    "waterOfPlasticity": "Plastiskuma ūdens",
+    "finer1um": "Daļiņas, smalkākas par 1 µm",
+    "finer2um": "Daļiņas, smalkākas par 2 µm",
+    "mesh": "Daļiņu izmērs",
+    "dryStrength": "Sausā izturība",
+    "density": "Cieto daļiņu blīvums",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terakota vai sarkanā māla keramika",
+    "whiteEarthenware": "Baltā māla keramika",
+    "stoneware": "Akmens masa",
+    "porcelain": "Porcelāns",
+    "flameware": "Liesmizturīgu trauku masa",
+    "sculptureOrRaku": "Tēlniecības vai raku masa",
+    "paperClay": "Papīrmāls"
+  },
+  "forming": {
+    "throwing": "Virpošana",
+    "handbuilding": "Veidošana ar rokām",
+    "casting": "Šlikera liešana",
+    "pressing": "Presēšana",
+    "jiggering": "Veidošana ar šablonu un veidni",
+    "extruding": "Ekstrudēšana",
+    "sculpture": "Tēlniecība"
+  },
+  "kinds": {
+    "clayBody": "Keramikas masa",
+    "slip": "Šlikeris",
+    "engobe": "Angoba",
+    "castingSlip": "Liešanas šlikeris",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g uz 100 g sausa māla",
+    "wet": "% no mitrā māla"
+  },
+  "materialClasses": {
+    "ballClay": "Plastiskais māls (ball clay)",
+    "kaolin": "Kaolīns",
+    "fireClay": "Ugunsizturīgais māls",
+    "stonewareClay": "Akmens masas māls",
+    "earthenwareClay": "Māla keramikas vai sarkanais māls",
+    "plasticizer": "Bentonīts vai cits plastifikators",
+    "feldspar": "Laukšpats",
+    "nephelineSyenite": "Nefelīna sienīts",
+    "silica": "Kvarcs",
+    "talc": "Talks",
+    "wollastonite": "Volastonīts",
+    "grog": "Šamots vai molochite",
+    "refractory": "Kianīts, pirofilīts vai ugunsizturīga izejviela",
+    "deflocculant": "Deflokulants",
+    "flocculant": "Flokulants",
+    "other": "Cita"
+  },
+  "fitTests": {
+    "iwct": "No 300 °F ledus ūdenī (IWCT)",
+    "bwiw": "No verdoša ūdens ledus ūdenī (BWIW)",
+    "pressure": "Spiediena katls vai autoklāvs",
+    "gbbt": "Glazūras un masas lieces pārbaude (GBBT)",
+    "other": "Cita pārbaude"
+  },
+  "fitResults": {
+    "passed": "Izturēts",
+    "crazed": "Saplaisājis",
+    "shivered": "Atšķēlies"
+  },
+  "summary": {
+    "shrinkage": "rukums {value}%",
+    "absorption": "uzsūktspēja {value}%"
   },
   "materialSheet": {
     "heading": "Fizikālās īpašības (māla / minerāla datu lapa)",
@@ -89,7 +161,8 @@
     "compareBtn": "Salīdzināt",
     "comparing": "Tiek salīdzināts",
     "removeCompare": "Noņemt “{name}” no salīdzināšanas",
-    "catalogHeading": "Visi {count} māli pēc masas klases"
+    "catalogHeading": "Visi {count} māli pēc masas klases",
+    "otherClass": "Citi"
   },
   "info": {
     "overviewHeading": "Pārskats",
@@ -175,7 +248,6 @@
     "lead": "Pārbaudiet, vai apdedzinātā keramikas masa ir pietiekami saķepusi dzeršanas traukiem, izmantojot 2 svēršanu vārīšanas pārbaudi, pilnu ASTM C373 proves stienīša aprēķinu un liešanas šlikera relatīvo blīvumu.",
     "boilHeading": "Ātrā 2 svēršanu vārīšanas pārbaude",
     "boilHelp": "Nosveriet sausu neglazētu apdedzinātu paraugu, vāriet 2 stundas (vai vāriet 1 stundu un atdzesējiet ūdenī), nosusiniet virsmu ar mitru drānu un nosveriet vēlreiz.",
-    "bodyClassLabel": "Masas klase",
     "dryWeight": "Sausā masa pēc apdedzināšanas (g)",
     "boiledWeight": "Vārītā / piesūcinātā masa (g)",
     "soakedWeight": "Piesūcinātā masa (g)",
@@ -197,19 +269,16 @@
     "suspendedWeight": "Ūdenī (g)",
     "bowMm": "Izliekums (mm)",
     "sagMm": "Nosēdums (mm)",
-    "dryingShrinkage": "Žūšanas rukums",
-    "firingShrinkage": "Apdedzināšanas rukums",
-    "totalShrinkage": "Kopējais rukums",
     "porosity": "Šķietamā porainība",
     "bulkDensity": "Tilpummasa",
     "deformation": "Deformācija",
     "slipHeading": "Liešanas šlikera relatīvais blīvums",
     "slipHelp": "Pārrēķiniet starp mērķa liešanas šlikera rel. blīvumu un ūdens daudzumu uz 100 g sausa māla.",
-    "targetSg": "Mērķa šlikera rel. blīvums",
+    "targetSg": "Mērķa liešanas šlikera rel. blīvums",
     "solidsSg": "Sausā māla daļiņu rel. blīvums",
     "waterPer100": "Ūdens uz 100 g sausa māla (g)",
     "waterNeeded": "Aptuvenais nepieciešamais ūdens",
-    "sgFromWater": "Aplēstais šlikera rel. blīvums",
+    "sgFromWater": "Aplēstais liešanas šlikera rel. blīvums",
     "castingRange": "Tipiskais liešanas šlikera rel. blīvuma diapazons: {min}–{max}",
     "ctaText": "Saglabājiet šo proves stienīti, lai sekotu līdzi māla saķepšanas līknei dažādos konusos un apdedzināšanās.",
     "ctaButton": "Saglabāt proves stienīti manos mālos",
@@ -275,7 +344,7 @@
     "waterAmount": "Ūdens (%)",
     "waterBasis": "Ūdens aprēķina bāze",
     "sgTarget": "Mērķa rel. blīvums",
-    "addSlipStep": "Pievienot deflokulācijas / šlikera soli",
+    "addSlipStep": "Pievienot deflokulācijas / liešanas šlikera soli",
     "stepDate": "Datums",
     "stepDefloc": "Deflokulants",
     "stepWater": "Pievienotais ūdens",
@@ -290,7 +359,8 @@
     "saveFailed": "Neizdevās saglabāt šo mālu.",
     "trashed": "Māls pārvietots uz atkritni.",
     "deleteFailed": "Neizdevās pārvietot šo mālu uz atkritni.",
-    "unsavedConfirm": "Šim mālam ir nesaglabātas izmaiņas. Vai aiziet bez saglabāšanas?"
+    "unsavedConfirm": "Šim mālam ir nesaglabātas izmaiņas. Vai aiziet bez saglabāšanas?",
+    "standardClay": "{name} (standarta māls)"
   },
   "shared": {
     "kicker": "Kopīgota keramikas masa",
@@ -316,10 +386,10 @@
     "warnHighIron": "Tumšs dzelzs/mangāna māls: biskvītu apdedziniet lēni ar labu ventilāciju un pārbaudiet, vai neveidojas adatas dūrieni, uzpūšanās vai krāsas izmaiņas.",
     "benchmark": {
       "above-crazed": "Empīriska saderības piezīme ({peers} pārbaudītas glazūras uz šī māla): šīs glazūras izplešanās ir vienāda vai lielāka nekā glazūrai, kas šeit saplaisāja.",
-      "within-passed": "Empīriska saderības piezīme ({peers} pārbaudītas glazūras uz šī māla): šīs glazūras izplešanās atrodas jūsu pārbaudīti derīgajā diapazonā uz šī māla.",
+      "within-passed": "Empīriska saderības piezīme ({peers} pārbaudītas glazūras uz šī māla): šīs glazūras izplešanās atrodas jūsu pārbaudi izturējušo glazūru diapazonā uz šī māla.",
       "below-shivered": "Empīriska saderības piezīme ({peers} pārbaudītas glazūras uz šī māla): šīs glazūras izplešanās ir vienāda vai mazāka nekā glazūrai, kas šeit atšķēlās.",
-      "between": "Empīriska saderības piezīme ({peers} pārbaudītas glazūras uz šī māla): šīs glazūras izplešanās atrodas starp jūsu derīgajām un nederīgajām pārbaudēm — veiciet BWIW pārbaudi.",
-      "mixed": "Empīriska saderības piezīme ({peers} pārbaudītas glazūras uz šī māla): derīgo un nederīgo pārbaužu izplešanās pārklājas — pārbaudiet tieši uz šī māla."
+      "between": "Empīriska saderības piezīme ({peers} pārbaudītas glazūras uz šī māla): šīs glazūras izplešanās atrodas starp jūsu izturējušajām un neizturējušajām glazūrām — veiciet BWIW pārbaudi.",
+      "mixed": "Empīriska saderības piezīme ({peers} pārbaudītas glazūras uz šī māla): izturējušo un neizturējušo glazūru izplešanās pārklājas — pārbaudiet tieši uz šī māla."
     },
     "caveats": {
       "matte-crystalline": "Piezīme: matētās/kristāliskās glazūrās izdalās kristāli, kuru faktiskā izplešanās atšķiras no aprēķinātā oksīdu COE.",

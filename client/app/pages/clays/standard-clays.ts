@@ -108,30 +108,5 @@ export function sheetAbsorption(clay: Pick<Clay, 'sheet'>): number | null {
   return null;
 }
 
-/** Concise firing summary for a clay's firedAt block ("Cone 5–6" or "1120–1280 °C"). */
-export function clayFiringLabel(clay: Pick<Clay, 'firedAt'>): string {
-  const f = clay.firedAt;
-  if (!f?.low) return '';
-  if (f.scale === 'temperature') {
-    return f.high && f.high !== f.low ? `${f.low}–${f.high} °C` : `${f.low} °C`;
-  }
-  const prefix = f.scale === 'sk' ? 'SK ' : 'Cone ';
-  return f.high && f.high !== f.low ? `${prefix}${f.low}–${f.high}` : `${prefix}${f.low}`;
-}
-
 export const bodyClassSpecOf = (cls: BodyClass | '' | undefined) =>
   cls ? BODY_CLASSES.find((c) => c.value === cls) : undefined;
-
-/** Concise plain-text summary for meta descriptions on /clays/:slug. */
-export function clayDescriptionSummary(clay: Clay): string {
-  const parts: string[] = [];
-  if (clay.manufacturer) parts.push(clay.manufacturer);
-  if (clay.bodyClass) parts.push(clay.bodyClass);
-  const fired = clayFiringLabel(clay);
-  if (fired) parts.push(fired);
-  const shrink = clay.sheet?.totalShrinkage ?? clay.sheet?.fired?.at(-1)?.totalShrinkage;
-  if (shrink !== undefined) parts.push(`shrinkage ${shrink}%`);
-  const abs = clay.sheet?.absorption ?? clay.sheet?.fired?.at(-1)?.absorption;
-  if (abs !== undefined) parts.push(`absorption ${abs}%`);
-  return parts.join(' · ');
-}

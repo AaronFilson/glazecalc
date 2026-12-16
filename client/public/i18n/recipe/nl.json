@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Geef een temperatuur van {min} tot {max} op.",
     "rateProblem": "Geef de snelheid op als een geheel aantal graden per uur.",
     "holdProblem": "Geef de houdtijd op in hele minuten, tot maximaal een dag.",
-    "one": {
-      "orton": "kegel {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "kegel {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} tot {high}"
-    },
     "testedAt": "Getest bij {cones}",
     "testedOne": "Ik heb dit getest bij {cone}",
     "statedUntested": "Opgegeven {cone}; niet aangevinkt als getest",

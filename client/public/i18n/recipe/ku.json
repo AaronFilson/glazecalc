@@ -478,15 +478,15 @@
     "clayHighFix": "Beşek ji wê bi kaolîna kalsînekirî biguherînin (bi giranî qasî 12% kêmtir), û qasî 15–20% xav bihêlin da ku glaze di avê de ragirtî bimîne.",
     "soluble": "{name} di avê de dihele, ku ew dike madeyeke qels a glazeyê: diçe nav firaxê û her ku glaze disekine diguhere. Frît heman oksîdan bê helîna di avê de hildigirin.",
     "boronFrit": "Frîta borata kalsiyûmê bi gelemperî zêdekirineke boronê ya biçûk e, ne bingeh e (firoşkarek dibêje herî zêde 10%). Wek frîta sereke, li bendê bin ku glazeyeke herikbar derkeve ku dibe ku bibe şîrî an şîn-spî û di satilê de krîstalan çêbike. Frîteke bingehîn a borosîlîkatê bi kar bînin û vê yekê kêm bihêlin.",
-    "lowExpansionFrit": "Frîtên bi firehbûna nizm dermanên qelşên hûr in, bi qasî 5–10% tên bikaranîn. Wek frîta sereke dibe ku glaze li konî 06–02 bi temamî nehele û dikare mat xuya bike; li cihê ku dihele, dibe ku qepax bibe û perçe bibe, û ji qeraxan perçeyên tûj bavêje.",
+    "lowExpansionFrit": "Frîtên bi firehbûna nizm dermanên qelşên hûr in, bi qasî 5–10% tên bikaranîn. Wek frîta sereke dibe ku glaze li konî 06–02 bi temamî nehele û dikare mat xuya bike; li cihê ku dihele, dibe ku hilqete û perçe bibe, û ji qeraxan perçeyên tûj bavêje.",
     "alkaliFrit": "Frîteke pir-alkalîn wek helînera sereke rengekî geş dide lê glazeyeke nerm û herikbar çêdike ku hema li ser her heriyê qelşên hûr çêdike: ji bo qelşên xemilî û rakûyê baş e, ne ji bo rûyên xwarinê.",
     "expansionRises": "Firehbûna wê ya hesabkirî ji {was} bilind dibe bo {now}.",
     "expansionRisesProbably": "Heke glazeya kevn tenê bi zorê li heriya we dihat, îhtîmal e ku ev yek qelşên hûr çêbike, carinan bi hefteyan şûnda.",
     "expansionRisesMay": "Heke glazeya kevn tenê bi zorê li heriya we dihat, dibe ku ev yek qelşên hûr çêbike, carinan bi hefteyan şûnda.",
     "expansionRisesFix": "Qelşên hûr firaxan qels dikin û li ser rûyên xwarinê nayên pêşniyar kirin. Guhertina hinek soda û potasê bi helînerên xwedî firehbûna kêmtir (boron, lîtyûm, magnezyûm an kalsiyûm) firehbûna termal dadixe; lêzêdekirina sîlîkayê carinan tê pêşniyar kirin, lê çavkanî li hev nakin.",
     "expansionFalls": "Firehbûna wê ya hesabkirî ji {was} dadikeve bo {now}. Hinekî nizmtir bi gelemperî li dijî qelşên hûr baştir li ber xwe dide.",
-    "expansionFallsProbably": "Gelek nizmtir îhtîmal e ku qepax bibe û perçe bibe, bi perçeyên tûj ên ji qerax û keviyan.",
-    "expansionFallsCan": "Gelek nizmtir dikare qepax bibe û perçe bibe, bi perçeyên tûj ên ji qerax û keviyan.",
+    "expansionFallsProbably": "Gelek nizmtir îhtîmal e ku hilqete û perçe bibe, bi perçeyên tûj ên ji qerax û keviyan.",
+    "expansionFallsCan": "Gelek nizmtir dikare hilqete û perçe bibe, bi perçeyên tûj ên ji qerax û keviyan.",
     "expansionFallsTest": "Li ser heriya xwe biceribînin.",
     "manyMaterials": "Di vê reçeteyê de {count, plural, one {# madeya bingehîn} other {# madeyên bingehîn}} hene. Piraniya glazeyên çapkirî 4 heta 6 hene, û ji her 25an ji 1ê kêmtir 8 an zêdetir tê de hene; her yek madeyeke din e ku were kirîn, hilanîn û pîvandin.",
     "smallAmount": "{name} {percent}% ji komê ye, di ceribandineke 100 g de {percent} g ye: li ser mêzîneke ku {reads} g an baştir dixwîne bipîvin, an jî derxin."
@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Germahiyekê ji {min} heta {max} bidin.",
     "rateProblem": "Lezê wek hejmareke tam a pileyên di saetekê de bidin.",
     "holdProblem": "Rawestandinê bi deqîqeyên tam bidin, herî zêde rojek.",
-    "one": {
-      "orton": "konî {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "konî {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} heta {high}"
-    },
     "testedAt": "Ceribandî li {cones}",
     "testedOne": "Min ev li {cone} bi ceribandinê pêjandiye",
     "statedUntested": "Diyarkirî {cone}; wek ceribandî nehatiye nîşankirin",

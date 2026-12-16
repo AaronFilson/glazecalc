@@ -26,7 +26,8 @@
 //    English only (ENGLISH_ONLY_PAGES in lib/pages.js) has no other copy. The
 //    cone chart and the materials (REFERENCE_LANGUAGES) are complete in each
 //    language they are shown in (checkReferenceLanguages), and may be partly
-//    translated in the others.
+//    translated in the others. The clay pages are complete in every live
+//    language (checkClayLanguages).
 // 7. Each translation is in step with the English it was made from
 //    (scripts/i18n-fingerprints.mjs); and what is still in English is
 //    counted, language by language.
@@ -923,16 +924,11 @@ export function checkBengali(dir = I18N) {
   return problems;
 }
 
-/**
- * Problems with the reference pages' translations (the cone chart, the materials and each material's page):
- * a language they are shown in (REFERENCE_LANGUAGES in lib/regions/languages.js) has every message of
- * reference/ and every standard record's words in records/, the materials' and the cone charts' among them.
- * A language not in the list may have them in part while it is translated, as a guide may.
- */
-export function checkReferenceLanguages(dir = I18N, shown = REFERENCE_LANGUAGES) {
+/** Messages of `scopes` missing in each language of `shown` but English, each said with `what` they are shown on. */
+function missingMessages(dir, scopes, shown, what) {
   const problems = [];
   const files = messageFiles(dir);
-  for (const scope of ['reference', 'records']) {
+  for (const scope of scopes) {
     const english = files[scope]?.en ? Object.keys(flatten(readJson(files[scope].en))) : [];
     for (const language of shown.filter((code) => code !== 'en')) {
       const file = files[scope]?.[language];
@@ -940,12 +936,32 @@ export function checkReferenceLanguages(dir = I18N, shown = REFERENCE_LANGUAGES)
       const missing = english.filter((key) => !have.has(key));
       if (missing.length) {
         problems.push(
-          `${scope} ${language}: the reference pages are shown in ${language}, but ${missing.length} message(s) are missing, such as ${missing[0]}`
+          `${scope} ${language}: ${what} shown in ${language}, but ${missing.length} message(s) are missing, such as ${missing[0]}`
         );
       }
     }
   }
   return problems;
+}
+
+/**
+ * Problems with the reference pages' translations (the cone chart, the materials and each material's page):
+ * a language they are shown in (REFERENCE_LANGUAGES in lib/regions/languages.js) has every message of
+ * reference/ and every standard record's words in records/, the materials' and the cone charts' among them.
+ * A language not in the list may have them in part while it is translated, as a guide may.
+ */
+export function checkReferenceLanguages(dir = I18N, shown = REFERENCE_LANGUAGES) {
+  return missingMessages(dir, ['reference', 'records'], shown, 'the reference pages are');
+}
+
+/**
+ * Problems with the clay pages' translations: every live language shows them translated
+ * (client/app/i18n/clay-i18n.ts takes the clay scope as translated in each), and a standard clay's page is
+ * prerendered in its own language alone, so each has every message of clay/. A message added to the English
+ * fails here until every live language has it (docs/clay-labels-i18n-plan.md).
+ */
+export function checkClayLanguages(dir = I18N, shown = LIVE_LANGUAGES) {
+  return missingMessages(dir, ['clay'], shown, 'the clay pages are');
 }
 
 /** Problems with the translations' fingerprints, and what each language still shows in English. */
@@ -1575,6 +1591,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
         ...checkTranslations(),
         ...(await checkSources()),
         ...checkReferenceLanguages(),
+        ...checkClayLanguages(),
         ...checkGuides(),
         ...checkGuideTitles(),
         ...checkFamousGlazes(),

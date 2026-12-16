@@ -32,7 +32,7 @@
   "body-expansion-quartz": "La dilatació ({expansion} × 10⁻⁶/°C) compta cada òxid com a vidre. Una pasta conserva part de la seva sílice com a quars i pot formar cristobalita, que es dilaten molt més, de manera que la seva dilatació real és més alta: compareu pastes amb aquest valor, però comproveu l’acoblament esmalt-pasta.",
   "body-unclassified-materials": "Els materials sense classificar ({materials}) compten com a no plàstics fins que se’ls assigni una classe de material.",
   "body-porcelain-low-silica": "Les porcellanes amb menys d’aproximadament un {min} % de sílice afegida ({silica} %) tendeixen a clivellar els esmalts; comproveu l’acoblament esmalt-pasta.",
-  "body-drying-shrinkage-high": "La contracció d’assecat ({shrinkage} %) supera el {max} %, on augmenta el risc d’esquerdes i deformacions.",
+  "body-drying-shrinkage-high": "La contracció d’assecatge ({shrinkage} %) supera el {max} %, on augmenta el risc d’esquerdes i deformacions.",
   "body-casting-plastic-range": "La proporció d’argila plàstica ({plastic} %) queda fora de l’interval habitual del {low}–{high} % per a barbotina de colada.",
   "body-casting-bentonite-high": "El plastificant expansiu ({plasticizer} %) supera el {max} %, cosa que pot fer que una barbotina de colada sigui tixotròpica i trigui a buidar-se."
 }

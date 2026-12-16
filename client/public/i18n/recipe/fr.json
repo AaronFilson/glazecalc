@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Indiquez une température de {min} à {max}.",
     "rateProblem": "Indiquez la vitesse en nombre entier de degrés par heure.",
     "holdProblem": "Indiquez le palier en minutes entières, jusqu’à une journée.",
-    "one": {
-      "orton": "cône {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cône {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} à {high}"
-    },
     "testedAt": "Testé à {cones}",
     "testedOne": "Je l’ai testé en cuisant à {cone}",
     "statedUntested": "Indiqué {cone} ; non coché comme testé",

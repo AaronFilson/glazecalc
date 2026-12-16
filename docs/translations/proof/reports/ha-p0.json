@@ -1,7 +1,7 @@
 {
   "language": "ha",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-03",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:app:meta.safeMixing",
@@ -101,39 +101,6 @@
       "translated": "Frit na calcium borate yawanci ƙaramin ƙarin boron ne, ba tushe ba (wani mai sayarwa ya ce kada ya wuce 10%). A matsayin babban frit, ku sa ran glaze mai gudana da zai iya komawa kamar madara ko fari-shuɗi kuma ya yi crystal a cikin bokiti. Yi amfani da frit na tushe na borosilicate kuma ku riƙe wannan kaɗan.",
       "proposedFix": "Frit na calcium borate yawanci ƙaramin ƙarin boron ne, ba tushe ba (wani mai sayarwa ya ce kada ya wuce 10%). A matsayin babban frit, ku sa ran glaze mai gudana da zai iya komawa kamar madara ko fari-shuɗi kuma ya yi ƙwayoyi (crystals) a cikin bokiti. Yi amfani da frit na tushe na borosilicate kuma ku riƙe wannan kaɗan.",
       "rationale": "Uses bare English 'crystal' instead of the ha.md glossary term 'ƙwayoyi (crystals)'."
-    },
-    {
-      "id": "i18n-json:records:lead-free-calcium-borosilicate-frit-ferro-1c8l6rb#420",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "Lead-free calcium borosilicate frit, Ferro Australia''s version of US Frit 3124 but with less alumina. It is a common base for earthenware glazes, including clear glazes over underglaze, at 1040-1100°C (Walker; expansion 74 x10^-7). Australian and NZ suppliers now sell US Ferro 3124 as its replacement; 3124 has more alumina, so a recipe written for 4124 may need a little less kaolin.",
-      "backTranslation": "Lead-free [darma] calcium borosilicate frit, Ferro Australia's version of US Frit 3124 but with less alumina. Standard base for earthenware glazes, including bright/clear [lit. 'masu haske' = bright/light, ambiguous for 'clear'] glazes over underglaze, at 1040–1100°C (Walker; expansion 74 x10^-7). Australian and NZ suppliers now sell US Ferro 3124 as its substitute; 3124 has more alumina, so recipes written for 4124 may need slightly less kaolin.",
-      "translated": "Calcium borosilicate frit marar darma (lead-free), nau’in Ferro Australia na US Frit 3124 amma mai ƙarancin alumina. Tushen da aka saba ne don glaze na earthenware, har da glaze masu haske a kan underglaze, a 1040-1100°C (Walker; faɗaɗawa 74 x10^-7). Masu sayarwa na Australia da NZ yanzu suna sayar da US Ferro 3124 a matsayin madadinsa; 3124 yana da ƙarin alumina, don haka girke-girken da aka rubuta don 4124 na iya buƙatar ɗan ƙarancin kaolin.",
-      "proposedFix": "Calcium borosilicate frit marar darma (lead-free), nau’in Ferro Australia na US Frit 3124 amma mai ƙarancin alumina. Tushen da aka saba ne don glaze na earthenware, har da glaze masu haske (clear) a kan underglaze, a 1040-1100°C (Walker; faɗaɗawa 74 x10^-7). Masu sayarwa na Australia da NZ yanzu suna sayar da US Ferro 3124 a matsayin madadinsa; 3124 yana da ƙarin alumina, don haka girke-girken da aka rubuta don 4124 na iya buƙatar ɗan ƙarancin kaolin.",
-      "rationale": "Omits '(clear)' from ha.md's 'glaze mai haske (clear)'; bare 'masu haske' is ambiguous with 'bright/light-colored' (used for 'bright' in T0480)."
-    },
-    {
-      "id": "i18n-json:records:medium-hard-lead-free-calcium-sodium-1da1j0q#422",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "Medium-hard, lead-free calcium-sodium borosilicate frit for clear glazes. Ferro described a glaze of the frit plus 10% kaolin as firing 1050-1100°C (Walker gives expansion 61 x10^-7). Walker reports that Ferro suggested US Frit 3124 as the closest replacement after 4131 was discontinued.",
-      "backTranslation": "Medium-stiff, lead-free [darma] calcium-sodium borosilicate frit, for bright/clear [lit. 'masu haske' = bright/light] glazes. Ferro says a glaze of the frit with 10% kaolin fires at 1050–1100°C (Walker says expansion 61 x10^-7). Walker says Ferro recommended US Frit 3124 as the closest substitute after 4131 was discontinued.",
-      "translated": "Calcium-sodium borosilicate frit mai matsakaicin tauri, marar darma (lead-free), don glaze masu haske. Ferro ya ce glaze na frit ɗin tare da kaolin 10% yana gasuwa a 1050-1100°C (Walker ya ce faɗaɗawa 61 x10^-7). Walker ya ce Ferro ya ba da shawarar US Frit 3124 a matsayin madadi mafi kusa bayan an daina yin 4131.",
-      "proposedFix": "Calcium-sodium borosilicate frit mai matsakaicin tauri, marar darma (lead-free), don glaze masu haske (clear). Ferro ya ce glaze na frit ɗin tare da kaolin 10% yana gasuwa a 1050-1100°C (Walker ya ce faɗaɗawa 61 x10^-7). Walker ya ce Ferro ya ba da shawarar US Frit 3124 a matsayin madadi mafi kusa bayan an daina yin 4131.",
-      "rationale": "Omits '(clear)' from ha.md's 'glaze mai haske (clear)'; bare 'masu haske' is ambiguous with 'bright/light-colored'."
-    },
-    {
-      "id": "i18n-json:records:hard-lead-free-clear-borosilicate-frit-1mw9jyt#423",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "Hard, lead-free, clear borosilicate frit for earthenware at 1040-1100°C (Walker; expansion 69 x10^-7). It is named in older Australian recipes. Walker replaced it with 4131, which has itself been discontinued, so US Frit 3124 is now the nearest frit on sale.",
-      "backTranslation": "Stiff/hard, lead-free [darma], bright/clear [lit. 'mai haske' = bright/light] borosilicate frit, for earthenware at 1040–1100°C (Walker; expansion 69 x10^-7). Named in older Australian recipes. Walker replaced it with 4131, which was also discontinued, so US Frit 3124 is the closest frit sold now.",
-      "translated": "Borosilicate frit mai tauri, marar darma (lead-free), mai haske, don earthenware a 1040-1100°C (Walker; faɗaɗawa 69 x10^-7). Ana ambatonsa a tsofaffin girke-girken Australia. Walker ya maye gurbinsa da 4131, wanda shi ma an daina yin sa, don haka US Frit 3124 ne frit mafi kusa da ake sayarwa yanzu.",
-      "proposedFix": "Borosilicate frit mai tauri, marar darma (lead-free), mai haske (clear), don earthenware a 1040-1100°C (Walker; faɗaɗawa 69 x10^-7). Ana ambatonsa a tsofaffin girke-girken Australia. Walker ya maye gurbinsa da 4131, wanda shi ma an daina yin sa, don haka US Frit 3124 ne frit mafi kusa da ake sayarwa yanzu.",
-      "rationale": "Omits '(clear)' per ha.md ('mai haske (clear)'); bare 'mai haske' is ambiguous with 'bright/light-colored'."
     },
     {
       "id": "i18n-json:records:historical-potters-made-their-own-by-1uwnwyu#436",

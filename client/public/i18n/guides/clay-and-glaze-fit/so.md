@@ -1,6 +1,6 @@
 ---
 title: Dhoobooyinka, vitrification, iyo ku-habboonaanta glaze-ka
-lead: Sida yaraanta dhoobada, nuugista biyaha, rogidda quartz, iyo kimistariga dhoobada madow ay u xakameeyaan in koob qoyo, dabool ku habboonaado, ama glaze yeesho crazing ama shivering.
+lead: Sida yaraanta dhoobada, nuugista biyaha, rogidda quartz, iyo kimistariga dhoobada madow ay u xakameeyaan in koob biyo soo dusiyo, dabool ku habboonaado, ama glaze yeesho crazing ama shivering.
 ---
 
 ## Sababta dhoobada iyo glaze-ku u yihiin hal nidaam {#one-system}
@@ -12,7 +12,7 @@ Dheri dhammaaday ma aha glaze si dadban u dul fadhiya leben. Inta lagu jiro gubi
 
 ## Yaraanta, qallajinta, iyo cabbirka daboolka {#shrinkage-and-sizing}
 
-Dhoobadu laba jeer ayay yaraataa: marka hore marka biyuhu ka baxaan qaybaha dhexdooda (**yaraanta qallajinta**), iyo mar kale marka flux-yadu dhalaalaan oo qaybaha isku soo jiidaan kiln-ka (foornada dhoobada lagu dubo) dhexdiisa (**yaraanta gubidda**). **Wadarta yaraanta** waa isbeddelka boqolkiiba ee toosan ee laga bilaabo qoyan ilaa la gubay:
+Dhoobadu laba jeer ayay yaraataa: marka hore marka biyuhu ka baxaan qurubyada dhexdooda (**yaraanta qallajinta**), iyo mar kale marka flux-yadu dhalaalaan oo qurubyada isku soo jiidaan kiln-ka (foornada dhoobada lagu dubo) dhexdiisa (**yaraanta gubidda**). **Wadarta yaraanta** waa isbeddelka boqolkiiba ee toosan ee laga bilaabo qoyan ilaa la gubay:
 
 - **Cabbirka qoyan ee cabbirka la gubay ee la rabo:** `wet = fired / (1 - totalShrinkage / 100)`
 - **Cabbirka la gubay ee cabbirka qoyan ee la cabbiray:** `fired = wet * (1 - totalShrinkage / 100)`
@@ -23,29 +23,29 @@ Weelasha **daboolka leh iyo kildhiyada shaaha**, cabbir dhexroorka gudaha ee bar
 
 ### Cabbiridda birtaada tijaabada yaraanta (SHAB)
 
-Tirada wadarta yaraanta ee soo-saaruhu waxay u qaadataa qadar biyo gaar ah, hab samayn, iyo cone. Ku-samaynta giraangirtu waxay ku fidisaa qaybaha dhoobada jihada giraangirta; weelka la tuujiyay ama la shubay wuxuu si kala duwan ugu yaraan karaa dhererka marka loo eego ballaca. Si aad u cabbirto yaraanta istuudiyahaaga:
+Tirada wadarta yaraanta ee soo-saaruhu waxay u qaadataa qadar biyo gaar ah, hab samayn, iyo cone. Ku-samaynta giraangirtu waxay ku fidisaa qurubyada dhoobada jihada giraangirta; weelka la tuujiyay ama la shubay wuxuu si kala duwan ugu yaraan karaa dhererka marka loo eego ballaca. Si aad u cabbirto yaraanta istuudiyahaaga:
 
 1. Fidi bir siman oo ku shaabadee laba calaamadood oo cad oo u jira **100 mm** sax ah iyadoo qoyan ama jilicsan.
 2. Cabbir inta u dhaxaysa calaamadaha marka ay si buuxda u qallasho (`drying shrinkage = (wet - dry) / wet * 100`).
 3. Mar kale cabbir gubidda kadib (`total shrinkage = (wet - fired) / wet * 100`).
 
-## Vitrification, nuugista, iyo koobabka qoyaya {#vitrification}
+## Vitrification, nuugista, iyo koobabka biyaha soo dusiya {#vitrification}
 
 **Vitrification** waa heerka dhaladu ay buuxiso daloollada dhoobada heerkulka ugu sarreeya. Cabbirka ugu fudud ee wax ku oolka ah ee vitrification waa **nuugista biyaha**—boqolkiiba kororka miisaanka marka bir dhoobo ah oo la gubay oo aan glaze lahayn lagu karkariyo biyo (habka ASTM C373) ama la qooyo qaboojinta kadib.
 
 Table: Xadadka caadiga ah ee nuugista biyaha heerka dhoobada ahaan
 Label: Nuugista biyaha caadiga ah heerka dhoobada ahaan
 
-| Heerka dhoobada   | Nuugista biyaha caadiga ah | Macnaha wax ku oolka ah ee weelka shaqada                               |
-| ----------------- | -------------------------: | ----------------------------------------------------------------------- |
-| Porcelain         |                     0–0.5% | Si buuxda u vitrified, cufan, iftiin gudbisa marka ay khafiif tahay     |
-| Stoneware         |                   0.5–2.5% | Vitrified; ka hoos ~2% waa halbeegga koobabka maalinlaha ah             |
-| White earthenware |                      8–15% | Daloolo leh; waxay gabi ahaan ku tiirsan tahay glaze aan crazing lahayn |
-| Terra cotta       |                      6–15% | Daloolo leh; weelka dhirta iyo weelka gubidda hoose                     |
+| Heerka dhoobada | Nuugista biyaha caadiga ah | Macnaha wax ku oolka ah ee weelka shaqada                               |
+| --------------- | -------------------------: | ----------------------------------------------------------------------- |
+| Porcelain       |                     0–0.5% | Si buuxda u vitrified, cufan, iftiin gudbisa marka ay khafiif tahay     |
+| Stoneware       |                   0.5–2.5% | Vitrified; ka hoos ~2% waa halbeegga koobabka maalinlaha ah             |
+| Earthenware cad |                      8–15% | Daloolo leh; waxay gabi ahaan ku tiirsan tahay glaze aan crazing lahayn |
+| Terra cotta     |                      6–15% | Daloolo leh; weelka dhirta iyo weelka gubidda hoose                     |
 
 ### Dabinka dhoobada Cone 5–10
 
-Dhoobooyin badan oo stoneware ganacsi ah waxaa loo suuq-geeyaa **"Cone 5–10"** ama **"gubid dhexe ilaa sare"**, haddana waxay daabacaan nuugista biyaha ee Cone 10 oo keliya (tusaale ahaan, 1.0% ee Cone 10). Marka lagu gubo Cone 6, isla dhoobadaasi waxay joogi kartaa **4–6% nuugista biyaha**. Koob laga sameeyay dhoobo aan si ku filan u vitrified ahayn wuxuu ka **qoyi** karaa cagtiisa aan glaze-ka lahayn, wuxuu wasakhayn karaa mashiinka weelka dhaqa, wuxuu ku kori karaa caaryo gudaha dillaacyada crazing, ama wuxuu ku dillaaci karaa naxdinta kulaylka microwave-ka.
+Dhoobooyin badan oo stoneware ganacsi ah waxaa loo suuq-geeyaa **"Cone 5–10"** ama **"gubid dhexe ilaa sare"**, haddana waxay daabacaan nuugista biyaha ee Cone 10 oo keliya (tusaale ahaan, 1.0% ee Cone 10). Marka lagu gubo Cone 6, isla dhoobadaasi waxay joogi kartaa **4–6% nuugista biyaha**. Koob laga sameeyay dhoobo aan si ku filan u vitrified ahayn wuxuu qoyaan ka **soo dusi** karaa cagtiisa aan glaze-ka lahayn, wuxuu wasakhayn karaa mashiinka weelka dhaqa, wuxuu ku kori karaa caaryo gudaha dillaacyada crazing, ama wuxuu ku dillaaci karaa naxdinta kulaylka microwave-ka.
 
 Ka hor inta aadan dhoobo kasta ugu kalsoonaan weelka cuntada ama cabitaanka ee cone-kaaga, samee **tijaabada karkarinta 2-weight** bir ama giraan la gubay oo aan glaze lahayn:
 

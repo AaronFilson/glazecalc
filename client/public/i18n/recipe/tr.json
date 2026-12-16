@@ -725,7 +725,7 @@
       "semi-matte": "yarı mat",
       "bright": "parlak",
       "underfired": "az pişmiş",
-      "crazed": "sır çatlaklı"
+      "crazed": "çatlamış"
     },
     "at": "Bu sır, SiO₂ {silica} ve Al₂O₃ {alumina} (oran {ratio}), {region} bölgesindedir.",
     "inCrazed": "Stull’un sırlarının çatladığı alandadır.",
@@ -1069,15 +1069,6 @@
     "temperatureProblem": "{min} ile {max} arasında bir sıcaklık girin.",
     "rateProblem": "Hızı, saatte tam sayı olarak derece cinsinden girin.",
     "holdProblem": "Beklemeyi tam dakika olarak, en fazla bir gün olacak şekilde girin.",
-    "one": {
-      "orton": "{cone} numaralı piramit",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "{low}–{high} numaralı piramitler",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} ile {high} arası"
-    },
     "testedAt": "Test edilen: {cones}",
     "testedOne": "Bunu {cone} için pişirip test ettim",
     "statedUntested": "Belirtilen {cone}; test edilmiş olarak işaretlenmedi",

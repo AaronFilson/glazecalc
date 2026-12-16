@@ -321,7 +321,7 @@ Label: Worksheet 5
 ## Janngirde 6: Loope e ayibuuji émail {#body-and-defects}
 
 > [!WARNING]
-> Émail gulɗo ina waawi yaltinde njamndiiji e nder nguura e njaraa, kadi ina waawi wayde no timmuɗo tuma nde waɗata ɗuum. Émailuuji toowɗi e bariyom walla jogiiɗi kuwiyer, e kala émail jogiiɗo plomb, ina mbaawi yaltinde njandi. Ko ƴeewndo laboratuwaar e njillugol pottital gulngal tan hollata ko ngal yaltinta; hay hiisa waawaa. Janngu [Kisal nguura](/guides/glazing-basics#food-safety) e [Geɗe ɓurɗe soklude hakkille](/guides/safe-mixing#materials).
+> Émail gulɗo ina waawi yaltinde njamndiiji e nder nguura e njaram, kadi ina waawi wayde no timmuɗo tuma nde waɗata ɗuum. Émailuuji toowɗi e bariyom walla jogiiɗi kuwiyer, e kala émail jogiiɗo plomb, ina mbaawi yaltinde njandi. Ko ƴeewndo laboratuwaar e njillugol loonde wulaande tan hollata ko ngal yaltinta; hay hiisa waawaa. Janngu [Kisal nguura](/guides/glazing-basics#food-safety) e [Geɗe ɓurɗe soklude hakkille](/guides/safe-mixing#materials).
 
 ### Paandaale
 
@@ -346,11 +346,11 @@ Label: Defects
 | --------- | ----------------------------------------------------- | -------------------------------------------------- |
 | Crazing   | Émail oo ina usta ɓuri loope ɗee                      | Ustu K₂O e Na₂O; ɓeydu kalsiyom, maññesi walla bor |
 | Shivering | Émail oo ina usta famɗi no feewi e loope ɗee          | Ɓeydu K₂O e Na₂O                                   |
-| Ilugol    | Alumina ina famɗi no feewi, walla ina tekki           | Ɓeydu alumina; cuurel ɓurngel ɓuttude              |
-| Crawling  | Bisque ina jogii punndi, walla cuurel tekkungel fecci | Laaɓtin bisque oo; cuurel ɓurngel ɓuttude          |
-| Pinholes  | Buulol henndu ngol udditaaki                          | Dartagol e dow gulol ngol; cuurel ɓurngel ɓuttude  |
+| Ilugol    | Alumina ina famɗi no feewi, walla ina tekki           | Ɓeydu alumina; cuurel ɓurngel seewde               |
+| Crawling  | Bisque ina jogii punndi, walla cuurel tekkungel fecci | Laaɓtin bisque oo; cuurel ɓurngel seewde           |
+| Pinholes  | Buulol henndu ngol udditaaki                          | Dartagol e dow gulol ngol; cuurel ɓurngel seewde   |
 
-[Fottugol émail e ayibuuji](/guides/glazing-basics#fit-and-defects) ina faamnina heen gooto fof, e ƴeewndo ndiyam galaas ngam crazing. Woto huutoro kaake jogiiɗe crazing walla shivering ngam nguura walla njaraa.
+[Fottugol émail e ayibuuji](/guides/glazing-basics#fit-and-defects) ina faamnina heen gooto fof, e ƴeewndo ndiyam glaas ngam crazing. Woto huutoro kaake jogiiɗe crazing walla shivering ngam nguura walla njaram.
 
 ::food-limits
 

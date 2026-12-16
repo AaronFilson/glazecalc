@@ -1,7 +1,7 @@
 {
   "language": "zh-Hant",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-04",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:records:synthetic-grade-not-classified-as-hazardous-1rn9n05#475",

@@ -725,7 +725,7 @@
       "semi-matte": "halbmatt",
       "bright": "glänzend",
       "underfired": "zu schwach gebrannt",
-      "crazed": "Haarrisse"
+      "crazed": "haarrissig"
     },
     "at": "Diese Glasur, SiO₂ {silica} und Al₂O₃ {alumina} (Verhältnis {ratio}), liegt im Bereich „{region}“.",
     "inCrazed": "Sie liegt in dem Bereich, in dem Stulls Glasuren Haarrisse bekamen.",
@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Geben Sie eine Temperatur von {min} bis {max} an.",
     "rateProblem": "Geben Sie die Rate als ganze Zahl von Grad pro Stunde an.",
     "holdProblem": "Geben Sie die Haltezeit in ganzen Minuten an, bis zu einem Tag.",
-    "one": {
-      "orton": "Kegel {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "Kegel {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} bis {high}"
-    },
     "testedAt": "Getestet bei {cones}",
     "testedOne": "Ich habe sie bei {cone} testgebrannt",
     "statedUntested": "Angegeben {cone}; nicht als getestet angehakt",

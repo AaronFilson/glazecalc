@@ -225,7 +225,7 @@
     "clays": "Pastas cerámicas y barbotinas comerciales de todo el mundo: contracción, absorción de agua, rangos de cocción, dilatación térmica y fichas técnicas.",
     "clayInfo": "{name}: contracción, absorción de agua, rango de cocción y notas de la ficha técnica original en la biblioteca de arcillas estándar de Glazecalc.",
     "shrinkage": "Calculadora gratuita de contracción de arcilla para ceramistas: convierta medidas de crudo a cocido, dimensiones de torno y tapas con holgura.",
-    "vitrification": "Compruebe vitrificación y tazas que rezuman: absorción por hervido, contracción SHAB, porosidad y densidad ASTM C373 y densidad de barbotina.",
+    "vitrification": "Compruebe vitrificación y tazas que rezuman: absorción por hervido, contracción SHAB, porosidad y densidad ASTM C373 y densidad de la barbotina de colada.",
     "materialsCompare": "Compare materias primas cerámicas y arcillas lado a lado: contracción, absorción, plasticidad, granulometría, densidad, óxidos y pérdida al fuego.",
     "clayAndGlazeFit": "Guía clara sobre contracción de arcilla, vitrificación, tazas que rezuman, pruebas de cuarteado (BWIW e IWCT) y cocción de pastas oscuras.",
     "imageAlt": "El logotipo de Glazecalc y su título, química de esmaltes gratuita para ceramistas, junto a una foto de tríos de conos tras la cocción."
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Abrir y ajustar en la calculadora"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "cono {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "cono {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} a {high}"
+    }
   }
 }

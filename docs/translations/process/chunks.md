@@ -105,6 +105,25 @@ In each path, `<code>` is your language's code. Paths are under {REPO}.
   `:::orton` / `:::temperature` parts stay exactly; the switch settings (Low, Medium, High) are translated as the
   glossary says. Work through it section by section.
 
+## clay
+
+- `client/public/i18n/clay/en.json` → `client/public/i18n/clay/<code>.json` (355 messages): the clay pages and tools:
+  the standard clays' directory and each clay's page, the shrinkage and vitrification calculators, the potter's own
+  clays (`workspace`), a glaze tested on a clay (`recipeFit`), and the clay words the other pages share. Each group
+  shows in one kind of place: `sheet` heads the rows and columns of a maker's data sheet (keep them short; the
+  sheet's own figures and words beside them stay as printed, and are not in this file); `bodyClasses` are badges,
+  filter chips and select options, and one sits inside a clay's one-line summary (`summary`, "Maker · Stoneware ·
+  cone 5–6 · shrinkage 12%"), so each must read on its own and in that line; `forming`, `kinds`, `waterBases`,
+  `materialClasses`, `fitTests` and `fitResults` are select options (`fitResults` is a test's result: agree with
+  "result", the same form everywhere); the cone in `{cone}` and the temperatures come written already, in the
+  reader's scale. IWCT, BWIW and GBBT are the tests' names: keep them. The food-surface and dark-clay cautions
+  (`recipeFit.warn*`, `info.highIronWarning`, `info.missingCone6`) are safety text: translate them exactly.
+- `client/public/i18n/guides/clay-and-glaze-fit/en.md` → `client/public/i18n/guides/clay-and-glaze-fit/<code>.md`
+  (11 KB): "Clay bodies and glaze fit": shrinkage, vitrification and weeping mugs, crazing and shivering tests, dark
+  clays. Keep every `{#section-id}`, figure and unit, and the Markdown's structure, as the English has them.
+- Not in this part: the standard clays' own names, notes, colours and grog (`data/clays.ndjson`) stay in the language
+  each clay is sold in (ADR 32).
+
 ## additional files (all live languages)
 
 All live languages also translate these files (added alongside or since Round 14):

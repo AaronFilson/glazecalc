@@ -483,7 +483,7 @@
     "expansionRises": "這個釉的計算熱膨脹係數從 {was} 升到 {now}。",
     "expansionRisesProbably": "如果舊釉與您的坯土剛好勉強適配，這個釉很可能開片，有時幾週後才出現。",
     "expansionRisesMay": "如果舊釉與您的坯土剛好勉強適配，這個釉可能開片，有時幾週後才出現。",
-    "expansionRisesFix": "釉裂會削弱器物，不建議用於接觸食物的表面。把部分鈉和鉀換成膨脹較低的熔劑（硼、鋰、鎂或鈣），可以降低熱膨脹；有時也有人建議加二氧化矽，但各來源說法不一。",
+    "expansionRisesFix": "開片會削弱器物，不建議用於接觸食物的表面。把部分鈉和鉀換成膨脹較低的熔劑（硼、鋰、鎂或鈣），可以降低熱膨脹；有時也有人建議加二氧化矽，但各來源說法不一。",
     "expansionFalls": "這個釉的計算熱膨脹係數從 {was} 降到 {now}。稍微低一點通常更能防止開片。",
     "expansionFallsProbably": "低很多就很可能跳釉，從口緣和邊緣掉下鋒利的碎片。",
     "expansionFallsCan": "低很多就可能跳釉，從口緣和邊緣掉下鋒利的碎片。",
@@ -675,7 +675,7 @@
     "checksOnly": "這個限值組只檢查{oxides}。",
     "notApply": "{name}沒有適用於這種燒成（{band}）的數值，所以不做檢查：用另一種燒成的數值會造成誤導。",
     "topNote": "我們找到的已發表釉藥限值只到 Orton 10 號測溫錐，Glazecalc 讀取這些限值最遠只到 11 號，所以 12 號以上的燒成不會與限值比對。由您的試片決定。",
-    "guidance": "這些只是參考，不是合格與否的判定：超出範圍的釉可以沒有問題，在範圍內的釉仍可能龜裂、溶出或出問題。請試燒。",
+    "guidance": "這些只是參考，不是合格與否的判定：超出範圍的釉可以沒有問題，在範圍內的釉仍可能開片、溶出或出問題。請進行測試。",
     "source": "來源：",
     "saveFailed": "無法把您選擇的限值組儲存到您的帳戶，所以仍在使用之前的限值組。",
     "ownLimits": "這些建議使用 Glazecalc 自己的限值，而不是{name}。",
@@ -725,17 +725,17 @@
       "semi-matte": "半霧面",
       "bright": "亮面",
       "underfired": "欠燒",
-      "crazed": "龜裂"
+      "crazed": "開片"
     },
     "at": "這個釉的 SiO₂ 為 {silica}，Al₂O₃ 為 {alumina}（比值 {ratio}），位於{region}區域。",
-    "inCrazed": "這個釉位於 Stull 的釉出現龜裂的區域。",
+    "inCrazed": "這個釉位於 Stull 的釉出現開片的區域。",
     "offChart": "這個釉的 SiO₂ 為 {silica}，Al₂O₃ 為 {alumina}（比值 {ratio}），超出了圖表範圍。",
     "unclassified": "這個釉的 SiO₂ 為 {silica}，Al₂O₃ 為 {alumina}（比值 {ratio}），氧化鋁含量比 Stull 的任何區域都低，所以圖表無法說明其釉面會是什麼樣。",
     "noPoint": "沒有二氧化矽和氧化鋁，就沒有可繪製的點。",
     "keyPoint": "圓點：這個釉。",
     "keyBright": "點線：Stull 的釉最亮的位置。",
     "keyLimits": "虛線與陰影：{name}的二氧化矽和氧化鋁範圍。",
-    "keyCrazed": "斜線填色：這些釉出現龜裂的位置。",
+    "keyCrazed": "斜線填色：這些釉出現開片的位置。",
     "note": "這是參考，不是預測。R. T. Stull（Transactions of the American Ceramic Society，1912）把助熔劑固定為 0.3 K₂O 與 0.7 CaO，在約 Orton 11 號測溫錐燒成；其他助熔劑和燒成方式會移動這些區域，而只是因為欠燒才呈霧面的釉，也可能落在亮面區。區域依照 Glazy 的畫法。"
   },
   "slurry": {
@@ -1069,15 +1069,6 @@
     "temperatureProblem": "請填寫 {min} 到 {max} 之間的溫度。",
     "rateProblem": "請把速率填寫為每小時若干度的整數。",
     "holdProblem": "請把持溫時間填寫為整數分鐘，最多一天。",
-    "one": {
-      "orton": "Orton {cone} 號測溫錐",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "Orton {low}–{high} 號測溫錐",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} 至 {high}"
-    },
     "testedAt": "測試過的錐號：{cones}",
     "testedOne": "我已在{cone}試燒過",
     "statedUntested": "標註為{cone}；未勾選為測試過",
@@ -1133,7 +1124,7 @@
     "outside": "在標明的燒成範圍之外",
     "outsideChoice": "{place}（在標明的燒成範圍之外）",
     "summaryLabel": "在 {place} 燒出的結果",
-    "summaryPlaceholder": "表面、顏色、流釉、釉裂……",
+    "summaryPlaceholder": "表面、顏色、流釉、開片……",
     "noAtmosphere": "未註明氣氛",
     "placeLabel": "{title} 是在哪裡燒的",
     "notPlaced": "未歸入",

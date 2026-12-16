@@ -225,9 +225,9 @@
     "clays": "Marĩũmba ma biacara na slip kuuma kũrĩ athondeki thĩ yothe: kũnyiiha, kũnyua maaĩ, ũrugarĩ wa gũcina, WAK na ũhoro wa TDS.",
     "clayInfo": "{name}: kũnyiiha kwa TDS, kũnyua maaĩ, ũrugarĩ wa gũcina na mandĩko ma rĩũmba thĩinĩ wa kĩgĩna kĩa rĩũmba kĩa Glazecalc.",
     "shrinkage": "Kĩbatarĩkia gĩa tũhũ gĩa kũnyiiha kwa rĩũmba: garũra ithimi njĩgũ nginya njĩnu, thima ũnene wa kũũmba na ikunĩko.",
-    "vitrification": "Rora vitrification ya rĩũmba na ikombe iratũũra maaĩ: tara kũnyua maaĩ ma gũtherũkia, SHAB, ASTM C373 porosity, bulk density na slip SG.",
-    "materialsCompare": "Ringithania indo cia mũthingi cia rĩũmba na marĩũmba mĩena yerĩ: kũnyiiha, kũnyua maaĩ, plasticity, ũritũ, oxide na LOI.",
-    "clayAndGlazeFit": "Ũtongoria mũhũthũ wa kũnyiiha kwa rĩũmba, vitrification, ikombe iratũũra maaĩ, mageria ma BWIW/IWCT na gũcina rĩũmba irũ.",
+    "vitrification": "Rora vitrification ya rĩũmba na ikombe ihĩtũkagia maaĩ: tara kũnyua maaĩ ma gũtherũkia, kũnyiiha kwa SHAB, ASTM C373 porosity, bulk density na casting slip SG.",
+    "materialsCompare": "Ringithania indo cia mũthingi cia rĩũmba na marĩũmba mĩena yerĩ: kũnyiiha, kũnyua maaĩ, plasticity, ũnene wa tũcunjĩ, ũritũ, oxide na LOI.",
+    "clayAndGlazeFit": "Ũtongoria mũhũthũ wa kũnyiiha kwa rĩũmba, vitrification, ikombe ihĩtũkagia maaĩ, mageria ma BWIW/IWCT na gũcina rĩũmba irũ.",
     "imageAlt": "Rũũri rwa Glazecalc na kĩongo kĩayo, chemistry ya glaze ya tũhũ harĩ oombi, hakuhĩ na mbica ya ikundi cia cone iria cinĩtwo."
   },
   "notices": {
@@ -395,7 +395,7 @@
     "name": "{noun, select, additive {He kĩndũ gĩa kuongerera rĩĩtwa.} other {He kĩndũ rĩĩtwa.}}",
     "loi": "Andĩka LOI ta peresendi kuuma 0 nginya rungu rwa 100, ta {example}.",
     "molecularWeight": "Andĩka ũritũ wa molekiũli ta namba, ta {example}.",
-    "addOxide": "Ongerera o na haniini oxide ĩmwe: mĩthũũre, ũcoke ũhinyĩrĩrie Ongerera oxide mũtaratara-inĩ.",
+    "addOxide": "Ongerera oxide ĩmwe kana makĩria: mĩthũũre, ũcoke ũhinyĩrĩrie Ongerera oxide mũtaratara-inĩ.",
     "chooseOxide": "Thũũra oxide, ũcoke ũhinyĩrĩrie Ongerera oxide mũtaratara-inĩ.",
     "amount": "Andĩka gĩthimi, ta {example}.",
     "amountNumber": "Andĩka gĩthimi ta namba, ta {example}."
@@ -404,8 +404,8 @@
     "several": "{count, plural, one {Handũ # nĩharabatara} other {Kũndũ # nĩkũrabatara}} kũrorwo. Ha mbere: {first}",
     "emailMissing": "Andĩka email yaku.",
     "emailFormat": "Andĩka email ĩhaana ta name@example.com.",
-    "passwordMissing": "Thũũra kiugo gĩa thiri kĩrĩ na ndemwa o na haniini 8.",
-    "passwordShort": "Hũthĩra ndemwa o na haniini 8.",
+    "passwordMissing": "Thũũra kiugo gĩa thiri kĩrĩ na ndemwa 8 kana makĩria.",
+    "passwordShort": "Hũthĩra ndemwa 8 kana makĩria.",
     "passwordAgain": "Andĩka kiugo gĩa thiri rĩngĩ.",
     "passwordsDiffer": "Ciugo cia thiri cierĩ itiringaine."
   },
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Hingũra na ũrũngĩrĩrie thĩinĩ wa kĩbatarĩkia"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "cone {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "cone {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} nginya {high}"
+    }
   }
 }

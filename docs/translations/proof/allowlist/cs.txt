@@ -169,6 +169,7 @@ kilns
 klejt
 kolemanitu
 křemeno
+Kyanit
 kyanitu
 laharová
 laharu
@@ -290,6 +291,7 @@ sk
 šlikrech
 šlikrová
 šlikru
+šlikrů
 šlikry
 sodno
 Source
@@ -318,6 +320,7 @@ tavivech
 tavivům
 tchou
 temperature
+Terra
 theme
 ťi
 ťiang

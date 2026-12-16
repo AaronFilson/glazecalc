@@ -6,9 +6,9 @@
     "delete": "移到垃圾桶"
   },
   "bands": {
-    "low": "低溫（06–02）",
-    "mid": "中溫（5–6）",
-    "high": "高溫（9–10）"
+    "low": "低溫（Orton 06–02 號測溫錐）",
+    "mid": "中溫（Orton 5–6 號測溫錐）",
+    "high": "高溫（Orton 9–10 號測溫錐）"
   },
   "nav": {
     "shrinkage": "收縮率計算工具",
@@ -39,7 +39,79 @@
     "dryingShrinkage": "乾燥收縮率",
     "firingShrinkage": "燒成收縮率",
     "totalShrinkage": "總收縮率",
-    "absorption": "吸水率"
+    "absorption": "吸水率",
+    "firedAtCone": "燒成錐號",
+    "waterOfPlasticity": "可塑含水率",
+    "finer1um": "細於 1 µm 的顆粒",
+    "finer2um": "細於 2 µm 的顆粒",
+    "mesh": "粒徑",
+    "dryStrength": "乾坯強度",
+    "density": "固體密度",
+    "coneAt": "{cone}（{temperature}）",
+    "withUnit": "{label}（{unit}）"
+  },
+  "bodyClasses": {
+    "terraCotta": "赤陶或紅陶",
+    "whiteEarthenware": "白色陶器",
+    "stoneware": "炻器",
+    "porcelain": "瓷器",
+    "flameware": "直火耐熱器皿",
+    "sculptureOrRaku": "雕塑或樂燒坯土",
+    "paperClay": "紙漿土"
+  },
+  "forming": {
+    "throwing": "拉坯",
+    "handbuilding": "手工成形",
+    "casting": "注漿成形",
+    "pressing": "壓模成形",
+    "jiggering": "陽模或陰模旋坯成形",
+    "extruding": "擠出成形",
+    "sculpture": "雕塑"
+  },
+  "kinds": {
+    "clayBody": "坯體",
+    "slip": "泥漿",
+    "engobe": "化妝土",
+    "castingSlip": "注漿泥漿",
+    "terraSigillata": "精細泥漿（terra sigillata）"
+  },
+  "waterBases": {
+    "dry": "g / 100 g 乾土",
+    "wet": "占濕泥的 %"
+  },
+  "materialClasses": {
+    "ballClay": "球土",
+    "kaolin": "高嶺土",
+    "fireClay": "耐火黏土",
+    "stonewareClay": "炻器黏土",
+    "earthenwareClay": "陶器黏土或紅土",
+    "plasticizer": "皂土或其他增塑劑",
+    "feldspar": "長石",
+    "nephelineSyenite": "霞石正長岩",
+    "silica": "二氧化矽",
+    "talc": "滑石",
+    "wollastonite": "矽灰石",
+    "grog": "熟料或 Molochite",
+    "refractory": "藍晶石、葉蠟石或耐火材料",
+    "deflocculant": "解膠劑",
+    "flocculant": "絮凝劑",
+    "other": "其他"
+  },
+  "fitTests": {
+    "iwct": "300 °F 至冰水（IWCT）",
+    "bwiw": "沸水至冰水（BWIW）",
+    "pressure": "壓力鍋或高壓釜",
+    "gbbt": "坯釉彎曲試驗（GBBT）",
+    "other": "其他試驗"
+  },
+  "fitResults": {
+    "passed": "通過",
+    "crazed": "開片",
+    "shivered": "跳釉"
+  },
+  "summary": {
+    "shrinkage": "收縮率 {value}%",
+    "absorption": "吸水率 {value}%"
   },
   "materialSheet": {
     "heading": "物理性質（黏土 / 礦物技術資料表）",
@@ -89,7 +161,8 @@
     "compareBtn": "比較",
     "comparing": "比較中",
     "removeCompare": "從比較中移除「{name}」",
-    "catalogHeading": "依坯體分類瀏覽全部 {count} 種黏土"
+    "catalogHeading": "依坯體分類瀏覽全部 {count} 種黏土",
+    "otherClass": "其他"
   },
   "info": {
     "overviewHeading": "總覽",
@@ -175,7 +248,6 @@
     "lead": "透過 2 次秤重煮沸試驗、完整 ASTM C373 試條計算與注漿泥漿比重，檢查燒後坯體是否已達實用飲水器的玻化標準。",
     "boilHeading": "快速 2 次秤重煮沸試驗",
     "boilHelp": "先秤乾燥未施釉的燒後試片，煮沸 2 小時（或煮沸 1 小時後在水中冷卻），擦去表面水膜後再秤一次。",
-    "bodyClassLabel": "坯體分類",
     "dryWeight": "燒後乾重（g）",
     "boiledWeight": "煮沸 / 飽水重（g）",
     "soakedWeight": "飽水重（g）",
@@ -197,19 +269,16 @@
     "suspendedWeight": "水中重（g）",
     "bowMm": "彎曲（mm）",
     "sagMm": "下垂（mm）",
-    "dryingShrinkage": "乾燥收縮率",
-    "firingShrinkage": "燒成收縮率",
-    "totalShrinkage": "總收縮率",
     "porosity": "視氣孔率",
     "bulkDensity": "體積密度",
     "deformation": "變形",
     "slipHeading": "注漿泥漿比重",
     "slipHelp": "在目標注漿泥漿比重與每 100 g 乾土用水量之間互相換算。",
-    "targetSg": "目標泥漿比重",
+    "targetSg": "目標注漿泥漿比重",
     "solidsSg": "乾土固體比重",
     "waterPer100": "每 100 g 乾土用水量（g）",
     "waterNeeded": "約需水量",
-    "sgFromWater": "預估泥漿比重",
+    "sgFromWater": "預估注漿泥漿比重",
     "castingRange": "典型注漿泥漿比重範圍：{min}–{max}",
     "ctaText": "儲存這支試條，追蹤您的黏土在不同錐號與燒次下的玻化曲線。",
     "ctaButton": "將試條儲存到我的黏土",
@@ -231,7 +300,7 @@
     "reclaimEstimateNote": "加權估算僅供參考起點，工作室回收混合土務必製作收縮試條並進行煮沸試驗。",
     "useReclaimMix": "以此混合建立新黏土",
     "openBlends": "線性 / 三角座標配比",
-    "openImport": "貼上坯土 / 泥漿配方",
+    "openImport": "貼上坯體 / 泥漿配方",
     "myClays": "我的黏土（{count}）",
     "filterMyClays": "篩選我的黏土…",
     "noClaysYet": "尚未儲存任何黏土。請以名稱新增，或從標準黏土複製。",
@@ -290,7 +359,8 @@
     "saveFailed": "無法儲存這項黏土。",
     "trashed": "已將黏土移到垃圾桶。",
     "deleteFailed": "無法將這項黏土移到垃圾桶。",
-    "unsavedConfirm": "您對這項黏土有尚未儲存的變更。確定不儲存就離開嗎？"
+    "unsavedConfirm": "您對這項黏土有尚未儲存的變更。確定不儲存就離開嗎？",
+    "standardClay": "{name}（標準）"
   },
   "shared": {
     "kicker": "分享的坯體",
@@ -341,7 +411,7 @@
   "import": {
     "saveAsLabel": "將貼上的配方儲存為",
     "saveAsGlaze": "釉方",
-    "saveAsClay": "坯土 / 泥漿"
+    "saveAsClay": "坯體 / 泥漿"
   },
   "firing": {
     "claysHeading": "此次燒窯中的黏土與試條"

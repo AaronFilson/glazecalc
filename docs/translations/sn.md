@@ -578,3 +578,37 @@ never "nyika" (country). **Native check.**
   manual) without adding a `"Nhungamiro: "` prefix to guide titles (section 1).
 - Quotations from a source keep their figures exactly as the English writes them (for example "40° F").
 - The teaching guide's "cookie" is kiln furniture, not food.
+
+## Clay labels (2026-12)
+
+| English                                 | chiShona                                                 | Note                                                                                         |
+| --------------------------------------- | -------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| shrinkage; water absorption             | kudzikira; kunwa mvura                                   | As the clay file and the clay guide. Summary line: "kudzikira 12%", "kunwa mvura 1%".        |
+| fired at cone                           | yakapiswa pa cone                                        | Data-sheet heading, as recipeFit's "Pa cone".                                                |
+| water of plasticity                     | mvura yekupfava                                          | As the clay file's materialSheet.                                                            |
+| particle size                           | hukuru hwezvidimbu                                       | _zvidimbu_ (particles) as the clay guide. Native check.                                      |
+| finer than 1 µm                         | diki kupfuura 1 µm                                       | Data-sheet heading. Native check.                                                            |
+| dry strength                            | simba kana rakaoma                                       | Data-sheet heading. No source. Native check.                                                 |
+| density of the solids                   | density yezvinhu zvakaoma                                | As the clay file's "SG yedongo yakaoma" for the solids. Native check.                        |
+| terra cotta, red earthenware            | terra cotta; earthenware tsvuku                          | Class names in English, as the clay guide's table.                                           |
+| white earthenware                       | earthenware chena                                        | As the clay guide's table since 2026-12.                                                     |
+| flameware                               | flameware                                                | English kept, as the records.                                                                |
+| sculpture                               | sculpture                                                | English kept, as the records' _masculpture_.                                                 |
+| paper clay                              | paper clay                                               | English kept.                                                                                |
+| throwing                                | kuumba pavhiri                                           | As the clay guide and the clay file.                                                         |
+| handbuilding                            | kuumba nemaoko                                           | Native check.                                                                                |
+| slip casting                            | kudira slip                                              | As the clay file's _slip yekudira_. Native check.                                            |
+| pressing                                | kudzvanya                                                | Forming method. Extruded ware is _yakaextrudwa_ (the clay guide, the records). Native check. |
+| jiggering, jollying                     | jiggering; jollying                                      | English kept.                                                                                |
+| extruding                               | kuextrude                                                | As the records' _kuextrude_.                                                                 |
+| casting slip                            | slip yekudira                                            | As the clay file; the chemistry and records files too since 2026-12.                         |
+| terra sigillata                         | terra sigillata                                          | English kept.                                                                                |
+| fire clay                               | fire clay                                                | English kept, two words, in every file.                                                      |
+| stoneware clay; earthenware or red clay | dongo restoneware; dongo reearthenware kana dongo dzvuku | Material classes; _dzvuku_ as _dongo dema_ in the clay guide. Native check.                  |
+| plasticizer                             | plasticizer                                              | As the chemistry file and the records.                                                       |
+| grog, molochite                         | grog; molochite                                          | Grog as the clay file; Molochite a trade name.                                               |
+| kyanite, pyrophyllite                   | kyanite; pyrophyllite                                    | English kept, as the records.                                                                |
+| ice water; boiling water                | mvura yeaizi; mvura inofashaira                          | As the clay guide.                                                                           |
+| pressure cooker; autoclave              | pressure cooker; autoclave                               | English kept.                                                                                |
+| bend test                               | muedzo wekukombama                                       | _kukombama_ as the clay file's "Kukombama (mm)".                                             |
+| fit result: passed, crazed, shivered    | yakapasa; yakaita crazing; yakaita shivering             | The glaze is the subject, as recipeFit and the clay guide.                                   |

@@ -406,3 +406,6 @@ West
 флуорид
 Цинково
 Флуорит
+
+## Part D: clay labels, Tier 1 triage (checked valid)
+Екструдирање

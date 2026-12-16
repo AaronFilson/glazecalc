@@ -147,16 +147,16 @@ Every row is **`Native check`** / **`No source`** for studio ceramics unless not
 | barium, strontium                                 | ባርየም (BaO)፣ ስትሮንትየም (SrO)                               | Raw barium carbonate is toxic.          |
 | lead (PbO)                                        | ዓረር (lead, PbO)                                         | Attested `ዓረር`. Keep `(Pb)` clear.      |
 | iron, copper, cobalt, chrome, manganese           | ሓጺን (iron)፣ ነሓስ (copper)፣ ኮባልት፣ ክሮምየም፣ ማንጋኒዝ            | Attested `ሓጺን` (iron), `ነሓስ` (copper).  |
-| feldspar **show English**                         | ፌልድስፓር                                                  | Loan. No source.                        |
-| nepheline syenite **show English**                | ኔፈሊን ሳየናይት                                              | Loan. No source.                        |
+| feldspar **show English**                         | ፌልድስፓር                                                  | Loan. Not ፈልድስፓር.                       |
+| nepheline syenite **show English**                | ኔፈሊን ሳየናይት                                              | Loan. Not ነፈሊን.                         |
 | kaolin **show English**                           | ካኦሊን (ጻዕዳ ካይላ)                                          | Loan + gloss. No source.                |
-| ball clay **show English**                        | ቦል ክለይ (ball clay)                                      | Loan. No source.                        |
+| ball clay **show English**                        | ቦል ክለይ (ball clay)                                      | Loan; china clay ቻይና ክለይ. Not ክሌይ.      |
 | bentonite, dolomite, talc, wollastonite           | ቤንቶናይት፣ ዶሎማይት፣ ታልክ፣ ዎላስቶናይት                             | Loans. No source.                       |
 | whiting **show English**                          | ዋይቲንግ (ካልሲየም ካርቦኔት)                                     | No source, Native check.                |
 | flint **show English**, quartz                    | ፍሊንት (flint)፣ ኳርትዝ (quartz)                             | No source, Native check.                |
 | frit **show English**                             | ፍሪት (frit)                                              | Loan. No source.                        |
 | wood ash, rice-straw ash, bone ash                | ናይ ዕንጨይቲ ሓሙዅሽቲ፣ ናይ ሓሰር ሩዝ ሓሙዅሽቲ፣ ናይ ዓጽሚ ሓሙዅሽቲ           | Attested `ሓሙዅሽቲ` (ash), `ዕንጨይቲ`, `ዓጽሚ`. |
-| colorant **show English**, stain **show English** | መሕበሪ (colorant)፣ ስቴይን (stain)                           | Never `ርስሓት` for stain. Native check.   |
+| colorant **show English**, stain **show English** | ሕብሪ ወሃቢ (colorant)፣ ስቴይን (stain)                        | Never `ርስሓት` for stain. Native check.   |
 | opacifier, zircon, suspender, calcined            | ኦፓሲፋየር፣ ዚርኮን፣ መንጠልጠሊ (suspender)፣ ቅድሚኡ ዝተቓጸለ (calcined) | No source, Native check.                |
 
 ### 2.3 Clay, ware, and firing stages
@@ -166,9 +166,9 @@ Every row is **`Native check`** / **`No source`** for studio ceramics unless not
 | clay body (body) **show English** | ናይ ካይላ ኣካል (clay body)                           | Attested `ካይላ`. Never human body.    |
 | ware (pot, piece)                 | ኣቕሑ ካይላ፣ ኣቕሓ                                     | Distinct from `ጥረ ነገራት` (materials). |
 | functional ware                   | ንምግብን መስተን ዝውዕሉ ኣቕሑ ካይላ                          | Native check.                        |
-| earthenware **show English**      | ኣርዝንዌር (earthenware)                             | Loan. No source.                     |
+| earthenware **show English**      | ኣርዝንዌር (earthenware)                             | Loan. Never ዝቅታይ መሬት.                |
 | stoneware **show English**        | ስቶንዌር (stoneware)                                | Loan. No source.                     |
-| porcelain                         | ፖርሲሊን                                            | Loan.                                |
+| porcelain                         | ፖርሲሊን                                            | Loan. Not ፖርሰለይን.                    |
 | vitreous, porous                  | ብርጭቆኣዊ (vitreous)፣ ነዃላት ዘለዎ (porous)             | Native check.                        |
 | greenware **show English**        | ዘይተቓጸለ ካይላ (greenware)                           | Not green colour. Native check.      |
 | leather-hard, bone dry            | ብዙሕ ዘይነቐጸ (leather-hard)፣ ፈጺሙ ዝነቐጸ (bone dry)    | Native check.                        |
@@ -210,16 +210,16 @@ Every row is **`Native check`** / **`No source`** for studio ceramics unless not
 
 ### 2.6 Making and applying glaze
 
-| English                                                                                              | Tigrinya (`ti`)                                                                      | Notes                               |
-| ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | ----------------------------------- |
-| batch, batch recipe                                                                                  | ባች (batch)፣ ናይ ባች ኣዘገጃጀት                                                             | Native check.                       |
-| scale, tare                                                                                          | ሚዛን፣ ዜሮ ምግባር (tare)                                                                  | Attested `ሚዛን`.                     |
-| slurry **show English**, slake                                                                       | ስላሪ (ዝተሓወሰ ግለይዝ)፣ ኣብ ማይ ምርሓስ (slake)                                                 | No source, Native check.            |
-| sieve, mesh                                                                                          | መንፊት (sieve)፣ ሜሽ (mesh)                                                              | Attested `መንፊት`.                    |
-| specific gravity (SG) **show English**, °Bé                                                          | ፍሉይ ጽቕጥነት (SG)፣ ዲግሪ ቦመ (°Bé)                                                         | Keep `SG`. No source, Native check. |
-| thixotropy **show English**, flocculant **show English**, deflocculant **show English**              | ቲክሶትሮፒ፣ ፍሎኩላንት (flocculant)፣ ዲፍሎኩላንት (deflocculant)                                  | No source, Native check.            |
-| dipping, pouring, brushing, spraying                                                                 | ምጥላቕ (dipping)፣ ምፍሳስ (pouring)፣ ብብሩሽ ምልካይ፣ ምንጻግ (spraying)                           | Native check.                       |
-| wax resist **show English**, test tile **show English**, line blend **show English**, triaxial blend | ስምዒ መከላኸሊ (wax resist)፣ ናይ ፈተና ካይላ (test tile)፣ መስመራዊ ሕውስዋስ (line blend)፣ ስሉሳዊ ሕውስዋስ | Native check.                       |
+| English                                                                                              | Tigrinya (`ti`)                                                                      | Notes                                        |
+| ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | -------------------------------------------- |
+| batch, batch recipe                                                                                  | ባች (batch)፣ ናይ ባች ኣዘገጃጀት                                                             | Native check.                                |
+| scale, tare                                                                                          | ሚዛን፣ ዜሮ ምግባር (tare)                                                                  | Attested `ሚዛን`.                              |
+| slurry **show English**, slake                                                                       | ስላሪ (ዝተሓወሰ ግለይዝ)፣ ኣብ ማይ ምርሓስ (slake)                                                 | No source, Native check.                     |
+| sieve, mesh                                                                                          | መንፊት (sieve)፣ ሜሽ (mesh)                                                              | Attested `መንፊት`.                             |
+| specific gravity (SG) **show English**, °Bé                                                          | ፍሉይ ጽቕጥነት (SG)፣ ዲግሪ ቦመ (°Bé)                                                         | Keep `SG`. No source, Native check.          |
+| thixotropy **show English**, flocculant **show English**, deflocculant **show English**              | ቲክሶትሮፒ፣ ፍሎኩላንት (flocculant)፣ ዲፍሎኩላንት (deflocculant)                                  | Not መርግኢ (stabilizer) or መፍለዪ. Native check. |
+| dipping, pouring, brushing, spraying                                                                 | ምጥላቕ (dipping)፣ ምፍሳስ (pouring)፣ ብብሩሽ ምልካይ፣ ምንጻግ (spraying)                           | Native check.                                |
+| wax resist **show English**, test tile **show English**, line blend **show English**, triaxial blend | ስምዒ መከላኸሊ (wax resist)፣ ናይ ፈተና ካይላ (test tile)፣ መስመራዊ ሕውስዋስ (line blend)፣ ስሉሳዊ ሕውስዋስ | Native check.                                |
 
 ### 2.7 Health and safety
 
@@ -255,3 +255,30 @@ Every row is **`Native check`** / **`No source`** for studio ceramics unless not
 ## 3. Never translated
 
 Oxide and material formulas (`SiO₂`, `Al₂O₃`, `B₂O₃`, `PbO`, `BaCO₃`, `R₂O`, `RO`), cone numbers (`022` to `42`), mesh numbers (`80`, `325 mesh`), unit symbols (`°C`, `°F`, `°Bé`, `g`, `kg`, `mg`, `µg`, `mL`, `ml`, `L`, `lb`, `oz`, `%`, `ppm`, `mg/m³`, `kWh`), codes and standards (`N95`, `P100`, `FFP2`, `FFP3`, `P2`, `P3`, `EN 149`, `EN 140`, `AS/NZS 1716`, `HEPA`, `Class M`, `ASTM C738`, `ASTM D-4236`, `ISO 6486`, `84/500/EEC`, `(EU) 2017/2398`, `H350`, `H360FD`, `GHS08`), trade names (`Ferro 3134`, `Custer Spar`, `Gerstley Borate`, `Orton`, `Seger`, `Skutt`, `Dawson`, `Glazecalc`), placeholders (`{name}`, `{count}`), tags (`<settings>`, `<en>`), guide marks (`{{SG 1.45}}`, `{{2232 °F; 1222 °C}}`, `:::orton`, `::poison-lines`), and the jar-label literals `"lead-free"` and `"leadless"` in `safe-mixing/ti.md`.
+
+## Clay labels (2026-12)
+
+| English                                         | ትግርኛ                           | Note                                                                                              |
+| ----------------------------------------------- | ------------------------------ | ------------------------------------------------------------------------------------------------- |
+| terra cotta, red earthenware, white earthenware | ቴራ ኮታ; ቀይሕ ኣርዝንዌር; ጻዕዳ ኣርዝንዌር  | Body classes, as the clay guide's table. Native check.                                            |
+| flameware                                       | ተጻዋሪ-ሃልሃልታ ኣቕሑ                 | Body class, as records/ti.json; no English gloss, as it shows as a badge. Native check.           |
+| sculpture, raku                                 | ቅርጻቅርጺ; ራኩ                     | As records/ti.json.                                                                               |
+| paper clay                                      | ናይ ወረቐት ካይላ                    | Body class. No source.                                                                            |
+| throwing, handbuilding                          | ብመንኮርኮር ምስራሕ; ብኢድ ምስራሕ         | Forming methods; throwing as the clay guide. Native check.                                        |
+| slip casting, casting slip                      | ስሊፕ ብምፍሳስ ምስራሕ; ካስቲንግ ስሊፕ      | ብምፍሳስ (cast) as the clay guide; casting slip as the clay file.                                    |
+| pressing                                        | ብምጽቃጥ ምስራሕ                     | Forming method. No source.                                                                        |
+| jiggering, jollying                             | Jiggering; jollying            | Kept in Latin.                                                                                    |
+| extruding                                       | ብምድፋእ ምስራሕ                     | ምድፋእ as records/ti.json and the clay guide (ብምድፋእ). No gloss: it shows as a badge. Native check.  |
+| terra sigillata                                 | ቴራ ሲጊላታ                        | The Latin name in Ethiopic letters, without a gloss (it shows in the list of the potter's clays). |
+| fire clay                                       | ፋየር ክለይ (fire clay)            | Spelled as ball clay's ክለይ, in records too.                                                       |
+| stoneware clay, earthenware clay, red clay      | ካይላ ስቶንዌር; ካይላ ኣርዝንዌር; ቀይሕ ካይላ | Material classes. Native check.                                                                   |
+| plasticizer                                     | መፕላስቲኪ                         | As records/ti.json. Native check.                                                                 |
+| grog, molochite                                 | ግሮግ; molochite                 | Grog as `fields.grog`; molochite is a trade name.                                                 |
+| kyanite, pyrophyllite, refractory               | ካያናይት; ፓይሮፊላይት; ተጻዋሪ ሙቐት ነገር   | As records/ti.json ("ተጻወርቲ ሙቐት ኣካላት").                                                            |
+| particle size, finer than 1 µm                  | ዓቐን ቅንጣብ; ካብ 1 µm ዝረቐቑ ቅንጣባት   | As records/ti.json.                                                                               |
+| dry strength                                    | ጽንዓት ንቑጽ                       | ንቑጽ (dry) as the clay file and records. Native check.                                             |
+| density of the solids                           | ጽቕጥነት ቅንጣባት                    | Data-sheet heading (g/cm³); ጽቕጥነት as "Bulk density". Native check.                                |
+| boiling water, ice water                        | ዝፈልሕ ማይ; ማይ በረድ                | Fit tests, as the clay guide. IWCT, BWIW, GBBT kept.                                              |
+| pressure cooker, autoclave                      | ድስቲ ጸቕጢ; ኣውቶክሌቭ                | Autoclave as the clay guide. No source.                                                           |
+| glaze-body bend test (GBBT)                     | ፈተና ምጥዋይ ግለይዝን ኣካልን (GBBT)     | ምጥዋይ as the clay file's Bow.                                                                      |
+| fit result: passed, crazed, shivered            | ሓሊፉ; ደቀቕቲ ነቓዓት ኣውጺኡ; ተቐርፊፉ     | As the clay guide and the clay file's notes.                                                      |

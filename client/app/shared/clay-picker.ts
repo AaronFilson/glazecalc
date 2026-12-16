@@ -6,7 +6,8 @@ import { BODY_CLASSES, claySoldIn } from '../../../lib/body';
 import type { BodyClass } from '../../../lib/body';
 import { LocaleService } from '../core/locale.service';
 import type { Clay } from '../core/models';
-import { clayConeBand, clayFiringLabel, sheetAbsorption, sheetTotalShrinkage } from '../pages/clays/standard-clays';
+import { absorptionText, bodyClassLabel, clayFiringText, readerOf, shrinkageText } from '../i18n/clay-labels';
+import { clayConeBand, sheetAbsorption, sheetTotalShrinkage } from '../pages/clays/standard-clays';
 
 const DEFAULT_CAP = 30;
 const CONE_BANDS = ['low', 'mid', 'high'] as const;
@@ -102,7 +103,7 @@ function searchHaystack(clay: Clay): string {
             [attr.aria-pressed]="bodyClassFilter() === cls.value"
             (click)="bodyClassFilter.set(bodyClassFilter() === cls.value ? '' : cls.value); showAll.set(false)"
           >
-            {{ cls.label }}
+            {{ classLabel(cls.value) }}
           </button>
         }
       </div>
@@ -159,10 +160,10 @@ function searchHaystack(clay: Clay): string {
                         <span> · {{ f }}</span>
                       }
                       @if (shrinkOf(clay) !== null) {
-                        <span> · {{ shrinkOf(clay) }}%</span>
+                        <span> · {{ shrinkageText(shrinkOf(clay)!) }}</span>
                       }
                       @if (absOf(clay) !== null) {
-                        <span> · {{ absOf(clay) }}% abs</span>
+                        <span> · {{ absorptionText(absOf(clay)!) }}</span>
                       }
                     </span>
                   </button>
@@ -303,9 +304,12 @@ export class GcClayPicker {
   protected readonly regionFilter = signal('');
   protected readonly showAll = signal(false);
 
-  protected readonly firingLabel = clayFiringLabel;
+  protected readonly firingLabel = (clay: Clay): string => clayFiringText(clay, readerOf(this.locale));
   protected readonly shrinkOf = sheetTotalShrinkage;
   protected readonly absOf = sheetAbsorption;
+  protected readonly classLabel = bodyClassLabel;
+  protected readonly shrinkageText = shrinkageText;
+  protected readonly absorptionText = absorptionText;
 
   protected readonly activeRegion = computed(() =>
     (this.preferredRegion() || this.locale.region() || '').toUpperCase()

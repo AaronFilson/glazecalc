@@ -20,15 +20,15 @@ Mũbango wandĩkaga indo cia kĩmerera, ta feldspar, whiting na kaolin. Kiln-in�
 
 ## Rĩũmba, mĩhako na macino merĩ {#clay-and-firings}
 
-### Mĩrĩ ya rĩũmba
+### Marĩũmba ma nyũngũ
 
-**Mwĩrĩ wa rĩũmba** {{en: clay body}} nĩ rĩũmba rũrĩa nyũngũ ĩthondeketwo naruo. Harĩ mĩthemba ĩtatũ mĩnene.
+**Rĩũmba rĩa nyũngũ** {{en: clay body}} nĩ rĩũmba rĩrĩa nyũngũ ĩthondeketwo narĩo. Harĩ mĩthemba ĩtatũ mĩnene.
 
-- **Earthenware**: mwĩrĩ wa low-fire, ta cone 06–02, ũrĩa ũtonyagwo nĩ maĩ harĩ cones cia thĩ na ũgatuĩka mũtumanu makĩria rĩrĩa wacinwo ũrugarĩ mũnene makĩria. Kaingĩ nĩ mũtune kana wa gĩtĩĩri, ũbataraga glaze nĩguo ũnyite maĩ.
-- **Stoneware**: mwĩrĩ wa mid- nginya high-fire, ta cone 5–10, ũrĩa ũtuĩkaga wa gĩcicio kana hakuhĩ o ũguo.
-- **Porcelain**: mwĩrĩ mwerũ ũrĩ na kaolin nyingĩ, kaingĩ ũhĩtũkagwo nĩ ũtheri hanini. Porcelain nyingĩ nĩ ya high fire, no nĩ harĩ porcelain cia cone 6 o na cio.
+- **Earthenware**: rĩũmba rĩa low-fire, ta cone 06–02, rĩrĩa rĩtonyagwo nĩ maĩ harĩ cones cia thĩ na rĩgatuĩka rĩtumanu makĩria rĩrĩa rĩacinwo ũrugarĩ mũnene makĩria. Kaingĩ nĩ rĩtune kana rĩa gĩtĩĩri, rĩbataraga glaze nĩguo rĩnyite maĩ.
+- **Stoneware**: rĩũmba rĩa mid- nginya high-fire, ta cone 5–10, rĩrĩa rĩtuĩkaga rĩa gĩcicio kana hakuhĩ o ũguo.
+- **Porcelain**: rĩũmba rwerũ rĩrĩ na kaolin nyingĩ, kaingĩ rĩhĩtũkagwo nĩ ũtheri hanini. Porcelain nyingĩ nĩ ya high fire, no nĩ harĩ porcelain cia cone 6 o na cio.
 
-**Vitreous** kiugaga ya gĩcicio na ĩtatonyagwo nĩ maĩ; **vitrification** nĩ mwĩrĩ gũtuĩka o ũguo rĩrĩa ũracinwo. Ombi a nyũngũ a UK kaingĩ matuaga mũhaka kũringana na ũrugarĩ handũ haguo: stoneware ĩcinagwo igũrũ rĩa {{2192 °F; 1200 °C}}, earthenware thĩ yaguo. Mid fire, cone 5–6, ĩgwaga mwena ũmwe kana ũrĩa ũngĩ wa mũhaka ũcio.
+**Vitreous** kiugaga ya gĩcicio na ĩtatonyagwo nĩ maĩ; **vitrification** nĩ rĩũmba gũtuĩka o ũguo rĩrĩa rĩracinwo. Ombi a nyũngũ a UK kaingĩ matuaga mũhaka kũringana na ũrugarĩ handũ haguo: stoneware ĩcinagwo igũrũ rĩa {{2192 °F; 1200 °C}}, earthenware thĩ yaguo. Mid fire, cone 5–6, ĩgwaga mwena ũmwe kana ũrĩa ũngĩ wa mũhaka ũcio.
 
 ### Mĩhako na kũũma
 
@@ -137,7 +137,7 @@ R. T. Stull athondekire kabandi kau kuuma igerio-inĩ iria aacabire mwaka-inĩ w
 
 Glaze yaku hihi nĩ ngũrani. Boron, fluxes iria ingĩ na cones cia thĩ makĩria ciothe ithingithagia icunjĩ icio. Mwaka-inĩ wa 2025 riboti ya Ceramics Monthly yageririe glaze ya cone 6 ĩhungũkĩtio na borates na ĩrĩ na iron nyingĩ. Kabandi kaamĩigire ta ĩrĩ na crazing, matte na ĩtacinĩtwo wega. Kũna yarĩ ĩhungũkĩte biũ, satin na ndĩarĩ na crazing. Andĩki moigire glaze irĩ na borates iticoragwo wega kabandi-inĩ kau. Kwoguo hũthĩra icunjĩ icio ta ũtaaro, no ti kũratha kũna.
 
-Gĩcunjĩ gĩa **crazed** nĩ harĩa igerio cia Stull mwene ciagĩire na crazing, rĩũmba-inĩ rĩake. Gĩtikwĩraga ũrĩa glaze yaku ĩigananaga na mwĩrĩ waku wa rĩũmba. Crazing yĩhocetie gũtambũrũka kwa ũrugarĩ kwa glaze na rĩũmba cierĩ. Namba ya gũtambũrũka ya Glazecalc nĩ ĩgũteithagia kũringithania glaze, na kĩgerio kĩa ma nĩkĩo gĩtuaga: kĩgerio kĩa maĩ ma mbarafu thĩinĩ wa [Kũigana kwa glaze na mathĩna](/guides/glazing-basics#fit-and-defects).
+Gĩcunjĩ gĩa **crazed** nĩ harĩa igerio cia Stull mwene ciagĩire na crazing, rĩũmba-inĩ rĩake. Gĩtikwĩraga ũrĩa glaze yaku ĩigananaga na rĩũmba rĩaku rĩa nyũngũ. Crazing yĩhocetie gũtambũrũka kwa ũrugarĩ kwa glaze na rĩũmba cierĩ. Namba ya gũtambũrũka ya Glazecalc nĩ ĩgũteithagia kũringithania glaze, na kĩgerio kĩa ma nĩkĩo gĩtuaga: kĩgerio kĩa maaĩ ma barafu thĩinĩ wa [Kũigana kwa glaze na mathĩna](/guides/glazing-basics#fit-and-defects).
 
 **Mĩbango ya mũhaka** {{en: limit formulas}} nĩ kĩndũ kĩngĩ kĩa kĩũria o kĩu: mĩtaratara ya silica, alumina na fluxes kũrĩ glaze irũmĩte harĩ cone. [Ũgitĩri wa irio](/guides/glazing-basics#food-safety) nĩ ĩcitaaragĩria, na kĩrĩa gĩtũmaga itionanie kĩndũ cio nyene.
 
@@ -224,11 +224,11 @@ Rĩũmba na glaze cierĩ nĩ inenehaga rĩrĩa ciahiũha na ikanyiha rĩrĩa cia
 
 ### Crazing na shivering
 
-**Crazing** nĩ mũtaratara wa tũmĩatũka tũceke. Gũtambũrũka kwa glaze nĩ kũnene gũkĩra kwa mwĩrĩ, kwoguo rĩrĩa ĩrahorera ĩnyihaga makĩria, ĩkaguucio na ĩgatũrĩka, kaingĩ tondũ wa sodium na potassium (Na₂O, K₂O) nyingĩ mũno. O na no yoneke thutha-inĩ, ĩkĩhũthĩrwo, thutha wa kũhorerio gwa o rĩmwe gũcokerio ta kũhutia indo hehu cia maĩ. Rĩrĩa yendekaga, ta thĩinĩ wa raku, ĩtagwo **crackle**. Digitalfire yugaga "95% ya mahinda kĩhonia nĩ gũthondeka gũtambũrũka kwa ũrugarĩ kwa glaze"; kũhoria kahora gũtindĩkaga crazing tu. Kĩgerio kyayo: hiũhia nyũngũ nginya ta {{300 °F; 149 °C}}, ĩtoonyie maĩ-inĩ ma mbarafu, na ũhũũre karamu ka felt igũrũ rĩayo wonanie tũmĩatũka.
+**Crazing** nĩ mũtaratara wa tũmĩatũka tũceke. Gũtambũrũka kwa glaze nĩ kũnene gũkĩra kwa rĩũmba, kwoguo rĩrĩa ĩrahorera ĩnyihaga makĩria, ĩkaguucio na ĩgatũrĩka, kaingĩ tondũ wa sodium na potassium (Na₂O, K₂O) nyingĩ mũno. O na no yoneke thutha-inĩ, ĩkĩhũthĩrwo, thutha wa kũhorerio gwa o rĩmwe gũcokerio ta kũhutia indo hehu cia maĩ. Rĩrĩa yendekaga, ta thĩinĩ wa raku, ĩtagwo **crackle**. Digitalfire yugaga "95% ya mahinda kĩhonia nĩ gũthondeka gũtambũrũka kwa ũrugarĩ kwa glaze"; kũhoria kahora gũtindĩkaga crazing tu. Kĩgerio kyayo: hiũhia nyũngũ nginya ta {{300 °F; 149 °C}}, ĩtoonyie maaĩ-inĩ ma barafu, na ũhũũre karamu ka felt igũrũ rĩayo wonanie tũmĩatũka.
 
-Mohoro nĩ matiganĩte igũrũ rĩa kĩhonia kĩa mbere. Glazy ĩtaaraga kuongera silica kana alumina; Digitalfire ĩcokagia atĩ silica ya kuongerera "ĩhũthagia KNaO (sodium na potassium) tu"; Linda Bloomfield ongeraga boron kana agatinia feldspar, kĩndũ kĩmwe o ihinda. Ũtaaro witũ: [kĩgera-inĩ gĩa kũgũra mũbango](/recipe), garũra sodium na potassium imwe na fluxes cia gũtambũrũka gwa thĩ makĩria (boron, lithium, magnesium, calcium), rora ũgarũrũku na **Ringithania**, na ũtuĩrie na kĩgerio kĩa maĩ ma mbarafu.
+Mohoro nĩ matiganĩte igũrũ rĩa kĩhonia kĩa mbere. Glazy ĩtaaraga kuongera silica kana alumina; Digitalfire ĩcokagia atĩ silica ya kuongerera "ĩhũthagia KNaO (sodium na potassium) tu"; Linda Bloomfield ongeraga boron kana agatinia feldspar, kĩndũ kĩmwe o ihinda. Ũtaaro witũ: thĩinĩ wa [kĩbatarĩkia kĩa recipe](/recipe), garũra sodium na potassium imwe na fluxes cia gũtambũrũka gwa thĩ makĩria (boron, lithium, magnesium, calcium), rora ũgarũrũku na **Ringithania**, na ũtuĩrie na kĩgerio kĩa maaĩ ma barafu.
 
-**Shivering** nĩ mũgarũ waguo: gũtambũrũka kwa glaze nĩ gwa thĩ mũno gũkĩra kwa mwĩrĩ, kwoguo ĩkahihwo makĩria na ĩkahũũrũka mĩtĩ-inĩ na mĩrĩgĩ-inĩ. Digitalfire nĩ ĩkaanagia atĩ tũcunjĩ tũu no tũkorwo tũgĩ ta rĩwembe na no tũmerio, na Glazy ĩtaga shivering "o na ĩrĩ na ũgwati makĩria gũkĩra crazing nyũngũ-inĩ cia wĩra". Kĩhonia nĩ glaze ya gũtambũrũka kwa igũrũ makĩria kana mwĩrĩ wa gũtambũrũka gwa thĩ makĩria.
+**Shivering** nĩ mũgarũ waguo: gũtambũrũka kwa glaze nĩ gwa thĩ mũno gũkĩra kwa rĩũmba, kwoguo ĩkahihwo makĩria na ĩkahũũrũka mĩtĩ-inĩ na mĩrĩgĩ-inĩ. Digitalfire nĩ ĩkaanagia atĩ tũcunjĩ tũu no tũkorwo tũgĩ ta rĩwembe na no tũmerio, na Glazy ĩtaga shivering "o na ĩrĩ na ũgwati makĩria gũkĩra crazing nyũngũ-inĩ cia wĩra". Kĩhonia nĩ glaze ya gũtambũrũka kwa igũrũ makĩria kana rĩũmba rĩa gũtambũrũka gwa thĩ makĩria.
 
 > [!WARNING]
 > Ndũkahũthĩre indo irĩ na crazing kana shivering kũrĩ irio kana kũnyua. Mohoro nĩ makararanagia kana nyũngũ irĩ na crazing no ithambike wega (kĩmwe kiugaga mashini ya gũthambia thani nĩ ĩrũtaga wĩra; kĩngĩ gĩgeta nyũngũ cia wĩra irĩ na crazing thũku), kwoguo tuoyaga mwena wa kwĩmenyerera.
@@ -247,7 +247,7 @@ Label: Common glaze defects
 | Thĩna      | Ũrĩa ũroneka                                                 | Itũmi cia o mũthenya                                                                                                                                                        | Ihonia cia mbere                                                                                      |
 | ---------- | ------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
 | Crawling   | Glaze ĩcokaga thutha ĩgatuĩka tũbũrũ, ĩgatiga rĩũmba rũtheri | Bisque ĩrĩ na rũkũngũ kana maguta; rũbũra rũritũ rũrĩ na rĩũmba rũingĩ rũrĩa rwatũrĩkire rũkiuma; zinc, zircon kana tin                                                     | Theria bisque; haka rũbũra rũceke; cina rĩũmba rĩmwe mbere (calcine); ongera kĩnyitithania ta CMC gum |
-| Pinholing  | Tũrima tũnini kana tũirima                                   | Gasi kuuma mwĩrĩ-inĩ kana glaze-inĩ ĩrĩa ĩtahonire igũrũ; glaze ĩtacinĩtwo wega kana nditũ                                                                                  | Ikara ũrugarĩ-inĩ wa igũrũ ta nuthu ithaa; haka rũbũra rũceke; zinc kana rutile nini                  |
+| Pinholing  | Tũrima tũnini kana tũirima                                   | Gasi kuuma rĩũmba-inĩ kana glaze-inĩ ĩrĩa ĩtahonire igũrũ; glaze ĩtacinĩtwo wega kana nditũ                                                                                 | Ikara ũrugarĩ-inĩ wa igũrũ ta nuthu ithaa; haka rũbũra rũceke; zinc kana rutile nini                  |
 | Blistering | Marima marĩ na mĩtĩ mĩũgĩ                                    | Kaingĩ gũcina makĩria; mĩhako mĩritũ mũno; fluxes itũũrũkaga igũrũ rĩa ta {{2192 °F; 1200 °C}}                                                                              | Cina thĩ makĩria; haka rũbũra rũceke. Mĩtĩ mĩũgĩ ĩtumaga nyũngũ cia wĩra itigakorwo na ũgitĩri        |
 | Running    | Glaze ĩthereraga igũrũ rĩa kũbũri                            | Alumina nini mũno; nditũ mũno, ta harĩa gũitĩrĩria gũcemanagia; iron nyingĩ                                                                                                 | Haka rũbũra rũceke; ongera alumina; iga glaze igũrũ wega wa kũgũrũ                                    |
 | Dunting    | Mĩatũka nyũngũ-inĩ kuuma kũhorera kana kũhiũha               | Kũhorera gwa na ihenya kũgerera kũgarũrũka kwa quartz, {{1063 °F; 573 °C}}, kana kũgarũrũka kwa cristobalite, ta {{428 °F; 220 °C}}; thingo itigananĩte; kũaga kũigana wega | Cina kahora kũgerera cierĩ, kwambata na gũikũrũka; thingo cia ũritũ ũmwe                              |
@@ -283,7 +283,7 @@ FDA yugaga ibũthũ cia kũgeria mũciĩ no cionanie lead ĩngĩguucio, no ũtu�
 
 Mũtu wa glaze ũtukanĩtio na maĩ nĩ **slurry**. **Specific gravity** (**SG**) yayo nĩ ũritũ wayo ũringithanĩtio na ũnene o ũcio wa maĩ, marĩa marĩ na SG ya 1.0: o ũrĩa ĩrĩ igũrũ, noguo mũtu ũrĩ mũingĩ ndoo-inĩ. Glazy ĩtaga 1.4–1.5 "kĩambĩrĩria kĩega kũrĩ glaze nyingĩ". Nĩguo ũmĩthime, thima 100 mL biũ ya slurry (Glazy ĩtaaraga sindano) na ũgayanie na 100: 145 g kiugaga SG 1.45. Hydrometers itiehokekaga glaze-inĩ igwatĩtio, na maĩ nĩ matuĩkaga rũhuho, kwoguo rora rĩngĩ mbere ya kũhaka glaze.
 
-Mĩoroto nĩ ĩtiganĩte kũringana na kĩhumo. Digitalfire ĩigaga glaze cia gũtoonyia harĩ 1.40–1.50 na glaze cia nduka cia kũhaka na mũcora harĩ 1.25–1.55, rĩrĩa Potclays ĩheanaga 1.71–1.81 kũrĩ kũhaka na mũcora na 1.71 kũrĩ kũhũrũra. Ũtaaro witũ: toonyia harĩ ta 1.45 glaze ĩgwatiirwo hanini, rũmĩrĩra kabandi kũrĩ glaze ya kũhaka na mũcora, na wandĩke kĩrĩa kĩrutaga wĩra.
+Mĩoroto nĩ ĩtiganĩte kũringana na kĩhumo. Digitalfire ĩigaga glaze cia gũtoonyia harĩ 1.40–1.50 na glaze cia nduka cia kũhaka na burathi harĩ 1.25–1.55, rĩrĩa Potclays ĩheanaga 1.71–1.81 kũrĩ kũhaka na burathi na 1.71 kũrĩ kũhũrũra. Ũtaaro witũ: toonyia harĩ ta 1.45 glaze ĩgwatiirwo hanini, rũmĩrĩra kabandi kũrĩ glaze ya kũhaka na burathi, na wandĩke kĩrĩa kĩrutaga wĩra.
 
 **Flocculant** (cumbĩ wa Epsom, thiki kana calcium chloride) ĩgwatagia slurry hanini, ĩgatuma ĩtuĩke **thixotropic**: ĩthereraga rĩrĩa yahũũrwo na ĩkarũgama rĩrĩa ĩrĩ hooreri, kũrĩ "kũhaka kwa glaze kũigananĩte na gũtarĩ matonyo". **Deflocculant** (sodium silicate kana Darvan) ĩmĩhũthagia. [Ũrĩa glaze ĩthondekagwo](/guides/making-a-glaze) nĩ ĩtaaragĩria gũtukanĩria na kũrũgamia.
 
@@ -293,7 +293,7 @@ Theria rũkũngũ na maguta kuuma bisque-inĩ mbere na thibonji ĩikũ hanini ha
 
 - **Gũtoonyia** "kaingĩ kũheanaga rũbũra rwa ũritũ ũigananĩte" (Robin Hopper). Ihinda rĩa gũtoonyia nĩrĩo rĩigaga ũritũ: Digitalfire yonania atĩ glaze cia nduka cia gũtoonyia ithondeketwo harĩ ta 1.4 kũrĩ gũtoonyia kwa sekondi 5 na 1.5 kũrĩ gũtoonyia kwa sekondi 1.
 - Glaze ya **gũitĩrĩria** yagĩrĩirwo gũkorwo "ĩrĩ hũthũ hanini gũkĩra rĩrĩa ĩhũthagĩrwo gũtoonyia"; harĩa gũitĩrĩria gũcemanagia, rũbũra rũtuĩkaga rwa maita merĩ na no rũtherere.
-- Glaze cia **kũhaka na mũcora** ikoragwo na gĩthũri ta **CMC gum**, kĩrĩa gĩteithagia glaze gũtherera na kũnyita, ĩgacoka ĩgacina ĩgathira. Nyingĩ ibataraga mĩhako ĩigana ũna, kaingĩ ĩĩrĩ kana ĩtatũ; rũmĩrĩra kabandi.
+- Glaze cia **kũhaka na burathi** ikoragwo na gĩthũri ta **CMC gum**, kĩrĩa gĩteithagia glaze gũtherera na kũnyita, ĩgacoka ĩgacina ĩgathira. Nyingĩ ibataraga mĩhako ĩigana ũna, kaingĩ ĩĩrĩ kana ĩtatũ; rũmĩrĩra kabandi.
 - **Kũhũrũra** kũhũthagĩra glaze hũthũ mũno makĩria, ĩkĩrĩtwo "mĩhako mĩceke mĩigana ũna, ĩkĩambata kahora kahora ũritũ".
 
 > [!WARNING]
@@ -305,7 +305,7 @@ Rũbũra rũritũ mũno no rũcoke thutha (crawl), rũgĩe na mabũrũ kana rũt
 
 Gasi iria irĩ kiln-inĩ, **rĩera rĩayo** {{en: atmosphere}}, nĩ igarũraga ũrĩa glaze ciumaga. **Oxidation** kiugaga oxygen nyingĩ. "Kiln cia thitima nĩ ciũĩkaine o ta gũcina kwa oxidation," Digitalfire yugaga, na glaze cia oxidation kaingĩ nĩ theru makĩria gũkĩra cia reduction, makĩria ũrugarĩ-inĩ wa thĩ makĩria. Oxidation-inĩ, kopa ĩheanaga ngirini na turquoise, na iron rangi wa tĩĩri, tan na mũtune. Kiln ya thitima ĩtarĩ na mũrũtĩre mwega wa rĩera ĩiyũrĩte nyũngũ irekereria gasi no ĩteng'ere ĩtarĩ na rĩera rũiganu ta ũrĩa kwagĩrĩirwo; mũrũtĩre wa rĩera ũnyitithanĩtio o rĩmwe kiln-inĩ nĩ ũteithagia.
 
-**Reduction** nĩ ĩnyihagia oxygen na muoroto, kaingĩ kiln-inĩ ya gasi, ngũ kana ya mwanya. Kopa ĩgarũrũkaga ĩgatuĩka ndune, na iron ĩgatuĩka flux ĩrĩ na hinya makĩria na ĩkaheana **celadon** (bururu-ngirini nginya rangi wa mũhu-ngirini, kuuma ta ½–2% iron) na **tenmoku** (temmoku: rangi wa tĩĩri-mũirũ, ta 5–10% iron). Glazy yugaga celadons na copper reds "ciĩhocetie reduction-inĩ". Rĩũmba o na rĩo nĩ rĩgarũrũkaga: ũringithanio-inĩ ũmwe wa Digitalfire, mwĩrĩ wa stoneware wacinirwo rangi wa mũhu reduction-inĩ na wa ngoikoni hanini oxidation-inĩ. Silicon carbide glaze-inĩ no ĩthondeke tũkũndũ tũnini twa reduction o na kiln-inĩ ya thitima. Kũrĩ reduction kuuma cone 010 nginya cone 3, Orton ĩtaaraga cones ciayo itarĩ iron.
+**Reduction** nĩ ĩnyihagia oxygen na muoroto, kaingĩ kiln-inĩ ya gasi, ngũ kana ya mwanya. Kopa ĩgarũrũkaga ĩgatuĩka ndune, na iron ĩgatuĩka flux ĩrĩ na hinya makĩria na ĩkaheana **celadon** (bururu-ngirini nginya rangi wa mũhu-ngirini, kuuma ta ½–2% iron) na **tenmoku** (temmoku: rangi wa tĩĩri-mũirũ, ta 5–10% iron). Glazy yugaga celadons na copper reds "ciĩhocetie reduction-inĩ". Rĩũmba o na rĩo nĩ rĩgarũrũkaga: ũringithanio-inĩ ũmwe wa Digitalfire, rĩũmba rĩa stoneware rĩacinirwo rangi wa mũhu reduction-inĩ na wa ngoikoni hanini oxidation-inĩ. Silicon carbide glaze-inĩ no ĩthondeke tũkũndũ tũnini twa reduction o na kiln-inĩ ya thitima. Kũrĩ reduction kuuma cone 010 nginya cone 3, Orton ĩtaaraga cones ciayo itarĩ iron.
 
 > [!NOTE]
 > Ĩrĩgĩrĩra mũbango wandĩkĩirwo kiln ya reduction ya gasi woneke ngũrani kiln-inĩ ya thitima: celadon kana copper red ĩrĩa yĩhocetie reduction-inĩ ndĩkoneka o ũguo oxidation-inĩ. Rora nĩ rĩera rĩrĩkũ mũbango wathondekeirwo, na wandĩke rĩaku mwene, hamwe na cone, mohoro-inĩ ma mũbango thĩinĩ wa Glazecalc.
@@ -336,7 +336,7 @@ Boron (B₂O₃)
 : Kĩĩwatho nĩ mũthondeki wa gĩcicio no ũhũthagĩrwo ta flux; wa bata kuuma cone 06 nginya cone 6.
 
 CMC gum
-: Gĩthũri kĩa cellulose kĩrĩa gĩteithagia glaze kũhakwo na mũcora na kũnyita; gĩcinagwo gĩgathira.
+: Gĩthũri kĩa cellulose kĩrĩa gĩteithagia glaze kũhakwo na burathi na kũnyita; gĩcinagwo gĩgathira.
 
 Rangi na stain (Colorant and stain)
 : Okside ya cuma kana carbonate ĩrĩa ĩheaga glaze rangi; stain nĩ rangi ũthondeketwo kĩganda-inĩ, ũrũmĩte makĩria.
@@ -348,7 +348,7 @@ Crawling
 : Glaze ĩgĩcoka thutha ĩgatuĩka tũbũrũ gũcina-inĩ, ĩgatiga rĩũmba rũtheri.
 
 Crazing
-: Tũmĩatũka tũceke glaze-inĩ ĩrĩa ĩnyihaga makĩria gũkĩra mwĩrĩ wayo; crackle rĩrĩa yendekaga.
+: Tũmĩatũka tũceke glaze-inĩ ĩrĩa ĩnyihaga makĩria gũkĩra rĩũmba rĩayo; crackle rĩrĩa yendekaga.
 
 Devitrification
 : Tũcicio gũkũra kuuma gĩcicio-inĩ tene kũhorera-inĩ, harĩa tũtendekaga.
@@ -357,7 +357,7 @@ Dunting
 : Mĩatũka nyũngũ-inĩ kuuma mũnyamarĩko wa kũhorera kana kũhiũha, kaingĩ harĩ kũgarũrũka kwa quartz, {{1063 °F; 573 °C}}.
 
 Earthenware
-: Mwĩrĩ wa low-fire (ta cone 06–02), ũtonyagwo nĩ maĩ harĩ cones cia thĩ na mũtumanu makĩria rĩrĩa wacinwo ũrugarĩ mũnene makĩria.
+: Rĩũmba rĩa low-fire (ta cone 06–02), rĩtonyagwo nĩ maĩ harĩ cones cia thĩ na rĩtumanu makĩria rĩrĩa rĩacinwo ũrugarĩ mũnene makĩria.
 
 Feldspar
 : Ihiga rĩrehaga alkali flux hamwe na alumina na silica: potash, soda kana nepheline syenite.
@@ -384,7 +384,7 @@ Glaze firing (UK: glost firing)
 : Gũcina kũrĩa kũhungũkagia glaze.
 
 Kũigana kwa glaze (Glaze fit)
-: Ũrĩa gũtambũrũka kwa glaze na mwĩrĩ gũcemanagia wega; kũigana kwega gũtigaga glaze ĩhihĩtio hanini.
+: Ũrĩa gũtambũrũka kwa glaze na rĩũmba gũcemanagia wega; kũigana kwega gũtigaga glaze ĩhihĩtio hanini.
 
 Gloss, satin na matte
 : Ĩkengaga na nyoroku; ũkengu mũhũthũ; ndĩkengaga.
@@ -432,7 +432,7 @@ Pinholing na blistering
 : Tũrima tũnini, kana marima marĩ na mĩtĩ mĩũgĩ, harĩa gasi yoimĩire kũgerera kĩhungũku-inĩ.
 
 Porcelain
-: Mwĩrĩ mwerũ, ũrĩ na kaolin nyingĩ, wa high-fire, kaingĩ ũhĩtũkagwo nĩ ũtheri hanini.
+: Rĩũmba rwerũ, rĩrĩ na kaolin nyingĩ, rĩa high-fire, kaingĩ rĩhĩtũkagwo nĩ ũtheri hanini.
 
 R₂O na RO
 : Alkali fluxes (Na₂O, K₂O, Li₂O) na alkaline-earth fluxes (CaO, MgO, BaO, SrO, hamwe na ZnO).
@@ -456,7 +456,7 @@ Mũrũmia (Stabilizer)
 : Okside, makĩria alumina, ĩrĩa ĩritũhagia kĩhungũku na ĩkongerera gũtũũra.
 
 Stoneware
-: Mwĩrĩ wa mid- nginya high-fire (ta cone 5–10) ũrĩa ũtuĩkaga wa gĩcicio kana hakuhĩ o ũguo.
+: Rĩũmba rĩa mid- nginya high-fire (ta cone 5–10) rĩrĩa rĩtuĩkaga rĩa gĩcicio kana hakuhĩ o ũguo.
 
 Thixotropy
 : Gũtherera rĩrĩa yahũũrwo, kũrũgama ĩgatuĩka gĩthũri kĩororo rĩrĩa ĩrĩ hooreri.
@@ -468,7 +468,7 @@ Unity molecular formula (UMF, Seger formula)
 : Okside cia glaze ta ũtari wa molekuli, ithimĩtwo nĩguo fluxes cionganĩtie ikinye 1.
 
 Vitrification
-: Mwĩrĩ gũtuĩka wa gĩcicio na ũtatonyagwo nĩ maĩ gũcina-inĩ.
+: Rĩũmba gũtuĩka rĩa gĩcicio na rĩtatonyagwo nĩ maĩ gũcina-inĩ.
 
 Wax resist
 : Mahũa ma njũkĩ mahakĩtwo harĩa glaze ĩtagĩrĩirwo gũthiĩ, kaingĩ kũgũrũ.

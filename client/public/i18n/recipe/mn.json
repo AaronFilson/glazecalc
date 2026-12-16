@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Температурыг {min} ба {max} хооронд өгнө үү.",
     "rateProblem": "Хурдыг цагт хэдэн хэм гэсэн бүхэл тоогоор өгнө үү.",
     "holdProblem": "Барих хугацааг бүхэл минутаар, нэг хоног хүртэл өгнө үү.",
-    "one": {
-      "orton": "конус {cone}",
-      "sk": "конус SK {cone}"
-    },
-    "span": {
-      "orton": "конус {low}–{high}",
-      "sk": "конус SK {low}–{high}",
-      "temperature": "{low}–{high}"
-    },
     "testedAt": "Туршсан: {cones}",
     "testedOne": "Би үүнийг туршиж шатаасан: {cone}",
     "statedUntested": "Заасан: {cone}; туршсан гэж чагтлаагүй",

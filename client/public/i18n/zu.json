@@ -44,7 +44,7 @@
     "clayInfo": "{name}: ukuncipha kobumba, ukumunca amanzi ne-TDS - Glazecalc",
     "clay": "Ubumba nezinhlobo zobumba - Glazecalc",
     "shrinkage": "Isibali sokuncipha kobumba nobukhulu besivalo - Glazecalc",
-    "vitrification": "Isibali se-vitrification yobumba, ukubilisa ne-SG ye-slip - Glazecalc",
+    "vitrification": "Isibali se-vitrification yobumba, ukumunca amanzi ngokubilisa ne-SG ye-casting slip - Glazecalc",
     "materialsCompare": "Qhathanisa okokwakha kwe-ceramic nobumba ndawonye - Glazecalc",
     "clayAndGlazeFit": "Izinhlobo zobumba, i-vitrification nokulingana kwe-glaze - Glazecalc"
   },
@@ -225,8 +225,8 @@
     "clays": "Izinhlobo zobumba ezithengiswayo nama-slip emhlabeni wonke: ukuncipha, ukumunca amanzi, ibanga lokushisa, ukunwebeka ngokushisa nedatha ye-TDS.",
     "clayInfo": "{name}: ukuncipha kwe-TDS, ukumunca amanzi, ibanga lokushisa namanothi obumba emtatsheni ojwayelekile wobumba we-Glazecalc.",
     "shrinkage": "Isibali samahhala sokuncipha kobumba sababumbi: guqula ubukhulu obumanzi bube obushisiwe, ubale izilinganiso zokubumba nezivalo kalula.",
-    "vitrification": "Hlola i-vitrification yobumba nezinkomishi ezivuzayo: bala ukumunca amanzi, ukuncipha kwe-SHAB, izimbobo ze-ASTM C373 ne-SG ye-casting slip.",
-    "materialsCompare": "Qhathanisa okokwakha kwe-ceramic nobumba ndawonye: ukuncipha kweshidi ledatha, ukumunca amanzi, ukuthamba, ubukhulu, ukuminyana, ama-oxide ne-LOI.",
+    "vitrification": "Hlola i-vitrification yobumba nezinkomishi ezivuzayo: ukumunca amanzi ngokubilisa, ukuncipha kwe-SHAB, izimbobo ze-ASTM C373, ukuminyana ne-SG ye-casting slip.",
+    "materialsCompare": "Qhathanisa okokwakha kwe-ceramic nobumba ndawonye: ukuncipha kweshidi ledatha, ukumunca amanzi, ukuthamba, ubukhulu bezinhlayiya, ukuminyana, ama-oxide ne-LOI.",
     "clayAndGlazeFit": "Umhlahlandlela olula wokuncipha kobumba, i-vitrification, izinkomishi ezivuzayo, ukuhlolwa kwe-BWIW ne-IWCT nokushisa ubumba olumnyama.",
     "imageAlt": "Uphawu lwe-Glazecalc nesihloko salo, ikhemistri ye-glaze yamahhala yababumbi, eduze kwesithombe samaqoqo ama-cone ashisiwe."
   },
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Vula futhi ulungise kusibali"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "i-cone {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "i-cone {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} kuya ku-{high}"
+    }
   }
 }

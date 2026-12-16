@@ -4,13 +4,14 @@ import { Router, RouterLink } from '@angular/router';
 import { TranslocoDirective, translate } from '@jsverse/transloco';
 import { BODY_CLASSES, firedFromWet, lidWetSizes, shrinkageFromSizes, wetFromFired } from '../../../../lib/body';
 import { isClayScopeTranslated } from '../../i18n/clay-i18n';
+import { bodyClassLabel } from '../../i18n/clay-labels';
 import { AuthService } from '../../core/auth.service';
 import type { Clay } from '../../core/models';
 import { PendingClayService } from '../../core/pending-clay.service';
 import { PAGE_LANGUAGE } from '../../i18n/language';
 import { Breadcrumb } from '../../shared/breadcrumb';
 import { GcClayPicker } from '../../shared/clay-picker';
-import { fixed } from '../../shared/format';
+import { fixed, upTo } from '../../shared/format';
 import { PageHeader } from '../../shared/page-header';
 import { StructuredData, type Crumb, referencePage, withoutBrand } from '../../shared/structured-data';
 import { STANDARD_CLAYS, sheetTotalShrinkage } from './standard-clays';
@@ -60,7 +61,7 @@ type SizeUnit = 'cm' | 'mm' | 'in';
       <div class="preset-row" role="group" [attr.aria-label]="t('clay.shrinkage.presetsLabel')">
         @for (preset of presets; track preset.value) {
           <button type="button" class="btn btn-light btn-sm" (click)="applyPreset(preset.value, preset.shrink)">
-            {{ preset.label }} ({{ preset.shrink }}%)
+            {{ classLabel(preset.value) }} ({{ upTo(preset.shrink, 1) }}%)
           </button>
         }
       </div>
@@ -250,9 +251,10 @@ export class ShrinkagePage {
   protected readonly fixed = fixed;
   protected readonly translated = computed(() => isClayScopeTranslated(this.language));
 
+  protected readonly classLabel = bodyClassLabel;
+  protected readonly upTo = upTo;
   protected readonly presets = BODY_CLASSES.map((c) => ({
     value: c.value,
-    label: c.label,
     shrink:
       c.shrinkage?.min !== undefined && c.shrinkage?.max !== undefined
         ? Math.round(((c.shrinkage.min + c.shrinkage.max) / 2) * 10) / 10

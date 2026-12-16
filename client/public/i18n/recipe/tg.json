@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Ҳароратро аз {min} то {max} диҳед.",
     "rateProblem": "Суръатро ҳамчун адади бутуни дараҷаҳо дар як соат диҳед.",
     "holdProblem": "Нигоҳдориро бо дақиқаҳои бутун, то як рӯз, диҳед.",
-    "one": {
-      "orton": "конуси {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "конуси {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} то {high}"
-    },
     "testedAt": "Озмоишшуда дар {cones}",
     "testedOne": "Ман инро дар пухт санҷидаам дар {cone}",
     "statedUntested": "Нишон дода шудааст {cone}; ҳамчун озмоишшуда қайд нашудааст",

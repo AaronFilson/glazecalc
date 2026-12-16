@@ -1,16 +1,7 @@
 {
   "language": "ne",
-  "tier": 3,
-  "priority": "P0",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-04",
-  "itemsAudited": 887,
-  "counts": {
-    "critical": 0,
-    "major": 0,
-    "minor": 2
-  },
-  "summary": "Two-stage blind back-translation P0 safety audit of 887 Nepali items across all 5 surfaces. Fixed all critical/major defects before closing: glass/lead false friends (सिसा for glass -> काँच in records/ne.json recycled glass cullet, kashan-turquoise:summary, and talavera-poblana:summary), broken double negation in guides/firing/ne.md (नकपी नगरिएको -> कपी नगरिएको), tin-unclear false translation (टिन-अस्पष्ट -> टिन-अपारदर्शी in ngongo-mbata-faience), breathable/inhalable false friends for respirable silica (श्वासप्रश्वासयोग्य / सासबाट भित्र -> श्वासमार्फत फोक्सोसम्म पुग्ने across 7 famous-glaze safety fields), modal inflation in ababi-basalt-glaze:safety (must -> should), spray/garbage typo in guides/safe-mixing/ne.md (फोहोरा -> फोहरा), broken negation prefix in recipe/ne.json (नभाग लाग्ने -> भाग नलाग्ने), and Nepali punctuation/spelling conventions (। -> ., Cone -> कोन, ज्वलन क्षति -> तताउँदा हुने तौल घटी, केओलिन -> काओलिन, सीसा -> सिसा, तेनमोको -> टेन्मोकु, सायनाइट -> साइनाइट, भिजायेर -> भिजाएर). Strict Devanagari script, NFC, ASCII 0-9 digits, and zero ZWJ/ZWNJ preserved.",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "famous-glaze:longquan-celadon:safety#849",

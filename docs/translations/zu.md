@@ -211,3 +211,34 @@ HEPA, FFP2/FFP3, N95, GHS codes**; Glazecalc (with its prefix: _i-Glazecalc_).
 1. **Loans with hyphenated prefixes** (_i-glaze_, _i-kiln_): the PanSALB style for new loans. Confirm.
 2. **Singular _u-_** for the reader: confirm.
 3. Most South African potters read English: Zulu is offered for those who prefer it.
+
+## Clay labels (2026-12)
+
+| English                               | isiZulu                                       | Note                                                                                      |
+| ------------------------------------- | --------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| shrinkage                             | ukuncipha                                     | As the clay file and the clay guide. **Native check**                                     |
+| water absorption                      | ukumunca amanzi                               | As the clay file. **Native check**                                                        |
+| water of plasticity                   | amanzi okuthamba                              | As `materialSheet.waterOfPlasticity`. **Native check**                                    |
+| particle, particle size               | izinhlayiya; ubukhulu bezinhlayiya            | As `vitrification.solidsSg`, the guide and the records. **Native check**                  |
+| finer than 1 µm                       | izinhlayiya ezingaphansi kuka-1 µm            | Particles smaller than. **Native check**                                                  |
+| dry strength                          | amandla obumba olomile                        | _olomile_ as the clay file's dry clay. **Native check**                                   |
+| density of the solids                 | ukuminyana kwezinhlayiya                      | _ukuminyana_ as the clay file (`bulkDensity`), the root and the records. **Native check** |
+| fired at cone                         | kushiswe ku-cone                              | Data-sheet heading. **Native check**                                                      |
+| standard (clay)                       | olujwayelekile                                | As _Ubumba olujwayelekile_.                                                               |
+| clay body                             | uhlobo lobumba                                | As the clay file (`newClayHeading`, `import.saveAsClay`).                                 |
+| red, white earthenware                | i-earthenware ebomvu; i-earthenware emhlophe  | As the clay guide's table. **Native check**                                               |
+| flameware                             | i-flameware                                   | Loan, like i-stoneware.                                                                   |
+| sculpture                             | ukubaza izithombe                             | **Native check**                                                                          |
+| paper clay                            | ubumba lwephepha                              | **Native check**                                                                          |
+| throwing; handbuilding                | ukubumba esondweni; ukubumba ngezandla        | As the clay guide (`fields.forming` _Ukubumba_). **Native check**                         |
+| slip casting; pressing                | ukuthela i-slip ku-mold; ukucindezela ku-mold | _ama-mold_ as the records' moulds; _ukuthela_ as the guide's "cast". **Native check**     |
+| extruding                             | ukukhama (extruding)                          | As the guide's _ngokukhama_. **Native check**                                             |
+| jiggering, jollying                   | i-jiggering, i-jollying                       | Loans.                                                                                    |
+| casting slip, engobe, terra sigillata | i-casting slip, i-engobe, i-terra sigillata   | Loans, as the clay file.                                                                  |
+| fire clay                             | i-fireclay                                    | Loan, as the records.                                                                     |
+| plasticizer                           | okokuthambisa                                 | As the chemistry file. **Native check**                                                   |
+| refractory (material)                 | okumelana nokushisa                           | As the records. **Native check**                                                          |
+| ice water; boiling water              | amanzi eqhwa; amanzi abilayo                  | As the clay guide.                                                                        |
+| pressure cooker                       | ibhodwe lomfutho                              | _umfutho_ as the guide's steam pressure. **Native check**                                 |
+| bend test                             | ukuhlolwa kokugoba                            | _ukugoba_ as the clay file's "bow". **Native check**                                      |
+| fit result: passed, crazed, shivered  | iphumelele; ibe ne-crazing; ibe ne-shivering  | As the clay file's benchmarks and the guide; the subject is the glaze.                    |

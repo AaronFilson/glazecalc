@@ -1,7 +1,7 @@
 {
   "language": "be",
-  "model": "gemini-4",
-  "auditedAt": "2026-12-07",
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:guides:silica.bandFromTo#52",

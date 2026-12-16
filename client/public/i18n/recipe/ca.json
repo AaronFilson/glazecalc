@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Doneu una temperatura de {min} a {max}.",
     "rateProblem": "Doneu la velocitat com un nombre enter de graus per hora.",
     "holdProblem": "Doneu el manteniment en minuts enters, fins a un dia.",
-    "one": {
-      "orton": "con {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "con {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} a {high}"
-    },
     "testedAt": "Provada a {cones}",
     "testedOne": "Ho he provat al forn a {cone}",
     "statedUntested": "Indicat {cone}; no marcat com a provat",

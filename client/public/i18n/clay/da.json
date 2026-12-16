@@ -39,7 +39,79 @@
     "dryingShrinkage": "Tørresvind",
     "firingShrinkage": "Brændingssvind",
     "totalShrinkage": "Samlet svind",
-    "absorption": "Vandoptagelse"
+    "absorption": "Vandoptagelse",
+    "firedAtCone": "Brændt til kegle",
+    "waterOfPlasticity": "Plasticitetsvand",
+    "finer1um": "Finere end 1 µm",
+    "finer2um": "Finere end 2 µm",
+    "mesh": "Kornstørrelse",
+    "dryStrength": "Tørstyrke",
+    "density": "Tørstoffets massefylde",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terrakotta eller rødt lertøj",
+    "whiteEarthenware": "Hvidt lertøj",
+    "stoneware": "Stentøj",
+    "porcelain": "Porcelæn",
+    "flameware": "Flammefast gods",
+    "sculptureOrRaku": "Skulptur eller raku",
+    "paperClay": "Papirler"
+  },
+  "forming": {
+    "throwing": "Drejning",
+    "handbuilding": "Håndopbygning",
+    "casting": "Støbning med støbeler",
+    "pressing": "Presning",
+    "jiggering": "Skabelondrejning",
+    "extruding": "Ekstrudering",
+    "sculpture": "Skulptur"
+  },
+  "kinds": {
+    "clayBody": "Lermasse",
+    "slip": "Begitning",
+    "engobe": "Engobe",
+    "castingSlip": "Støbeler",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g pr. 100 g tørt ler",
+    "wet": "% af det våde ler"
+  },
+  "materialClasses": {
+    "ballClay": "Pibeler",
+    "kaolin": "Kaolin",
+    "fireClay": "Ildfast ler",
+    "stonewareClay": "Stentøjsler",
+    "earthenwareClay": "Lertøjsler eller rødt ler",
+    "plasticizer": "Bentonit eller andet plastificeringsmiddel",
+    "feldspar": "Feldspat",
+    "nephelineSyenite": "Nephelin-syenit",
+    "silica": "Kvarts",
+    "talc": "Talkum",
+    "wollastonite": "Wollastonit",
+    "grog": "Chamotte eller Molochite",
+    "refractory": "Kyanit, pyrofyllit eller ildfast materiale",
+    "deflocculant": "Deflokkuleringsmiddel",
+    "flocculant": "Flokkuleringsmiddel",
+    "other": "Andet"
+  },
+  "fitTests": {
+    "iwct": "300 °F til isvand (IWCT)",
+    "bwiw": "Kogende vand til isvand (BWIW)",
+    "pressure": "Trykkoger eller autoklave",
+    "gbbt": "Bøjningstest af glasur og skærv (GBBT)",
+    "other": "Anden test"
+  },
+  "fitResults": {
+    "passed": "Godkendt",
+    "crazed": "Krakeleret",
+    "shivered": "Afskallet"
+  },
+  "summary": {
+    "shrinkage": "svind {value} %",
+    "absorption": "vandoptagelse {value} %"
   },
   "materialSheet": {
     "heading": "Fysiske egenskaber (datablad for ler / mineral)",
@@ -89,7 +161,8 @@
     "compareBtn": "Sammenlign",
     "comparing": "Sammenlignes",
     "removeCompare": "Fjern {name} fra sammenligningen",
-    "catalogHeading": "Gennemse alle {count} lermasser efter lertype"
+    "catalogHeading": "Gennemse alle {count} lermasser efter lertype",
+    "otherClass": "Andet"
   },
   "info": {
     "overviewHeading": "Oversigt",
@@ -175,7 +248,6 @@
     "lead": "Kontrollér, om en brændt lermasse er sintret til drikkekrus med en 2-vægts kogetest, fuld ASTM C373-teststavsberegning og støbelers massefylde.",
     "boilHeading": "Hurtig 2-vægts kogetest",
     "boilHelp": "Vej et tørt uglaseret brændt emne, kog i 2 timer (eller kog 1 time og lad det køle i vandet), dup tørt og vej igen.",
-    "bodyClassLabel": "Lertype",
     "dryWeight": "Brændt tørvægt (g)",
     "boiledWeight": "Kogt / vandmættet vægt (g)",
     "soakedWeight": "Vandmættet vægt (g)",
@@ -197,9 +269,6 @@
     "suspendedWeight": "Neddykket (g)",
     "bowMm": "Krumning (mm)",
     "sagMm": "Nedsynkning (mm)",
-    "dryingShrinkage": "Tørresvind",
-    "firingShrinkage": "Brændingssvind",
-    "totalShrinkage": "Samlet svind",
     "porosity": "Tilsyneladende porøsitet",
     "bulkDensity": "Rumvægt",
     "deformation": "Deformation",
@@ -217,7 +286,7 @@
   },
   "workspace": {
     "title": "Ler og lermasser",
-    "lead": "Hold styr på kommercielle masser, genbrugsler, SHAB-teststave, kogetests samt valgfri opskrifter på lermasser og støbeler.",
+    "lead": "Hold styr på kommercielle masser, genbrugsler, SHAB-teststave, kogetests samt valgfri opskrifter på lermasser og begitninger.",
     "newClay": "Ny værkstedslermasse",
     "newClayHeading": "Ny lermasse",
     "addFromStandard": "Tilføj fra standardler",
@@ -231,7 +300,7 @@
     "reclaimEstimateNote": "Vægtede skøn er kun udgangspunkter – lav altid en svindstav og en kogetest på værkstedets genbrugsblandinger.",
     "useReclaimMix": "Opret ny lermasse fra denne blanding",
     "openBlends": "Linje- / trekantsblandinger",
-    "openImport": "Indsæt ler- / støbeleropskrift",
+    "openImport": "Indsæt ler- / begitningsopskrift",
     "myClays": "Mine lermasser ({count})",
     "filterMyClays": "Filtrér mine lermasser…",
     "noClaysYet": "Ingen lermasser gemt endnu. Tilføj en ved navn eller kopiér fra standardler.",
@@ -260,7 +329,7 @@
     "vitrificationSummary": "Sintringsoversigt pr. kegle",
     "maturityWindow": "Inden for målområdet: kegle {low}–{high}",
     "barsCount": "Stave",
-    "tier3Heading": "Opskrift, oxidkemi, vand / støbelers massefylde og deling (valgfrit)",
+    "tier3Heading": "Opskrift, oxidkemi, vand / begitningens massefylde og deling (valgfrit)",
     "baseClayLabel": "Basislermasse (til svindtilpasning af begitning / engobe)",
     "materialsHeading": "Råvarer",
     "batchGrams": "Blanding (g)",
@@ -271,13 +340,13 @@
     "gramsCol": "Vej af",
     "chemistryHeading": "Beregnet massekemi",
     "makeupLine": "Sammensætning: {plastic} % plastisk · {nonPlastic} % ikke-plastisk · {silica} % fri kvarts",
-    "waterHeading": "Plasticitetsvand og støbelers massefylde",
+    "waterHeading": "Plasticitetsvand og begitningens massefylde",
     "waterAmount": "Vand (%)",
     "waterBasis": "Vandgrundlag",
     "sgTarget": "Mål-SG",
     "addSlipStep": "Tilføj deflokkulerings- / støbelerstrin",
     "stepDate": "Dato",
-    "stepDefloc": "Deflokkulant",
+    "stepDefloc": "Deflokkuleringsmiddel",
     "stepWater": "Tilsat vand",
     "stepSg": "Målt SG",
     "shareHeading": "Skrivebeskyttet delingslink",
@@ -290,7 +359,8 @@
     "saveFailed": "Lermassen kunne ikke gemmes.",
     "trashed": "Lermassen er flyttet til papirkurven.",
     "deleteFailed": "Lermassen kunne ikke flyttes til papirkurven.",
-    "unsavedConfirm": "Der er ugemte ændringer i denne lermasse. Forlad siden uden at gemme?"
+    "unsavedConfirm": "Der er ugemte ændringer i denne lermasse. Forlad siden uden at gemme?",
+    "standardClay": "{name} (standard)"
   },
   "shared": {
     "kicker": "Delt lermasse",
@@ -332,7 +402,7 @@
     "modeGlazes": "Glasurer",
     "modeClays": "Ler og begitninger",
     "backToClays": "Tilbage til ler",
-    "needTwoClays": "Gem mindst to lermasser eller støbeler med råvareopskrifter for at opbygge en linje-, toakse- eller trekantsblanding.",
+    "needTwoClays": "Gem mindst to lermasser eller begitninger med råvareopskrifter for at opbygge en linje-, toakse- eller trekantsblanding.",
     "openClays": "Gå til mine lermasser",
     "chooseClay": "Vælg en lermasse eller begitning",
     "chemistryHeading": "Massekemi pr. prøveplade",
@@ -341,7 +411,7 @@
   "import": {
     "saveAsLabel": "Gem indsatte opskrifter som",
     "saveAsGlaze": "Glasuropskrift",
-    "saveAsClay": "Lermasse / støbeler"
+    "saveAsClay": "Lermasse / begitning"
   },
   "firing": {
     "claysHeading": "Lermasser og teststave i denne brænding"

@@ -39,7 +39,79 @@
     "dryingShrinkage": "Quruma yığılması",
     "firingShrinkage": "Bişmə yığılması",
     "totalShrinkage": "Ümumi yığılma",
-    "absorption": "Su udma"
+    "absorption": "Su udma",
+    "firedAtCone": "Bişirildiyi konus",
+    "waterOfPlasticity": "Plastiklik suyu",
+    "finer1um": "1 µm-dən narın",
+    "finer2um": "2 µm-dən narın",
+    "mesh": "Hissəcik ölçüsü",
+    "dryStrength": "Quru möhkəmlik",
+    "density": "Bərk hissəciklərin sıxlığı",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terrakota və ya qırmızı saxsı",
+    "whiteEarthenware": "Ağ saxsı",
+    "stoneware": "Daş keramika",
+    "porcelain": "Çini",
+    "flameware": "Alova davamlı qablar",
+    "sculptureOrRaku": "Heykəltəraşlıq və ya raku",
+    "paperClay": "Kağızlı gil"
+  },
+  "forming": {
+    "throwing": "Dulusçu çarxında formalaşdırma",
+    "handbuilding": "Əllə formalaşdırma",
+    "casting": "Şlikerlə tökmə",
+    "pressing": "Presləmə",
+    "jiggering": "Şablonla formalaşdırma",
+    "extruding": "Ekstruziya",
+    "sculpture": "Heykəltəraşlıq"
+  },
+  "kinds": {
+    "clayBody": "Gil kütləsi",
+    "slip": "Şliker",
+    "engobe": "Anqob",
+    "castingSlip": "Tökmə şlikeri",
+    "terraSigillata": "Terra siqillata"
+  },
+  "waterBases": {
+    "dry": "g, 100 g quru gilə",
+    "wet": "Yaş gilin %-i"
+  },
+  "materialClasses": {
+    "ballClay": "Plastik gil (ball clay)",
+    "kaolin": "Kaolin",
+    "fireClay": "Odadavamlı gil",
+    "stonewareClay": "Daş keramika gili",
+    "earthenwareClay": "Saxsı gili və ya qırmızı gil",
+    "plasticizer": "Bentonit və ya digər plastikləşdirici",
+    "feldspar": "Çöl şpatı",
+    "nephelineSyenite": "Nefelin siyenit",
+    "silica": "Silisium dioksid",
+    "talc": "Talk",
+    "wollastonite": "Vollastonit",
+    "grog": "Şamot və ya Molochite",
+    "refractory": "Kianit, pirofillit və ya odadavamlı xammal",
+    "deflocculant": "Deflokulyant",
+    "flocculant": "Flokulyant",
+    "other": "Digər"
+  },
+  "fitTests": {
+    "iwct": "300 °F-dən buzlu suya (IWCT)",
+    "bwiw": "Qaynar sudan buzlu suya (BWIW)",
+    "pressure": "Təzyiqli qazan və ya avtoklav",
+    "gbbt": "Şir və kütlə əyilmə sınağı (GBBT)",
+    "other": "Digər sınaq"
+  },
+  "fitResults": {
+    "passed": "Uğurlu",
+    "crazed": "Xırda çatlamış",
+    "shivered": "Qopub tökülmüş"
+  },
+  "summary": {
+    "shrinkage": "yığılma {value}%",
+    "absorption": "su udma {value}%"
   },
   "materialSheet": {
     "heading": "Fiziki xüsusiyyətlər (gil / mineral vərəqi)",
@@ -89,7 +161,8 @@
     "compareBtn": "Müqayisə et",
     "comparing": "Müqayisə olunur",
     "removeCompare": "{name} gilini müqayisədən çıxar",
-    "catalogHeading": "Bütün {count} gili kütlə sinfinə görə nəzərdən keçirin"
+    "catalogHeading": "Bütün {count} gili kütlə sinfinə görə nəzərdən keçirin",
+    "otherClass": "Digər"
   },
   "info": {
     "overviewHeading": "Ümumi baxış",
@@ -175,7 +248,6 @@
     "lead": "2-çəkili qaynatma yoxlaması, tam ASTM C373 sınaq çubuğu hesablaması və tökmə şlikeri SG ilə bişmiş gil kütləsinin içki qabları üçün şüşələşdiyini yoxlayın.",
     "boilHeading": "Sürətli 2-çəkili qaynatma yoxlaması",
     "boilHelp": "Şirlənməmiş quru bişmiş parçanı çəkin, 2 saat qaynadın (və ya 1 saat qaynadıb suda soyudun), nəm dəsmalla silib yenidən çəkin.",
-    "bodyClassLabel": "Kütlə sinfi",
     "dryWeight": "Bişmiş quru çəki (g)",
     "boiledWeight": "Qaynadılmış / isladılmış çəki (g)",
     "soakedWeight": "İsladılmış çəki (g)",
@@ -197,9 +269,6 @@
     "suspendedWeight": "Asılmış (g)",
     "bowMm": "Əyrilik (mm)",
     "sagMm": "Sallama / əyilmə (mm)",
-    "dryingShrinkage": "Quruma yığılması",
-    "firingShrinkage": "Bişmə yığılması",
-    "totalShrinkage": "Ümumi yığılma",
     "porosity": "Açıq məsaməlilik",
     "bulkDensity": "Həcm sıxlığı",
     "deformation": "Deformasiya",
@@ -290,7 +359,8 @@
     "saveFailed": "Bu gili yadda saxlamaq mümkün olmadı.",
     "trashed": "Gil Zibil qutusuna köçürüldü.",
     "deleteFailed": "Bu gili Zibil qutusuna köçürmək mümkün olmadı.",
-    "unsavedConfirm": "Bu gildə yadda saxlanılmamış dəyişiklikləriniz var. Yadda saxlamadan çıxmaq istəyirsiniz?"
+    "unsavedConfirm": "Bu gildə yadda saxlanılmamış dəyişiklikləriniz var. Yadda saxlamadan çıxmaq istəyirsiniz?",
+    "standardClay": "{name} (standart)"
   },
   "shared": {
     "kicker": "Paylaşılmış gil kütləsi",
@@ -315,7 +385,7 @@
     "warnFoodCrazed": "Qida səthi xəbərdarlığı: bu şir bu gildə xırda çatlar toru (krazinq) verib. Çatlı məişət qabları rütubət saxlaya və zamanla zəifləyə bilər.",
     "warnHighIron": "Tünd dəmir/manqan gili: biskvit bişirməni güclü ventilyasiya ilə yavaş aparın və iynə deşikləri, şişmə və ya rəng dəyişməsini yoxlayın.",
     "benchmark": {
-      "above-crazed": "Empirik uyğunluq qeydi (bu gildə {peers} sınanmış müqayisə şiri): bu şirin genişlənməsi burada çatlayan şirə bərabər və ya ondan yüksəkdir.",
+      "above-crazed": "Empirik uyğunluq qeydi (bu gildə {peers} sınanmış müqayisə şiri): bu şirin genişlənməsi burada xırda çatlayan şirə bərabər və ya ondan yüksəkdir.",
       "within-passed": "Empirik uyğunluq qeydi (bu gildə {peers} sınanmış müqayisə şiri): bu şirin genişlənməsi bu gildə uğurlu aralığınız daxilindədir.",
       "below-shivered": "Empirik uyğunluq qeydi (bu gildə {peers} sınanmış müqayisə şiri): bu şirin genişlənməsi burada qopub tökülən şirə bərabər və ya ondan aşağıdır.",
       "between": "Empirik uyğunluq qeydi (bu gildə {peers} sınanmış müqayisə şiri): bu şirin genişlənməsi uğurlu və uğursuz nümunələriniz arasındadır — BWIW sınağı aparın.",

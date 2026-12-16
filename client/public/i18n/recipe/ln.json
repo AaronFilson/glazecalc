@@ -32,15 +32,15 @@
     "swapNotLike": "<b>{from}</b> ({status}): {to} ezali oyo esalelamaka sikoyo, kasi ekokani gramme mpo na gramme te: tanga motuya na yango lisusu.",
     "swapColorant": "<b>{from}</b> ({status}): {to} ezali oyo esalelamaka sikoyo, na nse ya Ba-colorants mpe babakisi. Bakisa yango kuna na esika na yango, mpe tanga motuya na yango lisusu.",
     "stillLead": "{name} ezali naino na mbodi (lead).",
-    "tryModern": "Meka biloko ya sika mpe kokanisa",
-    "suggestAmounts": "Sɛngisa mituya mpe kokanisa",
+    "tryModern": "Meka biloko ya sika mpe kokanisá",
+    "suggestAmounts": "Sɛngisa mituya mpe kokanisá",
     "suggestHeading": "Zongisa oyo biloko ya kala epesaki",
     "shortfall": "{from} epesaki {oxide}: {was} na kati ya formule unitaire. Na {instead} ekómi {now}. Zongisa yango na:",
     "choicePercent": "({percent}% {oxide})",
     "leaveOut": "Tika yango libanda ({amount})",
     "noChoices": "Eloko mɔkɔ te ya sikoyo oyo etɛkamaka na etuka na yo ezali na mingi na yango.",
     "materialsToTry": "Biloko ya komeka ({count})",
-    "workOut": "Tanga yango mpe kokanisa",
+    "workOut": "Tanga yango mpe kokanisá",
     "cancel": "Tika",
     "noMaterials": "Eloko mɔkɔ te naino. Bakisa yango uta na liste awa na nse.",
     "containsLead": "<b>Ezali na mbodi (lead):</b> PbO {unity} na kati ya formule unitaire ({percent}% ya émail oyo etumbami). Mbodi ekoki kobima (lixiviation) uta na mbɛki oyo etumbami na kati ya bilei mpe masanga, mpe kaka momekano ya lixiviation na laboratoire ya eloko oyo etumbami ekoki koloba soki émail oyo esalaka bongo; botangi ya mituya ekoki te. Salela yango kaka esika esimbaka bilei to masanga ata mbala mɔkɔ te, to kitana mbodi.",
@@ -57,8 +57,8 @@
     "fritBoron": "({boron}% bore, B₂O₃)",
     "noFrit": "Fritte mɔkɔ te oyo ezangi mbodi oyo etɛkamaka na etuka na yo ezali na bibliotɛkɛ.",
     "leadTriesIntro": "Botongi lisusu eponaka biloko tee na minei pembeni ya fritte uta na oyo etɛkamaka na etuka na yo. Bakisa mosusu nyɔnsɔ oyo ozali na yango to olingi ete etalela; tya elembo na Esengeli kosalela mpo na kobomba mɔkɔ na kati.",
-    "replaceAndCompare": "Kitana mbodi mpe kokanisa",
-    "matchShelf": "Kokanisa na oyo nazali na yango",
+    "replaceAndCompare": "Kitana mbodi mpe kokanisá",
+    "matchShelf": "Kokanisá na oyo nazali na yango",
     "shelfHeading": "Sala yango uta na oyo ozali na yango",
     "shelfIntro": "Bokokani esalelaka kaka biloko oyo ozali na yango na mabɔkɔ, moke ndenge ekoki, mpo na kobɛlɛma pene na ba-oxydes oyo etumbami ya recette oyo ndenge yango epesi nzela. Liste na yo ebombamaka na compte na yo mpo na mbala oyo elandi.",
     "addRecipeToShelf": "Bakisa biloko oyo ezali na recette oyo",
@@ -66,7 +66,7 @@
     "gettingShelf": "Ezali kozwa biloko na yo na mabɔkɔ...",
     "shelfTryAgain": "Meka lisusu",
     "shelfLeadHidden": "{count, plural, one {# oyo ezali na mbodi esalelami te: mbodi ekangami na <settings>Paramètres</settings>.} other {# oyo ezali na mbodi esalelami te: mbodi ekangami na <settings>Paramètres</settings>.}}",
-    "matchAndCompare": "Kokanisa mpe talela",
+    "matchAndCompare": "Kokanisá mpe talela",
     "swapped": "Ekitani mpo na biloko ya sika, lokola recette ya sika oyo ebombami naino te.",
     "undoSwap": "Zongisa bokitani",
     "addMaterials": "Bakisa biloko",
@@ -84,7 +84,7 @@
     "saveAndNext": "Bomba mpe bakisa recette oyo elandi",
     "saveAsCopy": "Bomba lokola kopi",
     "print": "Nyata",
-    "compare": "Kokanisa",
+    "compare": "Kokanisá",
     "unityHeading": "Formule unitaire",
     "includeAdditives": "Tanga ba-colorants mpe babakisi na kati",
     "unityEmpty": "Bakisa biloko mpe mituya na yango mpo na komona formule unitaire.",
@@ -101,7 +101,7 @@
     "more": "Mosusu",
     "moreName": "Mosusu mpo na {title}",
     "printName": "Nyata {title}",
-    "compareName": "Kokanisa {title}",
+    "compareName": "Kokanisá {title}",
     "hide": "Bomba makambo",
     "expand": "Lakisa makambo",
     "removeOpenNote": "Etikalaka efungwami na mobongisi, lokola recette oyo ebombami naino te.",
@@ -266,11 +266,11 @@
       "open": "<b>Fungola</b>, na kati ya Ba-recettes na ngai oyo ebombami, ezongisaka recette oyo ebombami awa mpo na kobongola yango."
     },
     "compare": {
-      "heading": "Kokanisa ba-recettes mibale",
-      "text": "<b>Kokanisa</b>, pembeni ya Bomba to likolo ya recette oyo ebombami, etyaka ba-formules unitaires mibale na molongo oxyde na oxyde, elongo na mbongwana uta ya liboso tee na ya mibale. Mpo na kokokanisa oyo ekokani na oyo ekokani, tanga ba-colorants na nyɔnsɔ mibale to na mɔkɔ te.",
-      "modern": "Recette oyo esalelaka eloko oyo esalami lisusu te, lokola Custer Spar, elobaka oyo esalelamaka sikoyo, mpe soki ekoki kozwa esika na yango gramme mpo na gramme. <b>Meka biloko ya sika mpe kokanisa</b> ekitanaka yango, mɔkɔ mpo na mɔkɔ, lokola recette ya sika, mpe ekokanisaka yango na oyo ya kala; <b>Zongisa bokitani</b> ezongisaka yango. Esika bokitani ekokani gramme mpo na gramme te, <b>Sɛngisa mituya mpe kokanisa</b> etangaka mituya lisusu mpo na kozongisa formule unitaire, kobongolaka moke ndenge ekoki. Soki eloko ya sika ekoki kozongisa eloko oyo ya kala epesaki te, lokola potasse ya nitre, etunaka nini esengeli. Ekokani kaka na ba-oxydes oyo etumbami, yango wana meka batch ya moke liboso.",
+      "heading": "Kokanisá ba-recettes mibale",
+      "text": "<b>Kokanisá</b>, pembeni ya Bomba to likolo ya recette oyo ebombami, etyaka ba-formules unitaires mibale na molongo oxyde na oxyde, elongo na mbongwana uta ya liboso tee na ya mibale. Mpo na kokokanisa oyo ekokani na oyo ekokani, tanga ba-colorants na nyɔnsɔ mibale to na mɔkɔ te.",
+      "modern": "Recette oyo esalelaka eloko oyo esalami lisusu te, lokola Custer Spar, elobaka oyo esalelamaka sikoyo, mpe soki ekoki kozwa esika na yango gramme mpo na gramme. <b>Meka biloko ya sika mpe kokanisá</b> ekitanaka yango, mɔkɔ mpo na mɔkɔ, lokola recette ya sika, mpe ekokanisaka yango na oyo ya kala; <b>Zongisa bokitani</b> ezongisaka yango. Esika bokitani ekokani gramme mpo na gramme te, <b>Sɛngisa mituya mpe kokanisá</b> etangaka mituya lisusu mpo na kozongisa formule unitaire, kobongolaka moke ndenge ekoki. Soki eloko ya sika ekoki kozongisa eloko oyo ya kala epesaki te, lokola potasse ya nitre, etunaka nini esengeli. Ekokani kaka na ba-oxydes oyo etumbami, yango wana meka batch ya moke liboso.",
       "lead": "Recette oyo ezali na mbodi elobaka bongo. <b>Kitana mbodi</b> etunaka cône oyo otumbaka tee na yango mpe fritte nini ezangi mbodi ya kotonga likolo na yango, na nsima etongaka émail lisusu (silice mpe alumine na yango ebombami, na bore mpe ba-fondants mosusu kosala mosala ya mbodi) to ebombaka ba-colorants na yango likolo ya base ezangi mbodi ya fritte mpe mabele ya lima ya recette yango moko, 85 na 15. Biloko oyo ezali na mbodi elakisamaka mpo na kobakisa kaka ntango mbodi efungwami na nse ya Paramètres na lokasa ya compte na yo.",
-      "shelf": "<b>Kokanisa na oyo nazali na yango</b> esalaka recette lisusu kaka uta na biloko oyo ozali na yango na mabɔkɔ, pene na ba-oxydes na yango oyo etumbami ndenge epesi nzela. Liste na yo ya biloko na mabɔkɔ ebombamaka na compte na yo.",
+      "shelf": "<b>Kokanisá na oyo nazali na yango</b> esalaka recette lisusu kaka uta na biloko oyo ozali na yango na mabɔkɔ, pene na ba-oxydes na yango oyo etumbami ndenge epesi nzela. Liste na yo ya biloko na mabɔkɔ ebombamaka na compte na yo.",
       "tries": "Mɔkɔ na mɔkɔ ya oyo ekoki kozwa <b>biloko ya komeka</b>, nyɔnsɔ oyo ozali na yango to olingi etalama, mpe tya elembo na <b>Esengeli kosalela</b> mpo na kobomba mɔkɔ na kati. Recette ya sika elobaka oyo eloko mɔkɔ na mɔkɔ epesaka mpe soki bokokani esɛngi yango, nini mosusu ekosalisa, mpe nini ya kokɛngɛla. Koleka ndelo oyo epesamaki toli, lokola bore mingi na cône 6 to blanc de Meudon (whiting) ya mibeso na cône 04, elobaka oyo émail ekosala mpenza na esika ya koboya. Ba-butons na yango esalaka recette lisusu uta na oyo ya kala: tika eloko libanda, bakisa mɔkɔ, to ndima mingi koleka ndelo."
     },
     "numbers": {
@@ -375,7 +375,7 @@
     "safety": "Biloko ya émail ya kokauka esalaka putulu, mpe osengeli kobatela yango libanda ya mimpululu na yo, ata putulu uta na biloko oyo etyami na kati ya makama te. Tala <mixing>Kosangisa na bokɛngi mpe mopepe ya malamu</mixing>. Soki bana to banyama ya ndako bazali wana, tala mpe <home>Kopesa libota na yo ngɛngɛ te</home>. Esika mokanda ya bobateli (SDS) ya eloko elobi mingi, landa yango."
   },
   "compare": {
-    "heading": "Kokanisa ba-recettes mibale",
+    "heading": "Kokanisá ba-recettes mibale",
     "first": "Recette ya liboso",
     "second": "Recette ya mibale",
     "choose": "Pona recette",
@@ -387,7 +387,7 @@
     "print": "Nyata",
     "back": "Zonga na recette",
     "title": "{left} mpe {right}",
-    "pageTitle": "Kokanisa {left} mpe {right} - Glazecalc",
+    "pageTitle": "Kokanisá {left} mpe {right} - Glazecalc",
     "toChoose": "recette ya kopona",
     "tableLabel": "Ba-formules unitaires ekokanisami",
     "caption": "{counting, select, both {Ba-formules unitaires, kotangaka ba-colorants} neither {Ba-formules unitaires, kozanga ba-colorants} other {Ba-formules unitaires}}",
@@ -411,7 +411,7 @@
   },
   "lead": {
     "why": {
-      "rawCalcium": "litambwisi ya app oyo mpo na blanc de Meudon (whiting) mpe dolomite ya mibeso na mɔtɔ moke, esika enyangwaka mpenza te mpe ebimisaka gaze",
+      "rawCalcium": "litambwisi ya app oyo mpo na blanc de Meudon (whiting) mpe dolomite ya mibeso na mɔtɔ moke, esika enyangwaka mpenza te mpe ebimisaka gaz",
       "lowExpansion": "ba-frittes ya dilatation moke ezali bankisi ya tressaillage, esalelamaka na pene na 5 tee na 10%",
       "boronFrit": "fritte ya borate de calcium ezali kobakisa bore, kasi base te",
       "zinc": "nguya ya konyangwa ya oxyde de zinc ya mibeso ekitaka noki likolo ya pene na 5%, mpe ekoki kosala retrait (crawling)"
@@ -462,7 +462,7 @@
     "barium": "Oyo ezali na oxyde de baryum (BaO) {barium} na kati ya formule unitaire. Baryum ezali ngɛngɛ, mpe ekoki kobima (lixiviation) uta na mbɛki oyo etumbami na kati ya bilei mpe masanga, mingimingi uta na émail ya mat to oyo etumbami malamu te.",
     "bariumLikely": "Digitalfire elobi “émail nyɔnsɔ oyo ezali na 0,4 BaO ekoleka mpenza ndelo mpo na likoki ya lixiviation”: salela yango kaka na bisika oyo esimbaka bilei to masanga ata mbala mɔkɔ te, longola soki momekano ya lixiviation na laboratoire ya eloko oyo etumbami elakisi ete ebimisaka baryum te.",
     "bariumTends": "Kaka momekano ya lixiviation na laboratoire ya eloko oyo etumbami ekoki koloba soki esalaka bongo: salisa mɔkɔ liboso ya kosalela yango esika esimbaka bilei to masanga.",
-    "whiting": "Blanc de Meudon (whiting) enyangwaka mpenza te na cône 06–04 mpe ebimisaka gaze ntango ekabwanaka.",
+    "whiting": "Blanc de Meudon (whiting) enyangwaka mpenza te na cône 06–04 mpe ebimisaka gaz ntango ekabwanaka.",
     "whitingProbably": "Na {percent}% ekosala mpenza ba-trous mikɛmikɛ to cloques mpe ekobima ya kokauka, mat to lokola craie.",
     "whitingTends": "Na {percent}% ezwaka momeseno ya kosala ba-trous mikɛmikɛ to cloques mpe kobima ya kokauka, mat to lokola craie.",
     "whitingFix": "Calcium uta na fritte to uta na wollastonite ekimaka nyɔnsɔ mibale. (5% ezali litambwisi ya app oyo; ndelo mɔkɔ te oyo ebimisami epesi mɔkɔ.)",
@@ -577,7 +577,7 @@
     "materialsHeading": "Biloko",
     "materialsIntro": "Recette esalelaka kaka oyo, moke ndenge ekoki. Liste ebandaka lokola biloko na yo na mabɔkɔ; mbongwana awa ezali kaka mpo na formule cible oyo.",
     "fromShelf": "Banda lisusu uta na biloko na ngai na mabɔkɔ",
-    "shelfEmpty": "Ozali na biloko na mabɔkɔ te naino. Bakisa biloko oyo ozali na yango awa na nse, to tya elembo na yango lokola ezali na mabɔkɔ na kati ya Kokanisa na oyo nazali na yango na lokasa ya recette.",
+    "shelfEmpty": "Ozali na biloko na mabɔkɔ te naino. Bakisa biloko oyo ozali na yango awa na nse, to tya elembo na yango lokola ezali na mabɔkɔ na kati ya Kokanisá na oyo nazali na yango na lokasa ya recette.",
     "solve": "Luka eyano",
     "resultHeading": "Recette",
     "stale": "Formule cible to biloko ebongwanaki uta oyo etangamaki. Luka eyano lisusu mpo na kobongisa yango.",
@@ -725,7 +725,7 @@
       "semi-matte": "semi-mat",
       "bright": "engɛngi",
       "underfired": "etumbami malamu te",
-      "crazed": "tressaillé"
+      "crazed": "esali tressaillage"
     },
     "at": "Émail oyo, SiO₂ {silica} mpe Al₂O₃ {alumina} (rapport {ratio}), ezali na etuka {region}.",
     "inCrazed": "Ezali na esika oyo ba-émaux ya Stull esalaki tressaillage.",
@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Pesa mɔlunge uta {min} tee na {max}.",
     "rateProblem": "Pesa mbangu lokola motuya ya mobimba ya ba-degrés na ngonga.",
     "holdProblem": "Pesa palier na ba-miniti ya mobimba, tee na mokolo mɔkɔ.",
-    "one": {
-      "orton": "cône {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cône {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} tee na {high}"
-    },
     "testedAt": "Emekami na {cones}",
     "testedOne": "Nameki kotumba oyo na {cone}",
     "statedUntested": "Elobami {cone}; etyami elembo lokola emekami te",

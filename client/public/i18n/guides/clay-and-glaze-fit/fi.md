@@ -23,7 +23,7 @@ Tavallinen sudenkuoppa on lisätä 12 % suoraan 10 cm:n tavoitteeseen: tulos on 
 
 ### Oman kutistumatangon mittaaminen (SHAB)
 
-Valmistajan kokonaiskutistumaluku olettaa tietyn vesipitoisuuden, muotoilutavan ja keilan. Dreijaus venyttää savihiukkasia pyörimissuuntaan; puristetut tai valetut esineet voivat kutistua eri tavoin korkeus- ja leveyssuunnassa. Oman pajakutistuman mittaaminen:
+Valmistajan kokonaiskutistumaluku olettaa tietyn vesipitoisuuden, muotoilutavan ja keilan. Dreijaus venyttää savihiukkasia pyörimissuuntaan; pursotetut tai valetut esineet voivat kutistua eri tavoin korkeus- ja leveyssuunnassa. Oman pajakutistuman mittaaminen:
 
 1. Kauli tasapaksu tanko ja leimaa siihen kaksi terävää merkkiä tasan **100 mm**:n päähän toisistaan saven ollessa nahkakuivaa tai plastista.
 2. Mittaa merkkien väli, kun tanko on täysin kuiva (`kuivumiskutistuma = (märkä - kuiva) / märkä * 100`).
@@ -43,7 +43,7 @@ Label: Tyypillinen vedenimukyky massaluokittain
 | Valkoinen savitavara |                   8–15 % | Huokoinen; riippuu täysin ehjästä, säröilemättömästä lasitteesta |
 | Terrakotta           |                   6–15 % | Huokoinen; kukkaruukut ja matalapolttoiset esineet               |
 
-### Keilan 5–10 saviansa
+### Keilojen 5–10 savien ansa
 
 Monia kaupallisia kivitavaramassoja markkinoidaan merkinnällä **”keilat 5–10”** tai **”keski- ja korkeapoltto”**, mutta niiden vedenimukyky julkaistaan vain keilassa 10 (esimerkiksi 1,0 % keilassa 10). Keilassa 6 poltettuna saman massan vedenimukyky voi olla **4–6 %**. Alisintraantuneesta savesta tehty muki voi **tihkua** kosteutta lasittamattoman pohjansa läpi, tahrata astianpesukoneen, kasvattaa hometta hiushalkeamissa tai haljeta lämpöshokista mikroaaltouunissa.
 
@@ -73,7 +73,7 @@ Eurooppalaisissa ja osassa aasialaisista savien teknisistä tiedotteista ilmoite
 
 ### Luotettavat tavat testata lasitteen yhteensopivuutta
 
-1. **Kiehuva vesi – jäävesi (BWIW) -lämpöshokkikoe:** Upota lasitettu koepala kiehuvaan veteen 5–10 minuutiksi ja pudota se suoraan jääveteen. Toista useita kertoja ja hiero pintaan mustetta tai vahvaa teetä hiushalkeamien paljastamiseksi.
+1. **Lämpöshokkikoe kiehuvasta vedestä jääveteen (BWIW):** Upota lasitettu koepala kiehuvaan veteen 5–10 minuutiksi ja pudota se suoraan jääveteen. Toista useita kertoja ja hiero pintaan mustetta tai vahvaa teetä hiushalkeamien paljastamiseksi.
 2. **Jäävesi – kiehuva vesi (IWCT) / autoklaavikoe:** Vuorottele kylmää ja kuumaa (tai käytä höyrypainetta), jotta viivästynyt säröily saadaan esiin nopeammin.
 3. **Kokeellinen vertailu omalla savella:** Kun tietylle savimassalle omassa keilassa on testattu 3–4 lasitetta, Glazecalc vertaa jokaisen uuden lasitteen laskettua lämpölaajenemista omiin **hyväksyttyihin**, **säröilleisiin** ja **hilseilleisiin** vertailulasitteisiin samalla savella – ja varoittaa samalla erikseen matta-, runsasboori- ja litiumlasitteista, joilla laskettu kerroin ennustaa heikommin.
 
@@ -91,7 +91,7 @@ Glazecalcin savityökalujen käyttöön ei tarvita raaka-ainereseptiä:
 
 - Selaa julkaistuja teknisiä tietoja [vakiosavien hakemistossa](/clays) tai vertaa raakasavimineraaleja rinnakkain sivulla [Vertaa raaka-aineita](/materials/compare).
 - Aloita kaupallisesta vakiosavesta tai lisää oma paja- tai kierrätyssavi pelkällä nimellä, kirjaa SHAB-koetangot ja keittokokeet ja linkitä testatut lasitteet suoraan siihen savimassaan, jolla ne poltettiin.
-- Jos laadit omia savimassoja, valusavia tai engobeja raaka-aineista, avaa valinnaiset resepti- ja valusaven vesiasetukset oksidikemian, plastisten ja ei-plastisten aineiden suhteen sekä ominaispainotavoitteiden laskemiseksi.
+- Jos laadit omia savimassoja, valusavia tai engobeja raaka-aineista, avaa valinnaiset resepti- ja savilietteen vesiasetukset oksidikemian, plastisten ja ei-plastisten aineiden suhteen sekä ominaispainotavoitteiden laskemiseksi.
 
 ## Lähteet {#sources}
 

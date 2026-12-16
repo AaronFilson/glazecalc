@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:40:14.808Z",
+  "generatedAt": "2026-12-16T03:22:57.363Z",
   "commit": "fc6c00a7",
   "languages": {
     "bg": {
@@ -42,7 +42,7 @@
         "major": 0,
         "minor": 8,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -86,7 +86,7 @@
         "major": 0,
         "minor": 5,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -130,7 +130,7 @@
         "major": 0,
         "minor": 7,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -174,7 +174,7 @@
         "major": 0,
         "minor": 8,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -218,7 +218,7 @@
         "major": 0,
         "minor": 9,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -262,7 +262,7 @@
         "major": 0,
         "minor": 6,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -306,7 +306,7 @@
         "major": 0,
         "minor": 17,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -350,7 +350,7 @@
         "major": 0,
         "minor": 7,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -394,7 +394,7 @@
         "major": 0,
         "minor": 7,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -430,7 +430,7 @@
       },
       "tier4": {
         "nativeCheckOpen": 0,
-        "noSourceOpen": 92
+        "noSourceOpen": 101
       },
       "tier3": {
         "status": "audited",
@@ -438,7 +438,7 @@
         "major": 0,
         "minor": 49,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -526,7 +526,7 @@
         "major": 0,
         "minor": 24,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -570,7 +570,7 @@
         "major": 0,
         "minor": 7,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -614,7 +614,7 @@
         "major": 0,
         "minor": 5,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -658,7 +658,7 @@
         "major": 0,
         "minor": 37,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -694,15 +694,15 @@
       },
       "tier4": {
         "nativeCheckOpen": 0,
-        "noSourceOpen": 102
+        "noSourceOpen": 109
       },
       "tier3": {
         "status": "audited",
         "critical": 0,
         "major": 0,
-        "minor": 58,
+        "minor": 41,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -746,7 +746,7 @@
         "major": 0,
         "minor": 8,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -790,7 +790,7 @@
         "major": 0,
         "minor": 6,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -834,7 +834,7 @@
         "major": 0,
         "minor": 4,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -878,7 +878,7 @@
         "major": 0,
         "minor": 6,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -914,7 +914,7 @@
       },
       "tier4": {
         "nativeCheckOpen": 0,
-        "noSourceOpen": 17
+        "noSourceOpen": 18
       },
       "tier3": {
         "status": "audited",
@@ -922,7 +922,7 @@
         "major": 0,
         "minor": 4,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -1010,7 +1010,7 @@
         "major": 0,
         "minor": 7,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -1054,7 +1054,7 @@
         "major": 0,
         "minor": 7,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -1098,7 +1098,7 @@
         "major": 0,
         "minor": 23,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -1133,8 +1133,8 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 30,
-        "noSourceOpen": 51
+        "nativeCheckOpen": 31,
+        "noSourceOpen": 55
       },
       "tier3": {
         "status": "audited",
@@ -1142,7 +1142,7 @@
         "major": 0,
         "minor": 7,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -1186,7 +1186,7 @@
         "major": 0,
         "minor": 8,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -1230,7 +1230,7 @@
         "major": 0,
         "minor": 7,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -1274,7 +1274,7 @@
         "major": 0,
         "minor": 2,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -1318,7 +1318,7 @@
         "major": 0,
         "minor": 8,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -1362,7 +1362,7 @@
         "major": 0,
         "minor": 24,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -1397,16 +1397,16 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 12,
+        "nativeCheckOpen": 14,
         "noSourceOpen": 252
       },
       "tier3": {
         "status": "audited",
         "critical": 0,
         "major": 0,
-        "minor": 53,
+        "minor": 50,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -1494,7 +1494,7 @@
         "major": 0,
         "minor": 8,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -1538,7 +1538,7 @@
         "major": 0,
         "minor": 20,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -1582,7 +1582,7 @@
         "major": 0,
         "minor": 5,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -1617,8 +1617,8 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 68,
-        "noSourceOpen": 100
+        "nativeCheckOpen": 72,
+        "noSourceOpen": 110
       },
       "tier3": {
         "status": "audited",
@@ -1626,7 +1626,7 @@
         "major": 0,
         "minor": 21,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -1670,7 +1670,7 @@
         "major": 0,
         "minor": 5,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -1705,8 +1705,8 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 62,
-        "noSourceOpen": 120
+        "nativeCheckOpen": 66,
+        "noSourceOpen": 128
       },
       "tier3": {
         "status": "audited",
@@ -1714,7 +1714,7 @@
         "major": 0,
         "minor": 5,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -1758,7 +1758,7 @@
         "major": 0,
         "minor": 5,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -1802,7 +1802,7 @@
         "major": 0,
         "minor": 5,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -1846,7 +1846,7 @@
         "major": 0,
         "minor": 17,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -1881,8 +1881,8 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 83,
-        "noSourceOpen": 185
+        "nativeCheckOpen": 89,
+        "noSourceOpen": 202
       },
       "tier3": {
         "status": "audited",
@@ -1890,7 +1890,7 @@
         "major": 0,
         "minor": 34,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -1934,7 +1934,7 @@
         "major": 0,
         "minor": 18,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -1978,7 +1978,7 @@
         "major": 0,
         "minor": 2,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2013,8 +2013,8 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 53,
-        "noSourceOpen": 137
+        "nativeCheckOpen": 59,
+        "noSourceOpen": 149
       },
       "tier3": {
         "status": "audited",
@@ -2022,7 +2022,7 @@
         "major": 0,
         "minor": 2,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2066,7 +2066,7 @@
         "major": 0,
         "minor": 146,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2101,16 +2101,16 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 224,
-        "noSourceOpen": 210
+        "nativeCheckOpen": 229,
+        "noSourceOpen": 235
       },
       "tier3": {
         "status": "audited",
         "critical": 0,
         "major": 0,
-        "minor": 6,
+        "minor": 7,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2145,16 +2145,16 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 296,
-        "noSourceOpen": 237
+        "nativeCheckOpen": 310,
+        "noSourceOpen": 248
       },
       "tier3": {
         "status": "audited",
         "critical": 0,
         "major": 0,
-        "minor": 10,
+        "minor": 6,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2189,16 +2189,16 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 91,
-        "noSourceOpen": 217
+        "nativeCheckOpen": 99,
+        "noSourceOpen": 224
       },
       "tier3": {
         "status": "audited",
         "critical": 0,
         "major": 0,
-        "minor": 129,
+        "minor": 114,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2240,9 +2240,9 @@
         "status": "audited",
         "critical": 0,
         "major": 0,
-        "minor": 107,
+        "minor": 106,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2286,7 +2286,7 @@
         "major": 0,
         "minor": 114,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2330,7 +2330,7 @@
         "major": 0,
         "minor": 7,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2365,7 +2365,7 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 36,
+        "nativeCheckOpen": 37,
         "noSourceOpen": 0
       },
       "tier3": {
@@ -2374,7 +2374,7 @@
         "major": 0,
         "minor": 4,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2409,16 +2409,16 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 43,
+        "nativeCheckOpen": 51,
         "noSourceOpen": 1
       },
       "tier3": {
         "status": "audited",
         "critical": 0,
         "major": 0,
-        "minor": 70,
+        "minor": 65,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2462,7 +2462,7 @@
         "major": 0,
         "minor": 47,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2506,7 +2506,7 @@
         "major": 0,
         "minor": 2,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2541,16 +2541,16 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 40,
+        "nativeCheckOpen": 59,
         "noSourceOpen": 1
       },
       "tier3": {
         "status": "audited",
         "critical": 0,
         "major": 0,
-        "minor": 54,
+        "minor": 51,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2594,7 +2594,7 @@
         "major": 0,
         "minor": 62,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2638,7 +2638,7 @@
         "major": 0,
         "minor": 66,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2682,7 +2682,7 @@
         "major": 0,
         "minor": 63,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2717,16 +2717,16 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 34,
+        "nativeCheckOpen": 54,
         "noSourceOpen": 1
       },
       "tier3": {
         "status": "audited",
         "critical": 0,
         "major": 0,
-        "minor": 43,
+        "minor": 42,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2761,16 +2761,16 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 25,
+        "nativeCheckOpen": 37,
         "noSourceOpen": 1
       },
       "tier3": {
         "status": "audited",
         "critical": 0,
         "major": 0,
-        "minor": 88,
+        "minor": 85,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2814,7 +2814,7 @@
         "major": 0,
         "minor": 102,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2849,8 +2849,8 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 108,
-        "noSourceOpen": 98
+        "nativeCheckOpen": 117,
+        "noSourceOpen": 103
       },
       "tier3": {
         "status": "audited",
@@ -2858,7 +2858,7 @@
         "major": 0,
         "minor": 7,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2902,7 +2902,7 @@
         "major": 0,
         "minor": 27,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2937,16 +2937,16 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 133,
-        "noSourceOpen": 113
+        "nativeCheckOpen": 138,
+        "noSourceOpen": 117
       },
       "tier3": {
         "status": "audited",
         "critical": 0,
         "major": 0,
-        "minor": 6,
+        "minor": 7,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -2981,8 +2981,8 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 209,
-        "noSourceOpen": 200
+        "nativeCheckOpen": 227,
+        "noSourceOpen": 207
       },
       "tier3": {
         "status": "audited",
@@ -2990,7 +2990,7 @@
         "major": 0,
         "minor": 11,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3034,7 +3034,7 @@
         "major": 0,
         "minor": 9,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3069,7 +3069,7 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 29,
+        "nativeCheckOpen": 34,
         "noSourceOpen": 23
       },
       "tier3": {
@@ -3078,7 +3078,7 @@
         "major": 0,
         "minor": 7,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3122,7 +3122,7 @@
         "major": 0,
         "minor": 7,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3157,7 +3157,7 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 13,
+        "nativeCheckOpen": 23,
         "noSourceOpen": 2
       },
       "tier3": {
@@ -3166,7 +3166,7 @@
         "major": 0,
         "minor": 13,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3201,7 +3201,7 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 21,
+        "nativeCheckOpen": 30,
         "noSourceOpen": 4
       },
       "tier3": {
@@ -3210,7 +3210,7 @@
         "major": 0,
         "minor": 8,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3254,7 +3254,7 @@
         "major": 0,
         "minor": 8,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3289,8 +3289,8 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 116,
-        "noSourceOpen": 119
+        "nativeCheckOpen": 123,
+        "noSourceOpen": 129
       },
       "tier3": {
         "status": "audited",
@@ -3298,7 +3298,7 @@
         "major": 0,
         "minor": 7,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3333,16 +3333,16 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 134,
-        "noSourceOpen": 119
+        "nativeCheckOpen": 140,
+        "noSourceOpen": 122
       },
       "tier3": {
         "status": "audited",
         "critical": 0,
         "major": 0,
-        "minor": 22,
+        "minor": 19,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3386,7 +3386,7 @@
         "major": 0,
         "minor": 7,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3430,7 +3430,7 @@
         "major": 0,
         "minor": 5,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3474,7 +3474,7 @@
         "major": 0,
         "minor": 2,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3509,16 +3509,16 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 63,
-        "noSourceOpen": 45
+        "nativeCheckOpen": 72,
+        "noSourceOpen": 49
       },
       "tier3": {
         "status": "audited",
         "critical": 0,
         "major": 0,
-        "minor": 0,
+        "minor": 1,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3562,7 +3562,7 @@
         "major": 0,
         "minor": 7,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3597,16 +3597,16 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 95,
-        "noSourceOpen": 3
+        "nativeCheckOpen": 113,
+        "noSourceOpen": 6
       },
       "tier3": {
         "status": "audited",
         "critical": 0,
         "major": 0,
-        "minor": 14,
+        "minor": 16,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3650,7 +3650,7 @@
         "major": 0,
         "minor": 12,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3694,7 +3694,7 @@
         "major": 0,
         "minor": 8,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3738,7 +3738,7 @@
         "major": 0,
         "minor": 8,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-04"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3773,8 +3773,8 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 42,
-        "noSourceOpen": 51
+        "nativeCheckOpen": 44,
+        "noSourceOpen": 54
       },
       "tier3": {
         "status": "audited",
@@ -3782,7 +3782,7 @@
         "major": 0,
         "minor": 9,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3826,7 +3826,7 @@
         "major": 0,
         "minor": 11,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3861,8 +3861,8 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 95,
-        "noSourceOpen": 3
+        "nativeCheckOpen": 112,
+        "noSourceOpen": 5
       },
       "tier3": {
         "status": "audited",
@@ -3870,7 +3870,7 @@
         "major": 0,
         "minor": 15,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3905,16 +3905,16 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 91,
-        "noSourceOpen": 52
+        "nativeCheckOpen": 112,
+        "noSourceOpen": 59
       },
       "tier3": {
         "status": "audited",
         "critical": 0,
         "major": 0,
-        "minor": 21,
+        "minor": 18,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3949,16 +3949,16 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 67,
-        "noSourceOpen": 68
+        "nativeCheckOpen": 83,
+        "noSourceOpen": 77
       },
       "tier3": {
         "status": "audited",
         "critical": 0,
         "major": 0,
-        "minor": 16,
+        "minor": 17,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -3993,8 +3993,8 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 93,
-        "noSourceOpen": 3
+        "nativeCheckOpen": 108,
+        "noSourceOpen": 10
       },
       "tier3": {
         "status": "audited",
@@ -4002,7 +4002,7 @@
         "major": 0,
         "minor": 12,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -4037,16 +4037,16 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 64,
-        "noSourceOpen": 40
+        "nativeCheckOpen": 72,
+        "noSourceOpen": 38
       },
       "tier3": {
         "status": "audited",
         "critical": 0,
         "major": 0,
-        "minor": 18,
+        "minor": 19,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -4081,16 +4081,16 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 119,
-        "noSourceOpen": 59
+        "nativeCheckOpen": 131,
+        "noSourceOpen": 60
       },
       "tier3": {
         "status": "audited",
         "critical": 0,
         "major": 0,
-        "minor": 20,
+        "minor": 18,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -4125,16 +4125,16 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 91,
-        "noSourceOpen": 57
+        "nativeCheckOpen": 98,
+        "noSourceOpen": 58
       },
       "tier3": {
         "status": "audited",
         "critical": 0,
         "major": 0,
-        "minor": 10,
+        "minor": 13,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -4169,16 +4169,16 @@
         "lastRun": "2026-12-05T05:24:47.249Z"
       },
       "tier4": {
-        "nativeCheckOpen": 73,
-        "noSourceOpen": 60
+        "nativeCheckOpen": 89,
+        "noSourceOpen": 69
       },
       "tier3": {
         "status": "audited",
         "critical": 0,
         "major": 0,
-        "minor": 17,
+        "minor": 16,
         "model": "gemini-4-neon-xhigh",
-        "lastAuditedAt": "2026-12-03"
+        "lastAuditedAt": "2026-12-16"
       },
       "maturity": "L3"
     },
@@ -4217,8 +4217,8 @@
         "critical": 0,
         "major": 0,
         "minor": 43,
-        "model": "stage-a:gemini-flash / stage-b:gemini-pro",
-        "lastAuditedAt": "2026-12-03"
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-16"
       },
       "tier4": {
         "nativeCheckOpen": 84,
@@ -4265,7 +4265,7 @@
         "lastAuditedAt": "2026-12-07"
       },
       "tier4": {
-        "nativeCheckOpen": 72,
+        "nativeCheckOpen": 73,
         "noSourceOpen": 46
       },
       "maturity": "L3"
@@ -4305,12 +4305,12 @@
         "critical": 0,
         "major": 0,
         "minor": 10,
-        "model": "gemini-4",
-        "lastAuditedAt": "2026-12-07"
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-16"
       },
       "tier4": {
-        "nativeCheckOpen": 100,
-        "noSourceOpen": 66
+        "nativeCheckOpen": 106,
+        "noSourceOpen": 71
       },
       "maturity": "L3"
     },
@@ -4349,8 +4349,8 @@
         "critical": 0,
         "major": 0,
         "minor": 12,
-        "model": "gemini-4",
-        "lastAuditedAt": "2026-12-07"
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-16"
       },
       "tier4": {
         "nativeCheckOpen": 119,
@@ -4437,8 +4437,8 @@
         "critical": 0,
         "major": 0,
         "minor": 16,
-        "model": "gemini-4",
-        "lastAuditedAt": "2026-12-07"
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-16"
       },
       "tier4": {
         "nativeCheckOpen": 67,
@@ -4481,8 +4481,8 @@
         "critical": 0,
         "major": 0,
         "minor": 24,
-        "model": "gemini-4",
-        "lastAuditedAt": "2026-12-07"
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-16"
       },
       "tier4": {
         "nativeCheckOpen": 94,
@@ -4525,12 +4525,12 @@
         "critical": 0,
         "major": 0,
         "minor": 11,
-        "model": "gemini-4",
-        "lastAuditedAt": "2026-12-07"
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-16"
       },
       "tier4": {
-        "nativeCheckOpen": 77,
-        "noSourceOpen": 98
+        "nativeCheckOpen": 84,
+        "noSourceOpen": 108
       },
       "maturity": "L3"
     },
@@ -4569,8 +4569,8 @@
         "critical": 0,
         "major": 0,
         "minor": 10,
-        "model": "gemini-4",
-        "lastAuditedAt": "2026-12-07"
+        "model": "gemini-4-neon-xhigh",
+        "lastAuditedAt": "2026-12-16"
       },
       "tier4": {
         "nativeCheckOpen": 92,

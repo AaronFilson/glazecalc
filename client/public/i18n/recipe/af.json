@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Gee 'n temperatuur van {min} tot {max}.",
     "rateProblem": "Gee die tempo as 'n heelgetal grade per uur.",
     "holdProblem": "Gee die houtyd in heel minute, tot 'n dag.",
-    "one": {
-      "orton": "kegel {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "kegel {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} tot {high}"
-    },
     "testedAt": "Getoets by {cones}",
     "testedOne": "Ek het dit by {cone} gebak en getoets",
     "statedUntested": "Aangegee: {cone}; nie as getoets gemerk nie",

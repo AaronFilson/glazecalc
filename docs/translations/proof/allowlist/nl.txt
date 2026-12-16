@@ -175,6 +175,7 @@ kobaltoxide
 korrelgrootte
 kristalvorming
 kwartszand
+Kyaniet
 laagdikte
 Labor
 Lâm
@@ -214,6 +215,7 @@ Minerals
 mitti
 mogusa
 molecular
+molochiet
 Mongo
 Multani
 Municipal

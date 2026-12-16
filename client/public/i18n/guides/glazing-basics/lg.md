@@ -79,7 +79,7 @@ Ebweru wa Amerika ey’omu Bukiikakkono, abatunzi batera okuwa °C mu kifo kya k
 
 ## Okuva ku nkola okutuuka ku fomula ya yuniti {#unity-formula}
 
-**Enkola y’omugezi** (`{{en: batch recipe}}`) eraga ebikozesebwa okusinziira ku buzito, nga etera okusalibwamu omusingi gwegatte okutuuka ku 100. **Ebigattibwako** (`{{en: additives}}`) (ebiranga, ebifuula ebitaayisamu kitangaala n’ebikuuma mu buswa) bigenda waggulu wa 100, okutera okuba ekitundu ku kikumi eky’omusingi. Okulaba kiki ekiri mu glaze, ababumbi bakyusa enkola eyo ne bagifuula **fomula ya yuniti ey’obuzimbe** (**UMF**, oba **fomula ya Seger**, oluvannyuma lwa Hermann Seger, eyasooka okukozesa enkola yayo ey’enjuyi essatu).
+**Enkola y’omugezi** (`{{en: batch recipe}}`) eraga ebikozesebwa okusinziira ku buzito, nga etera okusalibwamu omusingi gwegatte okutuuka ku 100. **Ebigattibwako** (`{{en: additives}}`) (ebiranga, ebifuula ebitaayisamu kitangaala n’ebikuuma mu mazzi) bigenda waggulu wa 100, okutera okuba ekitundu ku kikumi eky’omusingi. Okulaba kiki ekiri mu glaze, ababumbi bakyusa enkola eyo ne bagifuula **fomula ya yuniti ey’obuzimbe** (**UMF**, oba **fomula ya Seger**, oluvannyuma lwa Hermann Seger, eyasooka okukozesa enkola yayo ey’enjuyi essatu).
 
 Table: Okuva ku nkola okutuuka ku fomula ya yuniti: ekyokulabirako kya Glazy
 Label: Okuva ku nkola okutuuka ku fomula ya yuniti
@@ -281,11 +281,11 @@ FDA egamba nti ebipimo by’awaka eby’okusiiga biyinza okulaga `lead` esobola 
 
 ### Obuzito bw’ekikulukuto
 
-Enfufu ya glaze etabuddwa n’amazzi kye **kigango** (`{{en: slurry}}`). **Obuzito bwayo bw’ekikulukuto** (**SG**, `{{en: specific gravity}}`) bwe buzito bwayo nga bugeraageranyizibwa n’obunene bwe bumu obw’amazzi, agalina SG ya 1.0: gy’ekoma okuba waggulu, enfufu gy’ekoma okuba ennyingi mu kidebe. Glazy eyita 1.4–1.5 "entandikwa ennungi ku glaze ezisinga". Okugipima, pima ddala 100 mL ez’ekigango (Glazy eteesezza siringi) ogabanyemu 100: 145 g zitegeeza SG 1.45. Ebipimo bya `hydrometer` tebyesigibwa mu glaze ezifunye ekigango, ate amazzi gatonnya, noolwekyo ddamu okebera nga tonnakola glaze.
+Enfufu ya glaze etabuddwa n’amazzi kye **kitabule ky’amazzi ne glaze** (`{{en: slurry}}`). **Obuzito bwayo bw’ekikulukuto** (**SG**, `{{en: specific gravity}}`) bwe buzito bwayo nga bugeraageranyizibwa n’obunene bwe bumu obw’amazzi, agalina SG ya 1.0: gy’ekoma okuba waggulu, enfufu gy’ekoma okuba ennyingi mu kidebe. Glazy eyita 1.4–1.5 "entandikwa ennungi ku glaze ezisinga". Okugipima, pima ddala 100 mL ez’ekitabule (Glazy eteesezza siringi) ogabanyemu 100: 145 g zitegeeza SG 1.45. Ebipimo bya `hydrometer` tebyesigibwa mu glaze ezikwase, ate amazzi gafuumuuka, noolwekyo ddamu okebera nga tonnakola glaze.
 
-Ebipimo ebigendererwa byawukana okusinziira ku nsibuko. Digitalfire eteeka glaze ez’okunnyika ku 1.40–1.50 ne glaze ez’okusiiga ne bbulasi ez’omu maduuka ku 1.25–1.55, ate Potclays ewa 1.71–1.81 ku kusiiga ne bbulasi ne 1.71 ku kufuuyira. Amagezi gaffe: nnyika ku nga 1.45 nga glaze efukumye katono, gobera ekipande ku glaze y’okusiiga ne bbulasi, era wandiika ekikola.
+Ebipimo ebigendererwa byawukana okusinziira ku nsibuko. Digitalfire eteeka glaze ez’okunnyika ku 1.40–1.50 ne glaze ez’okusiiga ne bbulasi ez’omu maduuka ku 1.25–1.55, ate Potclays ewa 1.71–1.81 ku kusiiga ne bbulasi ne 1.71 ku kufuuyira. Amagezi gaffe: nnyika ku nga 1.45 nga glaze ekwase katono, goberera ekipande ku glaze y’okusiiga ne bbulasi, era wandiika ekikola.
 
-**Ekigatta obuswa** (`{{en: flocculant}}`, nga `Epsom salts`, `vinegar` oba `calcium chloride`) kigumya ekigango katono, ne kikifuula **thixotropic**: kikulukuta nga kitabulwa era ne kikwata nga kiri kimu, olw’"okubikka glaze mu kyenkanyi awatali kutonnya". **Ekitonnyolola** (`{{en: deflocculant}}`, nga `sodium silicate` oba `Darvan`) kikinafuya. [Engeri y’okukolamu glaze](/guides/making-a-glaze) ennyonnyola okutabula n’okutereeza.
+**Ekikwasa ekitabule** (`{{en: flocculant}}`, nga `Epsom salts`, `vinegar` oba `calcium chloride`) kigumya ekitabule katono, ne kikifuula **thixotropic**: kikulukuta nga kitabulwa era ne kikwata nga kiri kimu, olw’"okubikka glaze mu kyenkanyi awatali kutonnya". **Ekisaasaanya ekitabule** (`{{en: deflocculant}}`, nga `sodium silicate` oba `Darvan`) kikinafuya. [Engeri y’okukolamu glaze](/guides/making-a-glaze) ennyonnyola okutabula n’okutereeza.
 
 ### Okuteekako glaze
 
@@ -293,7 +293,7 @@ Longosa enfuufu n’amafuta ku bisiki okusooka n’ekijjanjalo ekikazeeko katono
 
 - **Okunnyika** "kutera okuwa olubiri olw’obuzito obwenkanankana" (Robin Hopper). Ekiseera ky’okunnyika kye kisalawo obuzito: Digitalfire eraga nti glaze ez’omu maduuka ez’okunnyika zikolebwa ku nga 1.4 ku kunnyika kwa sikonda 5 ne 1.5 ku kunnyika kwa sikonda 1.
 - Glaze **ey’okufuka** erina okuba "entono katono okusinga bw’ekozesebwa mu kunnyika"; awafukibwa we kusisinkana, olubiri lukubisaamu era luyinza okukulukuta.
-- Glaze **ez’okusiiga ne bbulasi** zirimu ekigatta nga **CMC gum**, ekiyamba glaze okutambula n’okukwata, oluvannyuma ne kyokebwa ne kiggwaawo. Ezisinga zeetaaga okusiiga emirundi egiwerako, oluusi ebiri oba esatu; gobera ekipande.
+- Glaze **ez’okusiiga ne bbulasi** zirimu ekigatta nga **CMC gum**, ekiyamba glaze okutambula n’okukwata, oluvannyuma ne kyokebwa ne kiggwaawo. Ezisinga zeetaaga okusiiga emirundi egiwerako, oluusi ebiri oba esatu; goberera ekipande.
 - **Okufuuyira** kukozesa glaze ennafu ennyo, ng’eteekebwako mu "nubiri ntono eziwerako, nga zizimba obuzito mpola mpola".
 
 > [!WARNING]
@@ -315,7 +315,7 @@ Buli kyoto, n’eby’amasannyalaze, kifulumya omukka, noolwekyo kifulumye empew
 ## Olukalala lw’ebigambo {#glossary}
 
 Additive
-: Ekiranga, ekiziyiza ekitangaala oba ekikuuma mu buswa ekiyongerwa waggulu wa 100 y’enkola.
+: Ekiranga, ekiziyiza ekitangaala oba ekikuuma mu mazzi ekiyongerwa waggulu wa 100 y’enkola.
 
 Alumina (Al₂O₃)
 : Ekigumya ekikulu: kiyimiriza okukulukuta era kyongerako obugumu. Okuva mu bbumba ne `feldspar`.
@@ -363,7 +363,7 @@ Feldspar
 : Ekintu ky’omu ttaka ekireeta ekisaanuusa kya alukaali ne aluminiya ne sirika: potash, soda oba nepheline syenite.
 
 Flocculant and deflocculant
-: Ebigattibwako ebigumya ekigango (Epsom salts, vinegar) oba ebikinafuya (sodium silicate, Darvan).
+: Ebigattibwako ebikwasa ekitabule (Epsom salts, vinegar) oba ebikinafuya (sodium silicate, Darvan).
 
 Flux
 : Okisayidi ekkakkanya ebbugumu ly’okusaanuuka kwa sirika.
@@ -450,7 +450,7 @@ Slip and engobe
 : Ebbumba mu mazzi; `engobe` kye kibikibwako ekifaanana siripu nga kirina ebintu ebitali bbumba bingi.
 
 Specific gravity (SG)
-: Obuzito bw’ekigango nga bugeraageranyizibwa n’obunene bwe bumu obw’amazzi.
+: Obuzito bw’ekitabule nga bugeraageranyizibwa n’obunene bwe bumu obw’amazzi.
 
 Stabilizer
 : Okisayidi, esinga aluminiya, egumya ekisaanuuse n’eyongerako okuwangaala.
@@ -459,7 +459,7 @@ Stoneware
 : Ebbumba ery’ebbugumu ery’omu makkati okutuuka ku ddene (nga kooni 5–10) erifuuka erya giraasi oba okuliraana okufuuka bwe lityo.
 
 Thixotropy
-: Okukulukuta nga kitabulwa, n’okukwata ng’ekigango ekigonvu nga kiri kimu.
+: Okukulukuta nga kitabulwa, n’okukwata nga gel engonvu nga kiteredde.
 
 Underglaze
 : Siripu ow’olangi oba okutimba kwa okisayidi, okutera okubeera wansi wa glaze etangala.

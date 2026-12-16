@@ -225,8 +225,8 @@
     "clays": "Àwọn amọ̀ ìṣòwò àti slip kárí ayé: ìdínkù ìwọ̀n, fífà omi mu, ààlà ìsun, ìfẹ̀sí ooru àti dátà TDS.",
     "clayInfo": "{name}: ìdínkù TDS, fífà omi mu, ààlà ìsun àti àkọsílẹ̀ amọ̀ nínú ibi ìkówèésí amọ̀ Glazecalc.",
     "shrinkage": "Ẹ̀rọ ìṣirò ìdínkù amọ̀ ọ̀fẹ́: yí ìwọ̀n tútù sí sísun, ṣírò ìwọ̀n mímọ àti ìdérí pẹ̀lú ààyè lọ́nà rírọrùn.",
-    "vitrification": "Ṣàyẹ̀wò vitrification amọ̀ àti ife tí ń jò: ṣírò sísè omi, SHAB, ihò ASTM C373, ìkìmọ́lẹ̀ àti SG slip.",
-    "materialsCompare": "Fi ohun èlò seramiki àti amọ̀ wé ara wọn: ìdínkù, fífà omi, ìrọ̀rùn, ìkìmọ́lẹ̀, oxide àti LOI.",
+    "vitrification": "Ṣàyẹ̀wò vitrification amọ̀ àti ife tí ń jò: ṣírò fífà omi mu lẹ́yìn sísè, ìdínkù SHAB, ihò ASTM C373, ìkìmọ́lẹ̀ àpapọ̀ àti SG casting slip.",
+    "materialsCompare": "Fi ohun èlò seramiki àti amọ̀ wé ara wọn lẹ́gbẹ̀ẹ́ ara: ìdínkù ìwé dátà, fífà omi, ìrọ̀rùn ìṣẹ̀dá, ìtóbi kúlú, ìkìmọ́lẹ̀, oxide àti LOI tútù.",
     "clayAndGlazeFit": "Ìtọ́sọ́nà rírọrùn lórí ìdínkù amọ̀, vitrification, ife tí ń jò, ìdánwò BWIW/IWCT àti ìsun amọ̀ dúdú.",
     "imageAlt": "Àmì Glazecalc àti àkọlé rẹ̀, kẹ́mísírì glaze ọ̀fẹ́ fún amọ̀kòkò, lẹ́gbẹ̀ẹ́ fọ́tò àwọn àkójọ cone tí a ti sun."
   },
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Ṣí i kí o sì ṣàtúnṣe nínú ẹ̀rọ ìṣirò"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "cone {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "cone {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} sí {high}"
+    }
   }
 }

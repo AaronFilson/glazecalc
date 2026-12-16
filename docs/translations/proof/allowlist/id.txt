@@ -150,6 +150,7 @@ Grand
 Grande
 granul
 grês
+Grog
 Guan
 Gujarat
 Gwari
@@ -201,6 +202,7 @@ kecepatan
 Kecepatan
 kehitaman
 kejernihan
+Kekuatan
 kelasnya
 kelelahan
 kelemahan
@@ -511,6 +513,7 @@ terambil
 tereduksi
 terpandu
 terpapar
+Terra
 tersalin
 tersambung
 terstandar

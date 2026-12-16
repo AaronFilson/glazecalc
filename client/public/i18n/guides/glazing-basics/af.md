@@ -159,7 +159,7 @@ Label: Algemene glasuurgrondstowwe
 | Silika (flint, kwarts)                         | SiO₂                   | Gebruik 325-maas, 'n baie fyn maalsel, in glasure                                                                                                                     |
 | Kaolien (VK: china clay)                       | Al₂O₃, SiO₂            | Die hoofbron van alumina; help ook om glasuur van sak te weerhou                                                                                                      |
 | Balklei                                        | Al₂O₃, SiO₂            | Plastieser as kaolien, met meer yster en organiese materiaal                                                                                                          |
-| Potasveldspaat, sodaveldspaat, nefeliensieniet | K₂O, Na₂O, Al₂O₃, SiO₂ | Vloeimiddels met hul eie alumina en silika. Nefeliensieniet is 'n sterk lae- en mediumbrandvloeimiddel. 'n Ou resep se gewone "veldspaat" kan enige van hulle beteken |
+| Potasveldspaat, sodaveldspaat, nefeliensiëniet | K₂O, Na₂O, Al₂O₃, SiO₂ | Vloeimiddels met hul eie alumina en silika. Nefeliensiëniet is 'n sterk lae- en mediumbrandvloeimiddel. 'n Ou resep se gewone "veldspaat" kan enige van hulle beteken |
 | Kalksteen (kalsiumkarbonaat)                   | CaO                    | Die hoofkalsiumvloeimiddel; gee koolstofdioksied af                                                                                                                   |
 | Wollastoniet                                   | CaO, SiO₂              | Kalsium sonder die koolstofdioksied                                                                                                                                   |
 | Dolomiet, talk                                 | MgO, met CaO of SiO₂   | Syerige mat oppervlakke; laer uitsetting                                                                                                                              |
@@ -360,7 +360,7 @@ Erdewerk
 : 'n Laebrandliggaam (ongeveer kegel 06–02), poreus by lae kegels en digter wanneer warmer gebak.
 
 Veldspaat
-: 'n Mineraal wat alkalivloeimiddel met alumina en silika verskaf: potas, soda of nefeliensieniet.
+: 'n Mineraal wat alkalivloeimiddel met alumina en silika verskaf: potas, soda of nefeliensiëniet.
 
 Flokkuleermiddel en deflokkuleermiddel
 : Bymiddels wat 'n flodder jel (Epsom-sout, asyn) of verdun (natriumsilikaat, Darvan).

@@ -33,6 +33,6 @@
   "body-unclassified-materials": "Nezařazené suroviny ({materials}) se počítají jako neplastické, dokud nedostanou třídu suroviny.",
   "body-porcelain-low-silica": "Porcelány s méně než asi {min} % přidaného oxidu křemičitého ({silica} %) mívají sklon způsobovat trhlinkování glazur; vyzkoušejte shodu glazury se střepem.",
   "body-drying-shrinkage-high": "Smrštění při sušení ({shrinkage} %) je nad {max} %, kde roste riziko praskání a kroucení.",
-  "body-casting-plastic-range": "Podíl plastického jílu ({plastic} %) je mimo obvyklé rozmezí {low}–{high} % pro licí šlikr.",
-  "body-casting-bentonite-high": "Bobtnavý plastifikátor ({plasticizer} %) přesahuje {max} %, což může způsobit, že licí šlikr bude tixotropní a bude pomalu odtékat."
+  "body-casting-plastic-range": "Podíl plastického jílu ({plastic} %) je mimo obvyklé rozmezí {low}–{high} % pro licí hmotu.",
+  "body-casting-bentonite-high": "Bobtnavý plastifikátor ({plasticizer} %) přesahuje {max} %, což může způsobit, že licí hmota bude tixotropní a bude pomalu odtékat."
 }

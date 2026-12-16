@@ -23,10 +23,10 @@ Per language, in order:
    `glossary-prompt.md`. The agent writes `docs/translations/<code>.md` from the language's own sources. Check its
    plural forms, its word for specific gravity, and that none of its rules asks for figures the English lacks (the
    numbers check rejects them; wave 3's glossaries had to be corrected for "mid fire").
-2. **Translate** in nine parts: `node make-translate-prompts.js ga mt` → `translate/<code>-<part>.md`, from
+2. **Translate** in ten parts (the clay pages and their guide are the tenth, since 2026-12): `node make-translate-prompts.js ga mt` → `translate/<code>-<part>.md`, from
    `translate-prompt.md` (the lessons of waves 1–3 are written into it) and `chunks.md` (the parts and their files).
    The emails come back as `<scratch>/emails/<code>.json`.
-3. **Review** in six groups: `node make-review-prompts.js ga mt` → `review/<code>-<group>.md`, from
+3. **Review** in seven groups (clay the seventh): `node make-review-prompts.js ga mt` → `review/<code>-<group>.md`, from
    `translation-review-prompt.md`. Before launching, put what each translator flagged in a JSON file
    (`{ "ga": { "recipe": ["…"] } }`) and run `node review-notes.js <file>`.
 4. **Make consistent** across the language's files: one prompt per language, written by hand from the reviews'

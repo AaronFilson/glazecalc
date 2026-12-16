@@ -39,7 +39,79 @@
     "dryingShrinkage": "Droogkrimp",
     "firingShrinkage": "Stookkrimp",
     "totalShrinkage": "Totale krimp",
-    "absorption": "Waterabsorptie"
+    "absorption": "Waterabsorptie",
+    "firedAtCone": "Gestookt tot kegel",
+    "waterOfPlasticity": "Aanmaakwater",
+    "finer1um": "Fijner dan 1 µm",
+    "finer2um": "Fijner dan 2 µm",
+    "mesh": "Deeltjesgrootte",
+    "dryStrength": "Droogsterkte",
+    "density": "Dichtheid van de vaste deeltjes",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terracotta of rood aardewerk",
+    "whiteEarthenware": "Wit aardewerk",
+    "stoneware": "Steengoed",
+    "porcelain": "Porselein",
+    "flameware": "Vlambestendige klei",
+    "sculptureOrRaku": "Boetseren of raku",
+    "paperClay": "Papierklei"
+  },
+  "forming": {
+    "throwing": "Draaien",
+    "handbuilding": "Handvormen",
+    "casting": "Slibgieten",
+    "pressing": "Persen",
+    "jiggering": "Op of in de mal draaien",
+    "extruding": "Extruderen",
+    "sculpture": "Boetseren"
+  },
+  "kinds": {
+    "clayBody": "Kleimassa",
+    "slip": "Slib",
+    "engobe": "Engobe",
+    "castingSlip": "Gietklei",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g per 100 g droog",
+    "wet": "% van de natte klei"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolien",
+    "fireClay": "Vuurvaste klei",
+    "stonewareClay": "Steengoedklei",
+    "earthenwareClay": "Aardewerkklei of rode klei",
+    "plasticizer": "Bentoniet of andere plastificeerder",
+    "feldspar": "Veldspaat",
+    "nephelineSyenite": "Nepheline syenite",
+    "silica": "Kwarts",
+    "talc": "Talk",
+    "wollastonite": "Wollastoniet",
+    "grog": "Chamotte of molochiet",
+    "refractory": "Kyaniet, pyrofylliet of vuurvast materiaal",
+    "deflocculant": "Ontvlokkingsmiddel",
+    "flocculant": "Vlokmiddel",
+    "other": "Overige"
+  },
+  "fitTests": {
+    "iwct": "Van 300 °F naar ijswater (IWCT)",
+    "bwiw": "Van kokend water naar ijswater (BWIW)",
+    "pressure": "Snelkookpan of autoclaaf",
+    "gbbt": "Buigproef van glazuur en scherf (GBBT)",
+    "other": "Andere test"
+  },
+  "fitResults": {
+    "passed": "Geslaagd",
+    "crazed": "Met haarscheuren",
+    "shivered": "Afgesprongen"
+  },
+  "summary": {
+    "shrinkage": "krimp {value}%",
+    "absorption": "absorptie {value}%"
   },
   "materialSheet": {
     "heading": "Fysische eigenschappen (gegevensblad klei / mineraal)",
@@ -52,7 +124,7 @@
     "firingShrinkage": "Stookkrimp (%)",
     "totalShrinkage": "Totale krimp (%)",
     "absorption": "Waterabsorptie (%)",
-    "waterOfPlasticity": "Aanmaakwater / plasticiteitswater (%)",
+    "waterOfPlasticity": "Aanmaakwater (%)",
     "density": "Droog soortelijk gewicht"
   },
   "picker": {
@@ -89,7 +161,8 @@
     "compareBtn": "Vergelijken",
     "comparing": "Wordt vergeleken",
     "removeCompare": "{name} uit vergelijking verwijderen",
-    "catalogHeading": "Alle {count} kleien per massaklasse bekijken"
+    "catalogHeading": "Alle {count} kleien per massaklasse bekijken",
+    "otherClass": "Overige"
   },
   "info": {
     "overviewHeading": "Overzicht",
@@ -175,7 +248,6 @@
     "lead": "Controleer of een gebakken kleimassa voldoende is dichtgesinterd voor drinkgerei met een kooktest met 2 wegingen, volledige ASTM C373-berekening en SG van gietklei.",
     "boilHeading": "Snelle kooktest met 2 wegingen",
     "boilHelp": "Weeg een droog ongeglazuurd gebakken stuk, kook 2 uur (of kook 1 uur en laat afkoelen in water), dep vochtig af en weeg opnieuw.",
-    "bodyClassLabel": "Massaklasse",
     "dryWeight": "Droog gebakken gewicht (g)",
     "boiledWeight": "Gekookt / verzadigd gewicht (g)",
     "soakedWeight": "Verzadigd gewicht (g)",
@@ -197,9 +269,6 @@
     "suspendedWeight": "Onder water (g)",
     "bowMm": "Kromming (mm)",
     "sagMm": "Doorzakking (mm)",
-    "dryingShrinkage": "Droogkrimp",
-    "firingShrinkage": "Stookkrimp",
-    "totalShrinkage": "Totale krimp",
     "porosity": "Schijnbare porositeit",
     "bulkDensity": "Bulkdichtheid",
     "deformation": "Vervorming",
@@ -217,7 +286,7 @@
   },
   "workspace": {
     "title": "Kleien en kleimassa’s",
-    "lead": "Houd commerciële massa’s, hergebruikte atelierklei, SHAB-proefstaafjes, kooktests en optionele massa- of gietkleirecepten bij.",
+    "lead": "Houd commerciële massa’s, hergebruikte atelierklei, SHAB-proefstaafjes, kooktests en optionele massa- of slibrecepten bij.",
     "newClay": "Nieuwe atelierklei",
     "newClayHeading": "Nieuwe kleimassa",
     "addFromStandard": "Toevoegen uit Standaardkleien",
@@ -231,7 +300,7 @@
     "reclaimEstimateNote": "Gewogen schattingen zijn slechts uitgangspunten – maak voor hergebruikte ateliermengsels altijd een krimpstaafje en een kooktest.",
     "useReclaimMix": "Nieuwe klei starten vanuit dit mengsel",
     "openBlends": "Lijn- / driehoeksproeven",
-    "openImport": "Klei- / gietkleirecept plakken",
+    "openImport": "Klei- / slibrecept plakken",
     "myClays": "Mijn kleien ({count})",
     "filterMyClays": "Mijn kleien filteren…",
     "noClaysYet": "Nog geen kleien opgeslagen. Voeg er een op naam toe of kopieer uit Standaardkleien.",
@@ -275,9 +344,9 @@
     "waterAmount": "Water (%)",
     "waterBasis": "Waterbasis",
     "sgTarget": "Streef-SG",
-    "addSlipStep": "Deflocculatie- / slibstap toevoegen",
+    "addSlipStep": "Ontvlokkings- / slibstap toevoegen",
     "stepDate": "Datum",
-    "stepDefloc": "Deflocculant",
+    "stepDefloc": "Ontvlokkingsmiddel",
     "stepWater": "Toegevoegd water",
     "stepSg": "Gemeten SG",
     "shareHeading": "Alleen-lezen deellink",
@@ -290,7 +359,8 @@
     "saveFailed": "Deze klei kan niet worden opgeslagen.",
     "trashed": "Klei naar de prullenbak verplaatst.",
     "deleteFailed": "Deze klei kan niet naar de prullenbak worden verplaatst.",
-    "unsavedConfirm": "U hebt niet-opgeslagen wijzigingen aan deze klei. Verlaten zonder op te slaan?"
+    "unsavedConfirm": "U hebt niet-opgeslagen wijzigingen aan deze klei. Verlaten zonder op te slaan?",
+    "standardClay": "{name} (standaard)"
   },
   "shared": {
     "kicker": "Gedeelde kleimassa",

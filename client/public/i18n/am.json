@@ -44,7 +44,7 @@
     "clayInfo": "{name}፥ የሸክላ መቀነስ፣ የውሃ መምጠጥ እና TDS - Glazecalc",
     "clay": "ሸክላዎች እና የሸክላ ዓይነቶች - Glazecalc",
     "shrinkage": "የሸክላ መቀነስ እና የክዳን መጠን ማስሊያ - Glazecalc",
-    "vitrification": "የሸክላ ቪትሪፊኬሽን፣ የማፍላት መምጠጥ እና የslip SG ማስሊያ - Glazecalc",
+    "vitrification": "የሸክላ ቪትሪፊኬሽን፣ የማፍላት መምጠጥ እና የcasting slip SG ማስሊያ - Glazecalc",
     "materialsCompare": "የሴራሚክ ጥሬ ዕቃዎችን እና ሸክላዎችን ጎን ለጎን ያነጻጽሩ - Glazecalc",
     "clayAndGlazeFit": "የሸክላ ዓይነቶች፣ ቪትሪፊኬሽን እና የግላዝ መገጣጠም - Glazecalc"
   },
@@ -225,8 +225,8 @@
     "clays": "ከዓለም አምራቾች የንግድ ሸክላዎች እና slips፥ መቀነስ፣ የውሃ መምጠጥ፣ የማቃጠል ክልሎች፣ የሙቀት መስፋፋት እና የTDS መረጃ።",
     "clayInfo": "{name}፥ በGlazecalc መደበኛ የሸክላ ቤተ መጻሕፍት ውስጥ የTDS መቀነስ፣ የውሃ መምጠጥ፣ የማቃጠል ክልል እና የሸክላ ማስታወሻዎች።",
     "shrinkage": "ለሸክላ ሠሪዎች ነጻ የሸክላ መቀነስ ማስሊያ፥ እርጥብን ወደ የተቃጠለ መጠን ይቀይሩ፣ የመሥሪያ መጠኖችን እና የክዳን ክፍተቶችን በቀላሉ ያስሉ።",
-    "vitrification": "የሸክላ ቪትሪፊኬሽን እና ውሃ የሚያፈሱ ኩባያዎችን ያረጋግጡ፥ የማፍላት የውሃ መምጠጥ፣ የSHAB መቀነስ፣ የASTM C373 ቀዳዳማነት እና የcasting slip SG ያስሉ።",
-    "materialsCompare": "የሴራሚክ ጥሬ ዕቃዎችን እና ሸክላዎችን ጎን ለጎን ያነጻጽሩ፥ የመረጃ ሉህ መቀነስ፣ የውሃ መምጠጥ፣ መለጠጥ፣ ጥግግት፣ ኦክሳይዶች እና LOI።",
+    "vitrification": "የሸክላ ቪትሪፊኬሽን እና ውሃ የሚያፈሱ ኩባያዎችን ያረጋግጡ፥ የማፍላት የውሃ መምጠጥ፣ የSHAB መቀነስ፣ የASTM C373 ቀዳዳማነት፣ አጠቃላይ ጥግግት እና የcasting slip SG ያስሉ።",
+    "materialsCompare": "የሴራሚክ ጥሬ ዕቃዎችን እና ሸክላዎችን ጎን ለጎን ያነጻጽሩ፥ የመረጃ ሉህ መቀነስ፣ የውሃ መምጠጥ፣ መለጠጥ፣ የቅንጣት መጠን፣ ጥግግት፣ ኦክሳይዶች እና LOI።",
     "clayAndGlazeFit": "ስለ ሸክላ መቀነስ፣ ቪትሪፊኬሽን፣ ውሃ የሚያፈሱ ኩባያዎች፣ የBWIW እና IWCT ሙከራዎች እና ጥቁር የብረት ወይም ማንጋኒዝ ሸክላ ማቃጠል ቀላል መመሪያ።",
     "imageAlt": "የGlazecalc አርማ እና ርዕሱ፥ ለሸክላ ሠሪዎች ነጻ የግላዝ ኬሚስትሪ፣ ከተቃጠሉ የኮን ስብስቦች ፎቶ አጠገብ።"
   },
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "በማስሊያው ውስጥ ክፈትና አስተካክል"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "ኮን {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "ኮን {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} እስከ {high}"
+    }
   }
 }

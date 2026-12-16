@@ -251,20 +251,20 @@ Orton, Seger, HEPA, FFP2/FFP3, N95, GHS codes (H350)**; Glazecalc (class 9: "Gla
 
 One form per concept across the app, records, reference, guides and emails.
 
-| English                  | sw                                                 | Notes                                                                                        |
-| ------------------------ | -------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| witness cone             | koni shahidi (9/10)                                | "koni shahidi (witness cone)" at first use. Not _koni ya ushahidi_ / _koni ya kuthibitisha_. |
-| heatwork                 | kazi ya joto (heatwork)                            | English in brackets (or show English) at first use, then _kazi ya joto_.                     |
-| leach test               | kipimo cha kuvuja kwa madini                       | "(leach test)" may follow at first use.                                                      |
-| slurry                   | tope (5/6) la glaze                                | "tope (slurry)" at first use; class 5: "tope **li**nabaki". Not bare _slurry_.               |
-| flocculant, deflocculant | kiganisha (flocculant); kimiminisha (deflocculant) | English in brackets at first use. **Native check**                                           |
-| opacifier                | kizuia mwanga (7/8)                                | Not _kiziba mwanga_. **Native check**                                                        |
-| kiln wash                | kiln wash                                          | Loan. Not _kiosha-tanuru_.                                                                   |
-| studio (pottery)         | karakana (9/10)                                    | Not _studio_; place names (Updraft Pottery Studio) and quoted English titles keep "Studio".  |
-| vacuum cleaner           | kisafishaji cha kufyonza vumbi (7/8)               | Not _kivuta-vumbi_. Extraction hoods and booths stay _kivuta hewa_ / _kivuta moshi_.         |
-| kiln sitter              | kiln sitter                                        | Loan. Never glossed _kidhibiti_ (that is the controller).                                    |
-| controller (kiln)        | kidhibiti (7/8)                                    | Electronic controller only.                                                                  |
-| limit timer              | kipima muda cha ukomo (limit timer)                |                                                                                              |
+| English                  | sw                                                  | Notes                                                                                        |
+| ------------------------ | --------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| witness cone             | koni shahidi (9/10)                                 | "koni shahidi (witness cone)" at first use. Not _koni ya ushahidi_ / _koni ya kuthibitisha_. |
+| heatwork                 | kazi ya joto (heatwork)                             | English in brackets (or show English) at first use, then _kazi ya joto_.                     |
+| leach test               | kipimo cha kuvuja kwa madini                        | "(leach test)" may follow at first use.                                                      |
+| slurry                   | tope (5/6) la glaze                                 | "tope (slurry)" at first use; class 5: "tope **li**nabaki". Not bare _slurry_.               |
+| flocculant, deflocculant | kigandisha (flocculant); kimiminisha (deflocculant) | English in brackets at first use. **Native check**                                           |
+| opacifier                | kizuia mwanga (7/8)                                 | Not _kiziba mwanga_. **Native check**                                                        |
+| kiln wash                | kiln wash                                           | Loan. Not _kiosha-tanuru_.                                                                   |
+| studio (pottery)         | karakana (9/10)                                     | Not _studio_; place names (Updraft Pottery Studio) and quoted English titles keep "Studio".  |
+| vacuum cleaner           | kisafishaji cha kufyonza vumbi (7/8)                | Not _kivuta-vumbi_. Extraction hoods and booths stay _kivuta hewa_ / _kivuta moshi_.         |
+| kiln sitter              | kiln sitter                                         | Loan. Never glossed _kidhibiti_ (that is the controller).                                    |
+| controller (kiln)        | kidhibiti (7/8)                                     | Electronic controller only.                                                                  |
+| limit timer              | kipima muda cha ukomo (limit timer)                 |                                                                                              |
 
 ### 5.2 Round 14 terms (2026-11-04)
 
@@ -292,3 +292,30 @@ No Swahili ceramics source was found for these (section 0's search, repeated); e
    glossary and the number of Native check rows. Owner call.
 2. **glaze as a loan** with _rangi ya kioo_ as gloss: confirm.
 3. **Kenyan vs Tanzanian usage**: where they differ, the sheet takes Tanzania's BAKITA form, Kenya's in Notes.
+
+## Clay labels (2026-12)
+
+| English                                                    | Kiswahili                                                   | Note                                                                                                                            |
+| ---------------------------------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| terra cotta, red earthenware, white earthenware            | terra cotta; earthenware nyekundu; earthenware nyeupe       | Body classes; loans as 2.3 (class 9). The clay guide's table too. **Native check**                                              |
+| flameware                                                  | flameware                                                   | Body class, a loan like stoneware (class 9). Not _vyombo vya moto_: that is the usual word for motor vehicles. **Native check** |
+| sculpture                                                  | uchongaji                                                   | As records/sw.json: "Sculpture or raku" → "Uchongaji au raku". **Native check**                                                 |
+| paper clay                                                 | udongo wa karatasi                                          | Body class. **Native check**                                                                                                    |
+| throwing, handbuilding                                     | kufinyanga kwenye gurudumu; kufinyanga kwa mkono            | Forming methods; throwing as the clay guide.                                                                                    |
+| slip casting, casting slip                                 | kumimina slip; slip ya kumimina                             | As the clay file's casting slip.                                                                                                |
+| pressing                                                   | kubonyeza                                                   | Forming method. **Native check**                                                                                                |
+| jiggering, jollying                                        | jiggering; jollying                                         | Loans.                                                                                                                          |
+| extruding                                                  | kusukuma kupitia kizio (extruding)                          | Not _kukamua_ (squeezing/wringing). As the clay guide and records. **Native check**                                             |
+| terra sigillata                                            | terra sigillata                                             | The Latin name.                                                                                                                 |
+| fire clay                                                  | fire clay                                                   | Loan, as ball clay; records too.                                                                                                |
+| stoneware clay, earthenware clay, red clay                 | udongo wa stoneware; udongo wa earthenware; udongo mwekundu | Material classes.                                                                                                               |
+| plasticizer                                                | kiongeza unyumbufu (7/8)                                    | As records/sw.json.                                                                                                             |
+| grog, molochite, kyanite, pyrophyllite, talc, wollastonite | grog; molochite; kyanite; pyrophyllite; talc; wollastonite  | Loans, as records.                                                                                                              |
+| refractory                                                 | ya kuhimili joto kali                                       | As records' "udongo wa kuhimili joto kali": "malighafi ya kuhimili joto kali".                                                  |
+| particle size, finer                                       | ukubwa wa chembe; laini zaidi                               | As records/sw.json: "Chembe laini kuliko 1 µm".                                                                                 |
+| dry strength                                               | uimara mkavu                                                | As records/sw.json.                                                                                                             |
+| density of the solids                                      | msongamano wa chembechembe                                  | Data-sheet heading (g/cm³); msongamano as "Bulk density". **Native check**                                                      |
+| boiling water, ice water                                   | maji yanayochemka; maji ya barafu                           | Fit tests, as the clay guide. IWCT, BWIW, GBBT kept.                                                                            |
+| pressure cooker, autoclave                                 | sufuria ya shinikizo; autoclave                             | **Native check**                                                                                                                |
+| glaze-body bend test (GBBT)                                | jaribio la kupinda la glaze na udongo (GBBT)                | Kupinda as the clay file's Bow.                                                                                                 |
+| fit result: passed, crazed, shivered                       | imefaulu; imepata nyufa ndogo; imebanduka                   | Agree with the glaze (class 9); as the clay guide and notes.                                                                    |

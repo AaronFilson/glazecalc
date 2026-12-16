@@ -635,7 +635,7 @@
     "expansion": "Issiqlikdan kengayish, hisoblangan",
     "expansionValue": "{value} ×10⁻⁶ / °C",
     "expansionNote": "Kengayish oʻlchangan qiymat emas, sirlarni taqqoslash uchun taxminiy bahodir: har bir pishirilgan oksidning ogʻirlik foizi uning koeffitsiyentiga koʻpaytiriladi, Digitalfire koeffitsiyentlari bilan (Glazy ham West va Gerrow dan keyin shularni ishlatadi). Bir sirdan boshqasiga qaysi tomonga siljishi qanchaga siljishidan ishonchliroq.",
-    "checksHeading": "Nimalarga eʼtibor berish kerak"
+    "checksHeading": "Nimalarga e’tibor berish kerak"
   },
   "limits": {
     "heading": "Chegaralar",
@@ -1037,7 +1037,7 @@
     "process": "Jarayon",
     "atmospheres": {
       "oxidation": "oksidlanish",
-      "reduction": "tiklanish",
+      "reduction": "qaytarilish",
       "neutral": "neytral"
     },
     "processes": {
@@ -1069,15 +1069,6 @@
     "temperatureProblem": "{min} dan {max} gacha harorat kiriting.",
     "rateProblem": "Tezlikni soatiga butun graduslar soni sifatida kiriting.",
     "holdProblem": "Ushlab turishni bir kungacha boʻlgan butun daqiqalarda kiriting.",
-    "one": {
-      "orton": "konus {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "konus {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} dan {high} gacha"
-    },
     "testedAt": "Sinalgan: {cones}",
     "testedOne": "Men buni {cone} da sinovdan oʻtkazganman",
     "statedUntested": "Koʻrsatilgan: {cone}; sinalgan deb belgilanmagan",

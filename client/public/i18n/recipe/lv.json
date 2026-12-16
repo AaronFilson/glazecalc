@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Norādiet temperatūru no {min} līdz {max}.",
     "rateProblem": "Norādiet ātrumu kā veselu grādu skaitu stundā.",
     "holdProblem": "Norādiet noturēšanu veselās minūtēs, ne vairāk kā diennakti.",
-    "one": {
-      "orton": "konuss {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "konusi {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "no {low} līdz {high}"
-    },
     "testedAt": "Pārbaudīts, apdedzinot līdz: {cones}",
     "testedOne": "Pārbaudīts, apdedzinot līdz: {cone}",
     "statedUntested": "Norādīts {cone}; nav atzīmēts kā pārbaudīts",

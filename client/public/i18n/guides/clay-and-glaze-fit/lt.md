@@ -73,9 +73,9 @@ Europos ir dalies Azijos molių techninių duomenų lapuose dažnai skelbiamas *
 
 ### Patikimi būdai patikrinti glazūros suderinamumą
 
-1. **Verdančio ir ledinio vandens (BWIW) šiluminio smūgio bandymas:** panardinkite glazūruotą bandinį į verdantį vandenį 5–10 minučių, tada iš karto įmeskite į ledinį vandenį. Pakartokite kelis ciklus ir patrinkite paviršių rašalu arba stipria arbata, kad išryškėtų smulkūs įtrūkimai.
+1. **Šiluminio smūgio bandymas iš verdančio į ledinį vandenį (BWIW):** panardinkite glazūruotą bandinį į verdantį vandenį 5–10 minučių, tada iš karto įmeskite į ledinį vandenį. Pakartokite kelis ciklus ir patrinkite paviršių rašalu arba stipria arbata, kad išryškėtų smulkūs įtrūkimai.
 2. **Ledinio ir verdančio vandens (IWCT) / autoklavo bandymas:** kaitaliokite šaltus ir karštus ciklus (arba garų slėgį), kad greičiau išryškintumėte vėlyvąjį trūkinėjimą.
-3. **Empirinis palyginimas ant jūsų molio:** išbandę 3–4 glazūras ant konkrečios molio masės ties savo piroskopu, Glazecalc palygina bet kurios naujos glazūros apskaičiuotą plėtimąsi su jūsų **tinkamais**, **sutrūkinėjusiais** ir **atšokusiais** etalonais ant to paties molio – ir aiškiai pažymi matines, daug boro bei ličio turinčias glazūras, kurioms apskaičiuotas COE mažiau tikslus.
+3. **Empirinis palyginimas ant jūsų molio:** išbandę 3–4 glazūras ant konkrečios molio masės ties savo piroskopu, Glazecalc palygina bet kurios naujos glazūros apskaičiuotą plėtimąsi su jūsų **bandymą išlaikiusiais**, **sutrūkinėjusiais** ir **atšokusiais** etalonais ant to paties molio – ir aiškiai pažymi matines, daug boro bei ličio turinčias glazūras, kurioms apskaičiuotas COE mažiau tikslus.
 
 ## Tamsūs geležies ir mangano moliai {#dark-clays}
 

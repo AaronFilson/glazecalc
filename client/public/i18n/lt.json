@@ -222,7 +222,7 @@
     "materialInfoLong": "{name} Glazecalc standartinėje glazūros žaliavų bibliotekoje: oksidų analizė, indėlis į Segerio formulę, degimo nuostoliai ir pavojai.",
     "famousGlazes": "Garsios glazūros iš viso pasaulio: kiekvienos tradicinis receptas ar istorinė analizė, Segerio formulė ir variantas iš jūsų regione parduodamų žaliavų.",
     "famousGlaze": "Glazūra {name} ({native}): jos tradicinis receptas ar istorinė analizė, degimas, Segerio formulė ir šaltiniai, taip pat versija iš žaliavų, parduodamų ten, kur esate.",
-    "clays": "Komercinės molio ir liejimo masės iš viso pasaulio: susitraukimas, vandens įgeriamumas, degimo ribos, šiluminis plėtimasis ir duomenų lapai.",
+    "clays": "Komercinės molio masės ir šlikeriai iš viso pasaulio: susitraukimas, vandens įgeriamumas, degimo ribos, šiluminis plėtimasis ir duomenų lapai.",
     "clayInfo": "{name}: pirminio techninių duomenų lapo susitraukimas, vandens įgeriamumas, degimo ribos ir molio masės pastabos Glazecalc standartinių molių bibliotekoje.",
     "shrinkage": "Nemokama molio susitraukimo skaičiuoklė keramikams: perskaičiuokite drėgnus ir išdegtus matmenis, žiedimo matmenis ir dangtelių tarpus.",
     "vitrification": "Patikrinkite molio sukepimą ir pralaidžius puodelius: virinimo įgeriamumą, SHAB susitraukimą, ASTM C373 akytumą, tūrinį ir liejimo masės tankį.",
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Atidaryti ir koreguoti skaičiuoklėje"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "piroskopas {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "piroskopai {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "nuo {low} iki {high}"
+    }
   }
 }

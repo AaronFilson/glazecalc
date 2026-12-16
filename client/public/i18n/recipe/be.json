@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Укажыце тэмпературу ад {min} да {max}.",
     "rateProblem": "Укажыце хуткасць цэлым лікам градусаў за гадзіну.",
     "holdProblem": "Укажыце вытрымку ў цэлых хвілінах, не больш за суткі.",
-    "one": {
-      "orton": "конус {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "конусы {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "ад {low} да {high}"
-    },
     "testedAt": "Праверана: {cones}",
     "testedOne": "Праверана пробным абпалам: {cone}",
     "statedUntested": "Пазначана: {cone}; не адзначана як праверанае",

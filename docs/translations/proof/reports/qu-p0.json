@@ -1,7 +1,7 @@
 {
   "language": "qu",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-03",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:account:secondStep.leadCode#0",
@@ -497,39 +497,6 @@
       "translated": "Cornwall stonepa rantin, Hammill & Gillespiemanta, típico ruranqa yaqa 20% cuarzo, 52% albita, 27% ortoclasa. Chiqaq Cornish stone hina manam, chayqa 2006 watamanta mana hurqusqañachu, kayqa manam flúoryuqchu.",
       "proposedFix": "Cornwall stonepa rantin, Hammill & Gillespiemanta, típico composiciónninqa yaqa 20% cuarzo, 52% albita, 27% ortoclasa. Chiqaq Cornish stone hina manam, chayqa 2006 watamanta mana hurqusqañachu, kayqa manam flúoryuqchu.",
       "rationale": "'típico ruranqa' is a 3sg future verb ('will typically make') due to missing '-an-' in 'rurananqa'; replace with 'típico composiciónninqa' for 'typical makeup'."
-    },
-    {
-      "id": "i18n-json:records:a-fine-plastic-kentucky-ball-clay-1l3mfwi#329",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "A fine, plastic Kentucky ball clay, the usual US ''ball clay'' in glaze and body recipes. In glazes it adds alumina and silica and helps keep the slurry suspended; it fires off-white to buff because of its iron and titanium.",
-      "backTranslation": "Fine, plastic Kentucky ball clay, common US 'ball clay' in glaze and clay-body recipes. Adds alumina and silica in glazes, and helps keep wet glaze in suspension; because of its iron and titanium, it fires white to yellowish-tan/buff.",
-      "translated": "Fino, plástico Kentucky ball clay, esmalte, pasta ruranakunapi sapsi US ''ball clay''. Esmaltekunapi alúminata, sílicetapas yapan, unuyuq esmaltetapas suspensiónpi hap''iyta yanapan; fierronrayku, titanionrayku ima, yuraqmanta q''illu-ch''uqchaman ruphakun.",
-      "proposedFix": "Fino, plástico Kentucky ball clay, esmalte, pasta ruranakunapi sapsi US ''ball clay''. Esmaltekunapi alúminata, sílicetapas yapan, unuyuq esmaltetapas suspensiónpi hap''iyta yanapan; fierronrayku, titanionrayku ima, yaqa yuraqmanta paquman (buff) ruphakun.",
-      "rationale": "Uses non-standard/fabricated color word 'ch''uqcha' for 'buff' and translates 'off-white' as plain 'yuraq' ('white'); use 'yaqa yuraqmanta paquman (buff)'."
-    },
-    {
-      "id": "i18n-json:records:high-silica-devon-ball-clay-with-all38y#343",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "High-silica Devon ball clay with good plasticity, medium strength and low iron; fires ivory buff. A common ball clay in UK glazes and slips.",
-      "backTranslation": "High-silica Devon ball clay, with good plasticity, medium strength, low iron; fires ivory yellowish-tan/buff. Standard ball clay in UK glazes and slips.",
-      "translated": "Achkha síliceyuq Devon ball clay, allin plasticidadniyuq, chawpi sinchiyuq, pisi fierroyuq; marfil q''illu-ch''uqchata ruphakun. UK esmaltekunapi, engobekunapi ima sapsi ball clay.",
-      "proposedFix": "Achka síliceyuq Devon ball clay, allin plasticidadniyuq, chawpi sinchiyuq, pisi fierroyuq; marfil paquta (buff) ruphakun. UK esmaltekunapi, engobekunapi ima sapsi ball clay.",
-      "rationale": "Uses fabricated color word 'q''illu-ch''uqchata' for 'buff'; replace with Quechua 'paquta (buff)'."
-    },
-    {
-      "id": "i18n-json:records:a-light-firing-kaolinitic-westerwald-clay-145wnzk#384",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "A light-firing, kaolinitic Westerwald clay (46% kaolinite, 18% mica, 25% quartz) from one of the main German clay miners, sold as milled clay powder. Its analysis and fineness are close to an English ball clay such as TWVA (about 28% alumina, 11.6% LOI), so it can stand in for one in glazes and engobes.",
-      "backTranslation": "Buff/tan-firing, kaolinitic Westerwald clay (46% kaolinite, 18% mica, 25% quartz), from one of Germany's major clay producers, sold as ground clay powder. Its analysis and fineness are close to an English ball clay like TWVA (about 28% alumina, 11.6% LOI), so it can serve as a substitute in glazes and slips.",
-      "translated": "Ch''uqcha ruphakuq, caolinítico Westerwald mitu (46% caolinita, 18% mica, 25% cuarzo), Alemania hatun mitu hurquqkunamanta hukninmanta, kutasqa mitu polvo hina rantikusqa. Análisisnin, finonpas inglés ball clayman qayllam, TWVA hina (yaqa 28% alúmina, 11.6% LOI), chaymi esmaltekunapi, engobekunapipas rantinpaq kanman.",
-      "proposedFix": "Claro ruphakuq, caolinítico Westerwald mitu (46% caolinita, 18% mica, 25% cuarzo), Alemania hatun mitu hurquqkunamanta hukninmanta, kutasqa mitu polvo hina rantikusqa. Análisisnin, finonpas inglés ball clayman qayllam, TWVA hina (yaqa 28% alúmina, 11.6% LOI), chaymi esmaltekunapi, engobekunapipas rantinpaq kanman.",
-      "rationale": "Uses fabricated word 'Ch''uqcha' for 'light-firing'; replace with 'Claro ruphakuq'."
     },
     {
       "id": "i18n-json:records:leadless-but-it-contains-about-35-ok0uml#390",

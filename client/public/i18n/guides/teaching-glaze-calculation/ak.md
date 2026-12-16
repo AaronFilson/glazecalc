@@ -16,10 +16,10 @@ Label: Adesua-bere nsia no
 | ----------- | -------------------------------------------- | -------------------------------------------- |
 | 1           | Nneɛma, deɛ wɔyɛ, triaxial ntɛɛl             | Materials, Blends (triaxial)                 |
 | 2           | Chemistry no: elements, formulas, moles      | Adeɛ krataafa                                |
-| 3           | Unity formula nkanee, silica–alumina mfonini | Nkyerɛkyerɛmu krataafa, Stull chart          |
+| 3           | Unity formula nkanee, silica–alumina mfonini | Recipe kratafa, Stull chart                  |
 | 4           | Firi nkyerɛkyerɛmu kɔ unity formula          | Sɛdeɛ wɔbu unity formula                     |
 | 5           | Firi unity formula kɔ nkyerɛkyerɛmu          | Hwehwɛ botaeɛ ano aduru (Solve for a target) |
-| 6           | Dɔteɛ nipadua ne glaze mfomsoɔ               | Limits, Toto ho (Compare)                    |
+| 6           | Dɔteɛ (clay body) ne glaze mfomsoɔ           | Limits, Toto ho (Compare)                    |
 
 ### Sɛdeɛ wode di dwuma
 
@@ -181,7 +181,7 @@ Label: Unity formula
 - Silica kɔ alumina yɛ 3.45 ÷ 0.43, bɛyɛ 8: glossy glaze a ɛtaa wɔ hɔ.
 - Calcium ne flux no pii, te sɛ Japan lime glazes (石灰釉) pii mu.
 
-Mfonini a silica wɔ fam na alumina kɔ soro no de glaze biara si hɔ sɛ pɔnt. Seger sɔhwɛ ne Stull 1912 mfonini yɛ saa su yi, na 釉性状図 twa adesuakuo ankasa ntɛɛl a wɔahye gu so. Glazecalc nkyerɛkyerɛmu krataafa twa Stull chart no, na glaze yi te ne fã a ɛhyerɛn no mu. Stull mmeaeɛ no firi n’ankasa fluxes ne ogya-hye mu: akwankyerɛ, ɛnyɛ nkɔmhyɛ. [Ntɛɛl grid](#tile-maps) a ɛwɔ aseɛ ha yi ma adesuakuo twa n’ankasa mfonini wɔ n’ankasa ogya-hye mu.
+Mfonini a silica wɔ fam na alumina kɔ soro no de glaze biara si hɔ sɛ pɔnt. Seger sɔhwɛ ne Stull 1912 mfonini yɛ saa su yi, na 釉性状図 twa adesuakuo ankasa ntɛɛl a wɔahye gu so. Glazecalc recipe kratafa twa Stull chart no, na glaze yi te ne fã a ɛhyerɛn no mu. Stull mmeaeɛ no firi n’ankasa fluxes ne ogya-hye mu: akwankyerɛ, ɛnyɛ nkɔmhyɛ. [Ntɛɛl grid](#tile-maps) a ɛwɔ aseɛ ha yi ma adesuakuo twa n’ankasa mfonini wɔ n’ankasa ogya-hye mu.
 
 ::stull-chart
 
@@ -189,7 +189,7 @@ Sɛ wobɛhyɛ glaze a wɔayɛ awie a wonnim ne nkyerɛkyerɛmu ahosuo a, Glazeca
 
 ### Wɔ Glazecalc mu
 
-1. Wɔ [nkyerɛkyerɛmu krataafa](/recipe) so no, hyɛ nkyerɛkyerɛmu a ɛwɔ soro hɔ no mu na kenkan ne **Unity formula** ne **Stull chart**.
+1. Wɔ [recipe kratafa](/recipe) so no, hyɛ nkyerɛkyerɛmu a ɛwɔ soro hɔ no mu na kenkan ne **Unity formula** ne **Stull chart**.
 2. Sesa silica no firi 25 kɔ 35, na hwɛ sɛdeɛ pɔnt no tu kɔ nifa so.
 3. Ma base a wowɔ ne nkyerɛkyerɛmu no, yɛ colorant no sɛ nka-ho na fa line blend wɔ [Blends](/blends) so tu no anammɔn.
 
@@ -247,7 +247,7 @@ Fluxes no ka bɔ mu yɛ 0.0518 + 0.0275 + 0.2041 + 0.0014 (magnesia) = 0.2847 mo
 
 ### Wɔ Glazecalc mu
 
-1. Hyɛ nkyerɛkyerɛmu no mu wɔ [nkyerɛkyerɛmu krataafa](/recipe) no so.
+1. Hyɛ nkyerɛkyerɛmu no mu wɔ [recipe kratafa](/recipe) no so.
 2. Bue **Sɛdeɛ wɔbu unity formula (How the unity formula is worked out)**. Ɛkyerɛ anammɔn yi fa nkyerɛkyerɛmu yi nɔma: grams, oxide biara moles wɔ adeɛ biara mu, nyinaa, ne nkyekyɛmu denam fluxes so.
 3. Toto santen biara ho fa wo worksheet. Afei sesa dodow baako na bu apam a ɛsesa no nko ara.
 
@@ -298,7 +298,7 @@ Batch no yɛ 378.9 g. Sɛ ɔha nkyekyɛmu: 福島長石 45.2, whiting 18.1, kaol
 1. Bue [Hwehwɛ botaeɛ ano aduru (Solve for a target)](/solve), yi **Unity formula**, na bɔ botaeɛ no mu.
 2. Wɔ **Nneɛma no** ase no, ma no 福島長石, whiting, EPK kaolin ne silica, na yi **Bu (Solve)**.
 3. Ɛma 福島長石 44.9, whiting 18.2, kaolin 5.6 ne silica 31.3, ne pon a ɛkyerɛ sɛdeɛ oxide biara bɛn fa. Toto ho fa wo nsa-adwuma: solver no kan nketewa biara, na ɛhunu nhyia papa paa a nneɛma nnan no ma kwan.
-4. **Bue sɛ nkyerɛkyerɛmu foforɔ (Open as a new recipe)**, na hwɛ mu wɔ nkyerɛkyerɛmu krataafa no so.
+4. **Bue sɛ nkyerɛkyerɛmu foforɔ (Open as a new recipe)**, na hwɛ mu wɔ recipe kratafa no so.
 
 ### Worksheet
 
@@ -318,20 +318,20 @@ Label: Worksheet 5
 - Adɛn nti na nneɛma nnan yi ntumi mma 0.2 K₂O ne 0.1 Na₂O pɛpɛɛpɛ?
 - Deɛn na wobɛde aka nneɛma no ho de magnesia aba?
 
-## Adesua-bere 6: Dɔteɛ nipadua ne glaze mfomsoɔ {#body-and-defects}
+## Adesua-bere 6: Dɔteɛ (clay body) ne glaze mfomsoɔ {#body-and-defects}
 
 > [!WARNING]
 > Glaze a wɔahye bɛtumi agyaa dadeɛ akɔ aduane ne anonneɛ mu, na ɛbɛtumi ayɛ fɛpɛɛpɛ bere a ɛreyɛ saa. Glazes a barium dɔɔso wɔ mu anaa copper wɔ mu, ne glaze biara a sumbui (lead) wɔ mu, bɛtumi ayɛ leach. Abɔdeɛ mu nyansapɛ dwumadibea leach test wɔ kukuo a wɔahye ho nko ara na ɛkyerɛ deɛ ɛgyae mu; nkontabuo biara ntumi. Kenkan [Aduane ahobammɔ](/guides/glazing-basics#food-safety) ne [Nneɛma a ɛhia ahwɛyie paa](/guides/safe-mixing#materials).
 
 ### Botaeɛ
 
-- Susu nipadua twe-ba-mu (shrinkage) ne nsuo-twe (water absorption).
+- Susu dɔteɛ twe-ba-mu (shrinkage) ne nsuo-twe (water absorption).
 - Bɔ mfomsoɔ a ɛtaa si, nneɛma a ɛtaa de ba ne ano aduru a ɛdi kan din.
 - Hunu mfomsoɔ ko a ɛma nkuku nyɛ ahobammɔ.
 
 ### Ahosiesie
 
-- Wo dɔteɛ nipadua sɔhwɛ bars, a wɔatwa ho nsɛnkyerɛnne 100 mm ntam bere a ɛfɔw, a wɔahye ne a wɔnhyee.
+- Wo dɔteɛ (clay body) sɔhwɛ bars, a wɔatwa ho nsɛnkyerɛnne 100 mm ntam bere a ɛfɔw, a wɔahye ne a wɔnhyee.
 - Ntɛɛl a mfomsoɔ wɔ ho, sɛ wowɔ bi a: crazing, crawling, pinholes, running.
 
 ### Nhwɛsoɔ a wɔayɛ
@@ -344,24 +344,24 @@ Label: Mfomsoɔ
 
 | Mfomsoɔ   | Adeɛ a ɛtaa de ba                                 | Ano aduru a ɛdi kan a wobɛsɔ ahwɛ                    |
 | --------- | ------------------------------------------------- | ---------------------------------------------------- |
-| Crazing   | Glaze twe ne ho kyɛn nipadua no                   | K₂O ne Na₂O kakraa; calcium, magnesia anaa boron pii |
-| Shivering | Glaze twe ne ho sua koraa kyɛn nipadua no         | K₂O ne Na₂O pii                                      |
+| Crazing   | Glaze twe ne ho kyɛn dɔteɛ no                     | K₂O ne Na₂O kakraa; calcium, magnesia anaa boron pii |
+| Shivering | Glaze twe ne ho sua koraa kyɛn dɔteɛ no           | K₂O ne Na₂O pii                                      |
 | Running   | Alumina sua dodo, anaa pipim dodo                 | Alumina pii; coat a ɛyɛ tratraa                      |
 | Crawling  | Bisque a mfuturo wɔ so, anaa coat pipim a apaapae | Popa bisque no ho; coat a ɛyɛ tratraa                |
 | Pinholes  | Mframa ahuro a ansiesie ansa                      | Hold wɔ ogya-hye atifi; coat a ɛyɛ tratraa           |
 
-[Glaze fit ne mfomsoɔ](/guides/glazing-basics#fit-and-defects) kyerɛkyerɛ biara mu, ne nsuo-aboɔ nsuo sɔhwɛ ma crazing. Mfa nkuku a ayɛ crazing anaa shivering nni aduane anaa nnom nsuo.
+[Glaze fit ne mfomsoɔ](/guides/glazing-basics#fit-and-defects) kyerɛkyerɛ biara mu, ne nsukyenee nsuo sɔhwɛ ma crazing. Mfa nkuku a ayɛ crazing anaa shivering nni aduane anaa nnom nsuo.
 
 ::food-limits
 
 ### Wɔ Glazecalc mu
 
-1. Wɔ [nkyerɛkyerɛmu krataafa](/recipe) so no, kenkan **Limits** pon no ma wo glaze biako, ne ne trɛw a wɔabu.
+1. Wɔ [recipe kratafa](/recipe) so no, kenkan **Limits** pon no ma wo glaze biako, ne ne trɛw a wɔabu.
 2. Yɛ nkyerɛkyerɛmu no nsesoɔ, sesa feldspar bi ma whiting, na toto mmienu no ho: kwan ko na trɛw no tu kɔeɛ?
 
 ### Worksheet
 
-Table: Worksheet 6: dɔteɛ nipadua no
+Table: Worksheet 6: dɔteɛ (clay body) no
 Label: Worksheet 6
 
 | Bar | Tenten a wɔatwa nsɛnkyerɛnne (mm) | Tenten a wɔahye (mm) | Twe-ba-mu (%) | Mu duru a awo (g) | Mu duru wɔ nsuo-hyɛ akyi (g) | Nsuo-twe (%) |
@@ -371,7 +371,7 @@ Label: Worksheet 6
 
 ### Nhwehwɛmu
 
-- Mfomsoɔ ko na ɛfiri glaze a ɛtwe ne ho kyɛn ne nipadua mu, na deɛn ne ano aduru a ɛdi kan?
+- Mfomsoɔ ko na ɛfiri glaze a ɛtwe ne ho kyɛn ne dɔteɛ mu, na deɛn ne ano aduru a ɛdi kan?
 - Adɛn nti na ɛnsɛ sɛ wɔde nkuku a ayɛ shivering di aduane da?
 - Nkontabuo bɛtumi akyerɛ wo sɛ glaze yɛ ahobammɔ ma aduane anaa? Deɛn na ɛbɛtumi?
 
@@ -442,7 +442,7 @@ Label: Seger grid
 | 23    |  0.55 |  4.0 |     28.0 |    19.4 |   22.1 |   30.5 |           |           |
 | 24    |  0.55 |  4.5 |     26.1 |    18.1 |   20.6 |   35.3 |           |           |
 
-Glazecalc Blends yɛ ahinanan-mmiɛnsa ne ahinanan a ɛwɔ ntɛɛl 3 kɔsi 66, ɛnyɛ grid yi; bue ntɛɛl biara sɛ nkyerɛkyerɛmu wɔ [nkyerɛkyerɛmu krataafa](/recipe) no so na tintim ne batch din firi hɔ.
+Glazecalc Blends yɛ ahinanan-mmiɛnsa ne ahinanan a ɛwɔ ntɛɛl 3 kɔsi 66, ɛnyɛ grid yi; bue ntɛɛl biara sɛ nkyerɛkyerɛmu wɔ [recipe kratafa](/recipe) no so na tintim ne batch din firi hɔ.
 
 ## Nneɛma a yɛnyaa nsɛm firii mu {#sources}
 

@@ -163,7 +163,7 @@ Rows marked **show English** carry `{{en: ...}}` in guides (at first use per sec
 | greenware, leather-hard, bone dry  | nepečeni predmeti; kožno tvrd; potpuno suv               | **show English** for greenware.              |
 | bisque (biscuit), glaze firing     | biskvit; biskvitno pečenje; glazurno pečenje             | **show English**.                            |
 | once-firing                        | jednokratno pečenje (monopaljenje)                       | **show English**.                            |
-| slip, engobe, underglaze           | glinena kaša (šliker); engoba; podglazurna boja          |                                              |
+| slip, engobe, underglaze           | šliker; engoba; podglazurna boja                         |                                              |
 | electric kiln, gas kiln            | električna peć (za keramiku); plinska peć                |                                              |
 | cone, witness cone, cone pack      | kupa (konus); kontrolna kupa; skup od tri kontrolne kupe | **show English**.                            |
 | heatwork, heating rate, ramp, hold | toplotni rad; brzina zagrevanja; rampa; zadržavanje      | **show English** for heatwork, ramp, hold.   |
@@ -201,3 +201,41 @@ Rows marked **show English** carry `{{en: ...}}` in guides (at first use per sec
 ### 2.5 Unchanged terms
 
 Oxide formulas (`SiO2`, `Al2O3`, `PbO`, `BaCO3`, `Li2CO3`, etc.), cone numbers (`022`–`42`), mesh numbers (`80 mesh`), units (`°C`, `°F`, `g`, `kg`, `mg`, `µg`, `mL`, `L`, `lb`, `oz`, `%`, `ppm`, `mg/m³`, `µg/dL`), standards and mask codes (`N95`, `P100`, `FFP2`, `FFP3`, `EN 149`, `HEPA`, `Class M`, `H315`, `H319`, `GHS08`), brand/material trade names (`Orton`, `Seger`, `Kiln-Sitter`, `Glazecalc`, `Ferro 3134`, `Custer`, `Gerstley Borate`, `EPK`, `Grolleg`, `Zircopax`), placeholders (`{name}`, `{count}`), tags (`<b>`, `<settings>`), and guide directives (`{{...}}`, `{#id}`, `:::orton`, `::poison-lines`, etc.).
+
+## Clay labels (2026-12)
+
+| English                                        | Srpski (latinica)                                        | Note                                                                                   |
+| ---------------------------------------------- | -------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| shrinkage (drying, firing, total)              | skupljanje (pri sušenju, pri pečenju; ukupno skupljanje) | As the clay pages write it; summary line „skupljanje 12 %”.                            |
+| fired at cone                                  | pečeno na kupi                                           | Data-sheet heading.                                                                    |
+| water of plasticity                            | voda plastičnosti                                        | As `materialSheet.waterOfPlasticity`.                                                  |
+| finer than 1 µm, finer than 2 µm               | čestice manje od 1 µm; čestice manje od 2 µm             | Data-sheet headings: the share of particles, in %.                                     |
+| particle size                                  | veličina čestica                                         | Data-sheet heading; the sheet's own words beside it stay as printed.                   |
+| dry strength                                   | čvrstoća u suvom stanju                                  | Data-sheet heading.                                                                    |
+| density of the solids                          | gustina čvrstih čestica                                  | In g/cm³, as „zapreminska gustina”. Not „relativna gustoća” (SG).                      |
+| terra cotta, red earthenware                   | terakota; crvena zemljana keramika                       | As the clay guide's table.                                                             |
+| white earthenware                              | bela zemljana keramika                                   |                                                                                        |
+| flameware                                      | keramika otporna na plamen                               | A body for cooking over a flame. Not „vatrostalna”, which is refractory.               |
+| sculpture or raku (body class)                 | masa za skulpturu ili raku                               |                                                                                        |
+| paper clay                                     | papirna glina                                            |                                                                                        |
+| throwing                                       | izvlačenje na točku                                      | Forming method, as „izvlačenje” elsewhere in the clay pages.                           |
+| handbuilding                                   | ručno oblikovanje                                        |                                                                                        |
+| slip casting                                   | livenje u kalupe                                         |                                                                                        |
+| pressing                                       | presovanje                                               |                                                                                        |
+| jiggering or jollying                          | oblikovanje šablonom                                     | One Serbian term covers both.                                                          |
+| extruding                                      | ekstrudiranje                                            |                                                                                        |
+| sculpture (forming method)                     | vajanje                                                  |                                                                                        |
+| casting slip                                   | šliker za livenje                                        | As the clay pages (`vitrification.*`).                                                 |
+| terra sigillata                                | tera sigilata                                            |                                                                                        |
+| fire clay                                      | vatrostalna glina                                        | As sr. Not „šamotna glina”, which reads as clay with grog beside „Šamot”.              |
+| stoneware clay, earthenware clay               | glina za kameninu; glina za zemljanu keramiku            |                                                                                        |
+| plasticizer                                    | plastifikator                                            | As the chemistry messages.                                                             |
+| grog                                           | šamot                                                    | As `fields.grog`.                                                                      |
+| molochite                                      | Molochite                                                | Trade name, kept.                                                                      |
+| kyanite, pyrophyllite                          | kijanit, pirofilit                                       | As the records.                                                                        |
+| talc, wollastonite                             | talk; volastonit                                         | As the records.                                                                        |
+| refractory (material)                          | vatrostalna sirovina                                     |                                                                                        |
+| pressure cooker, autoclave                     | ekspres lonac; autoklav                                  | Fit-test options.                                                                      |
+| glaze-body bend test (GBBT)                    | test savijanja glazure i mase (GBBT)                     | GBBT, IWCT and BWIW stay.                                                              |
+| fit result: passed, crazed, shivered           | uspešno; pucanje glazure; ljuštenje glazure              | Options under „Rezultat usklađenosti”; nouns for the defects, so nothing has to agree. |
+| other (a list's last option, a group of clays) | ostalo                                                   | As `categories.other`.                                                                 |

@@ -39,7 +39,79 @@
     "dryingShrinkage": "Ritiro in essiccazione",
     "firingShrinkage": "Ritiro in cottura",
     "totalShrinkage": "Ritiro totale",
-    "absorption": "Assorbimento d’acqua"
+    "absorption": "Assorbimento d’acqua",
+    "firedAtCone": "Cotto a cono",
+    "waterOfPlasticity": "Acqua di plasticità",
+    "finer1um": "Particelle inferiori a 1 µm",
+    "finer2um": "Particelle inferiori a 2 µm",
+    "mesh": "Granulometria",
+    "dryStrength": "Resistenza a secco",
+    "density": "Peso specifico dei solidi secchi",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terracotta o argilla rossa",
+    "whiteEarthenware": "Terraglia bianca",
+    "stoneware": "Gres",
+    "porcelain": "Porcellana",
+    "flameware": "Impasto pirofilo",
+    "sculptureOrRaku": "Scultura o raku",
+    "paperClay": "Argilla con carta"
+  },
+  "forming": {
+    "throwing": "Tornitura",
+    "handbuilding": "Modellazione a mano",
+    "casting": "Colaggio",
+    "pressing": "Stampaggio",
+    "jiggering": "Calibratura",
+    "extruding": "Estrusione",
+    "sculpture": "Scultura"
+  },
+  "kinds": {
+    "clayBody": "Impasto",
+    "slip": "Barbottina",
+    "engobe": "Ingobbio",
+    "castingSlip": "Barbottina da colaggio",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g per 100 g a secco",
+    "wet": "% dell’argilla umida"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Caolino",
+    "fireClay": "Argilla refrattaria",
+    "stonewareClay": "Argilla da gres",
+    "earthenwareClay": "Argilla da terracotta o argilla rossa",
+    "plasticizer": "Bentonite o altro plastificante",
+    "feldspar": "Feldspato",
+    "nephelineSyenite": "Nefelina sienite",
+    "silica": "Silice",
+    "talc": "Talco",
+    "wollastonite": "Wollastonite",
+    "grog": "Chamotte o molochite",
+    "refractory": "Cianite, pirofillite o materiale refrattario",
+    "deflocculant": "Deflocculante",
+    "flocculant": "Flocculante",
+    "other": "Altro"
+  },
+  "fitTests": {
+    "iwct": "Da 300 °F in acqua ghiacciata (IWCT)",
+    "bwiw": "Da acqua bollente in acqua ghiacciata (BWIW)",
+    "pressure": "Pentola a pressione o autoclave",
+    "gbbt": "Prova di incurvamento smalto-impasto (GBBT)",
+    "other": "Altra prova"
+  },
+  "fitResults": {
+    "passed": "Superato",
+    "crazed": "Cavillato",
+    "shivered": "Scagliato"
+  },
+  "summary": {
+    "shrinkage": "ritiro {value}%",
+    "absorption": "assorbimento {value}%"
   },
   "materialSheet": {
     "heading": "Proprietà fisiche (scheda tecnica argilla / minerale)",
@@ -53,7 +125,7 @@
     "totalShrinkage": "Ritiro totale (%)",
     "absorption": "Assorbimento d’acqua (%)",
     "waterOfPlasticity": "Acqua di plasticità (%)",
-    "density": "Peso specifico a secco"
+    "density": "Peso specifico dei solidi secchi"
   },
   "picker": {
     "searchLabel": "Cerca argille",
@@ -89,7 +161,8 @@
     "compareBtn": "Confronta",
     "comparing": "In confronto",
     "removeCompare": "Rimuovi {name} dal confronto",
-    "catalogHeading": "Sfoglia tutte le {count} argille per classe d’impasto"
+    "catalogHeading": "Sfoglia tutte le {count} argille per classe d’impasto",
+    "otherClass": "Altro"
   },
   "info": {
     "overviewHeading": "Panoramica",
@@ -172,10 +245,9 @@
   },
   "vitrification": {
     "title": "Calcolatore di vetrificazione, assorbimento d’acqua e barrette SHAB",
-    "lead": "Verificare se un impasto cotto è vetrificato per stoviglie da bevande con una prova di bollitura a 2 pesate, il calcolo completo della barretta ASTM C373 e il peso specifico della barbottina.",
+    "lead": "Verificare se un impasto cotto è vetrificato per stoviglie da bevande con una prova di bollitura a 2 pesate, il calcolo completo della barretta ASTM C373 e il peso specifico della barbottina da colaggio.",
     "boilHeading": "Prova rapida di bollitura a 2 pesate",
     "boilHelp": "Pesare un pezzo cotto asciutto non smaltato, bollire per 2 ore (o bollire 1 ora e lasciar raffreddare in acqua), tamponare la superficie e ripesare.",
-    "bodyClassLabel": "Classe d’impasto",
     "dryWeight": "Peso cotto a secco (g)",
     "boiledWeight": "Peso bollito / saturo (g)",
     "soakedWeight": "Peso saturo (g)",
@@ -197,9 +269,6 @@
     "suspendedWeight": "Immerso (g)",
     "bowMm": "Incurvamento (mm)",
     "sagMm": "Cedimento (mm)",
-    "dryingShrinkage": "Ritiro in essiccazione",
-    "firingShrinkage": "Ritiro in cottura",
-    "totalShrinkage": "Ritiro totale",
     "porosity": "Porosità apparente",
     "bulkDensity": "Densità apparente",
     "deformation": "Deformazione",
@@ -290,7 +359,8 @@
     "saveFailed": "Impossibile salvare questa argilla.",
     "trashed": "Argilla spostata nel cestino.",
     "deleteFailed": "Impossibile spostare questa argilla nel cestino.",
-    "unsavedConfirm": "Ci sono modifiche non salvate su questa argilla. Uscire senza salvare?"
+    "unsavedConfirm": "Ci sono modifiche non salvate su questa argilla. Uscire senza salvare?",
+    "standardClay": "{name} (standard)"
   },
   "shared": {
     "kicker": "Impasto condiviso",
@@ -316,7 +386,7 @@
     "warnHighIron": "Argilla scura ricca di ferro/manganese: eseguire una biscottatura lenta con forte aerazione e verificare l’eventuale comparsa di puntinatura, rigonfiamenti o variazioni di colore.",
     "benchmark": {
       "above-crazed": "Nota empirica d’accordo ({peers} smalti di confronto testati su questa argilla): la dilatazione di questo smalto è pari o superiore a quella di uno smalto che qui ha cavillato.",
-      "within-passed": "Nota empirica d’accordo ({peers} smalti di confronto testati su questa argilla): la dilatazione di questo smalto rientra nell’intervallo superato su questa argilla.",
+      "within-passed": "Nota empirica d’accordo ({peers} smalti di confronto testati su questa argilla): la dilatazione di questo smalto rientra nell’intervallo dei provini superati su questa argilla.",
       "below-shivered": "Nota empirica d’accordo ({peers} smalti di confronto testati su questa argilla): la dilatazione di questo smalto è pari o inferiore a quella di uno smalto che qui ha scagliato.",
       "between": "Nota empirica d’accordo ({peers} smalti di confronto testati su questa argilla): la dilatazione di questo smalto si trova tra i provini superati e quelli falliti – eseguire una prova BWIW.",
       "mixed": "Nota empirica d’accordo ({peers} smalti di confronto testati su questa argilla): i provini superati e falliti si sovrappongono nella dilatazione – testare direttamente su questa argilla."

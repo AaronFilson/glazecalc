@@ -8,6 +8,7 @@ Abandi
 abara
 abika
 abikwa
+abira
 abone
 abuze
 Actions
@@ -184,6 +185,7 @@ bifungura
 bigakora
 bigasohora
 bigatanga
+bigena
 bigere
 bigeze
 bigira
@@ -245,6 +247,7 @@ bisohora
 bitabo
 bitagira
 bitangira
+bitangiza
 bitangwa
 bitanu
 bitaro
@@ -306,6 +309,7 @@ bushyuhe
 butagira
 butakara
 butanga
+butari
 butatu
 buterwa
 buteye
@@ -317,6 +321,7 @@ buvuga
 buvugwa
 buvuye
 bw
+bw’Akazi
 bw'amabuye
 bw’amazi
 bw’ibanze
@@ -327,6 +332,7 @@ bw’ibumba
 bw’icyuma
 bw’igikoresho
 bw’igiti
+bw’ikigina
 bw’ikoti
 bw’inkingi
 bw’iron
@@ -577,6 +583,7 @@ guhagarikwa
 guhaha
 guhama
 Guhera
+guheta
 guhita
 guhora
 guhoraho
@@ -617,6 +624,7 @@ gusimburwa
 Gusohoka
 Gusohora
 gusohorwa
+Gusuka
 gusya
 Gutanga
 gutangwa
@@ -820,6 +828,7 @@ inamye
 inasaba
 Inasaba
 Indi
+indiba
 ine
 Ing
 ingese
@@ -1101,6 +1110,7 @@ mito
 mitwaro
 mixer
 mo
+molds
 Mongo
 most
 Most
@@ -1255,6 +1265,7 @@ oya
 Oza
 packs
 Page
+Paper
 Paris
 part
 Peepholes
@@ -1286,6 +1297,7 @@ Read
 recipes
 Repr
 rero
+respirators
 Rev
 ribika
 ribikora
@@ -1408,6 +1420,7 @@ ryabyo
 ryacyo
 ryagenze
 ryageze
+Ryagize
 ryahujwe
 ryaje
 ryaka
@@ -1430,6 +1443,7 @@ ryicare
 ryicaye
 ryigeze
 ryihuta
+Ryinike
 ryongera
 Ryongera
 ryongere
@@ -1493,6 +1507,7 @@ Tape
 tapi
 temmoku
 Tera
+Terra
 than
 them
 theme
@@ -1500,6 +1515,7 @@ Tip
 titani
 token
 Tony
+tuguma
 tugumya
 tukaba
 tumeze
@@ -1571,6 +1587,7 @@ uhoraho
 uhuje
 uhumeka
 uhumekwa
+uhura
 uhuza
 ukagira
 ukarabe
@@ -1731,10 +1748,12 @@ w’ibanze
 w’Ibibazo
 w’ibikoresho
 w’ibiti
+w’ibiza
 w'ibumba
 w’ibumba
 w’icyumba
 w’igikoresho
+w’Ikigo
 w’ikoti
 w’imyanda
 w’indi
@@ -2052,8 +2071,3 @@ zongewe
 zuba
 zumva
 zunama
-butari
-bw’Akazi
-respirators
-w’ibiza
-w’Ikigo

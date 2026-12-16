@@ -19,11 +19,11 @@ Tanah liat menyusut dua kali: pertama saat air keluar dari sela partikel (**peny
 
 Perhatikan jebakan umum ini: menambahkan 12% pada target 10 cm menghasilkan 11,2 cm, yang setelah penyusutan 12% membakar menjadi **9,86 cm**—terlalu kecil. Membagi dengan `1 - 0,12 = 0,88` menghasilkan **11,36 cm**, yang membakar tepat ke target **10,00 cm** sebenarnya.
 
-Untuk **stoples dan teko bertutup**, ukur diameter dalam dudukan tutup lalu tambahkan celah bakar kecil (umumnya 2–3 mm) agar glasir tidak menempelkan tutup atau membuatnya macet. Pakai [Kalkulator Penyusutan Tanah Liat & Ukuran Tutup](/shrinkage) untuk menghitung ukuran lempar basah, atau ukur tanah liat Anda sendiri dengan batang uji 100 mm di [Kalkulator Vitrifikasi & Daya Serap](/vitrification).
+Untuk **stoples dan teko bertutup**, ukur diameter dalam dudukan tutup lalu tambahkan celah bakar kecil (umumnya 2–3 mm) agar glasir tidak menempelkan tutup atau membuatnya macet. Pakai [Kalkulator Penyusutan Tanah Liat & Ukuran Tutup](/shrinkage) untuk menghitung ukuran putar basah, atau ukur tanah liat Anda sendiri dengan batang uji 100 mm di [Kalkulator Vitrifikasi & Daya Serap](/vitrification).
 
 ### Mengukur batang penyusutan Anda sendiri (SHAB)
 
-Angka penyusutan total produsen mengasumsikan kadar air, metode pembentukan, dan kerucut tertentu. Pembentukan dengan roda putar meregangkan partikel tanah liat mengikuti arah putaran; benda ekstrusi atau tuang dapat menyusut berbeda antara tinggi dan lebarnya. Untuk mengukur penyusutan studio Anda sendiri:
+Angka penyusutan total produsen mengasumsikan kadar air, metode pembentukan, dan kerucut tertentu. Teknik putar meregangkan partikel tanah liat mengikuti arah putaran; benda ekstrusi atau tuang dapat menyusut berbeda antara tinggi dan lebarnya. Untuk mengukur penyusutan studio Anda sendiri:
 
 1. Gilas batang yang seragam dan cap dua tanda tajam berjarak tepat **100 mm** saat setengah kering atau plastis.
 2. Ukur jarak antartanda setelah kering total (`drying shrinkage = (wet - dry) / wet * 100`).
@@ -53,7 +53,7 @@ Sebelum mempercayakan tanah liat apa pun untuk wadah makan atau minum fungsional
 2. Rendam dalam air mendidih selama 2 jam (atau rebus 1 jam dan dinginkan dalam air semalaman), serap air permukaan dengan handuk lembap, lalu timbang lagi (`soakedWeight`).
 3. Hitung `absorption % = ((soakedWeight - firedWeight) / firedWeight) * 100`.
 
-Anda dapat menjalankan uji rebus 2 bobot cepat maupun perhitungan porositas semu dan massa jenis curah ASTM C373 lengkap di [Kalkulator Vitrifikasi & Daya Serap](/vitrification), serta membandingkan angka terpublikasi antar bodi komersial di [Direktori Tanah Liat Standar](/clays).
+Anda dapat menjalankan uji rebus 2 bobot cepat maupun perhitungan porositas semu dan kerapatan curah ASTM C373 lengkap di [Kalkulator Vitrifikasi & Daya Serap](/vitrification), serta membandingkan angka terpublikasi antar bodi komersial di [Direktori Tanah Liat Standar](/clays).
 
 ## Kecocokan glasir, inversi kuarsa, dan pemuaian termal {#glaze-fit}
 

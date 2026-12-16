@@ -39,7 +39,79 @@
     "dryingShrinkage": "የመድረቅ መቀነስ",
     "firingShrinkage": "የማቃጠል መቀነስ",
     "totalShrinkage": "ጠቅላላ መቀነስ",
-    "absorption": "የውሃ መምጠጥ"
+    "absorption": "የውሃ መምጠጥ",
+    "firedAtCone": "የተቃጠለበት ኮን",
+    "waterOfPlasticity": "የመለጠጥ ውሃ",
+    "finer1um": "ከ1 µm ያነሱ ቅንጣቶች",
+    "finer2um": "ከ2 µm ያነሱ ቅንጣቶች",
+    "mesh": "የቅንጣት መጠን",
+    "dryStrength": "የደረቅ ጥንካሬ",
+    "density": "የቅንጣቶቹ ጥግግት",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terra cotta ወይም ቀይ earthenware",
+    "whiteEarthenware": "ነጭ earthenware",
+    "stoneware": "Stoneware",
+    "porcelain": "ፖርሲሊን",
+    "flameware": "Flameware",
+    "sculptureOrRaku": "ቅርጻቅርጽ ወይም ራኩ",
+    "paperClay": "የወረቀት ሸክላ"
+  },
+  "forming": {
+    "throwing": "በመሽከርከሪያ ላይ መሥራት",
+    "handbuilding": "በእጅ መሥራት",
+    "casting": "Slip በማፍሰስ መሥራት",
+    "pressing": "በመጫን መሥራት",
+    "jiggering": "Jiggering ወይም jollying",
+    "extruding": "Extruding",
+    "sculpture": "ቅርጻቅርጽ"
+  },
+  "kinds": {
+    "clayBody": "የሸክላ ዓይነት",
+    "slip": "Slip",
+    "engobe": "Engobe",
+    "castingSlip": "Casting slip",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g በ100 g ደረቅ ሸክላ",
+    "wet": "የእርጥብ ሸክላው %"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "ካኦሊን",
+    "fireClay": "Fire clay",
+    "stonewareClay": "የstoneware ሸክላ",
+    "earthenwareClay": "የearthenware ሸክላ ወይም ቀይ ሸክላ",
+    "plasticizer": "ቤንቶናይት ወይም ሌላ ተለጣጭነት ጨማሪ (plasticizer)",
+    "feldspar": "ፌልድስፓር",
+    "nephelineSyenite": "Nepheline syenite",
+    "silica": "ሲሊካ",
+    "talc": "Talc",
+    "wollastonite": "Wollastonite",
+    "grog": "Grog ወይም molochite",
+    "refractory": "Kyanite፣ pyrophyllite ወይም ሙቀትን የሚቋቋም ጥሬ ዕቃ",
+    "deflocculant": "Deflocculant",
+    "flocculant": "Flocculant",
+    "other": "ሌላ"
+  },
+  "fitTests": {
+    "iwct": "ከ300 °F ወደ በረዶ ውሃ (IWCT)",
+    "bwiw": "ከሚፈላ ውሃ ወደ በረዶ ውሃ (BWIW)",
+    "pressure": "የግፊት ድስት ወይም autoclave",
+    "gbbt": "የግላዝ እና የሸክላ መታጠፍ ሙከራ (GBBT)",
+    "other": "ሌላ ሙከራ"
+  },
+  "fitResults": {
+    "passed": "አልፏል",
+    "crazed": "ጥቃቅን ስንጥቆች አውጥቷል",
+    "shivered": "ተላልጧል"
+  },
+  "summary": {
+    "shrinkage": "መቀነስ {value}%",
+    "absorption": "የውሃ መምጠጥ {value}%"
   },
   "materialSheet": {
     "heading": "አካላዊ ባሕርያት (የሸክላ / ማዕድን መረጃ ሉህ)",
@@ -89,7 +161,8 @@
     "compareBtn": "አነጻጽር",
     "comparing": "በማነጻጸር ላይ",
     "removeCompare": "«{name}» ከማነጻጸሪያው አስወግድ",
-    "catalogHeading": "ሁሉንም {count} ሸክላዎች በሸክላ ምድብ ያስሱ"
+    "catalogHeading": "ሁሉንም {count} ሸክላዎች በሸክላ ምድብ ያስሱ",
+    "otherClass": "ሌላ"
   },
   "info": {
     "overviewHeading": "አጠቃላይ እይታ",
@@ -175,7 +248,6 @@
     "lead": "የተቃጠለ ሸክላ ለመጠጥ ዕቃዎች ቪትሪፋይድ መሆኑን በ2 ክብደት የማፍላት ሙከራ፣ በሙሉ ASTM C373 የሙከራ ዘንግ ስሌት እና በcasting slip SG ያረጋግጡ።",
     "boilHeading": "ፈጣን ባለ 2 ክብደት የማፍላት ሙከራ",
     "boilHelp": "ደረቅ ግላዝ ያልተቀባ የተቃጠለ ቁራጭ ይመዝኑ፣ ለ2 ሰዓታት ያፍሉት (ወይም 1 ሰዓት አፍልተው በውሃው ውስጥ ያቀዝቅዙት)፣ የላይኛውን ውሃ በእርጥብ ጨርቅ ይጥረጉ እና እንደገና ይመዝኑት።",
-    "bodyClassLabel": "የሸክላ ምድብ",
     "dryWeight": "የተቃጠለ ደረቅ ክብደት (g)",
     "boiledWeight": "የፈላ / የራሰ ክብደት (g)",
     "soakedWeight": "የራሰ ክብደት (g)",
@@ -197,19 +269,16 @@
     "suspendedWeight": "የተንጠለጠለ (g)",
     "bowMm": "መታጠፍ (mm)",
     "sagMm": "መዝለፍለፍ (mm)",
-    "dryingShrinkage": "የመድረቅ መቀነስ",
-    "firingShrinkage": "የማቃጠል መቀነስ",
-    "totalShrinkage": "ጠቅላላ መቀነስ",
     "porosity": "የሚታይ ቀዳዳማነት",
     "bulkDensity": "አጠቃላይ ጥግግት",
     "deformation": "የቅርጽ መለወጥ",
     "slipHeading": "የcasting slip አንጻራዊ ክብደት (SG)",
     "slipHelp": "በዒላማ casting slip SG እና በ100 g ደረቅ ሸክላ በሚያስፈልገው ውሃ መካከል ይቀይሩ።",
-    "targetSg": "የዒላማ slip SG",
+    "targetSg": "የዒላማ casting slip SG",
     "solidsSg": "የደረቅ ሸክላ ቅንጣቶች SG",
     "waterPer100": "ውሃ በ100 g ደረቅ ሸክላ (g)",
     "waterNeeded": "በግምት የሚያስፈልገው ውሃ",
-    "sgFromWater": "የተገመተ slip SG",
+    "sgFromWater": "የተገመተ casting slip SG",
     "castingRange": "የተለመደ የcasting slip SG ክልል፥ {min}–{max}",
     "ctaText": "በተለያዩ ኮኖች እና ማቃጠሎች የሸክላዎን የቪትሪፊኬሽን ኩርባ ለመከታተል ይህን የሙከራ ዘንግ ያስቀምጡ።",
     "ctaButton": "የሙከራ ዘንጉን በሸክላዎቼ ውስጥ አስቀምጥ",
@@ -235,12 +304,12 @@
     "myClays": "የእኔ ሸክላዎች ({count})",
     "filterMyClays": "ሸክላዎቼን አጣራ…",
     "noClaysYet": "እስካሁን የተቀመጠ ሸክላ የለም። አንድን በስም ያክሉ ወይም ከመደበኛ ሸክላዎች ይቅዱ።",
-    "namePlaceholder": "ለምሳሌ B-Mix 5፣ የስቱዲዮ Reclaim፣ Porcelain #2",
+    "namePlaceholder": "ለምሳሌ B-Mix 5፣ የስቱዲዮ Reclaim፣ ፖርሲሊን #2",
     "coneLow": "ዝቅተኛ ኮን",
     "coneHigh": "ከፍተኛ ኮን",
     "targetAbsMax": "የዒላማ ከፍተኛ የውሃ መምጠጥ",
     "highIronLabel": "ብዙ ብረት ወይም ማንጋኒዝ ያለው ሸክላ (የጥቁር / ነጠብጣብ ያለው ሸክላ ጥንቃቄዎች)",
-    "sizingHeading": "የመሥሪያ እና የክዳን መጠን",
+    "sizingHeading": "በመሽከርከሪያ ላይ የመሥሪያ እና የክዳን መጠን",
     "shrinkFromBars": "የተለኩ የሙከራ ዘንጎችዎን በመጠቀም (አማካይ {rate}% ጠቅላላ መቀነስ)",
     "shrinkFromSheet": "የታተመውን / የሉሁን ጠቅላላ መቀነስ በመጠቀም ({rate}%)",
     "lidFiredCm": "የዒላማ የተቃጠለ ጠርዝ (cm)",
@@ -290,7 +359,8 @@
     "saveFailed": "ይህን ሸክላ ማስቀመጥ አልተቻለም።",
     "trashed": "ሸክላው ወደ መጣያ ተወስዷል።",
     "deleteFailed": "ይህን ሸክላ ወደ መጣያ መውሰድ አልተቻለም።",
-    "unsavedConfirm": "በዚህ ሸክላ ላይ ያልተቀመጡ ለውጦች አሉዎት። ሳያስቀምጡ ይውጡ?"
+    "unsavedConfirm": "በዚህ ሸክላ ላይ ያልተቀመጡ ለውጦች አሉዎት። ሳያስቀምጡ ይውጡ?",
+    "standardClay": "{name} (መደበኛ)"
   },
   "shared": {
     "kicker": "የተጋራ የሸክላ ዓይነት",

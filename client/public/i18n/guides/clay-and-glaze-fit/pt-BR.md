@@ -23,7 +23,7 @@ Para **potes com tampa e bules**, meça o diâmetro interno do encaixe e acresce
 
 ### Medindo seu próprio corpo de prova de retração (SHAB)
 
-A retração total informada pelo fabricante pressupõe um teor de água, um método de conformação e um cone específicos. Tornear alonga as partículas de argila na direção do torno; peças extrudadas ou fundidas podem encolher de modo diferente na altura e na largura. Para medir a retração real do seu ateliê:
+A retração total informada pelo fabricante pressupõe um teor de água, um método de conformação e um cone específicos. Tornear alonga as partículas de argila na direção do torno; peças extrudadas ou feitas por fundição podem encolher de modo diferente na altura e na largura. Para medir a retração real do seu ateliê:
 
 1. Abra uma barra uniforme e marque dois traços bem definidos exatamente a **100 mm** de distância no ponto de couro ou estado plástico.
 2. Meça a distância entre os traços quando estiver em ponto de osso (`drying shrinkage = (wet - dry) / wet * 100`).

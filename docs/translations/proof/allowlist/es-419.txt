@@ -54,6 +54,7 @@ celadón
 cementación
 Centar
 centrs
+Chamota
 changes
 Charentes
 chart
@@ -308,6 +309,7 @@ Tállate
 temmoku
 temp
 temperature
+Terra
 theme
 token
 tokens

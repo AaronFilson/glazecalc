@@ -39,7 +39,79 @@
     "dryingShrinkage": "Trockenschwindung",
     "firingShrinkage": "Brennschwindung",
     "totalShrinkage": "Gesamtschwindung",
-    "absorption": "Wasseraufnahme"
+    "absorption": "Wasseraufnahme",
+    "firedAtCone": "Gebrannt auf Kegel",
+    "waterOfPlasticity": "Anmachwasser",
+    "finer1um": "Feiner als 1 µm",
+    "finer2um": "Feiner als 2 µm",
+    "mesh": "Korngröße",
+    "dryStrength": "Trockenfestigkeit",
+    "density": "Dichte der Feststoffe",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terrakotta oder rote Irdenware",
+    "whiteEarthenware": "Steingut",
+    "stoneware": "Steinzeug",
+    "porcelain": "Porzellan",
+    "flameware": "Flammfeste Masse",
+    "sculptureOrRaku": "Skulptur oder Raku",
+    "paperClay": "Papierton"
+  },
+  "forming": {
+    "throwing": "Drehen",
+    "handbuilding": "Aufbauen",
+    "casting": "Schlickerguss",
+    "pressing": "Pressen",
+    "jiggering": "Überdrehen oder Eindrehen",
+    "extruding": "Strangpressen",
+    "sculpture": "Skulptur"
+  },
+  "kinds": {
+    "clayBody": "Tonmasse",
+    "slip": "Schlicker",
+    "engobe": "Engobe",
+    "castingSlip": "Gießschlicker",
+    "terraSigillata": "Terra Sigillata"
+  },
+  "waterBases": {
+    "dry": "g je 100 g Trockenmasse",
+    "wet": "% des nassen Tons"
+  },
+  "materialClasses": {
+    "ballClay": "Ball Clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Feuerfester Ton",
+    "stonewareClay": "Steinzeugton",
+    "earthenwareClay": "Irdenwareton oder roter Ton",
+    "plasticizer": "Bentonit oder anderer Plastifizierer",
+    "feldspar": "Feldspat",
+    "nephelineSyenite": "Nephelin-Syenit",
+    "silica": "Quarz",
+    "talc": "Talkum",
+    "wollastonite": "Wollastonit",
+    "grog": "Schamotte oder Molochit",
+    "refractory": "Kyanit, Pyrophyllit oder feuerfester Rohstoff",
+    "deflocculant": "Verflüssiger",
+    "flocculant": "Flockungsmittel",
+    "other": "Sonstige"
+  },
+  "fitTests": {
+    "iwct": "Von 300 °F in Eiswasser (IWCT)",
+    "bwiw": "Von kochendem Wasser in Eiswasser (BWIW)",
+    "pressure": "Schnellkochtopf oder Autoklav",
+    "gbbt": "Glasur-Scherben-Biegetest (GBBT)",
+    "other": "Anderer Test"
+  },
+  "fitResults": {
+    "passed": "Bestanden",
+    "crazed": "Haarrissig",
+    "shivered": "Abgeplatzt"
+  },
+  "summary": {
+    "shrinkage": "Schwindung {value} %",
+    "absorption": "Wasseraufnahme {value} %"
   },
   "materialSheet": {
     "heading": "Physikalische Eigenschaften (Ton- / Mineraldatenblatt)",
@@ -53,7 +125,7 @@
     "totalShrinkage": "Gesamtschwindung (%)",
     "absorption": "Wasseraufnahme (%)",
     "waterOfPlasticity": "Anmachwasser (%)",
-    "density": "Trockenrohdichte (SG)"
+    "density": "Spezifisches Gewicht (trocken)"
   },
   "picker": {
     "searchLabel": "Tone suchen",
@@ -89,7 +161,8 @@
     "compareBtn": "Vergleichen",
     "comparing": "Im Vergleich",
     "removeCompare": "{name} aus dem Vergleich entfernen",
-    "catalogHeading": "Alle {count} Tone nach Masseklasse durchsuchen"
+    "catalogHeading": "Alle {count} Tone nach Masseklasse durchsuchen",
+    "otherClass": "Sonstige"
   },
   "info": {
     "overviewHeading": "Überblick",
@@ -175,7 +248,6 @@
     "lead": "Prüfen Sie mit einer 2-Gewichts-Kochprobe, der vollständigen ASTM-C373-Probestabberechnung und der Gießschlicker-Dichte, ob eine Tonmasse für Trinkgeschirr dicht gesintert ist.",
     "boilHeading": "Schnelle 2-Gewichts-Kochprobe",
     "boilHelp": "Wiegen Sie ein trockenes unglasiertes gebranntes Stück, kochen Sie es 2 Stunden (oder 1 Stunde kochen und im Wasser abkühlen lassen), tupfen Sie es ab und wiegen Sie erneut.",
-    "bodyClassLabel": "Masseklasse",
     "dryWeight": "Trockengewicht gebrannt (g)",
     "boiledWeight": "Gekochtes / gesättigtes Gewicht (g)",
     "soakedWeight": "Gesättigtes Gewicht (g)",
@@ -197,19 +269,16 @@
     "suspendedWeight": "Unter Wasser (g)",
     "bowMm": "Verzug (mm)",
     "sagMm": "Durchbiegung (mm)",
-    "dryingShrinkage": "Trockenschwindung",
-    "firingShrinkage": "Brennschwindung",
-    "totalShrinkage": "Gesamtschwindung",
     "porosity": "Offene Porosität",
     "bulkDensity": "Rohdichte",
     "deformation": "Verformung",
     "slipHeading": "Spezifisches Gewicht von Gießschlicker",
     "slipHelp": "Rechnen Sie zwischen dem Ziel-SG des Gießschlickers und dem Wasserbedarf je 100 g trockenem Ton um.",
-    "targetSg": "Ziel-SG des Schlickers",
+    "targetSg": "Ziel-SG des Gießschlickers",
     "solidsSg": "SG der trockenen Tonfeststoffe",
     "waterPer100": "Wasser je 100 g Trockenmasse (g)",
     "waterNeeded": "Ungefährer Wasserbedarf",
-    "sgFromWater": "Geschätztes Schlicker-SG",
+    "sgFromWater": "Geschätztes Gießschlicker-SG",
     "castingRange": "Typischer SG-Bereich für Gießschlicker: {min}–{max}",
     "ctaText": "Speichern Sie diesen Probestab, um die Sinterungskurve Ihres Tons über Kegel und Brände hinweg zu verfolgen.",
     "ctaButton": "Probestab bei meinen Tonen speichern",
@@ -290,7 +359,8 @@
     "saveFailed": "Dieser Ton konnte nicht gespeichert werden.",
     "trashed": "Ton in den Papierkorb gelegt.",
     "deleteFailed": "Dieser Ton konnte nicht in den Papierkorb gelegt werden.",
-    "unsavedConfirm": "Sie haben ungespeicherte Änderungen an diesem Ton. Ohne Speichern verlassen?"
+    "unsavedConfirm": "Sie haben ungespeicherte Änderungen an diesem Ton. Ohne Speichern verlassen?",
+    "standardClay": "{name} (Standard)"
   },
   "shared": {
     "kicker": "Geteilte Tonmasse",

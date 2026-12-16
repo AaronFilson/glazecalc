@@ -33,6 +33,6 @@
   "body-unclassified-materials": "Ny akora tsy voasokajy ({materials}) dia raisina ho tsy plastika mandra-pahazoany sokajin’akora.",
   "body-porcelain-low-silica": "Ny bakoly misy silice fanampiny latsaky ny eo amin’ny {min}% ({silica}%) dia matetika mitarika vakivaky madinika amin’ny émail; tsapao ny fifanarahana émail sy tanimanga.",
   "body-drying-shrinkage-high": "Ny fihenan’ny habe amin’ny fanamainana ({shrinkage}%) dia mihoatra ny {max}%, izay itomboan’ny loza amin’ny fahatresahana sy ny fiviliana.",
-  "body-casting-plastic-range": "Ny anjaran’ny tanimanga plastika ({plastic}%) dia ivelan’ny elanelana mahazatra {low}–{high}% ho an’ny barbotine fandatsahana.",
-  "body-casting-bentonite-high": "Ny mpanamora ny famolavolana mibontsina ({plasticizer}%) dia mihoatra ny {max}%, izay mety hahatonga ny barbotine fandatsahana ho thixotrope sy ho ela vao hivoaka."
+  "body-casting-plastic-range": "Ny anjaran’ny tanimanga plastika ({plastic}%) dia ivelan’ny elanelana mahazatra {low}–{high}% ho an’ny barbotine fandrarahana.",
+  "body-casting-bentonite-high": "Ny mpanamora ny famolavolana mibontsina ({plasticizer}%) dia mihoatra ny {max}%, izay mety hahatonga ny barbotine fandrarahana ho thixotrope sy ho ela vao hivoaka."
 }

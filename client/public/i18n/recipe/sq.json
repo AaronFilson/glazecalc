@@ -725,17 +725,17 @@
       "semi-matte": "gjysmë-mat",
       "bright": "me shkëlqim",
       "underfired": "e papjekur mjaftueshëm",
-      "crazed": "me krisje"
+      "crazed": "me rrjetë krisjesh"
     },
     "at": "Kjo glazurë, SiO₂ {silica} dhe Al₂O₃ {alumina} (raporti {ratio}), është në zonën {region}.",
-    "inCrazed": "Është në zonën ku glazurat e Stull krijuan krisje.",
+    "inCrazed": "Është në zonën ku glazurat e Stull krijuan rrjetë krisjesh.",
     "offChart": "Kjo glazurë, SiO₂ {silica} dhe Al₂O₃ {alumina} (raporti {ratio}), është jashtë grafikut.",
     "unclassified": "Kjo glazurë, SiO₂ {silica} dhe Al₂O₃ {alumina} (raporti {ratio}), ka më pak oksid alumini se çdo zonë e Stull, kështu që grafiku nuk thotë çfarë sipërfaqeje do të ketë.",
     "noPoint": "Nuk ka pikë për të vendosur pa si silicën ashtu edhe oksidin e aluminit.",
     "keyPoint": "Pika: kjo glazurë.",
     "keyBright": "Vija me pika: ku glazurat e Stull kishin më shumë shkëlqim.",
     "keyLimits": "Vijat me shkëputje dhe hijezimi: intervalet e silicës dhe aluminit të {name}.",
-    "keyCrazed": "Vijëzimi: ku ato krijuan krisje.",
+    "keyCrazed": "Vijëzimi: ku ato krijuan rrjetë krisjesh.",
     "note": "Një udhëzues, jo një parashikim. R. T. Stull (Transactions of the American Ceramic Society, 1912) poqi rreth konit 11 me shkrirësit e fiksuar në 0,3 K₂O dhe 0,7 CaO; shkrirës dhe pjekje të tjera i zhvendosin zonat, dhe një glazurë që është mat vetëm sepse është pjekur pak mund të shfaqet ende si me shkëlqim. Zonat janë ashtu siç i vizaton Glazy."
   },
   "slurry": {
@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Jepni një temperaturë nga {min} deri në {max}.",
     "rateProblem": "Jepni shpejtësinë si numër të plotë gradësh në orë.",
     "holdProblem": "Jepni mbajtjen në minuta të plota, deri në një ditë.",
-    "one": {
-      "orton": "kon {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "konet {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} deri në {high}"
-    },
     "testedAt": "Testuar në {cones}",
     "testedOne": "E kam testuar në pjekje te {cone}",
     "statedUntested": "Deklaruar {cone}; e pashënuar si e testuar",

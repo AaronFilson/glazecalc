@@ -39,7 +39,79 @@
     "dryingShrinkage": "Contracció d’assecatge",
     "firingShrinkage": "Contracció de cocció",
     "totalShrinkage": "Contracció total",
-    "absorption": "Absorció d’aigua"
+    "absorption": "Absorció d’aigua",
+    "firedAtCone": "Cocció a con",
+    "waterOfPlasticity": "Aigua de plasticitat",
+    "finer1um": "Per sota d’1 µm",
+    "finer2um": "Per sota de 2 µm",
+    "mesh": "Granulometria",
+    "dryStrength": "Resistència en sec",
+    "density": "Densitat dels sòlids",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terracota o terrissa vermella",
+    "whiteEarthenware": "Pisa blanca",
+    "stoneware": "Gres",
+    "porcelain": "Porcellana",
+    "flameware": "Ceràmica per a foc directe",
+    "sculptureOrRaku": "Escultura o raku",
+    "paperClay": "Argila amb paper"
+  },
+  "forming": {
+    "throwing": "Tornejat",
+    "handbuilding": "Modelat a mà",
+    "casting": "Colada de barbotina",
+    "pressing": "Premsat",
+    "jiggering": "Calibratge",
+    "extruding": "Extrusió",
+    "sculpture": "Escultura"
+  },
+  "kinds": {
+    "clayBody": "Pasta ceràmica",
+    "slip": "Barbotina",
+    "engobe": "Engalba",
+    "castingSlip": "Barbotina de colada",
+    "terraSigillata": "Terra sigil·lata"
+  },
+  "waterBases": {
+    "dry": "g per 100 g secs",
+    "wet": "% de l’argila humida"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Caolí",
+    "fireClay": "Argila refractària",
+    "stonewareClay": "Argila de gres",
+    "earthenwareClay": "Argila de terrissa o argila vermella",
+    "plasticizer": "Bentonita o un altre plastificant",
+    "feldspar": "Feldespat",
+    "nephelineSyenite": "Nefelina sienita",
+    "silica": "Sílice",
+    "talc": "Talc",
+    "wollastonite": "Wol·lastonita",
+    "grog": "Xamota o molochite",
+    "refractory": "Cianita, pirofil·lita o refractari",
+    "deflocculant": "Defloculant",
+    "flocculant": "Floculant",
+    "other": "Altres"
+  },
+  "fitTests": {
+    "iwct": "De 300 °F a aigua glaçada (IWCT)",
+    "bwiw": "D’aigua bullent a aigua glaçada (BWIW)",
+    "pressure": "Olla de pressió o autoclau",
+    "gbbt": "Prova de corbament esmalt-pasta (GBBT)",
+    "other": "Una altra prova"
+  },
+  "fitResults": {
+    "passed": "Aprovat",
+    "crazed": "Clivellat",
+    "shivered": "Amb despreniment"
+  },
+  "summary": {
+    "shrinkage": "contracció {value} %",
+    "absorption": "absorció {value} %"
   },
   "materialSheet": {
     "heading": "Propietats físiques (fitxa d’argila / mineral)",
@@ -89,7 +161,8 @@
     "compareBtn": "Comparar",
     "comparing": "Comparant",
     "removeCompare": "Treure {name} de la comparació",
-    "catalogHeading": "Explorar totes les {count} argiles per classe de pasta"
+    "catalogHeading": "Explorar totes les {count} argiles per classe de pasta",
+    "otherClass": "Altres"
   },
   "info": {
     "overviewHeading": "Resum",
@@ -140,7 +213,7 @@
   },
   "shrinkage": {
     "title": "Calculadora de contracció d’argila i mida de tapes",
-    "lead": "Calculeu mides de torneig en humit a partir de mides cuites desitjades, mides cuites a partir de mesures en humit i folgances de galeries i tapes—sense necessitat de compte.",
+    "lead": "Calculeu mides de tornejat en humit a partir de mides cuites desitjades, mides cuites a partir de mesures en humit i folgances de galeries i tapes—sense necessitat de compte.",
     "rateHeading": "Percentatge de contracció total",
     "rateLabel": "Contracció total (%)",
     "unitLabel": "Unitats",
@@ -175,7 +248,6 @@
     "lead": "Comproveu si una pasta ceràmica cuita està vitrificada per a vaixella de begudes amb una prova d’ebullició de 2 pesos, el càlcul complet de barra ASTM C373 i la SG de barbotina de colada.",
     "boilHeading": "Prova ràpida d’ebullició de 2 pesos",
     "boilHelp": "Peseu una peça cuita seca sense esmaltar, feu-la bullir 2 hores (o bulliu-la 1 hora i deixeu-la refredar dins l’aigua), eixugueu-la amb un drap humit i torneu-la a pesar.",
-    "bodyClassLabel": "Classe de pasta",
     "dryWeight": "Pes sec cuit (g)",
     "boiledWeight": "Pes bullit / xopat (g)",
     "soakedWeight": "Pes xopat (g)",
@@ -197,9 +269,6 @@
     "suspendedWeight": "Suspès (g)",
     "bowMm": "Arquejament (mm)",
     "sagMm": "Fletxa / enfonsament (mm)",
-    "dryingShrinkage": "Contracció d’assecatge",
-    "firingShrinkage": "Contracció de cocció",
-    "totalShrinkage": "Contracció total",
     "porosity": "Porositat aparent",
     "bulkDensity": "Densitat aparent",
     "deformation": "Deformació",
@@ -240,12 +309,12 @@
     "coneHigh": "Con màxim",
     "targetAbsMax": "Absorció màxima objectiu",
     "highIronLabel": "Pasta rica en ferro o manganès (avisos d’argila fosca / pigallada)",
-    "sizingHeading": "Mides de torneig i tapes",
+    "sizingHeading": "Mides de tornejat i tapes",
     "shrinkFromBars": "Fent servir les vostres barres mesurades ({rate} % de contracció total mitjana)",
     "shrinkFromSheet": "Fent servir la contracció total publicada / de fitxa ({rate} %)",
     "lidFiredCm": "Galeria cuita objectiu (cm)",
     "lidResult": "Tornegeu galeria {gallery} cm · tapa {lid} cm (2,5 mm de folgança cuita)",
-    "noShrinkageYet": "Afegiu una contracció total de fitxa o una barra de prova cuita per calcular mides de torneig en humit.",
+    "noShrinkageYet": "Afegiu una contracció total de fitxa o una barra de prova cuita per calcular mides de tornejat en humit.",
     "quickBoilHeading": "Prova ràpida d’ebullició de 2 pesos",
     "logBoilAsBar": "Registrar com a barra de prova",
     "boilLogged": "Prova d’ebullició afegida com a barra de prova. Deseu l’argila per conservar-la.",
@@ -290,7 +359,8 @@
     "saveFailed": "No s’ha pogut desar aquesta argila.",
     "trashed": "Argila moguda a la Paperera.",
     "deleteFailed": "No s’ha pogut moure aquesta argila a la Paperera.",
-    "unsavedConfirm": "Teniu canvis sense desar en aquesta argila. Voleu sortir sense desar?"
+    "unsavedConfirm": "Teniu canvis sense desar en aquesta argila. Voleu sortir sense desar?",
+    "standardClay": "{name} (estàndard)"
   },
   "shared": {
     "kicker": "Pasta ceràmica compartida",

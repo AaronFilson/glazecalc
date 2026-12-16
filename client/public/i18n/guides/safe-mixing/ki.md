@@ -5,20 +5,20 @@ lead: Ũrĩa ũngĩiga rũkũngũ rwa glaze nja ya mahũri maku na ndogo ya kiln
 
 ## Ũgwati ũrĩa mũnene: rũkũngũ {#the-main-hazard}
 
-Ũgwati mũnene wa ihinda rĩraihu wĩra-inĩ wa glaze nĩ rũkũngũ, makĩria **respirable crystalline silica** (silica ya kristali ĩrĩa ĩtonyaga mahũri-inĩ): tũcunjĩ twa quartz kana cristobalite (mĩthemba ya kristali ya silica) tũnini mũno tũngĩkinya mahũri-inĩ thĩinĩ. Crystalline silica no ĩkorwo ĩrĩ ta 10 nginya 60% ya ũritũ mũũmũ wa glaze, na rĩũmba rĩingĩ (o tiga kaolin) na feldspars nyingĩ nĩ ikuuaga quartz nini. Rũhonge rwa Health and Safety Executive (HSE) rwa UK rugaga rũkũngũ rũrũ "nĩ rũceke mũno na rũtionekaga rungu wa ũtheri wa o mũthenya", kwoguo nyũmba ĩroneka ĩrĩ theru ti ũira atĩ rĩera nĩ rĩtheru.
+Ũgwati mũnene wa ihinda rĩraihu wĩra-inĩ wa glaze nĩ rũkũngũ, makĩria **respirable crystalline silica** (silica ya kristali ĩrĩa ĩtonyaga mahũri-inĩ): tũcunjĩ twa quartz kana cristobalite (mĩthemba ya kristali ya silica) tũnini mũno tũngĩkinya mahũri-inĩ thĩinĩ. Crystalline silica no ĩkorwo ĩrĩ ta 10 nginya 60% ya ũritũ mũũmũ wa glaze, na rĩũmba rĩingĩ (o tiga kaolin) na feldspars nyingĩ nĩ ikuuaga tũcunjĩ tũceke twa quartz. Rũhonge rwa Health and Safety Executive (HSE) rwa UK rugaga rũkũngũ rũrũ "nĩ rũceke mũno na rũtionekaga rungu rwa ũtheri wa o mũthenya", kwoguo nyũmba ĩroneka ĩrĩ theru ti ũira atĩ rĩera nĩ rĩtheru.
 
 Rwahũhio ihinda rĩraihu, no rũrehe **silicosis**, mũrimũ wa mahũri ũrĩa HSE ĩtaaragĩria ta "mũritũ na ũtahonaga" na ũrĩa ũngĩ "rehe ũrema wa tene na tene na gĩkuũ gĩa tene". O na no rũrehe **COPD** (mũrimũ wa mahũri wa ihinda rĩraihu wa gũthira rĩera), ũrĩa kũnyua thigara gũthũkagia makĩria. IARC, kĩama kĩa kansa kĩa Kĩama kĩa Ugima wa Mwĩrĩ gĩa Thĩ, kĩigaga crystalline silica ĩhũhĩtwo Gĩkundi kĩa 1, "ĩreheaga andũ kansa".
 
-Silica ndĩgarũrũkaga ĩgatuĩka ndogo kiln-inĩ, na glaze njĩgũ ti ũgwati wa kũhũhia o tiga ĩrahũrũrwo: mũhuruto wa kũhũrũra ũkuuaga silica na ũkomaga ũgatuĩka rũkũngũ (rora Kũhũrũra, haha thĩ). Mahinda ma kũmenyerera nĩ rĩrĩa kĩndũ kĩrĩ kĩũmũ: kũhingũra makũnia, gũthima, kũhũũra mũtu maĩ-inĩ, na gũtheria matonyo, kũhũrũra kũrĩa kwahĩtũka na ndoro rĩrĩa yooma ĩgacoka ĩgatuĩka rũkũngũ.
+Silica ndĩgarũrũkaga ĩgatuĩka ndogo kiln-inĩ, na glaze njĩgũ ti ũgwati wa kũhũhia o tiga ĩrahũrũrwo: mũhuruto wa kũhũrũra ũkuuaga silica na ũkomaga ũgatuĩka rũkũngũ (rora Kũhũrũra, haha thĩ). Mahinda ma kũmenyerera nĩ rĩrĩa kĩndũ kĩrĩ kĩũmũ: kũhingũra makũnia, gũthima, kũhũũra mũtu maĩ-inĩ, na gũtheria matata, kũhũrũra kũrĩa kwahĩtũka na ndoro rĩrĩa yooma ĩgacoka ĩgatuĩka rũkũngũ.
 
 ### Mĩhaka ya kũhutĩrio
 
 Mawatho ma kũndũ kwa wĩra maigaga **mũhaka wa kũhutĩrio** {{en: exposure limit}}: gĩthimi kĩnene makĩria kĩa silica kĩrĩa mũruti wĩra angĩhũhia, gĩtarĩtwo mũthenya wa mathaa 8, na miligiramu (mg) kana maikũrũgiramu (µg, gĩcunjĩ kĩa ngiri kĩa miligiramu) kwa o mita ĩmwe ya kyubiki ya rĩera.
 
-Table: Workplace limits for respirable crystalline silica (8-hour average)
-Label: Silica exposure limits
+Table: Mĩhaka ya kũndũ kwa wĩra ya silica ya kristali ĩrĩa ĩtonyaga mahũri-inĩ (ũigananĩria wa mathaa 8)
+Label: Mĩhaka ya kũhutĩrio kwa silica
 
-| Bũrũri         |                Mũhaka | Mohoro                                                                                                  |
+| Gĩcigo         |                Mũhaka | Mohoro                                                                                                  |
 | -------------- | --------------------: | ------------------------------------------------------------------------------------------------------- |
 | United States  | 0.05 mg/m³ (50 µg/m³) | Mũhaka wa OSHA. Andĩki wĩra no mũhaka mambĩrĩrie kuoya makinya harĩ 25 µg/m³, "gĩthimi kĩa gwĩka ũndũ". |
 | United Kingdom |             0.1 mg/m³ | Kũhutĩrio o na kuo no mũhaka gũtigwo "kũrĩ thĩ o ta ũrĩa kũngĩhoteka na ũũgĩ".                          |
@@ -39,7 +39,7 @@ Hakuhĩ gũtirĩ mũndũ ũthimĩte rũkũngũ nyũmba-inĩ cia wĩra wa gwĩken
 
 ## Mĩtugo ĩrĩa ĩrĩ na bata makĩria {#habits}
 
-Ũgitĩri mũnene uumaga mĩtugo-inĩ, no ti indo-inĩ. Ũtaaro wa HSE kũrĩ nyũmba cia rĩũmba wambagĩrĩria na gwĩthema mũtu na ũgathii na mbere kuuma hau.
+Ũgitĩri mũnene uumaga mĩtugo-inĩ, no ti indo-inĩ. Ũtaaro wa HSE kũrĩ nyũmba cia rĩũmba wambagĩrĩria na gwĩthema mũtu na ũgathiĩ na mbere kuuma hau.
 
 ### Wĩtheme mũtu harĩa ũngĩhota
 
@@ -55,12 +55,12 @@ Hakuhĩ gũtirĩ mũndũ ũthimĩte rũkũngũ nyũmba-inĩ cia wĩra wa gwĩken
 - **Hũũra na kĩhũũri,** no ti moko maku, na wĩkĩre glavu {{en: gloves}}.
 - **Iga kĩndũ kĩrĩ kĩigũ.** Theria maaĩ maitĩkĩte "nĩguo matikome", na ũige matigari maigũ mikebe-inĩ mĩhinge wega.
 - **Menyerera makũnia.** Makũnia makuuaga rũkũngũ nja. Kũnja marĩa matigĩte matirĩ kĩndũ kahora na ũmaikĩre mũhuko-inĩ mbere ya kũmate.
-- **Iga mĩtu** ĩkunĩkĩtwo, igũrũ wa thĩ na kũraiha na kũrĩa andũ mageraga.
+- **Iga mĩtũ** ĩkunĩkĩtwo, igũrũ rĩa thĩ na kũraiha na kũrĩa andũ mageraga.
 
 ### Mũtaratara wa ũũgĩ wa gũthuura
 
 1. Gũra glaze njĩgũ ĩtukanĩtio ĩhaarĩirio, na ũtige mũtu.
-2. Tukanĩria kuuma mũtu rungu wa gĩkunĩko gĩa kũguucia rĩera, kana nja rĩera-inĩ rĩkirĩte kũraiha na andũ arĩa angĩ; wĩkĩre mask ya kũhũhia {{en: respirator}} mahinda-inĩ macio merĩ.
+2. Tukanĩria kuuma mũtu rungu rwa gĩkunĩko gĩa kũguucia rĩera, kana nja rĩera-inĩ rĩkirĩte kũraiha na andũ arĩa angĩ; wĩkĩre mask ya kũhũhia {{en: respirator}} mahinda-inĩ macio merĩ.
 3. Thĩinĩ wa nyũmba hatarĩ gĩkunĩko: mask ya kũhũhia (respirator), gũtahĩra kahora, igunĩko igũrũ, na gũtheria na maĩ o rĩmwe.
 
 Mũtaratara ũyũ nĩ ũtaaro witũ, wakĩtwo igũrũ rĩa mũthingi wa HSE wa gwĩthema mũtu mbere. Kũrĩ gũthima na gũtukanĩria ikinya gwa ikinya, rora [Ũrĩa glaze ĩthondekagwo](/guides/making-a-glaze).
@@ -69,18 +69,18 @@ Mũtaratara ũyũ nĩ ũtaaro witũ, wakĩtwo igũrũ rĩa mũthingi wa HSE wa g
 
 **Mask ya kũhũhia** {{en: respirator}} nĩ mask ĩrĩ na ũira wa gũcunga tũcunjĩ tũceke kuuma rĩera-inĩ rĩrĩa ũrahũhia. Ĩrutaga wĩra o rĩrĩa ĩiganĩte wega ũthiũ-inĩ waku, na ĩteithagĩrĩria mĩtugo mĩega handũ ha gũcoka handũ hayo.
 
-### Mĩthemba kũringana na bũrũri
+### Mĩthemba kũringana na gĩcigo
 
-Table: Particle respirator classes by region (rough equivalents for glaze dust)
-Label: Respirator classes
+Table: Mĩthemba ya mask cia kũhũhia cia tũcunjĩ kũringana na gĩcigo (ĩkuhĩrĩirie kũigana harĩ rũkũngũ rwa glaze)
+Label: Mĩthemba ya mask cia kũhũhia
 
-| Bũrũri                   | Mũthemba wa o mũthenya | Mũthemba wa igũrũ | Caria                                                                                             |
+| Gĩcigo                   | Mũthemba wa o mũthenya | Mũthemba wa igũrũ | Caria                                                                                             |
 | ------------------------ | ---------------------- | ----------------- | ------------------------------------------------------------------------------------------------- |
 | United States            | N95                    | P100              | Ũira wa NIOSH mask-inĩ kana gĩtũmba-inĩ kĩayo                                                     |
 | UK na EU                 | FFP2                   | FFP3              | EN 149 mask-inĩ cia gũteo; mask cia nuthu ya ũthiũ cia EN 140 irĩ na icungi cia EN 143 P2 kana P3 |
 | Australia na New Zealand | P2                     | P3                | AS/NZS 1716                                                                                       |
 
-Mũthemba wa igũrũ ũcungaga gĩcunjĩ kĩnene makĩria gĩa tũcunjĩ tũceke. Mohoro nĩ matiganĩte igũrũ rĩa kĩrĩa P3 ya Australia ĩcungaga (o na haniini 99%, kana o na haniini 99.95%), kwoguo gũra mũthemba ũrĩ na ũira ũrĩa wendagio bũrũri-inĩ waku. **Mask ya nuthu ya ũthiũ** {{en: half mask}} ĩrĩa ĩcokagĩrĩrwo (ĩkunĩkaga iniũrũ na kanua, ĩrĩ na icungi cingĩgarũrwo) ĩkĩrĩtwo icungi cia P100 (P3 nja ya US) nĩ gĩthuure kĩa o mũthenya nyũmba-inĩ ya wĩra.
+Mũthemba wa igũrũ ũcungaga gĩcunjĩ kĩnene makĩria gĩa tũcunjĩ tũceke. Mohoro nĩ matiganĩte igũrũ rĩa kĩrĩa P3 ya Australia ĩcungaga (99% kana makĩria, kana 99.95% kana makĩria), kwoguo gũra mũthemba ũrĩ na ũira ũrĩa wendagio gĩcigo-inĩ gĩaku. **Mask ya nuthu ya ũthiũ** {{en: half mask}} ĩrĩa ĩcokagĩrĩrwo (ĩkunĩkaga iniũrũ na kanua, ĩrĩ na icungi cingĩgarũrwo) ĩkĩrĩtwo icungi cia P100 (P3 nja ya US) nĩ gĩthuure kĩa o mũthenya nyũmba-inĩ ya wĩra.
 
 ### Kũigana na kũhinga wega
 
@@ -95,12 +95,12 @@ Mask ĩrĩa ĩtahingaga wega ĩrekereria rũkũngũ rũtonye mĩthia-inĩ yayo, 
 
 ### Rĩrĩa wagĩrĩirwo kũmĩĩkĩra
 
-HSE yugaga mask ya kũhũhia (respirator) "kaingĩ ndĩbatarĩkaga" harĩa gũthima na gũtukanĩria gwĩkĩkaga kũndũ kũhingĩtwo na kũrĩ na mũrũtĩre wa rĩera, no "no ĩbatarĩke kũrĩ kũthondeka na gũtheria". Nyũmba nyingĩ cia wĩra cia mũciĩ itirĩ kũndũ kũhingĩtwo, kwoguo tũrataara gwĩkĩra ĩmwe (N95, FFP2 kana P2 o na haniini; P100, FFP3 kana P3 nĩ njega makĩria) hĩndĩ o yothe ũrĩ:
+HSE yugaga mask ya kũhũhia (respirator) "kaingĩ ndĩbatarĩkaga" harĩa gũthima na gũtukanĩria gwĩkĩkaga kũndũ kũhingĩtwo na kũrĩ na mũrũtĩre wa rĩera, no "no ĩbatarĩke kũrĩ kũthondeka na gũtheria". Nyũmba nyingĩ cia wĩra cia mũciĩ itirĩ kũndũ kũhingĩtwo, kwoguo tũrataara gwĩkĩra ĩmwe (N95, FFP2 kana P2 kana gĩkundi kĩa igũrũ; P100, FFP3 kana P3 nĩ njega makĩria) hĩndĩ o yothe ũrĩ:
 
 - kũhingũra makũnia kana kũinamia mũtũ;
-- gũthima mĩtu na kũmĩhũũra maĩ-inĩ;
+- gũthima mĩtũ na kũmĩhũũra maĩ-inĩ;
 - gũkũra, kũkũra na sand-paper (sanding) kana gũthĩa glaze nyũmũ kana bisque;
-- gwĩka ũtheri o wothe mũũmũ, kana gũita mashini ya kũguucia rũkũngũ;
+- gũtheria o guothe kũũmũ, kana gũita mashini ya kũguucia rũkũngũ;
 - kũhũrũra glaze (kũndũ kũrĩ na mũrũtĩre wa rĩera: rora haha thĩ).
 
 ### Kĩrĩa gĩtarĩ mask ya kũhũhia (respirator)
@@ -115,15 +115,15 @@ Rũkũngũ rũrĩa rũikaraga thĩ, metha-inĩ na nguo-inĩ rũcokaga rĩera-in�
 
 ### Theria na maĩ
 
-- **Thambia thĩ na ũhuure na maĩ.** University of Utah ĩtaaraga gũthambia thĩ na igũrũ wa metha na maĩ o mũthenya, na HSE ĩhoyaga kũndũ kwa wĩra gũthambie thĩ mũico-inĩ wa o mũthenya. Mũciĩ, tũrataara kũhuura na gũthambia na maĩ thutha wa o gĩikaro gĩa gũtukanĩria.
-- **Ndũkanahaate kũũmũ, kũhũũra na mũcora mũũmũ kana kũhũthĩra rĩera rĩhihĩtwo.** OSHA nĩ ĩkanagia maũndũ maya harĩa mongagĩrĩra kũhutĩrio, na HSE yugaga ndũkanahaate kana kũhuuha rũkũngũ kuuma ngothi-inĩ kana nguo-inĩ.
-- **Guucia rũkũngũ o na mashini ĩthondeketwo nĩ ũndũ wa rũkũngũ rũceke rũrĩ na ũgwati tu:** **HEPA** bũrũri-inĩ wa US (gĩcungi kĩrĩa gĩtegaga o na haniini 99.97% ya tũcunjĩ twa ũnene wa 0.3 µm), kana o na haniini **dust Class M** bũrũri-inĩ wa UK na EU. Kũndũ kũngĩ, caria gĩthimi kĩigananĩte nakĩo. Mashini cia nduka cia o mũthenya na cia mũciĩ itirĩ na ũira ũyũ, na tũtingĩcihũthĩra, tondũ rũkũngũ rũceke no rũhĩtũke na rũkoima nja ya mũrũtĩre. Wĩkĩre mask yaku ya kũhũhia (respirator) rĩrĩa ũraita ĩmwe.
+- **Thambia thĩ na ũhuure na maĩ.** University of Utah ĩtaaraga gũthambia thĩ na igũrũ rĩa metha na maĩ o mũthenya, na HSE ĩhoyaga kũndũ kwa wĩra gũthambie thĩ mũico-inĩ wa o mũthenya. Mũciĩ, tũrataara kũhuura na gũthambia na maĩ thutha wa o gĩikaro gĩa gũtukanĩria.
+- **Ndũkanahaate kũũmũ, kũhũũra na burathi nyũmũ kana kũhũthĩra rĩera rĩhihĩtwo.** OSHA nĩ ĩkanagia maũndũ maya harĩa mongagĩrĩra kũhutĩrio, na HSE yugaga ndũkanahũũre na burathi kana kũhuuha rũkũngũ kuuma ngothi-inĩ kana nguo-inĩ.
+- **Guucia rũkũngũ o na mashini ĩthondeketwo nĩ ũndũ wa rũkũngũ rũceke rũrĩ na ũgwati tu:** **HEPA** bũrũri-inĩ wa US (gĩcungi kĩrĩa gĩtegaga 99.97% kana makĩria ya tũcunjĩ twa ũnene wa 0.3 µm), kana **dust Class M** kana gĩkundi kĩa igũrũ makĩria bũrũri-inĩ wa UK na EU. Kũndũ kũngĩ, caria gĩthimi kĩigananĩte nakĩo. Mashini cia kũguucia rũkũngũ cia kawaida cia nyũmba ya wĩra na cia mũciĩ itirĩ na ũira ũyũ, na tũtingĩcihũthĩra, tondũ rũkũngũ rũceke no rũhĩtũke na rũkoima nja ya mũrũtĩre. Wĩkĩre mask yaku ya kũhũhia (respirator) rĩrĩa ũraita ĩmwe.
 
 ### Nguo, irio na moko
 
 - **Ĩhumbe nguo cia nyũmba ya wĩra tu** cia tama ĩtumanĩtwo hakuhĩ ĩrĩa ĩtategaga rũkũngũ, na ũcithambie kaingĩ (Utah ĩtaaraga o kiumia), mwanya na nguo iria ingĩ. HSE yonania atĩ nguo irĩ na rũkũngũ ithiaga na mbere gũkũhutĩria thutha wa wĩra gũthira, kwoguo tũrataara kũgarũra mbere ya gũthiĩ mũciĩ-inĩ thĩinĩ.
-- **Gũtirĩ kũrĩa, kũnyua kana kũnyua thigara nyũmba-inĩ ya wĩra.** O ta ũrĩa Digitalfire ĩkĩgaga, "mũndũ ndagĩrĩirwo gũtukanĩria barium carbonate na cukari ya metha rĩrĩa arahũũra kahũa". Andĩka kabandi igũrũ rĩa o mũkebe.
-- **Thamba moko** mbere ya kũrĩa, kũnyua, kũnyua thigara kana kũhũthĩra kĩoro, na ũtherie rungu wa ngwara ciaku. Hũthĩra maĩ marĩ na ũrugarĩ na thabuni hũthũ handũ ha kĩndũ gĩa gũthambia kĩrũmũ.
+- **Gũtirĩ kũrĩa, kũnyua kana kũnyua thigara nyũmba-inĩ ya wĩra.** O ta ũrĩa Digitalfire yugaga, "mũndũ ndagĩrĩirwo gwĩciria atĩ barium carbonate nĩ cukari ya metha rĩrĩa arahũũra kahũa". Andĩka kabandi igũrũ rĩa o mũkebe.
+- **Thamba moko** mbere ya kũrĩa, kũnyua, kũnyua thigara kana kũhũthĩra kĩoro, na ũtherie rungu rwa ngwara ciaku. Hũthĩra maĩ marĩ na ũrugarĩ na thabuni hũthũ handũ ha kĩndũ gĩa gũthambia kĩrũmũ.
 
 Kũrĩ kũiga rũkũngũ na indo kũraiha na ciana na nyamũ cia mũciĩ, rora [Ndũkahe famĩrĩ yaku thumu](/guides/home-safety).
 
@@ -146,10 +146,10 @@ HSE nĩ ĩkaanagia atĩ kũhũrũra "no gũthondeke mĩhuruto ĩrĩ na RCS" (res
 
 - HSE ĩhoyaga kũndũ kũhingĩtwo gũguucagĩrwo rĩera na, "harĩa kũngĩhoteka, gĩkũũri kĩrĩ na maĩ thutha", kĩrĩa gĩtegaga kũhũrũra kũrĩa kwahĩtũka maĩ-inĩ.
 - Hũthĩra metha ya kũthiũrũrũka gĩkũũri-inĩ, wĩkĩre glavu cia nitrile na mask ya kũhũhia (respirator), na ũtherie gĩkũũri na gĩcungi kĩakĩo mbere ya kũhũrũra kũrĩa kwahĩtũka kũũma.
-- Kũhuria rũkũngũ rwa bisque na mũcora mbere ya kũhaka glaze o na kuo gũthondekaga rũkũngũ; tũrataara siponji njĩgũ handũ haguo.
+- Kũhuria rũkũngũ rwa bisque na burathi mbere ya kũhaka glaze o na kuo gũthondekaga rũkũngũ; tũrataara siponji njĩgũ handũ haguo.
 
 > [!WARNING]
-> Angĩkorwo ndũrĩ na gĩkũũri kĩguucagĩrwo rĩera, ndũkahũrũre. Haka na mũcora kana ũtoonye handũ haguo: HSE ĩgwetaga kũhaka na mũcora na gũtoonyia ta njĩra cia kũrehe silica nini rĩera-inĩ.
+> Angĩkorwo ndũrĩ na gĩkũũri kĩguucagĩrwo rĩera, ndũkahũrũre. Haka na burathi kana ũtoonye handũ haguo: HSE ĩgwetaga kũhaka na burathi na gũtoonyia ta njĩra cia kũrehe silica nini rĩera-inĩ.
 
 ## Kũruta ndogo ya kiln {#kiln}
 
@@ -173,7 +173,7 @@ Indo cia glaze ciongagĩrĩra makĩria. Okside imwe cia cuma nĩ ithondekaga ndo
 ### Kũrĩa ũngĩiga kiln
 
 - Tũrataara garaji, gĩtara kana nyũmba ĩigĩtwo nĩ ũndũ wa kiln handũ ha kũndũ kwa gũikara, na ĩrĩa ũngĩhinga kũgirĩrĩria ciana na nyamũ cia mũciĩ, o ta ũrĩa Skutt ĩtaaraga.
-- **Mĩanya.** Mohoro nĩ matiganĩte: Skutt yugaga o na haniini 18 in (46 cm) kuuma rũthingo o rũothe kana kĩndũ **kĩngĩakana** {{en: combustible}} (kĩndũ o gĩothe kĩngĩcina), rĩrĩa CIRMA, kambuni ya inshuaransi ya Connecticut, ĩtaaraga 3 ft (0.9 m) kuuma kĩndũ o gĩothe kĩngĩakana. Rũmĩrĩra ibuku rĩa kiln yaku; ũtarĩ na rĩo, iga 18 in kuuma thingo-inĩ na 3 ft kuuma kĩndũ o gĩothe kĩngĩakana.
+- **Mĩanya.** Mohoro nĩ matiganĩte: Skutt yugaga 18 in (46 cm) kana makĩria kuuma rũthingo o rũothe kana kĩndũ **kĩngĩakana** {{en: combustible}} (kĩndũ o gĩothe kĩngĩcina), rĩrĩa CIRMA, kambuni ya inshuaransi ya Connecticut, ĩtaaraga 3 ft (0.9 m) kuuma kĩndũ o gĩothe kĩngĩakana. Rũmĩrĩra ibuku rĩa kiln yaku; ũtarĩ na rĩo, iga 18 in kuuma thingo-inĩ na 3 ft kuuma kĩndũ o gĩothe kĩngĩakana.
 - **Thĩ.** Hũthĩra thĩ ĩtangĩakana ta ya thimiti kana matũrũ ma rĩũmba, ndũkanahũthĩre mbaũ, kapeti kana vinyl. Iga mbaũ, maratathi na solvents (maaĩ ma gũtwekania) kũraiha na kiln.
 - **Thitima.** CIRMA ĩtaaraga mũtaro wa thitima wa mwanya, gũtirĩ waya wa kuongerera kana tũhingo twa hinya wa thitima, kũruta thoketi-inĩ gatagatĩ ka macino, na kĩhoria mwaki thĩinĩ wa 25 ft (7.6 m).
 - **Ũrugarĩ wa nyũmba.** Skutt yugaga ũige nyũmba ĩrĩ thĩ wa {{38 °C; 100 °F}}, kana gĩtongoria (controller) no kĩhorie kiln. Tondũ mũrũtĩre wa rĩera ndweheragia ũrugarĩ, nyũmba nini no ĩbatare feni o na yo. Iga mĩtambo ya gũitĩrĩria maĩ ma mwaki na ithimi cia ũrugarĩ itigaikarage o igũrũ rĩa kiln.
@@ -183,12 +183,12 @@ Raku nĩ ĩthondekaga ndogo nyingĩ na CO; Utah ĩtaaraga kũmĩka nja, kũraiha
 
 ## Indo iria ibataraga ũmenyereri mũnene makĩria {#materials}
 
-Indo nyingĩ cia glaze, o hamwe na silica, rĩũmba, feldspars na frits, makĩria nĩ ũgwati wa rũkũngũ, ũrĩa mĩtugo ĩrĩ haha igũrũ ĩgirĩrĩria. Mũtaratara mũkuhĩ nĩ thumu yo nyene, na kũhũhia, kũmeria kana gũhutia rũũa. Digitalfire yongagĩrĩra atĩ stains kaingĩ irĩ na ũgitĩri mũnene makĩria gũkĩra okside mbithi, na atĩ "glaze itarĩ ngananu iria irekereria cuma cia thumu no ithondekwo kuuma indo-inĩ o ciothe": ũgitĩri wa irio wĩhocetie mũbango-inĩ wothe, no ti kĩndũ-inĩ kĩmwe.
+Indo nyingĩ cia glaze, o hamwe na silica, rĩũmba, feldspars na frits, makĩria nĩ ũgwati wa rũkũngũ, ũrĩa mĩtugo ĩrĩ haha igũrũ ĩgirĩrĩria. Mũtaratara mũkuhĩ nĩ thumu yo nyene, na kũhũhia, kũmeria kana gũhutia rũũa. Digitalfire yongagĩrĩra atĩ stains kaingĩ irĩ na ũgitĩri mũnene makĩria gũkĩra oxide mbithi, na atĩ "glaze itarĩ ngananu iria irekereria cuma cia thumu no ithondekwo kuuma indo-inĩ o ciothe": ũgitĩri wa irio wĩhocetie mũbango-inĩ wothe, no ti kĩndũ-inĩ kĩmwe.
 
 **IARC group** nĩ kĩgĩri kĩa kansa: Group 1 kiugaga "ĩreheaga andũ kansa", Group 2A "hihi ĩreheaga andũ kansa", Group 2B "no ĩrehe andũ kansa", na Group 3 "ndĩngĩgĩrĩrwo nĩ ũrĩa ĩreheaga andũ kansa", ũrĩa kiugaga ũira nĩ mũnini mũno gũtua ũndũ o wothe.
 
-Table: Glaze materials that need extra care
-Label: Materials that need most care
+Table: Indo cia glaze iria ibataraga ũmenyereri wa makĩria
+Label: Indo iria ibataraga ũmenyereri mũnene makĩria
 
 | Kĩndũ                                      | Ũgwati                                                                                                                                                                                                                                             | Kwĩgitĩra                                                                                                                               |
 | ------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
@@ -201,7 +201,7 @@ Label: Materials that need most care
 | Cadmium na selenium, mbithi kana stain-inĩ | Indo cia cadmium irĩ gatagatĩ ka iria cireheaga kana hihi ireheaga andũ kansa cia Utah.                                                                                                                                                            | "O arĩa marĩ na ũmenyi mũnene tu" (Digitalfire); thoma SDS ya stain o yothe.                                                            |
 | Antimony na vanadium                       | Trivalent antimony (ta antimony trioxide-inĩ) IARC 2A; vanadium "ĩrĩ na thumu mũnene na kũhũhia".                                                                                                                                                  | Vanadium nĩ ya arĩa marĩ na ũmenyi mũnene tu; iga rũkũngũ rwa antimony thĩ.                                                             |
 | Kopa na zinc                               | Ndogo ya kiln no ĩrehe metal fume fever; zinc oxide mbithi "kaingĩ ndĩtuagwo ĩrĩ na ũgwati".                                                                                                                                                       | Ruta rĩera rĩa kiln.                                                                                                                    |
-| Lithium carbonate                          | "Ĩrĩ na thumu mũnene na kũhũhia". Kamĩtĩ ya arĩa marĩ na ũmenyi ya EU yatuire atĩ no ĩthũkie ũciari, mwana ũtarĩ mũciare na ciana iria irongithio; gwĩtĩkĩrwo kwa kĩwatho gũtiarĩ gũkinyanĩru rĩrĩa twarorire.                                     | Glavu na mask ya kũhũhia (respirator); iga kũraiha na ciana. Tũrataara ũmenyereri wa makĩria ihũũ-inĩ na hĩndĩ ya kũongithia.           |
+| Lithium carbonate                          | "Ĩrĩ na thumu mũnene na kũhũhia". Kamĩtĩ ya arĩa marĩ na ũmenyi ya EU yatuire atĩ no ĩthũkie ũciari, mwana ũtarĩ mũciare na ciana iria irongithio; gwĩtĩkĩrwo kwa kĩwatho gũtiarĩ gũkinyanĩru rĩrĩa twarorire.                                     | Glavu na mask ya kũhũhia (respirator); iga kũraiha na ciana. Tũrataara ũmenyereri wa makĩria ihu-inĩ na hĩndĩ ya kũongithia.            |
 | Borax na boric acid                        | Cigĩrĩtwo EU ta "no ithũkie ũciari; no ithũkie mwana ũtarĩ mũciare".                                                                                                                                                                               | Glavu; boron kuuma frit-inĩ harĩa ũngĩhota.                                                                                             |
 | Soda ash, potash, alkaline feldspars       | Irĩ na ũrakaria wa rũũa (caustic / irritant).                                                                                                                                                                                                      | Glavu.                                                                                                                                  |
 | Fluorspar, cryolite, lepidolite            | Cirekereria gasi cia fluorine gũcina-inĩ; fluorspar o na yo nĩ ĩrakaragia rũũa.                                                                                                                                                                    | Ruta rĩera rĩa kiln nja; glavu.                                                                                                         |
@@ -216,15 +216,15 @@ Borax, boric acid, soda ash na potash nĩ itwekaga maaĩ-inĩ, kwoguo tũciona t
 
 ### Ngothi
 
-- **Ĩkĩra glavu** kũrĩ glaze njĩgũ kana nyũmũ; Utah yugaga "no mũhaka ciĩkĩrwo". HSE ĩgwetaga nitrile kũrĩ kũhũrũra. Gũtirĩ kĩhumo kĩaringithanirie indo cia glavu, kwoguo tũrataara nitrile kũrĩ wĩra wothe wa glaze.
+- **Ĩkĩra glavu** kũrĩ glaze njĩgũ kana nyũmũ; Utah yugaga "no mũhaka ciĩkĩrwo". HSE ĩgwetaga nitrile kũrĩ kũminja (spraying). Gũtirĩ kĩhumo kĩaringithanirie indo cia glavu, kwoguo tũrataara nitrile kũrĩ wĩra wothe wa glaze.
 - **Maguta ma gũgitĩra ti glavu.** HSE: "'Barrier creams' ti 'glavu cia maaĩ'".
 - Rũkũngũ rwa silica na wĩra mũigũ cierĩ irehaga **contact dermatitis** (rũũa rũtune, rũrĩ na ruo, rũatũkĩte), na rũũa rũatũkĩte nĩ rũrekagĩrĩria indo itonye. Thamba na maaĩ marĩ na ũrugarĩ na thabuni hũthũ, na ũhũthĩre maguta ma thutha wa wĩra.
 - **Kunĩka ironda.** Indo cia barium, kwa ngerekano, iticirĩrio gũtoonyera rũũa-inĩ rũtarĩ rũatũke, no no itonye kũgerera rũũa rũatũkĩte.
 
 ### Maitho
 
-- Ĩhumbe mĩwani ya ũgitĩri rĩrĩa ũrathĩa indo ihakĩtwo glaze. O na nĩ tũrataara gũkĩĩhumba rĩrĩa ũrainamia mĩtu.
-- **Kũrora thĩinĩ wa kiln ĩhiũhĩte.** Kiln nĩ irekereria ũtheri wa **infrared** (ũrugarĩ ũtangĩona) ũrĩa "ũngĩrehe makũrũ ma maitho". Iruru iria itaaranĩirio cia mĩwani ya IR nĩ itiganĩte: 1.7 nginya 3.0 (University of Utah) na 2.0 nginya 5.0 (University of Calgary). Shade 3 nĩ ĩingĩraga cierĩ-inĩ; thiĩ kĩruru kĩirũ makĩria angĩkorwo tũtonga nĩ tuonekaga maitho-inĩ maku.
+- Ĩhumbe mĩwani ya ũgitĩri rĩrĩa ũrathĩa indo ihakĩtwo glaze. O na nĩ tũrataara kũmĩĩhumba rĩrĩa ũrainamia mĩtũ.
+- **Kũrora thĩinĩ wa kiln ĩhiũhĩte.** Kiln nĩ irekereria ũtheri wa **infrared** (ũrugarĩ ũtangĩona) ũrĩa "ũngĩrehe cataracts (kũhumbĩrwo kwa maitho)". Iruru iria itaaranĩirio cia mĩwani ya IR nĩ itiganĩte: 1.7 nginya 3.0 (University of Utah) na 2.0 nginya 5.0 (University of Calgary). Shade 3 nĩ ĩingĩraga cierĩ-inĩ; thiĩ kĩruru kĩirũ makĩria angĩkorwo maara (spots) nĩ maonekaga maitho-inĩ maku.
 
 ## Gũthoma safety data sheet {#safety-data-sheets}
 

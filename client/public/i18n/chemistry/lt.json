@@ -33,6 +33,6 @@
   "body-unclassified-materials": "Neklasifikuotos žaliavos ({materials}) skaičiuojamos kaip neplastiškos, kol joms nepriskiriama žaliavų klasė.",
   "body-porcelain-low-silica": "Porcelianas, kuriame pridėtinio silicio dioksido ({silica} %) mažiau nei maždaug {min} %, linkęs sukelti glazūros trūkinėjimą; išbandykite glazūros prigludimą.",
   "body-drying-shrinkage-high": "Susitraukimas džiūstant ({shrinkage} %) viršija {max} %, kur didėja skeldėjimo ir išsikraipymo rizika.",
-  "body-casting-plastic-range": "Plastiškojo molio dalis ({plastic} %) yra už įprasto {low}–{high} % liejimo šlikerio intervalo ribų.",
-  "body-casting-bentonite-high": "Brinkstantis plastifikatorius ({plasticizer} %) viršija {max} %, dėl to liejimo šlikeris gali tapti tiksotropinis ir lėtai tekėti iš formos."
+  "body-casting-plastic-range": "Plastiškojo molio dalis ({plastic} %) yra už įprasto {low}–{high} % liejimo masės intervalo ribų.",
+  "body-casting-bentonite-high": "Brinkstantis plastifikatorius ({plasticizer} %) viršija {max} %, dėl to liejimo masė gali tapti tiksotropinė ir lėtai tekėti iš formos."
 }

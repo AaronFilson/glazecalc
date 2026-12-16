@@ -23,7 +23,7 @@ Meet voor **potten met deksel en theepotten** de binnendiameter van de rand en t
 
 ### Uw eigen krimpstaafje (SHAB) meten
 
-Het totale krimpcijfer van een fabrikant gaat uit van een specifiek watergehalte, een bepaalde vormmethode en één kegel. Draaien rekt kleideeltjes uit in de draairichting; geperst of gegoten werk kan in hoogte en breedte verschillend krimpen. Om uw eigen atelierkrimp te meten:
+Het totale krimpcijfer van een fabrikant gaat uit van een specifiek watergehalte, een bepaalde vormmethode en één kegel. Draaien rekt kleideeltjes uit in de draairichting; geëxtrudeerd of gegoten werk kan in hoogte en breedte verschillend krimpen. Om uw eigen atelierkrimp te meten:
 
 1. Rol een gelijkmatig staafje uit en druk twee scherpe markeringen op precies **100 mm** afstand terwijl de klei leerhard of plastisch is.
 2. Meet tussen de markeringen zodra het staafje beendroog is (`droogkrimp = (nat - droog) / nat * 100`).
@@ -75,7 +75,7 @@ Kleigegevensbladen in Europa en delen van Azië vermelden vaak een **WAK** (ther
 
 1. **Kookwater-naar-ijswater-test (BWIW) voor thermische schok:** dompel een geglazuurd proefstuk 5–10 minuten onder in kokend water en leg het daarna direct in ijswater. Herhaal dit enkele cycli en wrijf inkt of sterke thee over het oppervlak om haarscheuren zichtbaar te maken.
 2. **IJswater-naar-kookwater-test (IWCT) / autoclaaftest:** wissel koude en hete cycli (of stoomdruk) af om vertraagde haarscheuren eerder op te sporen.
-3. **Empirisch vergelijken op uw eigen klei:** zodra u 3–4 glazuren op een specifieke kleimassa op uw kegel hebt getest, vergelijkt Glazecalc de berekende uitzetting van elk nieuw glazuur met uw eigen **geslaagde**, **gehaarscheurde** en **afgesprongen** referentieglazuren op diezelfde klei – en waarschuwt daarbij expliciet bij matte, boorrijke en lithiumhoudende glazuren waar de berekende COE minder voorspellend is.
+3. **Empirisch vergelijken op uw eigen klei:** zodra u 3–4 glazuren op een specifieke kleimassa op uw kegel hebt getest, vergelijkt Glazecalc de berekende uitzetting van elk nieuw glazuur met uw eigen referentieglazuren op diezelfde klei (**geslaagd**, **met haarscheuren** en **afgesprongen**) – en waarschuwt daarbij expliciet bij matte, boorrijke en lithiumhoudende glazuren waar de berekende COE minder voorspellend is.
 
 ## Donkere ijzer- en mangaankleien {#dark-clays}
 

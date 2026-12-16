@@ -3,9 +3,10 @@ import { Component, OnInit, computed, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { TranslocoDirective, translate } from '@jsverse/transloco';
-import { SHEET_FIELDS, compareAnalyses, compareSheets, sheetCones } from '../../../../lib/body';
+import { compareAnalyses, compareSheets, sheetCones } from '../../../../lib/body';
 import { formatFormula } from '../../../../lib/chemistry';
 import { isClayScopeTranslated } from '../../i18n/clay-i18n';
+import { sheetFieldHeading } from '../../i18n/clay-labels';
 import { AuthService } from '../../core/auth.service';
 import { ApiResourceFactory } from '../../core/api-resource.service';
 import type { Material } from '../../core/models';
@@ -204,8 +205,6 @@ export class MaterialComparePage implements OnInit {
   protected readonly isStandard = (m: Material) => m.ownedBy === 'Standard';
   protected readonly translated = computed(() => isClayScopeTranslated(this.language));
 
-  private readonly fieldMeta = new Map(SHEET_FIELDS.map((f) => [f.field, f]));
-
   protected readonly selected = computed<Material[]>(() => {
     const own = new Map(this.myMaterials().map((m) => ['own:' + m._id, m]));
     const out: Material[] = [];
@@ -263,8 +262,7 @@ export class MaterialComparePage implements OnInit {
   }
 
   protected fieldLabel(field: string): string {
-    const meta = this.fieldMeta.get(field as keyof NonNullable<Material['sheet']>);
-    return meta ? (meta.unit ? `${meta.label} (${meta.unit})` : meta.label) : field;
+    return sheetFieldHeading(field);
   }
 
   protected setSlot(index: number, value: string): void {

@@ -6,7 +6,7 @@ lead: Engeri okufunyira kw’ebbumba, okuyingiza amazzi, okukyuka kwa quartz n�
 ## Lwaki ebbumba ne glaze biri nkola emu {#one-system}
 
 > [!NOTE]
-> Gezesa bulijjo ensawo yo ey’ebbumba, enteekateeka y’okwokya n’ekitabule kya glaze nga tonnakozesa bibumbe by’emmere. Empapula z’ebipimo by’abakola ezifulumiziddwa (TDS) miwendo gya bulijjo okuva mu kugezesa, era amabumba ag’obutonde gakyuka okuva ku kitabule okutuuka ku kitabule.
+> Gezesa bulijjo ensawo yo ey’ebbumba, enteekateeka y’okwokya n’ekitabule kya glaze nga tonnakozesa bibumbe by’emmere. Empapula z’ebipimo by’abakozi ezifulumiziddwa (TDS) miwendo gya bulijjo okuva mu kugezesa, era amabumba ag’obutonde gakyuka okuva ku kitabule okutuuka ku kitabule.
 
 Ekibumbe ekiwedde si glaze etudde obulala ku ttofaali. Mu kwokya, glaze esaanuuse esaanuusa silica ne alumina okuva mu bbumba ly’ekibumbe, n’ekola **olububi olugatta byombi (interface layer)**. Mu kuwola, glaze ekwata n’efunyira wamu n’ebbumba—ng’ate crystalline silica (quartz) eyeetongodde mu bbumba efuna okufunyira okw’amangu. Bw’okyusa ebbumba ly’ekibumbe, otera okukyusa engeri glaze gy’ekwatagana, gy’esaanuuka ne langi yaayo, ne bwe kiba nti enkola ya glaze y’emu ddala.
 
@@ -23,7 +23,7 @@ Ku **nsuwa ezirina ebisaanikira ne bbulaaza z’ecaayi**, pima obuwanvu obw’om
 
 ### Okupima akabaawo ko ak’okufunyira (SHAB)
 
-Omuwendo gw’omukola ogw’okufunyira kwonna gusinziira ku bungi bw’amazzi obugere, engeri y’okubumba ne cone. Okubumba ku nnamuziga kusika obuweke bw’ebbumba mu kkubo ly’ennamuziga; ebibumbe ebikubiddwa n’ekyuma oba ebifukiddwa mu moolodi biyinza okufunyira mu ngeri ya njawulo mu buwanvu ne mu bugazi. Okupima okufunyira kw’omu kkolero lyo:
+Omuwendo gw’omukozi ogw’okufunyira kwonna gusinziira ku bungi bw’amazzi obugere, engeri y’okubumba ne cone. Okubumba ku nnamuziga kusika obuweke bw’ebbumba mu kkubo ly’ennamuziga; ebibumbe ebifulumiziddwa n’ekyuma oba ebifukiddwa mu moolodi biyinza okufunyira mu ngeri ya njawulo mu buwanvu ne mu bugazi. Okupima okufunyira kw’omu kkolero lyo:
 
 1. Kola akabaawo akenkanankana obugumu oteekeko obubonero bubiri obulabika obulungi nga bwaawukana **100 mm** ddala nga kakyagumye katono (leather-hard) oba nga kabisi.
 2. Pima wakati w’obubonero nga kamaze okukala ddala (`drying shrinkage = (wet - dry) / wet * 100`).

@@ -372,7 +372,7 @@
     "intro": "No binndol kala kuutorgal rokkirta ɗum en nii; ɗiin bibliyoteek standard ngummii ko e ɗereeji kisal (SDS) yeeyooɓe ɓee.",
     "line": "<b>{names}:</b> {hazards}",
     "unknown": "{count, plural, =1 {Alaa caɗeele ndokkaa ngam {list}: yiy ɗereeji kisal (SDS) garooji e maggal.} one {Alaa caɗeele ndokkaa ngam {list}: yiy ɗereeji kisal (SDS) garooji e majji.} other {Alaa caɗeele ndokkaa ngam {list}: yiy ɗereeji kisal (SDS) garooji e majji.}}",
-    "safety": "Kuutorɗe émail yoorɗe ina mbaɗa mbulndi, kadi aɗa foti haɗde ɗum naatde e buuli maa, hay mbulndi ummoriindi e kuutorɗe ɗe senndaaka hono bonɗe. Yiy <mixing>Jillude e hisnaade e henndu moƴƴu</mixing>. So sukaaɓe walla daabaaji galle ina ngoodi, yiy <home>Hoto tooke ɓesngu maa</home> kadi. Ɗo ɗereeji kisal (SDS) kuutorgal mbiyi ko ɓuri, rew heen."
+    "safety": "Kuutorɗe émail yoorɗe ina mbaɗa mbulndi, kadi aɗa foti haɗde ɗum naatde e buuli maa, hay mbulndi ummoriindi e kuutorɗe ɗe senndaaka hono bonɗe. Yiy <mixing>Jillude e hisnaade e henndu moƴƴu</mixing>. So sukaaɓe walla daabaaji galle ina ngoodi, yiy <home>Woto tooknu ɓesngu maa</home> kadi. Ɗo ɗereeji kisal (SDS) kuutorgal mbiyi ko ɓuri, rew heen."
   },
   "compare": {
     "heading": "Yerondir resooji ɗiɗi",
@@ -725,7 +725,7 @@
       "semi-matte": "semi-mat",
       "bright": "jalboowo",
       "underfired": "wulaani haa heewi",
-      "crazed": "tressaillé"
+      "crazed": "waɗii tressaillage"
     },
     "at": "Oo émail, SiO₂ {silica} e Al₂O₃ {alumina} (rapport {ratio}), woni ko e nokku {region}.",
     "inCrazed": "Woni ko e nokku ɗo émaux Stull mbaɗi tressaillage.",
@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Rokku nguleeki gila {min} haa {max}.",
     "rateProblem": "Rokku yaawre ndee hono limoore timmunde derejeeji e waktu.",
     "holdProblem": "Rokku palier oo e hojomaaji timmuɗi, haa ñalawma.",
-    "one": {
-      "orton": "cône {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cône {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} haa {high}"
-    },
     "testedAt": "Ƴeewtaama e {cones}",
     "testedOne": "Mi wulii ƴeewndo ɗum e {cone}",
     "statedUntested": "Haalaama {cone}; maantaaka hono ƴeewtaaɗo",

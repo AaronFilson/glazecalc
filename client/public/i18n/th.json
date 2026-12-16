@@ -44,7 +44,7 @@
     "clayInfo": "{name}: การหดตัวของเนื้อดิน การดูดซึมน้ำ และ TDS - Glazecalc",
     "clay": "ดินและเนื้อดิน - Glazecalc",
     "shrinkage": "เครื่องคำนวณการหดตัวของดินและขนาดฝา - Glazecalc",
-    "vitrification": "เครื่องคำนวณการหลอมตัวเป็นเนื้อแก้ว การดูดซึมน้ำจากการต้ม และความถ่วงจำเพาะน้ำดิน - Glazecalc",
+    "vitrification": "เครื่องคำนวณการหลอมตัวเป็นเนื้อแก้ว การดูดซึมน้ำจากการต้ม และความถ่วงจำเพาะน้ำดินหล่อแบบ - Glazecalc",
     "materialsCompare": "เปรียบเทียบวัตถุดิบเซรามิกและดินแบบเคียงข้าง - Glazecalc",
     "clayAndGlazeFit": "เนื้อดิน การหลอมตัวเป็นเนื้อแก้ว และความเข้ากันของเคลือบ - Glazecalc"
   },
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "เปิดและปรับในเครื่องคำนวณ"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "โคน {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "โคน {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} ถึง {high}"
+    }
   }
 }

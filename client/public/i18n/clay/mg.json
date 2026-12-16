@@ -39,7 +39,79 @@
     "dryingShrinkage": "Fihenana amin’ny fanamainana",
     "firingShrinkage": "Fihenana amin’ny fandoroana",
     "totalShrinkage": "Fihenana manontolo",
-    "absorption": "Fitrohana rano"
+    "absorption": "Fitrohana rano",
+    "firedAtCone": "Nodorana tamin’ny kôna",
+    "waterOfPlasticity": "Rano fanalefahana",
+    "finer1um": "Poti madinika noho ny 1 µm",
+    "finer2um": "Poti madinika noho ny 2 µm",
+    "mesh": "Haben’ny poti",
+    "dryStrength": "Tanjaka rehefa maina",
+    "density": "Hakitroky ny akora maina",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Tany mena na bakoly tanimanga mena",
+    "whiteEarthenware": "Bakoly tanimanga fotsy",
+    "stoneware": "Grès",
+    "porcelain": "Bakoly",
+    "flameware": "Vilany mahazaka afo",
+    "sculptureOrRaku": "Sary sokitra na raku",
+    "paperClay": "Tanimanga misy taratasy"
+  },
+  "forming": {
+    "throwing": "Fanefena amin’ny kodia",
+    "handbuilding": "Fanefena amin’ny tanana",
+    "casting": "Fandrarahana barbotine",
+    "pressing": "Fanerena anaty lasitra",
+    "jiggering": "Fanefena amin’ny jigger na jolly",
+    "extruding": "Fanosehana amin’ny extrudeuse",
+    "sculpture": "Sary sokitra"
+  },
+  "kinds": {
+    "clayBody": "Fangaron-tanimanga",
+    "slip": "Barbotine",
+    "engobe": "Engobe",
+    "castingSlip": "Barbotine fandrarahana",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g isaky ny 100 g maina",
+    "wet": "% amin’ny tanimanga mando"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin (tanimanga fotsy)",
+    "fireClay": "Tanimanga mahatanty afo",
+    "stonewareClay": "Tanimanga grès",
+    "earthenwareClay": "Tanimanga mena na tanimanga ho an’ny bakoly tanimanga",
+    "plasticizer": "Bentonite na mpanamora famolavolana hafa",
+    "feldspar": "Feldspath",
+    "nephelineSyenite": "Néphéline syénite",
+    "silica": "Silice",
+    "talc": "Talc",
+    "wollastonite": "Wollastonite",
+    "grog": "Chamotte na molochite",
+    "refractory": "Kyanite, pyrophyllite na akora mahatanty afo",
+    "deflocculant": "Défloculant",
+    "flocculant": "Floculant",
+    "other": "Hafa"
+  },
+  "fitTests": {
+    "iwct": "300 °F mankany amin’ny rano ranomandry (IWCT)",
+    "bwiw": "Rano mangotraka mankany amin’ny rano ranomandry (BWIW)",
+    "pressure": "Vilany an-tsindry (cocotte-minute) na autoclave",
+    "gbbt": "Fitsapana fiolahan’ny émail sy tanimanga (GBBT)",
+    "other": "Fitsapana hafa"
+  },
+  "fitResults": {
+    "passed": "Nandalo",
+    "crazed": "Nisy vakivaky madinika",
+    "shivered": "Nisy fikepohana sisiny"
+  },
+  "summary": {
+    "shrinkage": "fihenana {value}%",
+    "absorption": "fitrohana rano {value}%"
   },
   "materialSheet": {
     "heading": "Toetra ara-batana (taratasy angona tanimanga / mineraly)",
@@ -89,7 +161,8 @@
     "compareBtn": "Ampitahao",
     "comparing": "Mampitaha",
     "removeCompare": "Esory amin’ny fampitahana ny {name}",
-    "catalogHeading": "Jereo ny tanimanga {count} rehetra araka ny sokajin’ny fangaron-tanimanga"
+    "catalogHeading": "Jereo ny tanimanga {count} rehetra araka ny sokajin’ny fangaron-tanimanga",
+    "otherClass": "Hafa"
   },
   "info": {
     "overviewHeading": "Fintina",
@@ -175,7 +248,6 @@
     "lead": "Hamarino raha vitrifié ho an’ny fisotroana fampiasa andavanandro ny fangaron-tanimanga voadoro amin’ny fitsapana fampangotrahana lanja-2, kajy feno bara fitsapana ASTM C373 ary SG barbotine fandrarahana.",
     "boilHeading": "Fitsapana fampangotrahana lanja-2 haingana",
     "boilHelp": "Lanjao ny singa voadoro maina tsy misy émail, ampangotraho 2 ora (na ampangotraho 1 ora ary avelao hangatsiaka ao anaty rano), fafao moramora ny rano ety ivelany ary lanjao indray.",
-    "bodyClassLabel": "Sokajin’ny fangaron-tanimanga",
     "dryWeight": "Lanja maina voadoro (g)",
     "boiledWeight": "Lanja nampangotrahina / nalona (g)",
     "soakedWeight": "Lanja nalona (g)",
@@ -197,9 +269,6 @@
     "suspendedWeight": "Mihantona (g)",
     "bowMm": "Fiolahana (mm)",
     "sagMm": "Fiondrehana (mm)",
-    "dryingShrinkage": "Fihenana amin’ny fanamainana",
-    "firingShrinkage": "Fihenana amin’ny fandoroana",
-    "totalShrinkage": "Fihenana manontolo",
     "porosity": "Porosité hita maso",
     "bulkDensity": "Hakitroka ankapobeny",
     "deformation": "Fiovan’ny endrika",
@@ -290,7 +359,8 @@
     "saveFailed": "Tsy voatahiry ity tanimanga ity.",
     "trashed": "Nalefa any amin’ny Fako ny tanimanga.",
     "deleteFailed": "Tsy tafalefa any amin’ny Fako ity tanimanga ity.",
-    "unsavedConfirm": "Manana fanovana tsy voatahiry amin’ity tanimanga ity ianao. Hiala tsy hitahiry ve?"
+    "unsavedConfirm": "Manana fanovana tsy voatahiry amin’ity tanimanga ity ianao. Hiala tsy hitahiry ve?",
+    "standardClay": "{name} (mahazatra)"
   },
   "shared": {
     "kicker": "Fangaron-tanimanga nozaraina",

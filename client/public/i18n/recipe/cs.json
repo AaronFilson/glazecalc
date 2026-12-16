@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Zadejte teplotu od {min} do {max}.",
     "rateProblem": "Zadejte rychlost jako celé číslo stupňů za hodinu.",
     "holdProblem": "Zadejte výdrž v celých minutách, nejvýše jeden den.",
-    "one": {
-      "orton": "žároměrka {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "žároměrka {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} až {high}"
-    },
     "testedAt": "Vyzkoušeno na {cones}",
     "testedOne": "Vyzkoušeno vypálením na {cone}",
     "statedUntested": "Uvedeno {cone}; není zaškrtnuto jako vyzkoušené",

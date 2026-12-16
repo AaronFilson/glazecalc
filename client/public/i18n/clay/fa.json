@@ -39,7 +39,79 @@
     "dryingShrinkage": "انقباض خشک‌شدن",
     "firingShrinkage": "انقباض پخت",
     "totalShrinkage": "انقباض کل",
-    "absorption": "جذب آب"
+    "absorption": "جذب آب",
+    "firedAtCone": "پخته‌شده در مخروط",
+    "waterOfPlasticity": "آب شکل‌پذیری",
+    "finer1um": "ریزتر از 1 µm",
+    "finer2um": "ریزتر از 2 µm",
+    "mesh": "اندازه ذرات",
+    "dryStrength": "استحکام خشک",
+    "density": "چگالی ذرات جامد",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "تراکوتا یا سفال قرمز",
+    "whiteEarthenware": "سفال سفید",
+    "stoneware": "استون‌ور",
+    "porcelain": "چینی (پرسلن)",
+    "flameware": "ظروف شعله‌پز",
+    "sculptureOrRaku": "مجسمه‌سازی یا راکو",
+    "paperClay": "رس کاغذی"
+  },
+  "forming": {
+    "throwing": "چرخ‌کاری",
+    "handbuilding": "شکل‌دهی دستی",
+    "casting": "ریخته‌گری دوغابی",
+    "pressing": "پرس‌کاری",
+    "jiggering": "شکل‌دهی با جیگر یا جولی",
+    "extruding": "اکستروژن",
+    "sculpture": "مجسمه‌سازی"
+  },
+  "kinds": {
+    "clayBody": "بدنه رسی",
+    "slip": "دوغاب رس",
+    "engobe": "انگوب",
+    "castingSlip": "دوغاب ریخته‌گری",
+    "terraSigillata": "ترا سیگیلاتا"
+  },
+  "waterBases": {
+    "dry": "g به ازای 100 g خشک",
+    "wet": "% از رس مرطوب"
+  },
+  "materialClasses": {
+    "ballClay": "بال کلی (رس شکل‌پذیر)",
+    "kaolin": "کائولن",
+    "fireClay": "رس نسوز",
+    "stonewareClay": "رس استون‌ور",
+    "earthenwareClay": "رس سفالی یا رس قرمز",
+    "plasticizer": "بنتونیت یا شکل‌پذیرکننده دیگر",
+    "feldspar": "فلدسپار",
+    "nephelineSyenite": "نفلین سینیت",
+    "silica": "سیلیس",
+    "talc": "تالک",
+    "wollastonite": "ولاستونیت",
+    "grog": "شاموت یا مولوکیت",
+    "refractory": "کیانیت، پیروفیلیت یا ماده نسوز",
+    "deflocculant": "پراکنده‌ساز",
+    "flocculant": "لخته‌ساز",
+    "other": "سایر"
+  },
+  "fitTests": {
+    "iwct": "از 300 °F به آب یخ (IWCT)",
+    "bwiw": "از آب جوش به آب یخ (BWIW)",
+    "pressure": "زودپز یا اتوکلاو",
+    "gbbt": "آزمون خمش لعاب و بدنه (GBBT)",
+    "other": "آزمون دیگر"
+  },
+  "fitResults": {
+    "passed": "موفق",
+    "crazed": "ترک‌خورده",
+    "shivered": "لب‌پریده"
+  },
+  "summary": {
+    "shrinkage": "انقباض {value}%",
+    "absorption": "جذب آب {value}%"
   },
   "materialSheet": {
     "heading": "ویژگی‌های فیزیکی (برگه اطلاعات رس / کانی)",
@@ -89,7 +161,8 @@
     "compareBtn": "مقایسه",
     "comparing": "در حال مقایسه",
     "removeCompare": "حذف {name} از مقایسه",
-    "catalogHeading": "مرور همه {count} رس بر اساس رده بدنه"
+    "catalogHeading": "مرور همه {count} رس بر اساس رده بدنه",
+    "otherClass": "سایر"
   },
   "info": {
     "overviewHeading": "نمای کلی",
@@ -175,7 +248,6 @@
     "lead": "با آزمون جوشاندن 2-وزنی، محاسبه کامل میله آزمایشی ASTM C373 و وزن مخصوص (SG) دوغاب ریخته‌گری بررسی کنید آیا یک بدنه رسی پخته‌شده برای ظروف نوشیدنی شیشه‌ای شده است یا نه.",
     "boilHeading": "آزمون سریع جوشاندن 2-وزنی",
     "boilHelp": "یک قطعه پخته‌شده خشک و بدون لعاب را وزن کنید، 2 ساعت بجوشانید (یا 1 ساعت بجوشانید و در آب خنک کنید)، با دستمال نم‌دار سطحش را خشک کنید و دوباره وزن کنید.",
-    "bodyClassLabel": "رده بدنه",
     "dryWeight": "وزن خشک پخته‌شده (g)",
     "boiledWeight": "وزن جوشانده / خیس‌خورده (g)",
     "soakedWeight": "وزن خیس‌خورده (g)",
@@ -197,19 +269,16 @@
     "suspendedWeight": "معلق (g)",
     "bowMm": "قوس (mm)",
     "sagMm": "خمیدگی (mm)",
-    "dryingShrinkage": "انقباض خشک‌شدن",
-    "firingShrinkage": "انقباض پخت",
-    "totalShrinkage": "انقباض کل",
     "porosity": "تخلخل ظاهری",
     "bulkDensity": "چگالی توده‌ای",
     "deformation": "تغییر شکل",
     "slipHeading": "وزن مخصوص دوغاب ریخته‌گری",
     "slipHelp": "تبدیل بین وزن مخصوص (SG) هدف دوغاب ریخته‌گری و آب مورد نیاز به ازای هر 100 g رس خشک.",
-    "targetSg": "وزن مخصوص (SG) هدف دوغاب",
+    "targetSg": "وزن مخصوص (SG) هدف دوغاب ریخته‌گری",
     "solidsSg": "وزن مخصوص (SG) ذرات رس خشک",
     "waterPer100": "آب به ازای 100 g خشک (g)",
     "waterNeeded": "آب تقریبی مورد نیاز",
-    "sgFromWater": "وزن مخصوص (SG) برآوردی دوغاب",
+    "sgFromWater": "وزن مخصوص (SG) برآوردی دوغاب ریخته‌گری",
     "castingRange": "بازه معمول وزن مخصوص (SG) دوغاب ریخته‌گری: {min}–{max}",
     "ctaText": "این میله آزمایشی را ذخیره کنید تا منحنی شیشه‌ای‌شدن رس خود را در مخروط‌ها و پخت‌های گوناگون پیگیری کنید.",
     "ctaButton": "ذخیره میله آزمایشی در رس‌های من",
@@ -290,7 +359,8 @@
     "saveFailed": "ذخیره این رس ممکن نشد.",
     "trashed": "رس به سطل زباله منتقل شد.",
     "deleteFailed": "انتقال این رس به سطل زباله ممکن نشد.",
-    "unsavedConfirm": "تغییرات ذخیره‌نشده‌ای در این رس دارید. بدون ذخیره خارج می‌شوید؟"
+    "unsavedConfirm": "تغییرات ذخیره‌نشده‌ای در این رس دارید. بدون ذخیره خارج می‌شوید؟",
+    "standardClay": "{name} (استاندارد)"
   },
   "shared": {
     "kicker": "بدنه رسی اشتراک‌گذاری‌شده",

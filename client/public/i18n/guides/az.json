@@ -274,11 +274,11 @@
       "semi-matte": "yarımmat",
       "bright": "parlaq",
       "underfired": "az bişmiş",
-      "crazed": "çatlı"
+      "crazed": "xırda çatlamış"
     },
     "keyBright": "Nöqtəli xətt: Stullun şirlərinin ən parlaq olduğu yer.",
-    "keyCrazed": "Ştrixləmə: çatların yarandığı yer.",
+    "keyCrazed": "Ştrixləmə: xırda çatların yarandığı yer.",
     "note": "Proqnoz deyil, bələdçidir. R. T. Stull (Transactions of the American Ceramic Society, 1912) təxminən 11 nömrəli konusda 0,3 K₂O və 0,7 CaO sabit əridicilərlə bişirmişdi; digər əridicilər və bişirmələr sahələri dəyişdirir və yalnız az bişdiyi üçün mat olan şir yenə də parlaq kimi düşə bilər. Sahələr Glazy-nin çəkdiyi kimidir.",
-    "inGuide": "Üfüqi oxda təxminən 1-dən 7-yə qədər silisium dioksid (SiO₂) və şaquli oxda 0-dan 1-ə qədər alüminium oksid (Al₂O₃), hər ikisi vahid formuldan. Soldan pazlar açılır: yuxarı solda əriməmiş, sonra mat, sonra yarımmat. Onların sağındakı rənglənməmiş hissə parlaqdır və oradakı nöqtəli xətt Stullun şirlərinin ən parlaq olduğu yerdir. Aşağı sağda az alüminium oksid və çox silisium dioksid ilə az bişmiş sahə yerləşir. Diaqramın aşağısındakı və sol kənarındakı ştrixləmə onun sınaqlarının çatladığı yerdir."
+    "inGuide": "Üfüqi oxda təxminən 1-dən 7-yə qədər silisium dioksid (SiO₂) və şaquli oxda 0-dan 1-ə qədər alüminium oksid (Al₂O₃), hər ikisi vahid formuldan. Soldan pazlar açılır: yuxarı solda əriməmiş, sonra mat, sonra yarımmat. Onların sağındakı rənglənməmiş hissə parlaqdır və oradakı nöqtəli xətt Stullun şirlərinin ən parlaq olduğu yerdir. Aşağı sağda az alüminium oksid və çox silisium dioksid ilə az bişmiş sahə yerləşir. Diaqramın aşağısındakı və sol kənarındakı ştrixləmə onun sınaqlarının xırda çatladığı yerdir."
   }
 }

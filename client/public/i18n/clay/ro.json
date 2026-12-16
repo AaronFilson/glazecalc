@@ -39,7 +39,79 @@
     "dryingShrinkage": "Contracție la uscare",
     "firingShrinkage": "Contracție la ardere",
     "totalShrinkage": "Contracție totală",
-    "absorption": "Absorbție de apă"
+    "absorption": "Absorbție de apă",
+    "firedAtCone": "Ars la conul",
+    "waterOfPlasticity": "Apă de plasticitate",
+    "finer1um": "Particule sub 1 µm",
+    "finer2um": "Particule sub 2 µm",
+    "mesh": "Granulație",
+    "dryStrength": "Rezistență în stare uscată",
+    "density": "Densitatea particulelor solide",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Teracotă sau faianță roșie",
+    "whiteEarthenware": "Faianță albă",
+    "stoneware": "Gresie ceramică",
+    "porcelain": "Porțelan",
+    "flameware": "Ceramică rezistentă la flacără",
+    "sculptureOrRaku": "Sculptură sau raku",
+    "paperClay": "Argilă cu hârtie"
+  },
+  "forming": {
+    "throwing": "Modelare la roată",
+    "handbuilding": "Modelare manuală",
+    "casting": "Turnare în forme",
+    "pressing": "Presare",
+    "jiggering": "Calibrare",
+    "extruding": "Extrudare",
+    "sculpture": "Sculptură"
+  },
+  "kinds": {
+    "clayBody": "Pastă ceramică",
+    "slip": "Barbotină",
+    "engobe": "Angobă",
+    "castingSlip": "Barbotină de turnare",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g la 100 g de argilă uscată",
+    "wet": "% din argila umedă"
+  },
+  "materialClasses": {
+    "ballClay": "Argilă ball clay",
+    "kaolin": "Caolin",
+    "fireClay": "Argilă refractară",
+    "stonewareClay": "Argilă pentru gresie",
+    "earthenwareClay": "Argilă pentru faianță sau argilă roșie",
+    "plasticizer": "Bentonită sau alt plastifiant",
+    "feldspar": "Feldspat",
+    "nephelineSyenite": "Nefelin-sienit",
+    "silica": "Silice",
+    "talc": "Talc",
+    "wollastonite": "Wollastonit",
+    "grog": "Șamotă sau molochite",
+    "refractory": "Cianit, pirofilit sau material refractar",
+    "deflocculant": "Defloculant",
+    "flocculant": "Floculant",
+    "other": "Altele"
+  },
+  "fitTests": {
+    "iwct": "De la 300 °F în apă cu gheață (IWCT)",
+    "bwiw": "Din apă clocotită în apă cu gheață (BWIW)",
+    "pressure": "Oală sub presiune sau autoclavă",
+    "gbbt": "Test de încovoiere glazură–ciob (GBBT)",
+    "other": "Alt test"
+  },
+  "fitResults": {
+    "passed": "Reușit",
+    "crazed": "Fisurat",
+    "shivered": "Exfoliat"
+  },
+  "summary": {
+    "shrinkage": "contracție {value} %",
+    "absorption": "absorbție {value} %"
   },
   "materialSheet": {
     "heading": "Proprietăți fizice (fișă tehnică argilă / mineral)",
@@ -89,7 +161,8 @@
     "compareBtn": "Comparați",
     "comparing": "În comparație",
     "removeCompare": "Eliminați „{name}” din comparație",
-    "catalogHeading": "Răsfoiți toate cele {count} argile după clasa pastei"
+    "catalogHeading": "Răsfoiți toate cele {count} argile după clasa pastei",
+    "otherClass": "Altele"
   },
   "info": {
     "overviewHeading": "Prezentare generală",
@@ -175,7 +248,6 @@
     "lead": "Verificați dacă o pastă ceramică arsă este vitrificată pentru vase de băut printr-un test de fierbere cu 2 cântăriri, calcule complete ASTM C373 și SG pentru barbotina de turnare.",
     "boilHeading": "Test rapid de fierbere cu 2 cântăriri",
     "boilHelp": "Cântăriți o piesă arsă uscată și neglazurată, fierbeți-o 2 ore (sau fierbeți 1 oră și lăsați-o să se răcească în apă), tamponați suprafața cu o cârpă umedă și cântăriți din nou.",
-    "bodyClassLabel": "Clasa pastei",
     "dryWeight": "Masa uscată după ardere (g)",
     "boiledWeight": "Masa fiartă / saturată (g)",
     "soakedWeight": "Masa saturată (g)",
@@ -197,9 +269,6 @@
     "suspendedWeight": "Suspendată (g)",
     "bowMm": "Curbare (mm)",
     "sagMm": "Lăsare (mm)",
-    "dryingShrinkage": "Contracție la uscare",
-    "firingShrinkage": "Contracție la ardere",
-    "totalShrinkage": "Contracție totală",
     "porosity": "Porozitate aparentă",
     "bulkDensity": "Densitate aparentă",
     "deformation": "Deformare",
@@ -290,7 +359,8 @@
     "saveFailed": "Nu s-a putut salva această argilă.",
     "trashed": "Argila a fost mutată în Coșul de reciclare.",
     "deleteFailed": "Nu s-a putut muta această argilă în Coșul de reciclare.",
-    "unsavedConfirm": "Aveți modificări nesalvate la această argilă. Părăsiți pagina fără să salvați?"
+    "unsavedConfirm": "Aveți modificări nesalvate la această argilă. Părăsiți pagina fără să salvați?",
+    "standardClay": "{name} (standard)"
   },
   "shared": {
     "kicker": "Pastă ceramică partajată",

@@ -33,6 +33,6 @@
   "body-unclassified-materials": "Oklassificerade råvaror ({materials}) räknas som oplastiska tills de får en råvaruklass.",
   "body-porcelain-low-silica": "Porslin med mindre än omkring {min} % tillsatt kiseldioxid ({silica} %) tenderar att få glasyrer att krackelera; testa hur glasyren passar.",
   "body-drying-shrinkage-high": "Torkkrympningen ({shrinkage} %) ligger över {max} %, där risken för sprickor och skevhet ökar.",
-  "body-casting-plastic-range": "Andelen plastisk lera ({plastic} %) ligger utanför det vanliga intervallet {low}–{high} % för gjutslicker.",
-  "body-casting-bentonite-high": "Svällande plasticeringsmedel ({plasticizer} %) överstiger {max} %, vilket kan göra en gjutslicker tixotrop och långsam att hälla av."
+  "body-casting-plastic-range": "Andelen plastisk lera ({plastic} %) ligger utanför det vanliga intervallet {low}–{high} % för gjutlera.",
+  "body-casting-bentonite-high": "Svällande plasticeringsmedel ({plasticizer} %) överstiger {max} %, vilket kan göra en gjutlera tixotrop och långsam att hälla av."
 }

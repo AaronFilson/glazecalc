@@ -225,8 +225,8 @@
     "clays": "Paste ceramice comerciale și barbotine din toată lumea: contracție, absorbție de apă, intervale de ardere, dilatare termică și date primare TDS.",
     "clayInfo": "{name}: contracția, absorbția de apă, intervalul de ardere și notele pastei din fișa tehnică primară în biblioteca standard de argile Glazecalc.",
     "shrinkage": "Calculator gratuit pentru contracția argilei: convertiți dimensiunile umede în arse și calculați ușor dimensiunile la roată și jocul capacelor.",
-    "vitrification": "Vitrificarea argilei și cănile care transpiră: absorbție la fierbere, contracție SHAB, porozitate ASTM C373, densitate aparentă și SG barbotină.",
-    "materialsCompare": "Comparați materii prime ceramice și argile: contracție TDS, absorbție, plasticitate, granulometrie, densitate, oxizi și pierdere la calcinare (PC).",
+    "vitrification": "Vitrificarea argilei și cănile care transpiră: absorbție la fierbere, contracție SHAB, porozitate ASTM C373, densitate aparentă și SG barbotină de turnare.",
+    "materialsCompare": "Comparați materii prime ceramice și argile: contracție TDS, absorbție, plasticitate, granulație, densitate, oxizi și pierdere la calcinare (PC).",
     "clayAndGlazeFit": "Ghid simplu: contracția argilei, vitrificare, căni care transpiră, teste de fisurare (BWIW, IWCT) și arderea argilelor închise cu fier sau mangan.",
     "imageAlt": "Sigla Glazecalc și titlul ei, chimia glazurilor gratuită pentru ceramiști, lângă o fotografie cu seturi de conuri arse."
   },
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Deschideți și ajustați în calculator"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "conul {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "conul {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} până la {high}"
+    }
   }
 }

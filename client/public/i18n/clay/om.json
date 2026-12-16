@@ -39,7 +39,79 @@
     "dryingShrinkage": "Shuntuura goginsaa",
     "firingShrinkage": "Shuntuura gubinsaa",
     "totalShrinkage": "Shuntuura waliigalaa",
-    "absorption": "Xuuxinsa bishaanii"
+    "absorption": "Xuuxinsa bishaanii",
+    "firedAtCone": "Cone itti gubame",
+    "waterOfPlasticity": "Bishaan laafinaa",
+    "finer1um": "1 µm irraa qallaa",
+    "finer2um": "2 µm irraa qallaa",
+    "mesh": "Guddina suudoo",
+    "dryStrength": "Jabina gogaa",
+    "density": "Rukkoo jajjaboo",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terra cotta ykn earthenware diimaa",
+    "whiteEarthenware": "Earthenware adii",
+    "stoneware": "Stoneware",
+    "porcelain": "Porcelain",
+    "flameware": "Flameware",
+    "sculptureOrRaku": "Fakkii tolchuu ykn raku",
+    "paperClay": "Suphee waraqaa"
+  },
+  "forming": {
+    "throwing": "Wiilii irratti dhaanuu",
+    "handbuilding": "Harkaan tolchuu",
+    "casting": "Slip dhangalaasuun tolchuu",
+    "pressing": "Boca keessatti dhiibuu",
+    "jiggering": "Jiggering ykn jollying",
+    "extruding": "Dhiibanii baasuu",
+    "sculpture": "Fakkii tolchuu"
+  },
+  "kinds": {
+    "clayBody": "Qaama suphee",
+    "slip": "Slip",
+    "engobe": "Engobe",
+    "castingSlip": "Casting slip",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g suphee gogaa 100 g tokkoof",
+    "wet": "% suphee jiidhaa"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Suphee ibiddaa",
+    "stonewareClay": "Suphee stoneware",
+    "earthenwareClay": "Suphee earthenware ykn suphee diimaa",
+    "plasticizer": "Bentonite ykn plasticizer biraa",
+    "feldspar": "Feldspar",
+    "nephelineSyenite": "Nepheline syenite",
+    "silica": "Silica",
+    "talc": "Talc",
+    "wollastonite": "Wollastonite",
+    "grog": "Grog ykn molochite",
+    "refractory": "Kyanite, pyrophyllite ykn meeshaa hoo’a dandamatu",
+    "deflocculant": "Deflocculant",
+    "flocculant": "Flocculant",
+    "other": "Kan biraa"
+  },
+  "fitTests": {
+    "iwct": "300 °F irraa gara bishaan cabbiitti (IWCT)",
+    "bwiw": "Bishaan danfaa irraa gara bishaan cabbiitti (BWIW)",
+    "pressure": "Disti dhiibbaa ykn autoclave",
+    "gbbt": "Qorannoo jallisuu glaze-qaama suphee (GBBT)",
+    "other": "Qorannoo biraa"
+  },
+  "fitResults": {
+    "passed": "Milkaa’e",
+    "crazed": "Crazing uume",
+    "shivered": "Shivering uume"
+  },
+  "summary": {
+    "shrinkage": "shuntuura {value}%",
+    "absorption": "xuuxinsa {value}%"
   },
   "materialSheet": {
     "heading": "Amaloota fiizikaalaa (waraqaa odeeffannoo suphee / albuudaa)",
@@ -89,7 +161,8 @@
     "compareBtn": "Walbira qabaa",
     "comparing": "Walbira qabaa jira",
     "removeCompare": "Suphee {name} walbira qabuu irraa balleessaa",
-    "catalogHeading": "Supheewwan {count} hunda gosa qaama supheetiin sakatta’aa"
+    "catalogHeading": "Supheewwan {count} hunda gosa qaama supheetiin sakatta’aa",
+    "otherClass": "Kan biraa"
   },
   "info": {
     "overviewHeading": "Ilaalcha waliigalaa",
@@ -175,7 +248,6 @@
     "lead": "Qaamni suphee gubame mi’a dhugaatii tajaajilaaf vitrified ta’uu isaa qorannoo danfisuu ulfaatina-2, herrega barsiisaa qorannoo ASTM C373 guutuu fi SG casting slip tiin mirkaneessaa.",
     "boilHeading": "Qorannoo danfisuu ulfaatina-2 saffisaa",
     "boilHelp": "Kutaan gubamee gogaa glaze hin qabne miizaanaa, sa’aatii 2 danfisaa (ykn sa’aatii 1 danfisaatii bishaan keessatti qabbaneessaa), jiidha irraa haqaatii irra deebi’aa miizaanaa.",
-    "bodyClassLabel": "Gosa qaama suphee",
     "dryWeight": "Ulfaatina gogaa gubamee (g)",
     "boiledWeight": "Ulfaatina danfifame / cuuphame (g)",
     "soakedWeight": "Ulfaatina cuuphame (g)",
@@ -197,19 +269,16 @@
     "suspendedWeight": "Fannifame (g)",
     "bowMm": "Jallina (mm)",
     "sagMm": "Gadi bu’uu (mm)",
-    "dryingShrinkage": "Shuntuura goginsaa",
-    "firingShrinkage": "Shuntuura gubinsaa",
-    "totalShrinkage": "Shuntuura waliigalaa",
     "porosity": "Qaawwa mul’ataa",
     "bulkDensity": "Rukkoo waliigalaa",
     "deformation": "Jijjiirama bocaa",
     "slipHeading": "Specific gravity casting slip",
     "slipHelp": "SG casting slip galmaa fi bishaan suphee gogaa 100 g tokkoof gidduutti jijjiiraa.",
-    "targetSg": "SG slip galmaa",
+    "targetSg": "SG casting slip galmaa",
     "solidsSg": "SG jajjaboo suphee gogaa",
     "waterPer100": "Bishaan gogaa 100 g tokkoof (g)",
     "waterNeeded": "Bishaan tilmaamaan barbaachisu",
-    "sgFromWater": "SG slip tilmaamame",
+    "sgFromWater": "SG casting slip tilmaamame",
     "castingRange": "Daangaa SG casting slip idilee: {min}–{max}",
     "ctaText": "Sarara vitrification suphee keessanii cones fi gubinsawwan irra hordofuuf barsiisaa qorannoo kana olkaa’aa.",
     "ctaButton": "Barsiisaa qorannoo gara supheewwan kootti olkaa’aa",
@@ -240,7 +309,7 @@
     "coneHigh": "Cone ol’aanaa",
     "targetAbsMax": "Xuuxinsa ol’aanaa galmaa",
     "highIronLabel": "Qaama suphee iron ykn manganese guddaa qabu (akeekkachiisa suphee gurraachaa / tuqaa qabuu)",
-    "sizingHeading": "Safara dhaanuu fi qadaadaa",
+    "sizingHeading": "Safara wiilii irratti dhaanuu fi qadaadaa",
     "shrinkFromBars": "Barsiisota qorannoo safartan fayyadamaa jira (shuntuura waliigalaa giddugaleessaa {rate}%)",
     "shrinkFromSheet": "Shuntuura waliigalaa maxxanfame / waraqaa odeeffannoo fayyadamaa jira ({rate}%)",
     "lidFiredCm": "Afaan okkotee gubamee galmaa (cm)",
@@ -290,7 +359,8 @@
     "saveFailed": "Suphee kana olkaa’uun hin danda’amne.",
     "trashed": "Supheen gara Kuusaa kosiitti geeffameera.",
     "deleteFailed": "Suphee kana gara Kuusaa kosiitti geessuun hin danda’amne.",
-    "unsavedConfirm": "Suphee kana irratti jijjiiramoota hin olkaa’amin qabdu. Osoo hin olkaa’in bahuu?"
+    "unsavedConfirm": "Suphee kana irratti jijjiiramoota hin olkaa’amin qabdu. Osoo hin olkaa’in bahuu?",
+    "standardClay": "{name} (idilee)"
   },
   "shared": {
     "kicker": "Qaama suphee qoodame",

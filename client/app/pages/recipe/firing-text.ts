@@ -46,7 +46,7 @@ const BASIS: Record<ApproxBasis, string> = {
   stated: marker('recipe.firing.basis.stated')
 };
 
-const SPAN = { orton: marker('recipe.firing.span.orton'), sk: marker('recipe.firing.span.sk') };
+const SPAN = { orton: marker('firingScale.span.orton'), sk: marker('firingScale.span.sk') };
 const CLAIMED = marker('recipe.firing.claimedRange');
 const UNTESTED = marker('recipe.firing.rangeUntested');
 const STATED_ONLY = marker('recipe.firing.statedUntested');
@@ -54,15 +54,15 @@ const STATED_ONLY = marker('recipe.firing.statedUntested');
 /** One cone in its own scale: "cone 06", "cone 5½", "SK 6a", "1240 °C"; kept apart in right-to-left text (shared/bidi.ts). */
 export function coneText(scale: ConeScale, cone: string, reader: Reader): string {
   if (scale === 'temperature') return formatTemperature(Number(cone), reader.temperature);
-  if (scale === 'sk') return isolated(translate('recipe.firing.one.sk', { cone: coneLabel(cone) }));
-  return isolated(translate('recipe.firing.one.orton', { cone: coneLabel(cone) }));
+  if (scale === 'sk') return isolated(translate('firingScale.one.sk', { cone: coneLabel(cone) }));
+  return isolated(translate('firingScale.one.orton', { cone: coneLabel(cone) }));
 }
 
 /** A range in its own scale: "cone 6–10", "SK 8–10", "1220 °C to 1260 °C"; one cone when there is no high one. */
 export function rangeText(scale: ConeScale, low: string, high: string | undefined, reader: Reader): string {
   if (!high || high === low) return coneText(scale, low, reader);
   if (scale === 'temperature') {
-    return translate('recipe.firing.span.temperature', {
+    return translate('firingScale.span.temperature', {
       low: coneText(scale, low, reader),
       high: coneText(scale, high, reader)
     });

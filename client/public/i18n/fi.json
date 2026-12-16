@@ -222,7 +222,7 @@
     "materialInfoLong": "{name} Glazecalcin lasiteraaka-aineiden vakiokirjastossa: oksidianalyysi, osuus Segerin kaavassa, polttohäviö ja vaarat.",
     "famousGlazes": "Kuuluisat keramiikan lasitteet (Segerin posliinilasite, seladon, Shino, Oribe): resepti tai analyysi, Segerin kaava (UMF) ja versio lähialueen aineista.",
     "famousGlaze": "{name} ({native}): perinteinen resepti tai historiallinen analyysi, poltto, Segerin kaava, lähteet ja paikallisista raaka-aineista laskettu versio.",
-    "clays": "Kaupalliset savimassat ja valusavet valmistajilta ympäri maailmaa: kutistuma, vedenimukyky, polttoalueet, lämpölaajeneminen ja tekniset tiedotteet.",
+    "clays": "Kaupalliset savimassat ja savilietteet valmistajilta ympäri maailmaa: kutistuma, vedenimukyky, polttoalueet, lämpölaajeneminen ja tekniset tiedotteet.",
     "clayInfo": "{name}: teknisen tiedotteen mukainen kutistuma, vedenimukyky, polttoalue ja savimassan huomiot Glazecalcin vakiosavikirjastossa.",
     "shrinkage": "Ilmainen saven kutistumalaskin keraamikoille: muunna märkä- ja polttomitat, laske dreijausmitat ja kansien välykset helposti.",
     "vitrification": "Tarkista sintraantuminen ja vuotavat mukit: keittokokeen vedenimukyky, SHAB-kutistuma, ASTM C373 -huokoisuus, tilavuuspaino ja valusaven tiheys.",
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Avaa ja säädä laskimessa"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "keila {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "keilat {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low}–{high}"
+    }
   }
 }

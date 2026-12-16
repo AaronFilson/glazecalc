@@ -725,7 +725,7 @@
       "semi-matte": "polumat",
       "bright": "sjajno",
       "underfired": "nedovoljno pečeno",
-      "crazed": "napuknuto"
+      "crazed": "popucalo"
     },
     "at": "Ova glazura, SiO₂ {silica} i Al₂O₃ {alumina} (omjer {ratio}), nalazi se u području „{region}”.",
     "inCrazed": "Nalazi se u području u kojem su Stullove glazure pucale.",
@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Navedite temperaturu od {min} do {max}.",
     "rateProblem": "Navedite brzinu kao cijeli broj stupnjeva na sat.",
     "holdProblem": "Navedite zadržavanje u cijelim minutama, najviše do jednog dana.",
-    "one": {
-      "orton": "stožac {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "stožac {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} do {high}"
-    },
     "testedAt": "Ispitano na {cones}",
     "testedOne": "Ispitano pečenjem na {cone}",
     "statedUntested": "Navedeno {cone}; nije označeno kao ispitano",

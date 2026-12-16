@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "క్యాలిక్యులేటరులో తెరిచి సర్దుబాటు చేయండి"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "కోన్ {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "కోన్ {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} నుండి {high} వరకు"
+    }
   }
 }

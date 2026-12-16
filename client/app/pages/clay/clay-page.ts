@@ -19,14 +19,13 @@ import {
   daysBetween,
   lidWetSizes,
   maturityRange,
-  optionLabel,
   sgFromWaterPer100,
   slipMixTotals,
   vitrification,
   waterPer100,
   wetFromFired
 } from '../../../../lib/body';
-import type { BodyClass, WaterBasis } from '../../../../lib/body';
+import type { WaterBasis } from '../../../../lib/body';
 import { formatFormula } from '../../../../lib/chemistry';
 import { languagePrefix } from '../../../../lib/regions/languages';
 import { API_BASE } from '../../core/api-base';
@@ -36,7 +35,18 @@ import { ClayService } from '../../core/clay.service';
 import { errorMessage } from '../../core/error-message';
 import type { AsksBeforeLeaving } from '../../core/leave.guard';
 import type { Clay, ClayBar, Firing, Material, Recipe, SlipStep } from '../../core/models';
+import { LocaleService } from '../../core/locale.service';
 import { PendingClayService } from '../../core/pending-clay.service';
+import {
+  bodyClassLabel,
+  clayFiringText,
+  clayKindLabel,
+  fitResultLabel,
+  fitTestLabel,
+  formingLabel,
+  readerOf,
+  waterBasisLabel
+} from '../../i18n/clay-labels';
 import { PAGE_LANGUAGE } from '../../i18n/language';
 import { Busy } from '../../shared/busy';
 import { GcClayPicker } from '../../shared/clay-picker';
@@ -44,7 +54,7 @@ import { localDate } from '../../shared/dates';
 import { fixed } from '../../shared/format';
 import { Notices, NoticesList } from '../../shared/notices';
 import { PageHeader } from '../../shared/page-header';
-import { STANDARD_CLAYS, clayFiringLabel, sheetAbsorption, sheetTotalShrinkage } from '../clays/standard-clays';
+import { STANDARD_CLAYS, sheetAbsorption, sheetTotalShrinkage } from '../clays/standard-clays';
 
 interface ShareStatus {
   shared: boolean;
@@ -238,7 +248,7 @@ function cloneClay(clay: Partial<Clay>): Clay {
                 >
                   <span class="my-clay-name">{{ item.name }}</span>
                   <span class="small muted">
-                    {{ item.bodyClass ? classLabel(item.bodyClass) : item.kind || '' }}
+                    {{ item.bodyClass ? classLabel(item.bodyClass) : kindLabel(item.kind) }}
                     @if (firingLabelOf(item); as fl) {
                       · {{ fl }}
                     }
@@ -304,7 +314,7 @@ function cloneClay(clay: Partial<Clay>): Clay {
                 (ngModelChange)="patch({ kind: $event })"
               >
                 @for (opt of clayKinds; track opt.value) {
-                  <option [value]="opt.value">{{ opt.label }}</option>
+                  <option [value]="opt.value">{{ kindLabel(opt.value) }}</option>
                 }
               </select>
             </div>
@@ -318,7 +328,7 @@ function cloneClay(clay: Partial<Clay>): Clay {
               >
                 <option value="">—</option>
                 @for (opt of bodyClasses; track opt.value) {
-                  <option [value]="opt.value">{{ opt.label }}</option>
+                  <option [value]="opt.value">{{ classLabel(opt.value) }}</option>
                 }
               </select>
             </div>
@@ -332,7 +342,7 @@ function cloneClay(clay: Partial<Clay>): Clay {
               >
                 <option value="">—</option>
                 @for (opt of formingMethods; track opt.value) {
-                  <option [value]="opt.value">{{ opt.label }}</option>
+                  <option [value]="opt.value">{{ formingLabel(opt.value) }}</option>
                 }
               </select>
             </div>
@@ -590,8 +600,8 @@ function cloneClay(clay: Partial<Clay>): Clay {
                         <a routerLink="/recipe" [queryParams]="{ id: hit.recipeId }">{{ hit.title }}</a>
                       </td>
                       <td>{{ hit.cone }} {{ hit.atmosphere || '' }}</td>
-                      <td>{{ hit.fitResult || '—' }}</td>
-                      <td>{{ hit.fitTest || '—' }}</td>
+                      <td>{{ fitResultLabel(hit.fitResult) || '—' }}</td>
+                      <td>{{ fitTestLabel(hit.fitTest) || '—' }}</td>
                       <td>{{ hit.notes || '—' }}</td>
                     </tr>
                   }
@@ -939,7 +949,7 @@ function cloneClay(clay: Partial<Clay>): Clay {
                     (ngModelChange)="patchWaterBasis($event)"
                   >
                     @for (b of waterBases; track b.value) {
-                      <option [value]="b.value">{{ b.label }}</option>
+                      <option [value]="b.value">{{ waterBasisLabel(b.value) }}</option>
                     }
                   </select>
                 </div>
@@ -1201,6 +1211,7 @@ export class ClayPage implements OnInit, AsksBeforeLeaving {
   private readonly pending = inject(PendingClayService);
   protected readonly auth = inject(AuthService);
   private readonly language = inject(PAGE_LANGUAGE);
+  private readonly locale = inject(LocaleService);
 
   protected readonly standardClays = STANDARD_CLAYS;
   protected readonly clayKinds = RECIPE_TYPES.filter((r) => r.value !== 'glaze');
@@ -1423,7 +1434,11 @@ export class ClayPage implements OnInit, AsksBeforeLeaving {
 
   protected readonly allMixChoices = computed(() => [
     ...this.myClays().map((c) => ({ key: 'my:' + (c._id || c.name), label: c.name, clay: c })),
-    ...STANDARD_CLAYS.map((c) => ({ key: 'std:' + (c.slug || c.name), label: `${c.name} (std)`, clay: c }))
+    ...STANDARD_CLAYS.map((c) => ({
+      key: 'std:' + (c.slug || c.name),
+      label: translate('clay.workspace.standardClay', { name: c.name }),
+      clay: c
+    }))
   ]);
 
   protected readonly reclaimEstimate = computed(() => {
@@ -1499,12 +1514,15 @@ export class ClayPage implements OnInit, AsksBeforeLeaving {
     }
   }
 
-  protected classLabel(cls: BodyClass): string {
-    return optionLabel(BODY_CLASSES, cls);
-  }
+  protected readonly classLabel = bodyClassLabel;
+  protected readonly kindLabel = clayKindLabel;
+  protected readonly formingLabel = formingLabel;
+  protected readonly waterBasisLabel = waterBasisLabel;
+  protected readonly fitResultLabel = fitResultLabel;
+  protected readonly fitTestLabel = fitTestLabel;
 
   protected firingLabelOf(clay: Clay): string {
-    return clayFiringLabel(clay);
+    return clayFiringText(clay, readerOf(this.locale));
   }
 
   protected computeBar(bar: ClayBar) {

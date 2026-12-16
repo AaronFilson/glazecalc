@@ -129,15 +129,15 @@ Dibuka tsa kgale di etsa dipalo tsena ka letsoho, ka **boima ba mole** (**molecu
 
 ## Meedi le tjhate ya Stull {#stull-chart}
 
-**Tjhate ya Stull** ({{en: Stull chart}}) ke mmapa wa di-glaze. E na le di-axis tse pedi, ka bobedi di tswa ho unity formula: silica (SiO₂) ho pholletsa le botlaaseng le alumina (Al₂O₃) hodimo ka lehlakoreng. Glaze e nngwe le e nngwe ke ntlha e le nngwe. Mmapa o arotswe ka dibaka, tse jwalo ka e sa benyeng (matte), e benyang (bright/glossy), e sa tjheswang ho lekana (underfired) le e petsohileng (crazed). Leqephe la [recipe](/recipe) la Glazecalc le taka glaze ya hao hodima yona.
+**Tjhate ya Stull** ({{en: Stull chart}}) ke mmapa wa di-glaze. E na le di-axis tse pedi, ka bobedi di tswa ho unity formula: silica (SiO₂) ho pholletsa le botlaaseng le alumina (Al₂O₃) hodimo ka lehlakoreng. Glaze e nngwe le e nngwe ke ntlha e le nngwe. Mmapa o arotswe ka dibaka, tse jwalo ka e sa benyeng (matte), e benyang (bright/glossy), e sa tjheswang ho lekana (underfired) le e bileng le crazing (crazed). Leqephe la [recipe](/recipe) la Glazecalc le taka glaze ya hao hodima yona.
 
 ::stull-chart
 
 R. T. Stull o entse tjhate ho tswa ditekong tseo a di phatlaladitseng ka 1912. O ne a di tjhesa ho hoo e ka bang cone 11, mme teko e nngwe le e nngwe e ne e na le di-flux tse tshwanang: 0.3 potash (K₂O) le 0.7 calcium oxide (CaO). Ke silica le alumina feela tse fetohileng. Kahoo tjhate e nnete bakeng sa di-glaze tseo motjhesong oo.
 
-Glaze ya hao mohlomong e fapane. Boron, di-flux tse ding le di-cone tse tlase kaofela di suthisa dibaka. Ka 2025 sengolwa sa Ceramics Monthly se lekile glaze ya cone 6 e qhibidihisitsweng ka di-borate le e nang le tshepe e ngata. Tjhate e e behile e le e petsohileng, e sa benyeng mme e sa tjheswang ho lekana. Ha e le hantle e ne e qhibidihile ka botlalo, e le satin mme e sa petsoha. Bangodi ba re di-glaze tse nang le di-borate ha di take hantle tjhateng. Kahoo sebedisa dibaka e le tataiso, eseng polelo ya pele.
+Glaze ya hao mohlomong e fapane. Boron, di-flux tse ding le di-cone tse tlase kaofela di suthisa dibaka. Ka 2025 sengolwa sa Ceramics Monthly se lekile glaze ya cone 6 e qhibidihisitsweng ka di-borate le e nang le tshepe e ngata. Tjhate e e behile e le e bileng le crazing, e sa benyeng mme e sa tjheswang ho lekana. Ha e le hantle e ne e qhibidihile ka botlalo, e le satin mme e se na crazing. Bangodi ba re di-glaze tse nang le di-borate ha di take hantle tjhateng. Kahoo sebedisa dibaka e le tataiso, eseng ponelopele.
 
-Sebaka se **petsohileng (crazed)** ke moo diteko tsa Stull ka boyona di ileng tsa petsoha, letsopeng la hae. Ha e o bolelle hore na glaze ya hao e lekana letsopa la hao jwang. Crazing e itshetlehile ka ho hola ha motjhesong ha glaze le letsopa ka bobedi. Palo ya ho hola ha Glazecalc e o thusa ho bapisa di-glaze, mme teko ya nnete e a rera: teko ya metsi a leqhwa ho [Ho lekana ha glaze le bokowa](/guides/glazing-basics#fit-and-defects).
+Sebaka se **bileng le crazing (crazed)** ke moo diteko tsa Stull ka boyona di ileng tsa ba le crazing, letsopeng la hae. Ha e o bolelle hore na glaze ya hao e lekana letsopa la hao jwang. Crazing e itshetlehile ka ho hola ha motjhesong ha glaze le letsopa ka bobedi. Palo ya ho hola ha Glazecalc e o thusa ho bapisa di-glaze, mme teko ya nnete e etsa qeto: teko ya metsi a leqhwa ho [Ho lekana ha glaze le bokowa](/guides/glazing-basics#fit-and-defects).
 
 **Di-limit formula** ({{en: limit formula}}) ke sesebediswa se fapaneng bakeng sa potso e tshwanang: mefuta ya silica, alumina le di-flux bakeng sa di-glaze tse tsitsitseng ho cone. [Polokeho ya dijo](/guides/glazing-basics#food-safety) e di hlalosa, le hore ke hobaneng ha di sa pake letho ka botsona.
 

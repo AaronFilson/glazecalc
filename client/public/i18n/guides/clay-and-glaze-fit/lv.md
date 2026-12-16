@@ -23,7 +23,7 @@ Ievērojiet biežo kļūdu: pieskaitot 12% pie 10 cm mērķa, iegūst 11,2 cm, k
 
 ### Savas rukuma proves (SHAB) mērīšana
 
-Ražotāja norādītais kopējais rukums pieņem noteiktu ūdens saturu, veidošanas metodi un konusu. Virpošana izstiepj māla daļiņas rotācijas virzienā; presēti vai lieti izstrādājumi var sarauties atšķirīgi augstumā un platumā. Lai izmērītu savu darbnīcas rukumu:
+Ražotāja norādītais kopējais rukums pieņem noteiktu ūdens saturu, veidošanas metodi un konusu. Virpošana izstiepj māla daļiņas rotācijas virzienā; ekstrudēti vai lieti izstrādājumi var sarauties atšķirīgi augstumā un platumā. Lai izmērītu savu darbnīcas rukumu:
 
 1. Izrullējiet vienmērīgu stienīti un ādas cietībā vai plastiskā stāvoklī iespiediet divas skaidras atzīmes tieši **100 mm** attālumā.
 2. Izmēriet attālumu starp atzīmēm, kad stienītis ir pilnīgi izžuvis (`žūšanas rukums = (mitrs - sauss) / mitrs * 100`).
@@ -73,9 +73,9 @@ Māla datu lapās Eiropā un daļā Āzijas bieži tiek publicēts **WAK** (term
 
 ### Uzticami veidi, kā pārbaudīt glazūras saderību
 
-1. **Verdoša ūdens un ledus ūdens (BWIW) termiskā trieciena pārbaude:** iemērciet glazētu paraugu verdošā ūdenī uz 5–10 minūtēm, pēc tam uzreiz iegremdējiet ledus ūdenī. Atkārtojiet vairākus ciklus un ierīvējiet virsmu ar tinti vai stipru tēju, lai atklātu matplaisas.
+1. **Termiskā trieciena pārbaude no verdoša ūdens ledus ūdenī (BWIW):** iemērciet glazētu paraugu verdošā ūdenī uz 5–10 minūtēm, pēc tam uzreiz iegremdējiet ledus ūdenī. Atkārtojiet vairākus ciklus un ierīvējiet virsmu ar tinti vai stipru tēju, lai atklātu matplaisas.
 2. **Ledus ūdens un verdoša ūdens (IWCT) / autoklāva pārbaude:** mijiet aukstos un karstos ciklus (vai tvaika spiedienu), lai ātrāk pamanītu vēlīnās matplaisas.
-3. **Empīriska salīdzināšana uz sava māla:** kad esat pārbaudījuši 3–4 glazūras uz konkrētas keramikas masas savā konusā, lietotne Glazecalc salīdzina katras jaunās glazūras aprēķināto izplešanos ar jūsu pašu **derīgajām**, **saplaisājušajām** un **atšķēlušajām** glazūrām uz tā paša māla — vienlaikus skaidri brīdinot par matētām, augsta bora un litija glazūrām, kur aprēķinātais COE ir mazāk precīzs.
+3. **Empīriska salīdzināšana uz sava māla:** kad esat pārbaudījuši 3–4 glazūras uz konkrētas keramikas masas savā konusā, lietotne Glazecalc salīdzina katras jaunās glazūras aprēķināto izplešanos ar jūsu pašu **izturējušajām**, **saplaisājušajām** un **atšķēlušajām** glazūrām uz tā paša māla — vienlaikus skaidri brīdinot par matētām, augsta bora un litija glazūrām, kur aprēķinātais COE ir mazāk precīzs.
 
 ## Tumšie dzelzs un mangāna māli {#dark-clays}
 

@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Berikan suhu dari {min} hingga {max}.",
     "rateProblem": "Berikan kadar sebagai nombor bulat darjah sejam.",
     "holdProblem": "Berikan tempoh tahan dalam minit bulat, sehingga sehari.",
-    "one": {
-      "orton": "kon {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "kon {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} hingga {high}"
-    },
     "testedAt": "Diuji pada {cones}",
     "testedOne": "Saya telah membakar ujian pada {cone}",
     "statedUntested": "Dinyatakan {cone}; belum ditandakan sebagai diuji",

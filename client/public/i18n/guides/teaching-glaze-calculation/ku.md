@@ -19,7 +19,7 @@ Label: Şeş rûniştin
 | 3        | Xwendina formula yekîtiyê{{en: unity formula}} (formula Seger), tabloya sîlîka–alûmînayê | Rûpela reçeteyê, nexşeya Stull      |
 | 4        | Ji reçeteyê ber bi formula yekîtiyê ve                                                   | Formula yekîtiyê çawa tê hesabkirin |
 | 5        | Ji formula yekîtiyê ber bi reçeteyê ve                                                   | Li gorî armancê çareser bike        |
-| 6        | Laşê heriyê{{en: clay body}} û kêmasiyên glazeyê                                         | Sînor, Bide ber hev                 |
+| 6        | Hevîrê heriyê{{en: clay body}} û kêmasiyên glazeyê                                       | Sînor, Bide ber hev                 |
 
 ### Çawa tê bikaranîn
 
@@ -318,39 +318,39 @@ Label: Kaxezê xebatê 5
 - Çima ev çar made nikarin tam 0,2 K₂O û 0,1 Na₂O bidin?
 - Ji bo anîna magnezyayê hûn ê çi li madeyan zêde bikin?
 
-## Rûniştina 6: Laşê heriyê û kêmasiyên glazeyê {#body-and-defects}
+## Rûniştina 6: Hevîrê heriyê û kêmasiyên glazeyê {#body-and-defects}
 
 > [!WARNING]
 > Glazeyeke{{en: glaze}} pêjandî dikare metalan berde nav xwarin û vexwarinê, û dema ku vê dike dikare bêkêmasî xuya bike. Glazeyên bi baryûma bilind an bi sifir re, û her glazeya bi risasê re, dikarin derketina metalan{{en: leaching}} bikin. Tenê ceribandineke laboratuwarê ya derketina metalan{{en: leach test}} li ser firaxê pêjandî nîşan dide ka çi berdide; tu hesab nikare vê bike. [Ewlehiya xwarinê](/guides/glazing-basics#food-safety) û [Madeyên ku herî zêde baldarî dixwazin](/guides/safe-mixing#materials) bixwînin.
 
 ### Armanc
 
-- Kêmbûna mezinahiyê û mijîna avê ya laşê heriyê{{en: clay body}} bipîvin.
+- Biçûkbûn û mijandina avê ya hevîrê heriyê{{en: clay body}} bipîvin.
 - Navê kêmasiyên hevpar, sedemên wan ên asayî û çareseriya yekem bibêjin.
 - Bizanin kîjan kêmasî firaxên heriyê neewle dikin.
 
 ### Amadekirin
 
-- Şivikên ceribandinê yên ji laşê heriya we, dema ku şil bûn bi dûrahiya 100 mm nîşankirî, pêjandî û nepêjandî.
+- Şivikên ceribandinê yên ji hevîrê heriya we, dema ku şil bûn bi dûrahiya 100 mm nîşankirî, pêjandî û nepêjandî.
 - Plakeyên{{en: test tile}} bi kêmasiyan, ger li cem we hebin: qelşên hûr{{en: crazing}}, vekişîna glazeyê{{en: crawling}}, kunikên derziyê{{en: pinholes}}, herikîna jêr.
 
 ### Mînaka xebitandî
 
-- **Kêmbûna mezinahiyê**: (dirêjahiya nîşankirî − dirêjahiya piştî pêjandinê) ÷ dirêjahiya nîşankirî × 100. Nîşanên bi dûrahiya 100 mm ku piştî pêjandinê 88 mm tên pîvandin: 12% kêmbûna mezinahiyê.
-- **Mijîna avê**: (giraniya piştî şilkirinê − giraniya hişk) ÷ giraniya hişk × 100. Şivikeke pêjandî ya 50,0 g ku piştî şilkirinê 50,6 g giranî dike: 1,2%.
+- **Biçûkbûn**: (dirêjahiya nîşankirî − dirêjahiya piştî pêjandinê) ÷ dirêjahiya nîşankirî × 100. Nîşanên bi dûrahiya 100 mm ku piştî pêjandinê 88 mm tên pîvandin: 12% biçûkbûn.
+- **Mijandina avê**: (giraniya piştî şilkirinê − giraniya hişk) ÷ giraniya hişk × 100. Şivikeke pêjandî ya 50,0 g ku piştî şilkirinê 50,6 g giranî dike: 1,2%.
 
 Table: Kêmasî, sedem û çareseriya yekem di formula yekîtiyê de
 Label: Kêmasî
 
 | Kêmasî                               | Sedema asayî                                           | Çareseriya yekem a ji bo ceribandinê                                  |
 | ------------------------------------ | ------------------------------------------------------ | --------------------------------------------------------------------- |
-| Qelşên hûr                           | Glaze ji laşê heriyê zêdetir kêm dibe                  | K₂O û Na₂O kêmtir; kalsiyûm, magnezya an boron zêdetir                |
-| Qepaxbûn û perçebûn{{en: shivering}} | Glaze ji laşê heriyê gelekî kêmtir kêm dibe            | K₂O û Na₂O zêdetir                                                    |
+| Qelşên hûr                           | Glaze ji hevîrê heriyê zêdetir kêm dibe                | K₂O û Na₂O kêmtir; kalsiyûm, magnezya an boron zêdetir                |
+| Hilqetîn û perçebûn{{en: shivering}} | Glaze ji hevîrê heriyê gelekî kêmtir kêm dibe          | K₂O û Na₂O zêdetir                                                    |
 | Herikîna jêr                         | Alûmîna pir kêm, an pir stûr                           | Alûmîna zêdetir; qateke teniktir                                      |
 | Vekişîna glazeyê                     | Bîskwîta{{en: bisque}} bi toz, an qateke stûr a qelişî | Bîskwîtê paqij bikin; qateke teniktir                                 |
 | Kunikên derziyê                      | Bilbiloka gazê ya ku xwe negirt                        | Rawestandin{{en: hold}} li ser germahiya herî bilind; qateke teniktir |
 
-[Lihevkirina glaze û heriyê û kêmasî](/guides/glazing-basics#fit-and-defects) her yekê rave dike, tevî ceribandina ava cemedê ji bo qelşên hûr. Firaxên bi qelşên hûr an bi qepaxbûn û perçebûnê ji bo xwarin an vexwarinê bi kar neynin.
+[Lihevkirina glaze û heriyê û kêmasî](/guides/glazing-basics#fit-and-defects) her yekê rave dike, tevî ceribandina ava cemedê ji bo qelşên hûr. Firaxên bi qelşên hûr an bi hilqetîn û perçebûnê ji bo xwarin an vexwarinê bi kar neynin.
 
 ::food-limits
 
@@ -361,18 +361,18 @@ Label: Kêmasî
 
 ### Kaxezê xebatê
 
-Table: Kaxezê xebatê 6: laşê heriyê
+Table: Kaxezê xebatê 6: hevîrê heriyê
 Label: Kaxezê xebatê 6
 
-| Şivik | Dirêjahiya nîşankirî (mm) | Dirêjahiya pêjandî (mm) | Kêmbûn (%) | Giraniya hişk (g) | Giraniya şilkirî (g) | Mijîn (%) |
-| ----- | ------------------------- | ----------------------- | ---------- | ----------------- | -------------------- | --------- |
-| 1     | 100                       |                         |            |                   |                      |           |
-| 2     | 100                       |                         |            |                   |                      |           |
+| Şivik | Dirêjahiya nîşankirî (mm) | Dirêjahiya pêjandî (mm) | Biçûkbûn (%) | Giraniya hişk (g) | Giraniya şilkirî (g) | Mijandin (%) |
+| ----- | ------------------------- | ----------------------- | ------------ | ----------------- | -------------------- | ------------ |
+| 1     | 100                       |                         |              |                   |                      |              |
+| 2     | 100                       |                         |              |                   |                      |              |
 
 ### Kontrol
 
-- Kîjan kêmasî ji glazeyeke ku ji laşê xwe zêdetir kêm dibe tê, û çareseriya yekem çi ye?
-- Çima divê firaxên bi qepaxbûn û perçebûnê tu carî ji bo xwarinê neyên bikaranîn?
+- Kîjan kêmasî ji glazeyeke ku ji hevîrê xwe zêdetir kêm dibe tê, û çareseriya yekem çi ye?
+- Çima divê firaxên bi hilqetîn û perçebûnê tu carî ji bo xwarinê neyên bikaranîn?
 - Ma hesabek dikare ji we re bibêje ku glazeyek ji bo xwarinê ewle ye{{en: food safe}}? Çi dikare?
 
 ## Nexşeyên plakeyan ji bo çapkirinê {#tile-maps}

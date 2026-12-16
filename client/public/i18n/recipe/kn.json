@@ -1069,15 +1069,6 @@
     "temperatureProblem": "{min}ರಿಂದ {max}ರವರೆಗಿನ ತಾಪಮಾನ ಕೊಡಿ.",
     "rateProblem": "ದರವನ್ನು ಗಂಟೆಗೆ ಡಿಗ್ರಿಗಳ ಪೂರ್ಣ ಸಂಖ್ಯೆಯಾಗಿ ಕೊಡಿ.",
     "holdProblem": "ಹೋಲ್ಡನ್ನು ಪೂರ್ಣ ನಿಮಿಷಗಳಲ್ಲಿ ಕೊಡಿ, ಗರಿಷ್ಠ ಒಂದು ದಿನದವರೆಗೆ.",
-    "one": {
-      "orton": "ಕೋನ್ {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "ಕೋನ್ {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} ರಿಂದ {high}"
-    },
     "testedAt": "ಪರೀಕ್ಷಿಸಿದ್ದು: {cones}",
     "testedOne": "ನಾನು ಇದನ್ನು {cone} ನಲ್ಲಿ ಸುಟ್ಟು ಪರೀಕ್ಷಿಸಿದ್ದೇನೆ",
     "statedUntested": "ತಿಳಿಸಿದ್ದು {cone}; ಪರೀಕ್ಷಿಸಿದ್ದು ಎಂದು ಟಿಕ್ ಮಾಡಿಲ್ಲ",

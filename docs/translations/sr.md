@@ -429,3 +429,36 @@
 ## 3. Непреводиво
 
 Све хемијске формуле и симболи (`SiO₂`, `Al₂O₃`, `PbO`, `BaCO₃`, `Li₂O`, `R₂O`, `RO`, `KNaO`, `×10⁻⁶/°C`), бројеви купа (`022`–`42`, `06`, `04`, `6`), бројеви сита (`80 mesh`), јединице (`°C`, `°F`, `°Bé`, `g`, `kg`, `mg`, `µg`, `ml`, `mL`, `L`, `lb`, `oz`, `mm`, `cm`, `m³`, `mg/m³`), ознаке маски и стандарда (`N95`, `P100`, `FFP2`, `FFP3`, `P2`, `P3`, `EN 149`, `HEPA`, `Class M`, `CAS`, `GHS08`, H-ознаке), имена произвођача и материјала (`Glazecalc`, `Orton`, `Seger`, `Kiln-Sitter`, `Ferro 3134`, `Custer`, `EPK`, `Grolleg`, `Gerstley Borate`, `Zircopax`, `Darvan`), интернет адресе, плејсхолдери (`{name}`, `{count}`), тагови (`<b>`, `<settings>`), `{{...}}` вредности и директиве водича (`:::orton`, `::poison-lines`, `{#id}`) остају непромењени.
+
+## Clay labels (2026-12)
+
+| English                                        | Српски                                             | Note                                                                                   |
+| ---------------------------------------------- | -------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| shrinkage (drying, firing, total)              | скупљање (при сушењу, при печењу; укупно скупљање) | As the clay pages write it; summary line „скупљање 12%“.                               |
+| fired at cone                                  | печено на купи                                     | Data-sheet heading.                                                                    |
+| water of plasticity                            | вода пластичности                                  | As `materialSheet.waterOfPlasticity`.                                                  |
+| finer than 1 µm, finer than 2 µm               | честице мање од 1 µm; честице мање од 2 µm         | Data-sheet headings: the share of particles, in %.                                     |
+| particle size                                  | величина честица                                   | Data-sheet heading; the sheet's own words beside it stay as printed.                   |
+| dry strength                                   | чврстоћа у сувом стању                             | Data-sheet heading.                                                                    |
+| density of the solids                          | густина чврстих честица                            | In g/cm³. Not „густина глазуре“ and not „релативна густина“ (SG).                      |
+| flameware                                      | керамика отпорна на пламен                         | A body for cooking over a flame. Not „ватростална“, which is refractory.               |
+| sculpture or raku (body class)                 | маса за скулптуру или раку                         |                                                                                        |
+| paper clay                                     | папирна глина                                      |                                                                                        |
+| throwing                                       | извлачење на точку                                 | Forming method, as „извлачење“ elsewhere in the clay pages.                            |
+| handbuilding                                   | ручно обликовање                                   |                                                                                        |
+| slip casting                                   | ливење у калупе                                    |                                                                                        |
+| pressing                                       | пресовање                                          |                                                                                        |
+| jiggering or jollying                          | обликовање шаблоном                                | One Serbian term covers both.                                                          |
+| extruding                                      | екструдирање                                       |                                                                                        |
+| sculpture (forming method)                     | вајање                                             |                                                                                        |
+| terra sigillata                                | тера сигилата                                      |                                                                                        |
+| fire clay                                      | ватростална глина                                  | As the records.                                                                        |
+| stoneware clay, earthenware clay               | глина за каменину; глина за земљану керамику       |                                                                                        |
+| plasticizer                                    | пластификатор                                      | As the chemistry messages.                                                             |
+| grog                                           | шамот                                              | As `fields.grog`.                                                                      |
+| molochite                                      | Molochite                                          | Trade name, kept in Latin letters.                                                     |
+| kyanite, pyrophyllite                          | кијанит, пирофилит                                 | As the records.                                                                        |
+| pressure cooker, autoclave                     | експрес лонац; аутоклав                            | Fit-test options.                                                                      |
+| glaze-body bend test (GBBT)                    | тест савијања глазуре и масе (GBBT)                | GBBT, IWCT and BWIW stay.                                                              |
+| fit result: passed, crazed, shivered           | успешно; пуцање глазуре; љуштење глазуре           | Options under „Резултат усклађености“; nouns for the defects, so nothing has to agree. |
+| other (a list's last option, a group of clays) | остало                                             | As `categories.other`.                                                                 |

@@ -122,7 +122,7 @@ Zemine, tezgâhlara ve kıyafetlere çöken toz, her yerinden oynadığında yen
 ### Kıyafetler, yiyecek ve eller
 
 - **Yalnızca atölyede giydiğiniz kıyafetler giyin**; tozu tutmayan, sık dokunmuş bir kumaştan olsun. Bunları sık sık (Utah haftada bir öneriyor), diğer çamaşırlardan ayrı yıkayın. HSE, tozlu kıyafetlerin iş bittikten sonra da sizi toza maruz bırakmaya devam ettiğini belirtiyor; bu yüzden evin geri kalanına geçmeden önce üstünüzü değiştirmenizi öneriyoruz.
-- **Atölyede yemek yemeyin, bir şey içmeyin ve sigara içmeyin.** Digitalfire’ın dediği gibi, “kahve hazırlarken baryum karbonatı sofra şekeriyle karıştırmamak gerekir”. Her kabı etiketleyin.
+- **Atölyede yemek yemeyin, bir şey içmeyin ve sigara içmeyin.** Digitalfire’ın dediği gibi, “kahve hazırlarken baryum karbonatı sofra şekeri sanmamak gerekir”. Her kabı etiketleyin.
 - **Ellerinizi yıkayın**: yemek yemeden, bir şey içmeden, sigara içmeden veya tuvaleti kullanmadan önce; tırnaklarınızın altını da temizleyin. Aşındırıcı bir temizleyici yerine ılık su ve yumuşak sabun kullanın.
 
 Tozu ve hammaddeleri çocuklardan ve evcil hayvanlardan uzak tutmak için [Ailenizi zehirlemeyin](/guides/home-safety) rehberine bakın.

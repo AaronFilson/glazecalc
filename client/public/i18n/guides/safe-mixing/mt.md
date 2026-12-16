@@ -122,7 +122,7 @@ It-trab li joqgħod fuq l-art, fuq il-bankijiet tax-xogħol u fuq il-ħwejjeġ j
 ### Il-ħwejjeġ, l-ikel u l-idejn
 
 - **Ilbes ħwejjeġ li tużahom biss fl-istudjo**, ta’ drapp minsuġ fitt li ma jżommx it-trab, u aħslhom spiss (Utah tissuġġerixxi kull ġimgħa), separati mill-bqija tal-ħasil. L-HSE jinnota li l-ħwejjeġ mimlijin trab ikomplu jesponuk anke wara li x-xogħol ikun spiċċa, għalhekk nissuġġerixxu li tibdel il-ħwejjeġ qabel ma tidħol fil-bqija tad-dar.
-- **La tiekol, la tixrob u lanqas tpejjep fl-istudjo.** Kif jgħidha Digitalfire, “wieħed m’għandux iħawwad il-karbonat tal-barju maz-zokkor tal-mejda meta jagħmel il-kafè”. Poġġi tikketta fuq kull kontenitur.
+- **La tiekol, la tixrob u lanqas tpejjep fl-istudjo.** Kif jgħidha Digitalfire, “wieħed m’għandux jieħu bi żball il-karbonat tal-barju għaz-zokkor tal-mejda meta jagħmel il-kafè”. Poġġi tikketta fuq kull kontenitur.
 - **Aħsel idejk** qabel ma tiekol, tixrob, tpejjep jew tmur it-toilet, u naddaf taħt id-dwiefer. Uża ilma sħun u sapun ħafif minflok prodott tat-tindif abrażiv.
 
 Biex iżżomm it-trab u l-materjali ’l bogħod mit-tfal u mill-annimali domestiċi, ara l-gwida [Tavvelenax lill-familja tiegħek](/guides/home-safety).

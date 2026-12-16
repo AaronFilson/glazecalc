@@ -222,7 +222,7 @@
     "materialInfoLong": "{name}, Glazecalc’in standart sır hammaddeleri kütüphanesinde: oksit analizi, Seger formülüne katkısı, kızdırma kaybı ve tehlikeler.",
     "famousGlazes": "İznik çini sırrı, seladon, Shino ve Oribe gibi ünlü seramik sırları: geleneksel reçete veya analiz, Seger formülü (UMF) ve yerel hammaddelerle sürümü.",
     "famousGlaze": "{name} ({native}) sırrı: geleneksel reçetesi ya da tarihî analizi, pişirimi, Seger formülü ve kaynakları, ve bulunduğunuz yerde satılan hammaddelerle bir sürümü.",
-    "clays": "Dünya genelinden ticari seramik ve döküm çamurları: küçülme, su emme, pişirim aralıkları, ısıl genleşme ve birincil teknik veri formu verileri.",
+    "clays": "Dünya genelinden ticari çamur bünyeleri ve sıvı çamurlar: küçülme, su emme, pişirim aralıkları, ısıl genleşme ve birincil teknik veri formu verileri.",
     "clayInfo": "{name}: Glazecalc standart çamur kütüphanesinde birincil teknik veri formu küçülme, su emme, pişirim aralığı ve bünye notları.",
     "shrinkage": "Seramikçiler için ücretsiz çamur küçülme hesaplayıcısı: yaş ve pişmiş ölçüleri dönüştürün, torna ölçülerini ve kapak yuva boşluklarını hesaplayın.",
     "vitrification": "Çamur camlaşması ve su sızdıran kupalar: kaynatma su emmesi, SHAB küçülmesi, ASTM C373 gözenekliliği, hacim yoğunluğu ve döküm çamuru SG hesabı.",
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Hesaplayıcıda aç ve ayarla"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "{cone} numaralı piramit",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "{low}–{high} numaralı piramitler",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} ile {high} arası"
+    }
   }
 }

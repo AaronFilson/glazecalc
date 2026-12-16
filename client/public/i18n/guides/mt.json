@@ -36,7 +36,7 @@
     },
     "clayAndGlazeFit": {
       "title": "It-tafal, il-vitrifikazzjoni u l-qbil tal-glejż",
-      "text": "Tiċkin u daqs tal-għotjien, assorbiment tal-ilma u tazzi li jqattgħu, inverżjoni tal-kwarz u tafal skur bil-ħadid."
+      "text": "Tiċkin u daqs tal-għotjien, assorbiment tal-ilma u tazzi li jqattru, inverżjoni tal-kwarz u tafal skur bil-ħadid."
     },
     "advice": {
       "title": "Pariri dwar il-glejż",
@@ -64,7 +64,7 @@
     },
     "clays": {
       "title": "Tafal standard",
-      "text": "Taħlitiet kummerċjali u ta’ referenza tat-tafal bit-tiċkin, l-assorbiment tal-ilma u l-meded tal-ħami ppubblikati."
+      "text": "Tafal kummerċjali u ta’ referenza bit-tiċkin, l-assorbiment tal-ilma u l-meded tal-ħami ppubblikati."
     },
     "famous": {
       "title": "Glejżijiet famużi",
@@ -274,11 +274,11 @@
       "semi-matte": "nofs matt",
       "bright": "ileqq",
       "underfired": "mhux moħmi biżżejjed",
-      "crazed": "bix-xegħir"
+      "crazed": "bi xquq fini"
     },
     "keyBright": "Linja bit-tikek: fejn il-glejżijiet ta’ Stull kienu l-aktar jleqqu.",
-    "keyCrazed": "Linji dojoq: fejn għamlu x-xegħir.",
+    "keyCrazed": "Linji dojoq: fejn għamlu xquq fini.",
     "note": "Gwida, mhux tbassir. R. T. Stull (Transactions of the American Ceramic Society, 1912) ħema madwar il-kon 11 bil-flussi fissi f’0.3 K₂O u 0.7 CaO; flussi u ħamjiet oħra jċaqalqu r-reġjuni, u glejż li huwa matt biss għax ma nħemiex biżżejjed xorta jista’ jidher fir-reġjun ileqq. Ir-reġjuni huma kif jiġbidhom Glazy.",
-    "inGuide": "Is-silika (SiO₂) mal-wisa’, minn madwar 1 sa 7, u l-alumina (Al₂O₃) ’il fuq, minn 0 sa 1, it-tnejn mill-formula ta’ Seger. Kunjardi jinfirxu mix-xellug: mhux imdewweb fuq ix-xellug, imbagħad matt, imbagħad nofs matt. Il-parti mingħajr dell fuq il-lemin tagħhom hija ileqq, u l-linja bit-tikek fiha hija fejn il-glejżijiet ta’ Stull kienu l-aktar jleqqu. Mhux moħmi biżżejjed jinsab isfel fuq il-lemin, b’ftit alumina u ħafna silika. Il-linji dojoq, baxxi fil-mappa u fuq in-naħa tax-xellug tagħha, huma fejn it-testijiet tiegħu għamlu x-xegħir."
+    "inGuide": "Is-silika (SiO₂) mal-wisa’, minn madwar 1 sa 7, u l-alumina (Al₂O₃) ’il fuq, minn 0 sa 1, it-tnejn mill-formula ta’ Seger. Kunjardi jinfirxu mix-xellug: mhux imdewweb fuq ix-xellug, imbagħad matt, imbagħad nofs matt. Il-parti mingħajr dell fuq il-lemin tagħhom hija ileqq, u l-linja bit-tikek fiha hija fejn il-glejżijiet ta’ Stull kienu l-aktar jleqqu. Mhux moħmi biżżejjed jinsab isfel fuq il-lemin, b’ftit alumina u ħafna silika. Il-linji dojoq, baxxi fil-mappa u fuq in-naħa tax-xellug tagħha, huma fejn it-testijiet tiegħu għamlu xquq fini."
   }
 }

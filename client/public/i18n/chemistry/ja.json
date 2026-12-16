@@ -33,6 +33,6 @@
   "body-unclassified-materials": "未分類の原料（{materials}）は、原料の分類が指定されるまで可塑性のない原料として数えられます。",
   "body-porcelain-low-silica": "添加したシリカが約 {min}% 未満の磁器（{silica}%）では、釉に貫入が入りやすくなります。釉と素地の適合を試験してください。",
   "body-drying-shrinkage-high": "乾燥収縮（{shrinkage}%）が {max}% を超えており、ひび割れやゆがみの危険が高まります。",
-  "body-casting-plastic-range": "可塑性粘土の割合（{plastic}%）が、鋳込み用泥漿の一般的な範囲 {low}〜{high}% から外れています。",
-  "body-casting-bentonite-high": "膨潤する可塑剤（{plasticizer}%）が {max}% を超えているため、鋳込み用泥漿がチキソトロピー性になり、排泥が遅くなることがあります。"
+  "body-casting-plastic-range": "可塑性粘土の割合（{plastic}%）が、鋳込み泥漿の一般的な範囲 {low}〜{high}% から外れています。",
+  "body-casting-bentonite-high": "膨潤する可塑剤（{plasticizer}%）が {max}% を超えているため、鋳込み泥漿がチキソトロピー性になり、排泥が遅くなることがあります。"
 }

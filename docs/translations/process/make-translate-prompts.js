@@ -11,7 +11,8 @@ const PARTS = [
   'making-a-glaze',
   'safe-mixing',
   'home-safety',
-  'firing'
+  'firing',
+  'clay'
 ];
 const CHUNKS = chunks();
 let count = 0;

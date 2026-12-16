@@ -36,24 +36,24 @@ Ruraq empresapa llapan ch'intiy yupayninqa huk sapalla unu hayk'a kayninman, rur
 Table: Mitu t'aqaman hina sapsilla unu ch'unqay rangokuna
 Label: Mitu t'aqaman hina sapsilla unu ch'unqay
 
-| Mitu t'aqa    | Sapsilla unu ch'unqay | Mikhuna sañakunapaq chiqaq ninan                        |
-| ------------- | --------------------: | ------------------------------------------------------- |
-| Porcelana     |                0–0.5% | Llapan vitrificasqa, sinchi, ñañu kaptin k'anchay pasaq |
-| Gres          |              0.5–2.5% | Vitrificasqa; ~2%-manta pisi sapa p'unchaw tazakunapaq  |
-| Loza de barro |                 8–15% | T'uquyuq; mana cuarteado hunt'a esmaltellapi sayan      |
-| Terracota     |                 6–15% | T'uquyuq; macetakunapaq, pisi ruphay sañakunapaqpas     |
+| Mitu t'aqa          | Sapsilla unu ch'unqay | Mikhuna sañakunapaq chiqaq ninan                        |
+| ------------------- | --------------------: | ------------------------------------------------------- |
+| Porcelana           |                0–0.5% | Llapan vitrificasqa, sinchi, ñañu kaptin k'anchay pasaq |
+| Gres                |              0.5–2.5% | Vitrificasqa; ~2%-manta pisi sapa p'unchaw tazakunapaq  |
+| Yuraq loza de barro |                 8–15% | T'uquyuq; mana cuarteado hunt'a esmaltellapi sayan      |
+| Terracota           |                 6–15% | T'uquyuq; macetakunapaq, pisi ruphay sañakunapaqpas     |
 
 ### Cono 5–10 mitupa pantachiynin
 
 Achka qhatuna gres pastakunam **"Cono 5–10"** utaq **"chawpi-hatun ruphay"** nispa rantikunku, ichaqa Cono 10-llapim unu ch'unqayta willanku (ahinataq, 1.0% Cono 10-pi). Cono 6-kama ruphachisqaqa, chay kaqlla mitu pastaqa **4–6% unu ch'unqaypi** qhipanmanmi. Pisi vitrificasqa mitumanta rurasqa tazaqa mana esmaltasqa **chakinmanta unuta lluqsichinmanmi**, lavavajillasta qhillichanman, huch'uy cuarteado ukhupi q'uñurayta wiñachinman, utaq microondaspi térmica shockwan p'akikunman.
 
-Mayqin mitupipas conoykipi mikhuna utaq ukyana sañakunapaq manaraq iñispa, mana esmaltasqa ruphasqa barrapi utaq anillopi **2-weight t'impuchiy pruebata** ruray:
+Mayqin mitupipas conoykipi mikhuna utaq ukyana sañakunapaq manaraq iñispa, mana esmaltasqa ruphasqa barrapi utaq anillopi **2 llasayniyuq t'impuchiy pruebata** ruray:
 
 1. Ch'aki ruphasqa sañata pesay (`firedWeight`).
 2. 2 horata t'impuchkaq unupi ch'ullchiy (utaq 1 horata t'impuchispa tukuy tuta unupi chiriyachiy), huq'u toallawan hawanpi unuta pichay, yapamantataq pesay (`soakedWeight`).
 3. Yupay: `absorption % = ((soakedWeight - firedWeight) / firedWeight) * 100`.
 
-Utqaylla 2-weight t'impuchiy pruebatapas, llapan ASTM C373 rikukuq porosidad densidad aparente yupaytapas [Vitrificación, Unu Ch'unqay Calculadorapi](/vitrification) rurayta atinki, qhatuna pastakunapa qillqasqa yupayninkunatapas [Estándar Mitukuna Listapi](/clays) tupachiyta atinki.
+Utqaylla 2 llasayniyuq t'impuchiy pruebatapas, llapan ASTM C373 rikukuq porosidad densidad aparente yupaytapas [Vitrificación, Unu Ch'unqay Calculadorapi](/vitrification) rurayta atinki, qhatuna pastakunapa qillqasqa yupayninkunatapas [Estándar Mitukuna Listapi](/clays) tupachiyta atinki.
 
 ## Esmalte tupaqnin, cuarzo t'ikrakuy, térmica expansiónpas {#glaze-fit}
 
@@ -75,7 +75,7 @@ Europapi Asiapas wakinninpi mitu fichakunaqa achka kutim **WAK** (térmica expan
 
 1. **T'impuchkaq unumanta chullunku unuman (BWIW) térmica shock prueba:** Esmaltasqa probetata 5–10 minuto t'impuchkaq unupi ch'ullchiy, chaymantataq chiqalla chullunku unuman churay. Achka kutita yapamanta ruray, tintawan utaq sinchi téwan hawanpi qhaquy huch'uy cuarteado rikhurichinapaq.
 2. **Chullunku unumanta t'impuchkaq unuman (IWCT) / autoclave prueba:** Chiriwan q'uñiwan (utaq wapsi ñit'iywan) t'ikrachiy qhipa cuarteadota ñawpaqta tarinaykipaq.
-3. **Kikiykipa mituykipi prueba tupachiy:** Huk sapalla mitu pastapi conoykipi 3–4 esmalteta pruebasqayki qhipaman, Glazecalcqa ima musuq esmaltepa yupasqa expansiónnintapas chay kaqlla mitupi kikiykipa **allin lluqsiq**, **cuarteasqa**, **descascarillasqa** qhawarinaykikunawan tupachin—mate, achka boro, litio esmaltekunatapas sut'ita señalaspa maypichus yupasqa COE pisi willaq.
+3. **Kikiykipa mituykipi prueba tupachiy:** Huk sapalla mitu pastapi conoykipi 3–4 esmalteta pruebasqayki qhipaman, Glazecalcqa ima musuq esmaltepa yupasqa expansiónnintapas chay kaqlla mitupi kikiykipa **allin lluqsisqa**, **cuarteasqa**, **descascarillasqa** qhawarinaykikunawan tupachin—mate, achka boro, litio esmaltekunatapas sut'ita señalaspa maypichus yupasqa COE pisi willaq.
 
 ## Yana hierro, manganeso mitukuna {#dark-clays}
 
@@ -91,7 +91,7 @@ Manam material lote rurana necesitasqachu Glazecalcpa mitu herramientankunata ll
 
 - [Estándar Mitukuna Listapi](/clays) qillqasqa ficha técnicakunata qhawariy utaq mitu mineralkunata kinranpi tupachiy [Materialkunata Tupachiy](/materials/compare) p'anqapi.
 - Estándar qhatuna mitu pastamanta qallariy utaq kikiykipa taller/reciclado mituykita sutillanwan yapay, SHAB prueba barrakunata t'impuchiy pruebakunatawan qillqay, pruebasqa esmaltekunatapas chiqalla mayqin mitu pastapi ruphachisqa karqanku chaywan tinkiy.
-- Kikiykipa mitu pastaykikunata, barbotinaykikunata utaq engobeykikunata materialkunamanta ruraspaqa, munaspaqa rurana, barbotina unu kamachiykunata kichay óxido químicata, plástico/mana plástico kuskan kayta, gravedad específica metakunatapas yupanaykipaq.
+- Kikiykipa mitu pastaykikunata, molde barbotinaykikunata utaq engobeykikunata materialkunamanta ruraspaqa, munaspaqa rurana, barbotina unu kamachiykunata kichay óxido químicata, plástico/mana plástico kuskan kayta, gravedad específica metakunatapas yupanaykipaq.
 
 ## Fuentekuna {#sources}
 

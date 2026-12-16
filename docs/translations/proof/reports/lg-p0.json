@@ -1,7 +1,7 @@
 {
   "language": "lg",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-03",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:recipe:checks.boronBlue#186",
@@ -200,28 +200,6 @@
       "translated": "Okugezesa kwa Ceramics Monthly kwazuula nti obukate obulimu crazing busobola okunaaazibwa, obulungi mu kyuma ekinaaza essowaani",
       "proposedFix": "Replace 'okunaaazibwa' with 'okunaazibwa'.",
       "rationale": "Triple-vowel typo 'okunaaazibwa' instead of 'okunaazibwa'."
-    },
-    {
-      "id": "guide:safe-mixing:respirators#829",
-      "surface": "guide",
-      "severity": "minor",
-      "category": "grammar",
-      "english": "### Classes by region\n\nTable: Particle respirator classes by region (rough equivalents for glaze dust)\nLabel: Respirator classes",
-      "backTranslation": "### Classes [typo Emittendera ×3] by region...",
-      "translated": "### Emittendera okusinziira ku kitundu\n\nTable: Emittendera gya particle respirator okusinziira ku kitundu (ebyenkanankana mu kigero ku nfuufu ya glaze)\nLabel: Emittendera gya respirator",
-      "proposedFix": "Replace all 3 occurrences of 'Emittendera' with 'Emitendera'.",
-      "rationale": "Geminate typo 'Emittendera' (3×) instead of standard 'Emitendera'."
-    },
-    {
-      "id": "guide:safe-mixing:gloves-and-eyes#834",
-      "surface": "guide",
-      "severity": "minor",
-      "category": "grammar",
-      "english": "HSE: \"'Barrier creams' are not 'liquid gloves'\".",
-      "backTranslation": "HSE: \"’Barrier creams’ are not ‘liquid gloves’\".",
-      "translated": "HSE: “’Ebizigo ebiziyiza’ si ‘giraavu z’amazzi’”.",
-      "proposedFix": "Replace '“’Ebizigo ebiziyiza’' with '“‘Ebizigo ebiziyiza’'.",
-      "rationale": "Wrong quotation mark direction: uses right single quote '’' instead of opening left single quote '‘' before 'Ebizigo'."
     }
   ]
 }

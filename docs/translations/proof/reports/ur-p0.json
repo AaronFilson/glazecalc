@@ -1,7 +1,7 @@
 {
   "language": "ur",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-03",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:regions:sells-to-private-buyers-in-germany-10bqx5u#542",

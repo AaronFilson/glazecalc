@@ -571,3 +571,30 @@ cerâmicos". Descriptions stay at about 160 characters and add nothing the Engli
 | Stull chart (unfused, semi-matte, bright)    | gráfico de Stull (não fundido, semimate, brilhante) | As already in recipe/pt-PT.json (stull.*).                                                         |
 | Famous glazes                                | Vidrados famosos                                    | New scope (famous/pt-PT.json).                                                                     |
 | bole red (İznik)                             | vermelho de bolo                                    | _bolo arménio_ is the pigment's Portuguese name (Priberam _bolo_). Reviewer check.                 |
+
+## Clay labels (2026-12)
+
+| English                               | European Portuguese                                       | Note                                                                                             |
+| ------------------------------------- | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| throwing                              | torneamento (o)                                           | Forming method; as _medidas de torneamento_ in the clay pages.                                   |
+| handbuilding                          | modelação manual (a)                                      | Forming method; _modelagem_ is Brazilian.                                                        |
+| slip casting; casting slip            | enchimento com barbotina (o); barbotina de enchimento (a) | As _barbotina de enchimento_ already in the clay pages.                                          |
+| pressing                              | prensagem (a)                                             | Forming method.                                                                                  |
+| jiggering or jollying                 | calibragem (a)                                            | One word for both. Reviewer check.                                                               |
+| extruding                             | extrusão (a)                                              | Forming method.                                                                                  |
+| terra sigillata                       | terra sigillata (a)                                       | Kept as potters write it.                                                                        |
+| flameware                             | pasta para ir ao lume (a)                                 | A body for the hob or open flame, as _loiça de ir ao lume_. Reviewer check.                      |
+| paper clay                            | argila de papel (a)                                       | Not _pasta de papel_ (paper pulp). Reviewer check.                                               |
+| fire clay                             | argila refratária (a)                                     | As in records/pt-PT.json.                                                                        |
+| stoneware clay, earthenware clay      | argila de grés (a), argila de faiança (a)                 | Material classes.                                                                                |
+| grog (grog or molochite)              | chamote (o) (chamote ou molochite)                        | As _Chamote / textura_ in the clay pages; Molochite is a trade name.                             |
+| kyanite, pyrophyllite                 | cianite (a), pirofilite (a)                               | As in records/pt-PT.json; _-ite_, as the style sheet asks.                                       |
+| plasticizer                           | plastificante (o)                                         | _Bentonite ou outro plastificante_.                                                              |
+| water of plasticity                   | água de plasticidade (a)                                  | Data-sheet heading.                                                                              |
+| particle size (data sheet)            | granulometria (a)                                         | Data-sheet heading; the value stays as the sheet prints it.                                      |
+| dry strength                          | resistência em seco (a)                                   | Data-sheet heading.                                                                              |
+| density of the solids (g/cm³)         | massa volúmica dos sólidos (a)                            | A density in g/cm³, so _massa volúmica_ (see specific gravity, 2.6), not _densidade relativa_.   |
+| finer than 1 µm                       | partículas com menos de 1 µm                              | Data-sheet heading.                                                                              |
+| boiling to ice water; pressure cooker | de água a ferver para água gelada; panela de pressão (a)  | Fit tests (BWIW, IWCT); the guide says _água a ferver_, _água gelada_.                           |
+| glaze-body bend test (GBBT)           | teste de flexão pasta-vidrado (o) (GBBT)                  | Fit test, after _acordo pasta-vidrado_; the name GBBT stays.                                     |
+| passed (a fit test's result)          | aprovado                                                  | Agrees with _resultado_, as the clay pages' _aprovados_: _Aprovado_, _Fendilhado_, _Descascado_. |

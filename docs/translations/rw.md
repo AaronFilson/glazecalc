@@ -512,3 +512,37 @@ note says "No source; English kept". Most rows are that.
   Zircosil, Darvan, Volclay, Bentone, Vansil, NYAD, Alberta Slip, Albany slip, Bayferrox, Mason stains, AMACO.
 - **Sources, agencies and suppliers**: as published in English.
 - **Placeholders and tags**: `{name}`, `{count}` and the rest, and `<b>`, `<settings>` and other tags.
+
+## Clay labels (2026-12)
+
+| English                                 | Kinyarwanda                                                          | Note                                                                                                             |
+| --------------------------------------- | -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| shrinkage; water absorption             | kwiyegeranya; kunywa amazi                                           | As the clay file and the clay guide. Summary line: "kwiyegeranya 12%", "kunywa amazi 1%".                        |
+| fired at cone                           | cyatwitswe kuri cone                                                 | Data-sheet heading, as the clay file's "Cyatwitswe (mm)" and "Kuri cone". NC.                                    |
+| water of plasticity                     | amazi yo koroha                                                      | As the clay file's materialSheet.                                                                                |
+| particle size                           | ingano y’uduce                                                       | _uduce_ (particles) as the clay guide. NC.                                                                       |
+| finer than 1 µm                         | munsi ya 1 µm                                                        | Data-sheet heading. NC.                                                                                          |
+| dry strength                            | imbaraga z’ibumba ryumye                                             | Data-sheet heading. No source. NC.                                                                               |
+| density of the solids                   | density y’ibintu byumye                                              | As the clay file's "SG y’ibumba ryumye" for the solids. Density is _density_ in every file, not _ubucucike_. NC. |
+| terra cotta, red earthenware            | terra cotta; earthenware itukura                                     | Class names in English, as the clay guide's table.                                                               |
+| white earthenware                       | earthenware yera                                                     | As the clay guide's table since 2026-12.                                                                         |
+| flameware                               | flameware                                                            | English kept, as the records.                                                                                    |
+| sculpture                               | sculpture                                                            | English kept, as the records.                                                                                    |
+| paper clay                              | paper clay                                                           | English kept.                                                                                                    |
+| throwing                                | kubumba ku ruziga                                                    | As the clay guide.                                                                                               |
+| handbuilding                            | kubumba n’intoki                                                     | NC.                                                                                                              |
+| slip casting                            | gusuka slip                                                          | The clay guide's _byasutswe_ (cast). NC.                                                                         |
+| pressing                                | gukanda                                                              | Forming method. NC.                                                                                              |
+| jiggering, jollying                     | jiggering, jollying                                                  | English kept.                                                                                                    |
+| extruding                               | gusohora mu mashini                                                  | As the records and the clay guide (_byasohowe mu mashini_). NC.                                                  |
+| casting slip                            | casting slip                                                         | English kept, as the clay file.                                                                                  |
+| terra sigillata                         | terra sigillata                                                      | English kept.                                                                                                    |
+| fire clay                               | fire clay                                                            | English kept, two words, in every file.                                                                          |
+| stoneware clay; earthenware or red clay | ibumba rya stoneware; ibumba rya earthenware cyangwa ibumba ritukura | Material classes. NC.                                                                                            |
+| plasticizer                             | plasticizer                                                          | As the chemistry file and the records.                                                                           |
+| grog, molochite                         | grog; molochite                                                      | Grog as the clay file; Molochite a trade name.                                                                   |
+| kyanite, pyrophyllite                   | kyanite; pyrophyllite                                                | English kept, as the records.                                                                                    |
+| ice water; boiling water                | amazi y’urubura; amazi abira                                         | As the clay guide.                                                                                               |
+| pressure cooker; autoclave              | pressure cooker; autoclave                                           | English kept.                                                                                                    |
+| bend test                               | igerageza ryo guheta                                                 | _guheta_ as the clay file's "Guheta hejuru (mm)". NC.                                                            |
+| fit result: passed, crazed, shivered    | ryatsinze; ryagize crazing; ryagize shivering                        | The glaze (ikoti) is the subject, as recipeFit.                                                                  |

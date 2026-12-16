@@ -23,7 +23,7 @@ Kwa **mitungi yenye mifuniko na birika za chai**, pima kipenyo cha ndani cha uki
 
 ### Kupima pau yako mwenyewe ya kusinyaa (SHAB)
 
-Namba ya jumla ya kusinyaa ya mtengenezaji inadhania kiwango maalum cha maji, mbinu ya uundaji na koni. Kufinyanga kwenye gurudumu hunyoosha chembechembe za udongo kufuata mwelekeo wa gurudumu; vyombo vilivyokamuliwa au kumiminwa vinaweza kusinyaa tofauti kwa urefu dhidi ya upana. Ili kupima kusinyaa halisi kwa udongo wako wa karakana:
+Namba ya jumla ya kusinyaa ya mtengenezaji inadhania kiwango maalum cha maji, mbinu ya uundaji na koni. Kufinyanga kwenye gurudumu hunyoosha chembechembe za udongo kufuata mwelekeo wa gurudumu; vyombo vilivyosukumwa kupitia kizio (extruded) au kumiminwa vinaweza kusinyaa tofauti kwa urefu dhidi ya upana. Ili kupima kusinyaa halisi kwa udongo wako wa karakana:
 
 1. Suka pau iliyo sawa na uchapie alama mbili zilizo wazi kwa umbali kamili wa **100 mm** udongo ukiwa na ugumu wa ngozi au mbichi.
 2. Pima kati ya alama hizo ukishakauka kabisa (`drying shrinkage = (wet - dry) / wet * 100`).
@@ -36,12 +36,12 @@ Namba ya jumla ya kusinyaa ya mtengenezaji inadhania kiwango maalum cha maji, mb
 Table: Viwango vya kawaida vya ufyonzaji wa maji kwa kundi la udongo
 Label: Ufyonzaji wa kawaida wa maji kwa kundi la udongo
 
-| Kundi la udongo   | Ufyonzaji wa kawaida wa maji | Maana ya vitendo kwa vyombo vya matumizi                          |
-| ----------------- | ---------------------------: | ----------------------------------------------------------------- |
-| Porcelaini        |                       0–0.5% | Imegeuka kioo kikamilifu, nzito, hupitisha mwanga ikiwa nyembamba |
-| Stoneware         |                     0.5–2.5% | Imegeuka kioo; chini ya ~2% ni kiwango cha vikombe vya kila siku  |
-| White earthenware |                        8–15% | Ina vinyweleo; hutegemea kabisa glaze nzima isiyo na nyufa ndogo  |
-| Terra cotta       |                        6–15% | Ina vinyweleo; vyungu vya mimea na vyombo vya joto la chini       |
+| Kundi la udongo    | Ufyonzaji wa kawaida wa maji | Maana ya vitendo kwa vyombo vya matumizi                          |
+| ------------------ | ---------------------------: | ----------------------------------------------------------------- |
+| Porcelaini         |                       0–0.5% | Imegeuka kioo kikamilifu, nzito, hupitisha mwanga ikiwa nyembamba |
+| Stoneware          |                     0.5–2.5% | Imegeuka kioo; chini ya ~2% ni kiwango cha vikombe vya kila siku  |
+| Earthenware nyeupe |                        8–15% | Ina vinyweleo; hutegemea kabisa glaze nzima isiyo na nyufa ndogo  |
+| Terra cotta        |                        6–15% | Ina vinyweleo; vyungu vya mimea na vyombo vya joto la chini       |
 
 ### Mtego wa udongo wa koni 5–10
 

@@ -1,7 +1,7 @@
 {
   "language": "st",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-03",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:guides:food.atMost#150",
@@ -112,6 +112,39 @@
       "translated": "Akhaonto ya Glazecalc {account} e hlakotswe, le tsohle tse bolokilweng ka hare ho yona: di-recipe, metswako, ho tjhesa, dinoutsu le ditlhophiso. E ke ke ya etsollwa.\n\nDikopi tse ka har’a di-backup tsa saete di hlakolwa ha di-backup di fellwa ke nako, nakong ya matsatsi a {days}.\n\nO ka etsa akhaonto e ntjha nako efe kapa efe.\n\n-- \nGlazecalc, {app}\n",
       "proposedFix": "Akhaonto ya Glazecalc {account} e hlakotswe, le tsohle tse bolokilweng ka hare ho yona: di-recipe, metswako, ho tjhesa, dinoutsu le ditlhophiso. E ke ke ya etsollwa.\n\nDikopi tse ka hara di-backup tsa saete di hlakolwa ha di-backup di fellwa ke nako, nakong ya matsatsi a {days}.\n\nO ka etsa akhaonto e ntjha nako efe kapa efe.\n\n-- \nGlazecalc, {app}\n",
       "rationale": "Minor orthographic preference: 'ka har’a' uses a typographic apostrophe where PanSALB st-ZA prefers plain 'ka hara'; does not affect ICU parsing or meaning."
+    },
+    {
+      "id": "i18n-json:records:white-low-iron-bentonite-sold-by-kd46hw#493",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "White, low-iron bentonite sold by Spanish pottery suppliers (Prodesco, Marphil) as a glaze suspender and plasticiser. The sheet gives it as about 80% montmorillonite and 17% opal-C/cristobalite, which explains the very high silica.",
+      "backTranslation": "A white, low-iron [lit. 'of low iron/metal'] bentonite [in English] sold by pottery-making-material sellers of Spain [in English] (Prodesco, Marphil) as a glaze [in English] suspender [in English] and plasticizer [in English]. The paper [lit. 'pampiri', bare 'paper/sheet'] gives/provides approximately 80% montmorillonite [in English] and 17% opal-C/cristobalite [in English], which explains the very high silica [in English].",
+      "translated": "Bentonite e tshweu, ya tshepe e tlase e rekiswang ke barekisi ba metswako ya ho bopa dipitsa ba Spain (Prodesco, Marphil) e le suspender ya glaze le plasticizer. Pampiri e fana ka hoo e ka bang 80% montmorillonite le 17% opal-C/cristobalite, e leng se hlalosang silica e phahameng haholo.",
+      "proposedFix": "Bentonite e tshweu, ya tshepe e tlase e rekiswang ke barekisi ba metswako ya ho bopa dipitsa ba Spain (Prodesco, Marphil) e le suspender ya glaze le plasticizer. Pampiri ya dintlha e bolela hore e na le hoo e ka bang 80% montmorillonite le 17% opal-C/cristobalite, e leng se hlalosang silica e phahameng haholo.",
+      "rationale": "'Pampiri e fana ka hoo e ka bang 80%...' drops 'it as' and calques 'gives' as 'fana ka' ('the paper supplies ~80% montmorillonite'). Use 'Pampiri ya dintlha e bolela hore e na le...' ('The data sheet states that it has...')."
+    },
+    {
+      "id": "i18n-json:records:the-potash-feldspar-that-most-german-mhgfyt#362",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "The potash feldspar that most German pottery suppliers sell (BSZ, Carl Jäger, Keramik-Kraft, Töpferbedarf Rantzau), also sold by Lehmhuus (Switzerland), keramik.at (Austria) and Solargil (France). BSZ gives it as about 72% potash feldspar, 23% soda feldspar and 2% quartz.",
+      "backTranslation": "Potash feldspar [in English] that most German pottery-making-material sellers (BSZ, Carl Jäger, Keramik-Kraft, Töpferbedarf Rantzau) sell, which is also sold by Lehmhuus (Switzerland [in English]), keramik.at (Austria [in English]) and Solargil (France). BSZ gives/provides it with [ungrammatical/awkward double concord 'e e fana ka'] approximately 72% potash feldspar [in English], 23% soda feldspar [in English] and 2% quartz [in English].",
+      "translated": "Potash feldspar eo bongata ba barekisi ba metswako ya ho bopa dipitsa ba Jeremane ba e rekisang (BSZ, Carl Jäger, Keramik-Kraft, Töpferbedarf Rantzau), e boetseng e rekiswa ke Lehmhuus (Switzerland), keramik.at (Austria) le Solargil (Fora). BSZ e e fana ka hoo e ka bang 72% potash feldspar, 23% soda feldspar le 2% quartz.",
+      "proposedFix": "Potash feldspar eo bongata ba barekisi ba metswako ya ho bopa dipitsa ba Jeremane ba e rekisang (BSZ, Carl Jäger, Keramik-Kraft, Töpferbedarf Rantzau), e boetseng e rekiswa ke Lehmhuus (Switzerland), keramik.at (Austria) le Solargil (Fora). BSZ e bolela hore e na le hoo e ka bang 72% potash feldspar, 23% soda feldspar le 2% quartz.",
+      "rationale": "'BSZ e e fana ka' is ungrammatical in Sesotho (antipassive 'fana ka' cannot take an object concord 'e') and literally calques English 'gives it as' as 'provides/supplies'. Use 'BSZ e bolela hore e na le...'."
+    },
+    {
+      "id": "i18n-json:records:swedish-feldspar-quartz-rock-from-sibelco-168rlkg#374",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "Swedish feldspar-quartz rock from Sibelco''s Forshammar quarry, with about equal soda and potash and much free silica. Forshammar feldspar is named in many older Swedish stoneware recipes, but Swedish and UK pottery suppliers now sell Finnish FFF or FFP 45 in its place.",
+      "backTranslation": "A feldspar-quartz [in English] rock of Sweden [in English] from Sibelco's Forshammar mine, with nearly equal soda [in English] and potash [in English] and a lot of free silica [in English]. Forshammar feldspar [in English] is mentioned in many old stoneware [in English] recipes [English loanword with Sotho affixes 'di-recipeng'] of Sweden [in English], but pottery-making-material sellers of Sweden [in English] and the UK [in English] now sell Finnish [in English] FFF or FFP 45 in its place.",
+      "translated": "Lefika la feldspar-quartz la Sweden ho tswa morafong wa Forshammar wa Sibelco, ka soda le potash tse batlang di lekana le free silica e ngata. Forshammar feldspar e bolelwa di-recipeng tse ngata tsa kgale tsa stoneware tsa Sweden, empa barekisi ba metswako ya ho bopa dipitsa ba Sweden le UK hona jwale ba rekisa Finnish FFF kapa FFP 45 sebakeng sa yona.",
+      "proposedFix": "Lefika la feldspar-quartz la Sweden ho tswa morafong wa Forshammar wa Sibelco, ka soda le potash tse batlang di lekana le free silica e ngata. Forshammar feldspar e bolelwa di-recipeng tse ngata tsa kgale tsa stoneware tsa Sweden, empa barekisi ba metswako ya ho bopa dipitsa ba Sweden le UK hona jwale ba rekisa FFF kapa FFP 45 ya Finland sebakeng sa yona.",
+      "rationale": "'Swedish' is rendered with Sesotho possessive syntax ('la/tsa/ba Sweden'), but 'Finnish' is left as an untranslated pre-nominal English adjective ('Finnish FFF kapa FFP 45'). Use post-nominal Sesotho possessive 'FFF kapa FFP 45 ya Finland'."
     }
   ]
 }

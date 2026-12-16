@@ -58,7 +58,7 @@ Humingi ng dalawang dokumento para sa bawat materyal. Ang **technical data sheet
 
 Ang mga analysis ay mga average, hindi mga pangako. Naglalagay ang Valentine Clays ng “MEAN VALUES. THESE DO NOT REPRESENT A SPECIFICATION” sa flint data sheet nito, at ang mga analysis ng Glazy ng Custer feldspar mula sa iba’t ibang taon ay nasa pagitan ng mga 68.5% at 72.4% na silica. Iminumungkahi naming isulat ang **lot number** (ang batch code) ng bawat sako sa mga tala mo, para malaman mo kung ang pagbabago sa glaze na pinagkakatiwalaan mo ay galing sa materyal.
 
-Sabi ng HSE ng UK, ang crystalline silica ay “maaaring mali ang pagkakalagyan ng label bilang ‘amorphous silica’”. At ang SDS ay tungkol sa pulbos, hindi sa palayok: wala itong sinasabi kung ligtas sa pagkain ang napaputok na glaze. Tanging ang laboratory leach test ng napaputok na palayok{{en: pot}} ang makapagpapakita niyon.
+Sabi ng HSE ng UK, ang crystalline silica ay “maaaring mali ang pagkakalagyan ng label bilang ‘amorphous silica’”. At ang SDS ay tungkol sa pulbos, hindi sa palayok: wala itong sinasabi kung ligtas sa pagkain ang nilutong glaze. Tanging ang laboratory leach test ng nilutong palayok{{en: pot}} ang makapagpapakita niyon.
 
 ### Nagbabago ang mga pangalan, kaya bumili ayon sa kemikal
 
@@ -68,12 +68,12 @@ Nawawala ang mga brand name kapag nagsasara ang mina. Ang Custer feldspar, na mi
 
 Iba-iba rin ang mga pangalan ayon sa rehiyon. Sa North America, ang **flint**, quartz at silica ay parehong ground silica, at sabi ng Digitalfire, malamang na hindi ka makakakita ng tunay na flint powder sa mga supplier. Sa UK, sariling produkto ang flint: ang sa Valentine ay calcined (pinainitang) silica. Halos purong silica ang dalawa, kaya inaasahan naming magkalapit ang mga ito, pero tingnan ang analysis. Para sa kaolin, sabi ng Glazy na ang palitan nang isa-sa-isa, gaya ng EPK para sa isang china clay, ay “madalas na gumagana nang maayos, lalo na kapag mas mababa sa \<10% ang dami”.
 
-Maraming recipe ang gumagamit ng mga materyal na ibinebenta sa isang bansa at hindi sa iba. Ipinapakita ng talahanayan sa ibaba ang bawat materyal sa library ng Glazecalc na hindi ibinebenta sa lugar mo, at hinahanap ang pinakamalapit na kapareho nito na ibinebenta, ayon sa kanilang analysis. Ang figure ay kung gaano kalayo ang dalawa: ang gramong pagkakaiba ng kanilang napaputok na oxide, bawat 100 g ng materyal, na pinagsama-sama sa bawat oxide. Kapag nasa loob ng humigit-kumulang 15 g, kadalasang puwedeng pumalit ang isa sa kabila sa unang test. Dala ng mga pangalan ang sariling code ng mga gumagawa at tindahan, kaya maaari mo silang hingin sa pangalan.
+Maraming recipe ang gumagamit ng mga materyal na ibinebenta sa isang bansa at hindi sa iba. Ipinapakita ng talahanayan sa ibaba ang bawat materyal sa library ng Glazecalc na hindi ibinebenta sa lugar mo, at hinahanap ang pinakamalapit na kapareho nito na ibinebenta, ayon sa kanilang analysis. Ang figure ay kung gaano kalayo ang dalawa: ang gramong pagkakaiba ng kanilang nilutong oxide, bawat 100 g ng materyal, na pinagsama-sama sa bawat oxide. Kapag nasa loob ng humigit-kumulang 15 g, kadalasang puwedeng pumalit ang isa sa kabila sa unang test. Dala ng mga pangalan ang sariling code ng mga gumagawa at tindahan, kaya maaari mo silang hingin sa pangalan.
 
 ::local-equivalents
 
 > [!NOTE]
-> Ikinukumpara ng Glazecalc ang mga materyal ayon sa ibinibigay nila sa napaputok na glaze, hindi ayon sa pangalan. Ang isang [recipe](/recipe) na may materyal na hindi na ginagawa ay nagsasabi kung ano ang ginagamit ngayon. Kinakalkula ng **Suggest amounts and compare** muli ang mga dami para sa kapalit, at gumagawa muli ng recipe ang **Match with what I have** mula sa mga materyal na nasa shelf mo. Parehong tumutugma lamang sa napaputok na oxide, kaya subukan muna ang maliit na batch.
+> Ikinukumpara ng Glazecalc ang mga materyal ayon sa ibinibigay nila sa nilutong glaze, hindi ayon sa pangalan. Ang isang [recipe](/recipe) na may materyal na hindi na ginagawa ay nagsasabi kung ano ang ginagamit ngayon. Kinakalkula ng **Suggest amounts and compare** muli ang mga dami para sa kapalit, at gumagawa muli ng recipe ang **Match with what I have** mula sa mga materyal na nasa shelf mo. Parehong tumutugma lamang sa nilutong oxide, kaya subukan muna ang maliit na batch.
 
 ## Pag-iimbak ng materyal at glaze {#storing}
 
@@ -150,7 +150,7 @@ Nag-iiba rin ang tubig, at sabi ng Digitalfire, binabago nito kung paano kumikil
 
 ### Pagsala
 
-Ang **sieve** ay mesh na screen sa isang frame. Ang pagtulak ng glaze sa pamamagitan nito gamit ang brush ay nagbabasag ng mga bukol na naiiwan ng paghahalo, at nahuhuli ang mga particle na magiging **specks** kapag napaputok. Kung mas mataas ang **mesh** na numero, mas pino ang screen: ang 80 mesh ay may mga butas na mga 0.18 mm, at ang 100 mesh ay mga 0.15 mm.
+Ang **sieve** ay mesh na screen sa isang frame. Ang pagtulak ng glaze sa pamamagitan nito gamit ang brush ay nagbabasag ng mga bukol na naiiwan ng paghahalo, at nahuhuli ang mga particle na magiging **specks** kapag naluto. Kung mas mataas ang **mesh** na numero, mas pino ang screen: ang 80 mesh ay may mga butas na mga 0.18 mm, at ang 100 mesh ay mga 0.15 mm.
 
 Magkakaiba ang mungkahi ng mga sanggunian tungkol sa mesh. Dalawang beses na sinasala ni Zakin sa 50 o 80 mesh. Gumagamit si Derek Au ng 120 mesh para sa karamihan ng glaze, lalo na ang may cobalt o iron: tatlong beses na pagsala sa 80 mesh ay nag-iwan pa rin ng iron specks sa isang celadon, at isang beses sa 120 mesh ang nakalunas dito. Pinapanatili niya ang 60 hanggang 80 mesh para sa ash glaze at iba pang may magaspang na materyal. Iminumungkahi ng Potterycrafts, sa UK, ang 60 hanggang 80 mesh. Isang ligtas na default:
 
@@ -189,11 +189,11 @@ Label: Mga target ng specific gravity
 | Brushing | {{SG 1.25}} (manipis na malinaw) hanggang {{SG 1.55}} (madilim na detalye)                                                                                           | {{SG 1.71–1.81}}                                      | Sundin ang produkto; gumamit ng CMC gum o brushing medium                |
 | Spraying | Walang figure; sabi ni Hopper, na sumusulat para sa Ceramic Arts Network, na mas manipis nang malaki, na may deflocculant (isang additive na nagpapanipis sa slurry) | {{SG 1.71}}                                           | Walang maaasahang numero; mag-spray lamang sa spray booth                |
 
-Para suriin sa mata ang dipping glaze, sumasawsaw ang AMACO nang 5 segundo at tinitingnan kung may patong na halos kasing kapal ng US dime. Nagpapaputok ang Digitalfire ng mga tile na nilubog nang 5 segundo para suriin ito.
+Para suriin sa mata ang dipping glaze, sumasawsaw ang AMACO nang 5 segundo at tinitingnan kung may patong na halos kasing kapal ng US dime. Nagluluto ang Digitalfire ng mga tile na nilubog nang 5 segundo para suriin ito.
 
 ### Tubig para sa target na SG: aming estimate
 
-Ang talahanayan sa ibaba ay sarili naming kuwenta, hindi galing sa sanggunian. Ipinapalagay nito na ang densidad ng mga particle ng pulbos ay 2.6 g bawat cm³, na isang palagay lamang at hindi sukat. Binabago ng luwad{{en: clay}}, mga soluble na materyal at gelling ang isang totoong glaze, kaya gamitin ito para magsimula, saka sukatin. Bilang pagsusuri, hinuhulaan nito ang {{SG 1.44}} para sa magkapantay na timbang ng pulbos at tubig, malapit sa nasukat ng Digitalfire na {{SG 1.46}}. Ipinapakita rin nito na ang 70 hanggang 80 mL bawat 100 g ay nagsisimula sa itaas ng {{SG 1.50}}, mas makapal kaysa kailangan mo.
+Ang talahanayan sa ibaba ay sarili naming kuwenta, hindi galing sa sanggunian. Ipinapalagay nito na ang density ng mga particle ng pulbos ay 2.6 g bawat cm³, na isang palagay lamang at hindi sukat. Binabago ng luwad{{en: clay}}, mga soluble na materyal at gelling ang isang totoong glaze, kaya gamitin ito para magsimula, saka sukatin. Bilang pagsusuri, hinuhulaan nito ang {{SG 1.44}} para sa magkapantay na timbang ng pulbos at tubig, malapit sa nasukat ng Digitalfire na {{SG 1.46}}. Ipinapakita rin nito na ang 70 hanggang 80 mL bawat 100 g ay nagsisimula sa itaas ng {{SG 1.50}}, mas makapal kaysa kailangan mo.
 
 Table: Tubig para sa target na specific gravity (aming estimate)
 Label: Tubig para sa target na specific gravity
@@ -207,7 +207,7 @@ Label: Tubig para sa target na specific gravity
 
 ### Hanapin ang sarili mong dry SG habang naghahalo
 
-Ang 2.6 sa itaas ay hula lamang. Ang sarili mong bilang ng glaze, ang densidad ng tuyong pulbos nito, ay maaaring kuwentahin mula sa tatlong numerong makukuha mo habang naghahalo. Gamit ito, maaari mong kuwentahin mula sa SG kung gaano karaming pulbos ang nasa anumang balde ng glaze na iyon sa hinaharap, at ang tubig para sa susunod na batch. Ito ay aming kuwenta, hindi galing sa sanggunian:
+Ang 2.6 sa itaas ay hula lamang. Ang bilang ng sarili mong glaze, ang density ng tuyong pulbos nito, ay maaaring kuwentahin mula sa tatlong numerong makukuha mo habang naghahalo. Gamit ito, maaari mong kuwentahin mula sa SG kung gaano karaming pulbos ang nasa anumang balde ng glaze na iyon sa hinaharap, at ang tubig para sa susunod na batch. Ito ay aming kuwenta, hindi galing sa sanggunian:
 
 1. Isulat ang timbang ng tuyong pulbos sa batch: ang kabuuan ng recipe.
 2. Timbangin ang walang lamang balde bago ka magsimula, o isulat ang timbang nito sa balde.
@@ -248,7 +248,7 @@ Maaaring magmukhang iba nang husto ang glaze sa ibang luwad{{en: clay}} o sa iba
 - isang pagbabago sa bawat pagkakataon
 - isang dip at isang double dip, para makita ang manipis at makapal na glaze
 - bawat tile ay nasa iisang load ng hurno
-- markahan ang bawat tile bago ipaputok, gamit ang stamp, ukit o underglaze pencil. Magkakamukha ang mga napaputok na tile, at ang markang ginawa bago ang pagpapaputok{{en: firing}} ay nananatili sa hurno, kaya laging masasabi kung aling recipe ang bawat tile.
+- markahan ang bawat tile bago lutuin, gamit ang stamp, ukit o underglaze pencil. Magkakamukha ang mga nilutong tile, at ang markang ginawa bago ang pagluluto{{en: firing}} ay nananatili sa hurno, kaya laging masasabi kung aling recipe ang bawat tile.
 
 Iminumungkahi naming nakatayo nang tuwid ang mga tile, dahil ang flat na tile ay nagtatago kung gaano kalayo ang itinatakbo ng glaze, na may textured na banda para makita kung paano nahahati ang glaze sa mga gilid, at may hubad na foot (walang glaze sa ilalim). Ilagay ang bawat isa sa maliit na plato o piraso ng bisque, o sa kiln-washed na shelf, para masalo ang mga tulo. Maglagay ng **witness cone**, maliit na ceramic cone na yumuyuko kapag nakatanggap na ng sapat na init, malapit sa mga tile para ipakita kung ano ang natanggap ng mga ito; ipinaliliwanag ng [Pagpapaputok sa pangunahing hurno](/guides/firing) ang mga cone. Bigyan ang bawat tile ng maikling code, at isulat ito katabi ng recipe sa mga tala mo. Si Willers, na sumusulat para sa Ceramic Arts Network, ay gumagamit ng numero at letra, at isinusulat mismo ang sistema sa unahan ng notebook.
 
@@ -281,7 +281,7 @@ Kailangan ng pamamaraang ito ng maingat na kuwenta, mahusay na nahalong dulo na 
 
 ## Pag-iingat ng tala {#records}
 
-Inilalagay ni Willers nang maayos ang layunin: “sapat na impormasyon para maulit, o maiwasan, ang mga resultang natuklasan mo”. Isulat kung ano ang plano mong subukan bago ka magsimula, at ang mga resulta kapag nailabas na sa hurno{{en: kiln}}. Dinaragdagan ng Potclays ang paraan ng paglalagay, kapal, clay body at buong pagpapaputok{{en: firing}}, kasama ang mga ramp, hold at cooling. Ang **ramp** ay bilis ng pag-init o paglamig, gaya ng {{60 °C; 108 °F}} bawat oras, at ang **hold** ay nagpapanatili sa hurno sa iisang temperatura sa takdang oras. Itala ang lot number, ang tubig na ginamit mo, at anumang pamalit: ang pagpapalit ng feldspar ng Clay Art Center ay nangangahulugang pag-aayos ng humigit-kumulang kalahati ng glaze nito.
+Inilalagay ni Willers nang maayos ang layunin: “sapat na impormasyon para maulit, o maiwasan, ang mga resultang natuklasan mo”. Isulat kung ano ang plano mong subukan bago ka magsimula, at ang mga resulta kapag nailabas na sa hurno{{en: kiln}}. Dinaragdagan ng Potclays ang paraan ng paglalagay, kapal, clay body at buong pagluluto{{en: firing}}, kasama ang mga ramp, hold at cooling. Ang **ramp** ay bilis ng pag-init o paglamig, gaya ng {{60 °C; 108 °F}} bawat oras, at ang **hold** ay nagpapanatili sa hurno sa iisang temperatura sa takdang oras. Itala ang lot number, ang tubig na ginamit mo, at anumang pamalit: ang pagpapalit ng feldspar ng Clay Art Center ay nangangahulugang pag-aayos ng humigit-kumulang kalahati ng glaze nito.
 
 Table: Ano ang itatala para sa bawat batch ng glaze (aming template)
 Label: Template ng tala
@@ -295,7 +295,7 @@ Label: Template ng tala
 | Result      | Surface at kulay; anumang running, crazing o pinholes; mga larawan ng harap, likod at gilid; ang tile code                                                                                                                                                       |
 
 > [!NOTE]
-> Sa Glazecalc, ang naka-save na [recipe](/recipe) ay naglalaman ng mismong recipe. Itinatala ng [firing logs](/firing) ang bawat pagpapaputok: ang hurno, petsa, oras, temperatura, cone at mga tala. Ang [Notes](/notes) ang naglalaman ng lahat ng iba pa, gaya ng batch record sa itaas at kung ano ang ipinakita ng bawat tile.
+> Sa Glazecalc, ang naka-save na [recipe](/recipe) ay naglalaman ng mismong recipe. Itinatala ng [firing logs](/firing) ang bawat pagluluto: ang hurno, petsa, oras, temperatura, cone at mga tala. Ang [Notes](/notes) ang naglalaman ng lahat ng iba pa, gaya ng batch record sa itaas at kung ano ang ipinakita ng bawat tile.
 
 ## Mga sanggunian {#sources}
 

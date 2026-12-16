@@ -30,9 +30,9 @@
   "loi-molecular-weight": "LOI na {material} ({loi}%) bai dace da nauyin molecule ɗinsa ba, wanda ke ba da {implied}%; an yi amfani da LOI.",
   "molecular-weight-low": "Nauyin molecule na {material} ({molecularWeight}) ya yi ƙasa da nauyin oxide ɗinsa bayan gasa ({firedWeight}), don haka ba ya ba da LOI: duba formula da nauyin molecule.",
   "body-expansion-quartz": "Faɗaɗawar ({expansion} × 10⁻⁶/°C) tana ƙidaya kowane oxide a matsayin gilashi. Yumɓu yana riƙe wani ɓangare na silica ɗinsa a matsayin quartz, kuma yana iya samar da cristobalite, waɗanda ke faɗaɗa fiye da haka, don haka faɗaɗawarsa ta gaske ta fi haka: ku kwatanta yumɓu da shi, amma ku gwada dacewar glaze.",
-  "body-unclassified-materials": "Kayan da ba a rarraba su ba ({materials}) ana ƙidaya su a matsayin marasa laushin aiki har sai an ba su rukunin kaya.",
+  "body-unclassified-materials": "Kayan da ba a rarraba su ba ({materials}) ana ƙidaya su a matsayin marasa taushi har sai an ba su rukunin kaya.",
   "body-porcelain-low-silica": "Porcelain masu ƙasa da kusan {min}% na ƙarin silica ({silica}%) suna yawan haifar da crazing ga glaze; ku gwada dacewar glaze.",
   "body-drying-shrinkage-high": "Raguwa yayin bushewa ({shrinkage}%) ya wuce {max}%, inda haɗarin tsagewa da karkacewa ke ƙaruwa.",
-  "body-casting-plastic-range": "Kason yumɓu mai laushin aiki ({plastic}%) yana wajen iyakar {low}–{high}% da aka saba ga casting slip.",
-  "body-casting-bentonite-high": "Mai ƙara laushi mai kumburi ({plasticizer}%) ya wuce {max}%, wanda zai iya sa casting slip ya zama thixotropic kuma mai jinkirin tsiyayewa."
+  "body-casting-plastic-range": "Kason yumɓu mai taushi ({plastic}%) yana wajen iyakar {low}–{high}% da aka saba ga casting slip.",
+  "body-casting-bentonite-high": "Mai ƙara taushi mai kumburi ({plasticizer}%) ya wuce {max}%, wanda zai iya sa casting slip ya zama thixotropic kuma mai jinkirin tsiyayewa."
 }

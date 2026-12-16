@@ -33,6 +33,6 @@
   "body-unclassified-materials": "শ্ৰেণীভুক্ত নোহোৱা materials ({materials}) ক এটা material class নিদিয়ালৈকে non-plastic হিচাপে গণনা কৰা হয়।",
   "body-porcelain-low-silica": "প্ৰায় {min}% তকৈ কম যোগ কৰা silica ({silica}%) থকা porcelain ত glaze ত craze হোৱাৰ প্ৰৱণতা থাকে; glaze fit পৰীক্ষা কৰক।",
   "body-drying-shrinkage-high": "শুকুৱাৰ সংকোচন ({shrinkage}%) {max}% তকৈ বেছি, য’ত ফাট মেলা আৰু বেঁকা হোৱাৰ আশংকা বাঢ়ে।",
-  "body-casting-plastic-range": "Plastic clay ৰ অংশ ({plastic}%) সাধাৰণ {low}–{high}% casting-slip পৰিসৰৰ বাহিৰত আছে।",
+  "body-casting-plastic-range": "Plastic clay ৰ অংশ ({plastic}%) সাধাৰণ {low}–{high}% casting slip পৰিসৰৰ বাহিৰত আছে।",
   "body-casting-bentonite-high": "ফুলা plasticizer ({plasticizer}%) {max}% তকৈ বেছি হৈছে, যিয়ে casting slip ক thixotropic আৰু নিগৰি ওলোৱাত লেহেমীয়া কৰিব পাৰে।"
 }

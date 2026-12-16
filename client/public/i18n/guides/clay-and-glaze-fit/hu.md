@@ -23,7 +23,7 @@ Figyeljen a gyakori csapdára: ha egy 10 cm-es célmérethez 12%-ot ad hozzá, 1
 
 ### Saját zsugorodási próbarúd (SHAB) mérése
 
-A gyártó teljes zsugorodási száma meghatározott víztartalmat, formázási módot és gúlát feltételez. A korongozás a forgás irányában megnyújtja az agyagszemcséket; a sajtolt vagy öntött tárgyak eltérően zsugorodhatnak magasságban és szélességben. Saját műhelybeli zsugorodás mérése:
+A gyártó teljes zsugorodási száma meghatározott víztartalmat, formázási módot és gúlát feltételez. A korongozás a forgás irányában megnyújtja az agyagszemcséket; az extrudált vagy öntött tárgyak eltérően zsugorodhatnak magasságban és szélességben. Saját műhelybeli zsugorodás mérése:
 
 1. Nyújtson egyenletes próbarudat, és üssön bele két éles jelölést pontosan **100 mm**-re egymástól, amíg az agyag bőrkemény vagy képlékeny.
 2. Mérje meg a jelölések távolságát csontszáraz állapotban (`száradási zsugorodás = (nyers - száraz) / nyers * 100`).
@@ -75,7 +75,7 @@ Európában és Ázsia egyes részein az agyagadatlapok gyakran közölnek **WAK
 
 1. **Forrásban lévő víz – jeges víz (BWIW) hősokk-próba:** Merítsen egy mázas próbadarabot forrásban lévő vízbe 5–10 percre, majd azonnal dobja jeges vízbe. Ismételje meg több ciklusban, és dörzsöljön tintát vagy erős teát a felületre a hajszálrepedések feltárásához.
 2. **Jeges víz – forrásban lévő víz (IWCT) / autokláv-próba:** Váltogasson hideg és forró ciklusokat (vagy gőznyomást), hogy hamarabb előhozza a késleltetett hajszálrepedést.
-3. **Tapasztalati összehasonlítás saját agyagon:** Miután 3–4 mázat tesztelt egy adott agyagmasszán a saját gúláján, a Glazecalc minden új máz számított hőtágulását összeveti az Ön ugyanazon az agyagon **bevált**, **hajszálrepedezett** és **lepattogzott** referenciamázaival – miközben külön jelzi a matt, magas bórtartalmú és lítiumtartalmú mázakat, amelyeknél a számított COE kevésbé megbízható.
+3. **Tapasztalati összehasonlítás saját agyagon:** Miután 3–4 mázat tesztelt egy adott agyagmasszán a saját gúláján, a Glazecalc minden új máz számított hőtágulását összeveti az Ön ugyanazon az agyagon **megfelelt**, **hajszálrepedezett** és **lepattogzott** referenciamázaival – miközben külön jelzi a matt, magas bórtartalmú és lítiumtartalmú mázakat, amelyeknél a számított COE kevésbé megbízható.
 
 ## Sötét vas- és mangántartalmú agyagok {#dark-clays}
 

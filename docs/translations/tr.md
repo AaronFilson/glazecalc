@@ -788,7 +788,7 @@ Terms for the round 14 English (the Stull chart, dry SG, the famous glazes and t
 
 | English                                         | Turkish              | Notes                                                                                                     |
 | ----------------------------------------------- | -------------------- | --------------------------------------------------------------------------------------------------------- |
-| Stull chart                                     | Stull diyagramı      | **show English**. No source. Regions: erimemiş, mat, yarı mat, parlak, az pişmiş, sır çatlağı.            |
+| Stull chart                                     | Stull diyagramı      | **show English**. No source. Regions: erimemiş, mat, yarı mat, parlak, az pişmiş, çatlamış.               |
 | dry SG (of a glaze's powder)                    | kuru özgül ağırlık   | No source. Built from “özgül ağırlık” (2.6).                                                              |
 | cristobalite inversion                          | kristobalit dönüşümü | Beside “kuvars dönüşümü”. Usage.                                                                          |
 | colemanite                                      | kolemanit            | Eti Maden's Turkish product name (“öğütülmüş kolemanit”); the specification's own figures kept.           |
@@ -853,3 +853,27 @@ Added for Turkish:
 - **Shops**: Pega Seramik, Tecnodieci Shopping, Seramiksir; and product names as on the bag (Opak Beyaz Seramik Frit
   1040-1060 C, Flux/TD-500), never "corrected" to this page's spelling.
 - **Every Japanese word the English already quotes** (有恒商事, 京都ゼーゲル, 立つゼーゲル, 大型コーン, 焼度測定): copy it exactly.
+
+## Clay labels (2026-12)
+
+| English                              | Turkish                                      | Note                                                                                                                                                              |
+| ------------------------------------ | -------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| water of plasticity                  | plastisite suyu                              | As `clay.materialSheet.waterOfPlasticity`. Usage.                                                                                                                 |
+| particle size                        | tane boyutu                                  | As the materials' notes. Usage.                                                                                                                                   |
+| dry strength                         | kuru mukavemet                               | As the materials' notes ("yaş/kuru mukavemet"). Usage.                                                                                                            |
+| density of the solids                | katıların yoğunluğu                          | In g/cm³, not özgül ağırlık. No source.                                                                                                                           |
+| red earthenware, white earthenware   | kırmızı toprak seramik; beyaz toprak seramik | Body classes; "Terra cotta or red earthenware" → “Pişmiş toprak veya kırmızı toprak seramik” (Pitfalls; the clay guide's table now follows it). **Native check**. |
+| flameware                            | ateşe dayanıklı kap                          | Body class, as the kyanite note in `records/tr.json`. Not “refrakter”. **Native check**.                                                                          |
+| sculpture                            | heykel                                       | Body class "Sculpture or raku" → “Heykel veya raku”; forming method “Heykel”.                                                                                     |
+| paper clay                           | kâğıt kili                                   | Usage. **Native check**.                                                                                                                                          |
+| throwing, handbuilding               | tornada çekme; elle şekillendirme            | Forming methods; throwing as the clay guide.                                                                                                                      |
+| slip casting, pressing               | kalıba döküm; kalıba basma                   | Forming methods. Usage.                                                                                                                                           |
+| jiggering, jollying                  | jigger veya jolly ile şekillendirme          | No source. **Native check**.                                                                                                                                      |
+| extruding                            | ekstrüzyon                                   | As the clay guide and the materials' notes.                                                                                                                       |
+| terra sigillata                      | terra sigillata                              | Latin name.                                                                                                                                                       |
+| plasticizer                          | plastikleştirici                             | As the chemistry warnings and the materials' notes.                                                                                                               |
+| grog, molochite                      | şamot; molokit                               | Grog as `clay.fields.grog`. Usage.                                                                                                                                |
+| kyanite, pyrophyllite                | kiyanit; pirofillit                          | As the materials' notes.                                                                                                                                          |
+| pressure cooker, autoclave           | düdüklü tencere; otoklav                     | Glaze-fit tests; autoclave as the clay guide.                                                                                                                     |
+| glaze-body bend test (GBBT)          | sır-bünye eğilme testi (GBBT)                | GBBT, IWCT and BWIW keep their names; "300 °F to ice water" → “300 °F sıcaklıktan buzlu suya”. No source.                                                         |
+| fit result: passed, crazed, shivered | başarılı; çatlamış; kavlamış                 | Options “Başarılı”, “Çatlamış”, “Kavlamış”, as the clay guide's “başarılı, çatlamış ve kavlamış”.                                                                 |

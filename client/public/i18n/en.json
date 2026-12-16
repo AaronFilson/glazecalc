@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Open and adjust in calculator"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "cone {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "cone {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} to {high}"
+    }
   }
 }

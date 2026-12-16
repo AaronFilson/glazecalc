@@ -157,7 +157,7 @@
 | flux balance                                 | тавозуни флюсҳо                                   | **No source**. **Native check**.                                                     |
 | oxide analysis (analysis, chemical analysis) | таҳлили оксидӣ (таҳлили кимиёӣ)                   | Фоизи вазнӣ.                                                                         |
 | formula (raw formula, fired)                 | формула (формулаи хом, формулаи пухта)            | **No source**. **Native check**.                                                     |
-| loss on ignition (LOI)                       | талафот ҳангоми сӯзонидан (ППП / LOI)             | **show English**. **No source**. **Native check**.                                   |
+| loss on ignition (LOI)                       | талафот ҳангоми сӯзонидан (LOI)                   | **show English**. **No source**. **Native check**.                                   |
 | mole                                         | мол                                               | Воҳиди СИ.                                                                           |
 | molecular weight                             | вазни молекулавӣ                                  | Истилоҳи стандартии кимиёӣ.                                                          |
 | equivalent weight, fired weight              | вазни эквивалентӣ; вазни баъди пухт               | **No source**. **Native check**.                                                     |
@@ -222,31 +222,33 @@
 
 ### 2.3 Гил, маснуот ва марҳилаҳои пухт
 
-| English                         | Тоҷикӣ                                               | Эзоҳ                                               |
-| ------------------------------- | ---------------------------------------------------- | -------------------------------------------------- |
-| clay body (body)                | массаи гилӣ (таркиби гил)                            | **show English**. **Native check**.                |
-| ware (pot, piece)               | маснуоти сафолӣ (зарф, маснуот)                      |                                                    |
-| functional ware                 | зарфҳои рӯзгор (зарфҳои хӯрокворӣ)                   | **No source**. **Native check**.                   |
-| hollowware, flatware            | зарфҳои чуқур; зарфҳои ҳамвор                        | **No source**. **Native check**.                   |
-| earthenware                     | сафоли пастҳарорат (earthenware)                     | **show English**. **No source**. **Native check**. |
-| stoneware                       | сангвор (массаи баландҳарорат, stoneware)            | **show English**. **No source**. **Native check**. |
-| porcelain                       | чинӣ (фарфор)                                        | Истилоҳи маъмули тоҷикӣ.                           |
-| vitreous, vitrification         | шишамонанд; шишашавӣ (пухташавии пурра)              | **No source**. **Native check**.                   |
-| porous, porosity                | ковок; ковокӣ                                        | Истилоҳи техникӣ.                                  |
-| mature, maturity                | пухтагии комил (тайёрӣ)                              | **No source**. **Native check**.                   |
-| plastic, plasticity             | чандир; чандирӣ (пластикӣ)                           |                                                    |
-| greenware                       | маснуоти хом (нопухта)                               | **show English**. **No source**. **Native check**. |
-| leather-hard                    | нимхушк (чарммонанд)                                 | **No source**. **Native check**.                   |
-| bone dry                        | комилан хушк                                         | **No source**.                                     |
-| bisque (UK: biscuit)            | пухти якум (бисквит)                                 | **show English**. **Native check**.                |
-| glaze firing (UK: glost firing) | пухти сир                                            | **show English**.                                  |
-| once-firing (single firing)     | пухти яккарата                                       | **show English**. **No source**. **Native check**. |
-| slip                            | шӯрбаи гил (шликер)                                  | **Native check**.                                  |
-| engobe                          | ангоб                                                | Истилоҳи кулолӣ.                                   |
-| underglaze                      | ранги зери сир                                       | **No source**. **Native check**.                   |
-| foot                            | таг (пояи зарф)                                      |                                                    |
-| low fire, mid fire, high fire   | пухти ҳарорати паст; ҳарорати миёна; ҳарорати баланд | **No source**.                                     |
-| raku                            | раку                                                 | Калимаи ҷопонӣ.                                    |
+| English                         | Тоҷикӣ                                               | Эзоҳ                                                                                                                                                        |
+| ------------------------------- | ---------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| clay body (body)                | массаи гилӣ (таркиби гил)                            | **show English**. **Native check**.                                                                                                                         |
+| ware (pot, piece)               | маснуоти сафолӣ (зарф, маснуот)                      |                                                                                                                                                             |
+| functional ware                 | зарфҳои рӯзгор (зарфҳои хӯрокворӣ)                   | **No source**. **Native check**.                                                                                                                            |
+| hollowware, flatware            | зарфҳои чуқур; зарфҳои ҳамвор                        | **No source**. **Native check**.                                                                                                                            |
+| earthenware                     | сафоли пастҳарорат (earthenware)                     | **show English**. **No source**. **Native check**.                                                                                                          |
+| stoneware                       | сангвор (массаи баландҳарорат, stoneware)            | **show English**. **No source**. **Native check**.                                                                                                          |
+| porcelain                       | чинӣ (фарфор)                                        | Истилоҳи маъмули тоҷикӣ.                                                                                                                                    |
+| fire clay (fireclay)            | гили оташбардор                                      | From _refractory_ (2.2). Not _шамот_ (grog). **Native check**.                                                                                              |
+| flameware                       | зарфҳои оташтобовар                                  | Ware for cooking over a flame. Not _оташбардор_ (refractory). **No source**. **Native check**.                                                              |
+| vitreous, vitrification         | шишамонанд; шишашавӣ (пухташавии пурра)              | **No source**. **Native check**.                                                                                                                            |
+| porous, porosity                | ковок; ковокӣ                                        | Истилоҳи техникӣ.                                                                                                                                           |
+| mature, maturity                | пухтагии комил (тайёрӣ)                              | **No source**. **Native check**.                                                                                                                            |
+| plastic, plasticity             | чандир; чандирӣ (пластикӣ)                           |                                                                                                                                                             |
+| greenware                       | маснуоти хом (нопухта)                               | **show English**. **No source**. **Native check**.                                                                                                          |
+| leather-hard                    | нимхушк (чарммонанд)                                 | **No source**. **Native check**.                                                                                                                            |
+| bone dry                        | комилан хушк                                         | **No source**.                                                                                                                                              |
+| bisque (UK: biscuit)            | пухти якум (бисквит)                                 | **show English**. **Native check**.                                                                                                                         |
+| glaze firing (UK: glost firing) | пухти сир                                            | **show English**.                                                                                                                                           |
+| once-firing (single firing)     | пухти яккарата                                       | **show English**. **No source**. **Native check**.                                                                                                          |
+| slip                            | шликер (шӯрбаи гил)                                  | One word in the files: _шликер_, as casting slip _шликери рехтагарӣ_; the Slip label keeps «Шӯрбаи гил (шликер)». Never _ангоб_ (engobe). **Native check**. |
+| engobe                          | ангоб                                                | Истилоҳи кулолӣ.                                                                                                                                            |
+| underglaze                      | ранги зери сир                                       | **No source**. **Native check**.                                                                                                                            |
+| foot                            | таг (пояи зарф)                                      |                                                                                                                                                             |
+| low fire, mid fire, high fire   | пухти ҳарорати паст; ҳарорати миёна; ҳарорати баланд | **No source**.                                                                                                                                              |
+| raku                            | раку                                                 | Калимаи ҷопонӣ.                                                                                                                                             |
 
 ### 2.4 Кӯраҳо, конусҳо ва пухт
 
@@ -491,3 +493,34 @@
 - **Номҳои тиҷоратии мавод:** фриттаҳои Ferro ва Vibrantz (3110, 3124, 3134, 3195, 3249), фриттаҳои Fusion (F-19 ва дигарон), Potterycrafts P3124 ва P3195, шпати Custer (Custer Spar), G-200, G-200 EU, G-200 HP, Mahavir, Minspar 200, Kona F-4, Norflux, FFF, Gerstley Borate, Gillespie Borate, Laguna Borate, Portabor, EPK, Grolleg, Eckalite, Eckaglas, TWVA, HVAR, Zircopax, Superpax, Excelopax, Ultrox, Zircosil, Darvan, Volclay, Bentone, Vansil, NYAD, Alberta Slip, Albany slip, Bayferrox, рангҳои Mason, AMACO.
 - **Сарчашмаҳо, муассисаҳо ва таъминкунандагон:** Glazy, Digitalfire, Ceramic Arts Network, Ceramics Monthly, HSE, OSHA, NIOSH, IARC, ECHA, FDA, CDC, EPA, NHS, COSHH, NEPSI, Safe Work Australia, WorkSafe New Zealand; Laguna, Potclays, Potterycrafts, Valentine Clays, Sibelco, Imerys, Walker Ceramics; хадамоти заҳролудшавӣ дар `safety/en.json`.
 - **Ҷойгузинҳо ва тегҳо:** `{name}`, `{count}`, `{region}` ва дигарон, инчунин `<b>`, `<settings>` ва тегҳои дигар.
+
+## Clay labels (2026-12)
+
+| English                                 | Тоҷикӣ                                                    | Note                                                                                                                                                       |
+| --------------------------------------- | --------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| fired at cone (data-sheet heading)      | пухта дар конуси                                          | Heading before the sheet's cone, as the clay file's «Дар конуси». Not _конуси корӣ_ (the firing cone, 2.4).                                                |
+| water of plasticity                     | оби чандирӣ                                               | As the clay file's material sheet.                                                                                                                         |
+| finer than 1 µm, particle size          | маҳинтар аз 1 µm; андозаи зарраҳо                         | As the records («маҳинтар аз 2 микрон», «андозаи зарраҳо»).                                                                                                |
+| dry strength                            | мустаҳкамии хушк                                          | As the records. **No source**.                                                                                                                             |
+| density of the solids                   | зичии моддаҳои сахт                                       | In g/cm³, so _зичӣ_, not _вазни хос_. Records: «37,6% моддаи сахт».                                                                                        |
+| terra cotta, red earthenware            | терракота; сафоли пастҳарорати сурх                       | Body class "Terra cotta or red earthenware" → «Терракота ё сафоли пастҳарорати сурх». The clay guide's table: «Терракота (сафоли сурх)».                   |
+| white earthenware                       | сафоли пастҳарорати сафед                                 | As the clay guide's table.                                                                                                                                 |
+| flameware                               | зарфҳои оташтобовар                                       | Ware for cooking over a flame. Not _оташбардор_ (refractory); the records' kyanite note writes «оташтобовар». **No source**. **Native check**.             |
+| sculpture                               | ҳайкалтарошӣ                                              | Body class "Sculpture or raku" and forming method. As the records.                                                                                         |
+| paper clay                              | гили коғаздор                                             | **No source**. **Native check**.                                                                                                                           |
+| throwing                                | кор дар чархи кулолӣ                                      | As the clay guide.                                                                                                                                         |
+| handbuilding, pressing                  | сохтан бо даст; пахш кардан дар қолаб                     | Forming methods. **No source**.                                                                                                                            |
+| slip casting, casting slip              | рехтани шликер ба қолаб; шликери рехтагарӣ                | As the clay file and the clay guide write casting slip; slip is _шликер_ in the files (2.3).                                                               |
+| jiggering or jollying                   | шаклдиҳӣ бо шаблон дар қолаби гардон                      | One phrase for both (outside and inside profile). **No source**. **Native check**.                                                                         |
+| extruding                               | экструзия                                                 | As the clay guide and the records.                                                                                                                         |
+| terra sigillata                         | терра сигиллата                                           | **No source**.                                                                                                                                             |
+| fire clay                               | гили оташбардор                                           | Material class, from _refractory_ (2.2), as the records' Missouri fireclay. Not _шамот_, which is grog (the clay file's «Шамот / бофт»). **Native check**. |
+| stoneware clay, earthenware or red clay | гили сангвор; гили сафоли пастҳарорат ё гили сурх         | Material classes.                                                                                                                                          |
+| plasticizer                             | пластификатор                                             | As the records and the chemistry warnings.                                                                                                                 |
+| grog, molochite                         | шамот; молохит                                            | _шамот_ as the clay file. Molochite: Russian _молохит_. **No source**.                                                                                     |
+| kyanite, pyrophyllite                   | кианит; пирофиллит                                        | As the records.                                                                                                                                            |
+| IWCT, BWIW (glaze-fit tests)            | аз 300 °F ба оби ях (IWCT); аз оби ҷӯш ба оби ях (BWIW)   | The tests keep their names. BWIW as the clay guide.                                                                                                        |
+| pressure cooker, autoclave              | деги фишорӣ; автоклав                                     | A kitchen pressure cooker. **No source**. **Native check**.                                                                                                |
+| glaze-body bend test (GBBT)             | озмоиши хамшавии сиру масса (GBBT)                        | _хамшавӣ_ as «рӯи хамшавӣ» (2.10). **No source**.                                                                                                          |
+| fit result: passed, crazed, shivered    | Аз озмоиш гузашт; Тӯри тарқишҳо дод; Лабҳояш канда шуданд | Options under «Натиҷаи мутобиқат», in the past tense, as the clay file's fit notes («тӯри тарқишҳо дод», «лабҳояш канда шуданд»).                          |
+| g per 100 g dry, % of the wet clay      | g барои 100 g гили хушк; % аз гили тар                    | Water basis options, as the clay file's «Об барои 100 g гили хушк (g)».                                                                                    |

@@ -725,7 +725,7 @@
       "semi-matte": "חצי־מט",
       "bright": "מבריק",
       "underfired": "שרוף בחסר",
-      "crazed": "סדוק (קרייזינג)"
+      "crazed": "עם סדקי גלזורה (קרייזינג)"
     },
     "at": "גלזורה זו, SiO₂ {silica} ו־Al₂O₃ {alumina} (יחס {ratio}), נמצאת באזור {region}.",
     "inCrazed": "היא נמצאת באזור שבו הגלזורות של Stull פיתחו סדקי גלזורה (קרייזינג).",
@@ -1069,15 +1069,6 @@
     "temperatureProblem": "הזינו טמפרטורה בין {min} אל {max}.",
     "rateProblem": "הזינו את קצב החימום כמספר שלם של מעלות לשעה.",
     "holdProblem": "הזינו את ההשהיה בדקות שלמות, עד יממה.",
-    "one": {
-      "orton": "קונוס {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "קונוס {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} עד {high}"
-    },
     "testedAt": "נבדק עבור {cones}",
     "testedOne": "שרפתי ניסיון של מתכון זה במידת השריפה {cone}",
     "statedUntested": "צוין {cone}; לא סומן כנבדק",

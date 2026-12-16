@@ -161,6 +161,7 @@ Grand
 greannaitheoir
 Greannaitheoirí
 grês
+Grog
 Guan
 haft
 Hala
@@ -186,6 +187,8 @@ ionanáiltear
 ísealfhorbartha
 Jahan
 jéad
+jigger
+jolly
 json
 Kádar
 Kani

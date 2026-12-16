@@ -1069,15 +1069,6 @@
     "temperatureProblem": "{min} ਤੋਂ {max} ਤੱਕ ਦਾ ਤਾਪ ਦਿਓ.",
     "rateProblem": "ਦਰ ਪ੍ਰਤੀ ਘੰਟਾ ਡਿਗਰੀਆਂ ਦੇ ਪੂਰੇ ਅੰਕ ਵਜੋਂ ਦਿਓ.",
     "holdProblem": "ਹੋਲਡ ਪੂਰੇ ਮਿੰਟਾਂ ਵਿੱਚ ਦਿਓ, ਵੱਧ ਤੋਂ ਵੱਧ ਇੱਕ ਦਿਨ.",
-    "one": {
-      "orton": "ਕੋਨ {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "ਕੋਨ {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} ਤੋਂ {high}"
-    },
     "testedAt": "{cones} ਉੱਤੇ ਟੈਸਟ ਕੀਤਾ",
     "testedOne": "ਮੈਂ ਇਸ ਨੂੰ {cone} ਉੱਤੇ ਪਕਾ ਕੇ ਟੈਸਟ ਕੀਤਾ ਹੈ",
     "statedUntested": "ਦੱਸਿਆ ਗਿਆ {cone}; ਟੈਸਟ ਕੀਤੇ ਦਾ ਨਿਸ਼ਾਨ ਨਹੀਂ",

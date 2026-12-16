@@ -221,7 +221,7 @@ A kiln's or controller's own manual is **دفترچه رهنمای کوره** (o
 | Cornish stone (Cornwall stone, china stone)       | سنگ کورنیش (Cornish stone)                            |                                                       |
 | kaolin (UK: china clay)                           | کائولن (خاک چینی)                                     | **show English**.                                     |
 | calcined                                          | کلسینه‌شده                                            |                                                       |
-| ball clay                                         | بال کلی (رس توپی)                                     | **show English**.                                     |
+| ball clay                                         | بال کلی (رس شکل‌پذیر)                                 | **show English**. Not «رس توپی» (false friend).       |
 | bentonite                                         | بنتونیت                                               |                                                       |
 | slip clay                                         | رس دوغابی گدازنده (slip clay)                         |                                                       |
 | whiting                                           | کربنات کلسیم (وایتینگ)                                | **show English**.                                     |
@@ -514,3 +514,34 @@ From [terms.md](terms.md), unchanged:
 - **Materials by trade name:** Ferro and Vibrantz frits (3110, 3124, 3134, 3195, 3249), Fusion frits (F-19 and others), Potterycrafts P3124 and P3195, Custer feldspar (Custer Spar), G-200, G-200 EU, G-200 HP, Mahavir, Minspar 200, Kona F-4, Norflux, FFF, Gerstley Borate, Gillespie Borate, Laguna Borate, Portabor, EPK, Grolleg, Eckalite, Eckaglas, TWVA, HVAR, Zircopax, Superpax, Excelopax, Ultrox, Zircosil, Darvan, Volclay, Bentone, Vansil, NYAD, Alberta Slip, Albany slip, Bayferrox, Mason stains, AMACO.
 - **Sources, agencies and suppliers:** Glazy, Digitalfire, Ceramic Arts Network, Ceramics Monthly, HSE, OSHA, NIOSH, IARC, ECHA, FDA, CDC, EPA, NHS, COSHH, NEPSI, Safe Work Australia, WorkSafe New Zealand; Laguna, Potclays, Potterycrafts, Valentine Clays, Sibelco, Imerys, Walker Ceramics; poison services in `safety/en.json`.
 - **Placeholders and tags:** `{name}`, `{count}`, `{region}` and the rest, and `<b>`, `<settings>` and other tags.
+
+## Clay labels (2026-12)
+
+| English                                    | Dari                             | Note                                            |
+| ------------------------------------------ | -------------------------------- | ----------------------------------------------- |
+| fired at cone (data sheet)                 | پخته‌شده در مخروط                | Not مخروط پخت (the firing cone of a cone pack). |
+| water of plasticity                        | آب شکل‌پذیری                     | As the clay file already writes it.             |
+| finer than 1 µm                            | ریزتر از 1 µm                    | Particle-size heading.                          |
+| particle size                              | اندازه ذرات                      | As the root file's meta text.                   |
+| dry strength                               | استحکام خشک                      | As the records.                                 |
+| density of the solids                      | چگالی جامدات                     | In g/cm³; not وزن مخصوص (SG).                   |
+| terra cotta, red earthenware               | تراکوتا؛ سفال سرخ                | As the clay guide: تراکوتا (سفال سرخ).          |
+| white earthenware                          | سفال کم‌حرارت سفید               | As the clay guide.                              |
+| flameware                                  | ظروف مقاوم در برابر شعله         | As the records. Native check.                   |
+| paper clay                                 | رس کاغذی                         | Native check.                                   |
+| throwing                                   | چرخ‌کاری                         | As the clay file and guide.                     |
+| handbuilding                               | شکل‌دهی دستی                     | Native check.                                   |
+| slip casting                               | ریخته‌گری دوغابی                 | Casting slip is دوغاب ریخته‌گری.                |
+| pressing                                   | پرس‌کاری                         | Native check.                                   |
+| jiggering, jollying                        | شکل‌دهی با جیگر؛ شکل‌دهی با جولی | Native check.                                   |
+| extruding (extrusion)                      | اکستروژن                         | As the records; the guide writes اکسترودشده.    |
+| sculpture                                  | مجسمه‌سازی                       | As the records.                                 |
+| terra sigillata                            | ترا سیگیلاتا                     | Native check.                                   |
+| fire clay                                  | رس نسوز                          | Records: رس نسوز (فایرکلی).                     |
+| stoneware clay, earthenware clay, red clay | رس استون‌ور؛ رس سفالی؛ رس سرخ    | Native check.                                   |
+| plasticizer                                | شکل‌پذیرکننده                    | Not نرم‌کننده. As chemistry and the records.    |
+| grog, molochite                            | شاموت؛ مولوکیت                   | The clay file writes شاموت (گراگ).              |
+| kyanite, pyrophyllite                      | کیانیت؛ پیروفیلیت                | As the records.                                 |
+| pressure cooker, autoclave                 | دیگ بخار (زودپز)؛ اتوکلاو        | The clay guide writes اتوکلاو. Native check.    |
+| glaze-body bend test (GBBT)                | آزمایش خمش لعاب و بدنه (GBBT)    | Keep GBBT. Native check.                        |
+| passed, crazed, shivered (fit results)     | موفق؛ ترک‌خورده؛ لب‌پریده        | As the clay guide's benchmarks.                 |

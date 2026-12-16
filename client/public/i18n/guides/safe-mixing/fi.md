@@ -122,7 +122,7 @@ Lattioille, työpöydille ja vaatteisiin laskeutunut pöly nousee takaisin ilmaa
 ### Vaatteet, ruoka ja kädet
 
 - **Käytä pelkästään pajassa käytettäviä vaatteita**, jotka on tehty tiiviisti kudotusta kankaasta, johon pöly ei tartu, ja pese ne usein (Utahin yliopisto ehdottaa kerran viikossa) erillään muusta pyykistä. HSE huomauttaa, että pölyiset vaatteet altistavat käyttäjäänsä vielä työn päätyttyäkin, joten ehdotamme vaatteiden vaihtamista ennen kuin siirrytään muualle kotiin.
-- **Pajassa ei syödä, juoda eikä tupakoida.** Kuten Digitalfire asian ilmaisee: ”bariumkarbonaattia ei pitäisi sekoittaa pöytäsokeriin kahvia valmistettaessa”. Merkitse jokainen astia.
+- **Pajassa ei syödä, juoda eikä tupakoida.** Kuten Digitalfire asian ilmaisee: ”bariumkarbonaattia ei pitäisi luulla pöytäsokeriksi kahvia valmistettaessa”. Merkitse jokainen astia.
 - **Pese kädet** ennen syömistä, juomista, tupakointia tai WC-käyntiä, ja puhdista kynsien alustat. Käytä lämmintä vettä ja mietoa saippuaa, älä hankaavaa puhdistusainetta.
 
 Pölyn ja raaka-aineiden pitämisestä poissa lasten ja lemmikkien ulottuvilta kerrotaan oppaassa [Älä myrkytä perhettäsi](/guides/home-safety).

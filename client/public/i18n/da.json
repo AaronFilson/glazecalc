@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Åbn og tilpas i beregneren"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "kegle {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "kegle {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} til {high}"
+    }
   }
 }

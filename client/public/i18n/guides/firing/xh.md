@@ -8,13 +8,13 @@ lead: Indlela yokutshisa i-kiln yombane nge-kiln sitter okanye ngeeswitshi zesan
 > [!NOTE]
 > Landela kuqala umyalelo we-kiln yakho. Esi sikhokelo sihlanganisa into abenzi be-cone kunye nabenzi be-kiln abayipapashayo malunga ne-kiln yombane eyisiseko; asitshintshi imiyalelo yohlobo lwakho, kwaye apho zimbini zahlukile, umyalelo uyaphumelela.
 
-I-**pyrometric cone** yipiramidi encinci, emde, eyenziwe ngempuphu yeseramikhi emiselweyo. Xa ifumene ubushushu obwaneleyo, iyathambisa ize ibhukuqe ngendlela ephindekayo. Ubeka ii-cone kwi-kiln ecaleni kwezitya, uze ufunde ukuba zibhukuqe kangakanani.
+I-**pyrometric cone** yipiramidi encinci, emde, eyenziwe ngempuphu yeseramikhi emiselweyo. Xa ifumene ubushushu obwaneleyo, iyathamba ize igobe ngendlela ephindekayo. Ubeka ii-cone kwi-kiln ecaleni kwezitya, uze ufunde ukuba zigobe kangakanani.
 
-Ii-cone zilinganisa **heatwork**, umphumela odibeneyo wobushushu kunye nexesha. Ngamazwi kaOrton, umenzi omkhulu wee-cone e-US, "Ii-cone azilinganisi ubushushu bodwa." I-cone eshushiswa kancinane ibhukuqa kwiqondo elisezantsi kunale eshushiswa ngokukhawuleza, kwaye ne-glaze iziphatha ngendlela efanayo. Ngoko uOrton unika ubushushu be-cone nganye ngesantya sokunyuka kobushushu esichazwayo kwi-{{180 °F; 100 °C}} yokugqibela yokutshiswa. Xa i-cone iqala ukushukuma, ibhukuqa kuluhlu oluncinci, "ngokuqhelekileyo ngaphantsi kwe-40° F" (22 °C).
+Ii-cone zilinganisa **heatwork**, umphumela odibeneyo wobushushu kunye nexesha. Ngamazwi kaOrton, umenzi omkhulu wee-cone e-US, "Ii-cone azilinganisi ubushushu bodwa." I-cone eshushiswa kancinane igoba kwiqondo elisezantsi kunale eshushiswa ngokukhawuleza, kwaye ne-glaze iziphatha ngendlela efanayo. Ngoko uOrton unika ubushushu be-cone nganye ngesantya sokunyuka kobushushu esichazwayo kwi-{{180 °F; 100 °C}} yokugqibela yokutshiswa. Xa i-cone iqala ukushukuma, igoba kuluhlu oluncinci, "ngokuqhelekileyo ngaphantsi kwe-40° F" (22 °C).
 
 ### Cone numbers
 
-Amanani e-cone ahamba ukusuka kwi-022, eyona ipholileyo, ukuya kwi-42. I-zero ephambili ibonisa uthotho olupholileyo kwaye ifundwa ngokuthi "oh": i-cone 06 ("oh-six") ipholile kunee-cone 04, kwaye i-cone 01 ifuna ubushushu obuncinci kunee-cone 1. UOrton uyalumkisa ukuba kubalulekile ukungaxubi ezi thotho zimbini. Umahluko mkhulu: i-cone 06 ibhukuqa ipholile ngaphezu kwe-{{400 °F; 220 °C}} kunee-cone 6.
+Amanani e-cone ahamba ukusuka kwi-022, eyona ipholileyo, ukuya kwi-42. I-zero ephambili ibonisa uthotho olupholileyo kwaye ifundwa ngokuthi "oh": i-cone 06 ("oh-six") ipholile kunee-cone 04, kwaye i-cone 01 ifuna ubushushu obuncinci kunee-cone 1. UOrton uyalumkisa ukuba kubalulekile ukungaxubi ezi thotho zimbini. Umahluko mkhulu: i-cone 06 igoba ipholile ngaphezu kwe-{{400 °F; 220 °C}} kunee-cone 6.
 
 Table: Iindawo eziqhelekileyo zokutshiswa, kwii-cone ezizixhasa ngokwazo kwi-{{108 °F/h; 60 °C/h}}
 Label: Iindawo zokutshiswa
@@ -34,16 +34,16 @@ I-**hold** (ekwabizwa ngokuba yi-**soak**) igcina i-kiln kwiqondo elinye ixesha 
 Table: Into i-hold ephezulu ixabisa yona
 Label: Ii-hold kunye ne-heatwork
 
-| Hold                  | Malunga nale heatwork ilandelayo                     |
-| --------------------- | ---------------------------------------------------- |
-| Malunga ne-20 imizuzu | I-peak eshushu ngaphezu kwe-{{18 °F; 10 °C}}         |
-| 40–60 imizuzu         | I-peak eshushu ngaphezu kwe-{{36 °F; 20 °C}}         |
-| Malunga neeyure ezi-2 | I-peak eshushu ngaphezu kwe-{{54 °F; 30 °C}}         |
-| 4–6 iiyure            | Kwanele ukubhukuqa i-cone ngamanani amabini aphezulu |
+| Hold                  | Malunga nale heatwork ilandelayo                  |
+| --------------------- | ------------------------------------------------- |
+| Malunga ne-20 imizuzu | I-peak eshushu ngaphezu kwe-{{18 °F; 10 °C}}      |
+| 40–60 imizuzu         | I-peak eshushu ngaphezu kwe-{{36 °F; 20 °C}}      |
+| Malunga neeyure ezi-2 | I-peak eshushu ngaphezu kwe-{{54 °F; 30 °C}}      |
+| 4–6 iiyure            | Kwanele ukugoba i-cone ngamanani amabini aphezulu |
 
 UOrton wongezela ukuba i-hold yeeyure ezi-1–2 "ingaba yanele ukugoba i-cone enani eliphezulu elilandelayo".
 
-Ngoko i-hold ayisoze ibe simahla: ukuba wongeza enye, lindele ukuba ii-cone zibhukuqe ngakumbi, kwaye yehlisa i-peak ukuze ifane.
+Ngoko i-hold ayisoze ibe simahla: ukuba wongeza enye, lindele ukuba ii-cone zigobe ngakumbi, kwaye yehlisa i-peak ukuze ifane.
 
 ### Iintlobo ze-cone
 
@@ -63,7 +63,7 @@ Ubude buyabaluleka: umahluko we-¼ intshi (6 mm) kubude be-cone enkulu "unokuban
 
 ### Okuthetha ngokwenene "cone 6"
 
-Ichart inika i-self-supporting cone 6 njenge-{{2232 °F; 1222 °C}}, kodwa kuphela xa i-{{180 °F; 100 °C}} yokugqibela inyuka ngo-{{108 °F/h; 60 °C/h}}. Xa inyuka ngo-{{270 °F/h; 150 °C/h}}, le cone ifanayo ibhukuqa kwi-{{2269 °F; 1243 °C}}. Ii-kiln zokwenene ziyahlukana kwakhona: iDigitalfire ichaza ukuba "Most kilns reach cone 6 at 2200°F, not 2232°F" (iikiln ezininzi zifikelela kwi-cone 6 kwi-2200°F, hayi kwi-2232°F). Ngoko "cone 6" ithetha ukuba i-ware ifumene i-heatwork ebhukuqa i-cone 6, nokuba ithemometha ibonise ntoni ngelo xesha.
+Ichart inika i-self-supporting cone 6 njenge-{{2232 °F; 1222 °C}}, kodwa kuphela xa i-{{180 °F; 100 °C}} yokugqibela inyuka ngo-{{108 °F/h; 60 °C/h}}. Xa inyuka ngo-{{270 °F/h; 150 °C/h}}, le cone ifanayo igoba kwi-{{2269 °F; 1243 °C}}. Ii-kiln zokwenene ziyahlukana kwakhona: iDigitalfire ichaza ukuba "Most kilns reach cone 6 at 2200°F, not 2232°F" (iikiln ezininzi zifikelela kwi-cone 6 kwi-2200°F, hayi kwi-2232°F). Ngoko "cone 6" ithetha ukuba i-ware ifumene i-heatwork egoba i-cone 6, nokuba ithemometha ibonise ntoni ngelo xesha.
 
 :::orton
 
@@ -83,7 +83,7 @@ Ichart inika i-self-supporting cone 6 njenge-{{2232 °F; 1222 °C}}, kodwa kuphe
 
 Ezi zinani zivela kwi-chart ye-cone ka-Orton (©2001) ye-self-supporting cones; ii-cone 11 ukuya kwi-14 zivela kwii-chart ezipapashwa ngoku nguOrton, ezinika inani elifanayo apho zidibana, kwaye ii-cone 13 ne-14 zikwi-°C kuphela (i-°F apha iguqulwe). Khetha ikholamu efana nesantya i-kiln yakho ebinyuka ngalo kwi-{{180 °F; 100 °C}} yokugqibela. Umgaqo ngokoqikelelo ka-Orton kukuthi ikholamu ye-{{270 °F/h; 150 °C/h}} yokutshiswa okukhawulezayo, ikholamu ye-{{108 °F/h; 60 °C/h}} yokutshiswa okuphakathi, kunye nekholamu ye-{{27 °F/h; 15 °C/h}} yokutshiswa okucothayo. Ukubala isantya, hlukanisa ubushushu obunyukileyo ngeeyure ezithathileyo: i-kiln enyuka nge-{{900 °F; 500 °C}} kwiiyure ezi-3 ishushu ngesantya esimalunga ne-{{300 °F/h; 167 °C/h}}.
 
-Table: Ii-self-supporting cones zika-Orton: ubushushu apho nganye ibhukuqa ngayo, ngesantya sokunyuka kwi-{{180 °F; 100 °C}} yokugqibela
+Table: Ii-self-supporting cones zika-Orton: ubushushu apho nganye igoba ngayo, ngesantya sokunyuka kwi-{{180 °F; 100 °C}} yokugqibela
 Label: Ichart ye-cone ka-Orton
 
 | Cone | Kancinane, {{27 °F/h; 15 °C/h}} | Phakathi, {{108 °F/h; 60 °C/h}} | Ngokukhawuleza, {{270 °F/h; 150 °C/h}} |
@@ -127,7 +127,7 @@ Izilumkiso ezimbini. Incwadana ka-Orton ka-2019 inika i-cone 06 ngesantya esikha
 
 I-kiln enee-**controller** itshisa ukuya kwiqondo lobushushu olimiselwe wena, elifundwa yi-probe ecaleni kodonga. Abathengisi e-UK, e-Yurophu, e-Australia nase-New Zealand bahlala bebonelela ngobushushu bokutshisa endaweni ye-cone.
 
-Ubushushu bodwa abutsho ukuba i-ware itshiswe kangakanani. I-glaze, njengee-cone, iphendula kwi-**heatwork**: i-peak efanayo inika umphumela oshushu ngakumbi emva kokunyuka okucothayo okanye i-hold, kwaye umphumela opholileyo emva kokunyuka okukhawulezayo. Ichart ka-Orton ibonisa ubukhulu bayo: i-cone 6 ibhukuqa kwi-{{2165 °F; 1185 °C}} inyuka ngo-{{27 °F/h; 15 °C/h}} kwaye kwi-{{2269 °F; 1243 °C}} inyuka ngo-{{270 °F/h; 150 °C/h}}. Ngoko ukutshiswa ngobushushu kuthetha lobo bushushu bufikelelwe ngesantya esichazwayo, kunye nayiphi na i-hold umenzi ayinikileyo.
+Ubushushu bodwa abutsho ukuba i-ware itshiswe kangakanani. I-glaze, njengee-cone, iphendula kwi-**heatwork**: i-peak efanayo inika umphumela oshushu ngakumbi emva kokunyuka okucothayo okanye i-hold, kwaye umphumela opholileyo emva kokunyuka okukhawulezayo. Ichart ka-Orton ibonisa ubukhulu bayo: i-cone 6 igoba kwi-{{2165 °F; 1185 °C}} inyuka ngo-{{27 °F/h; 15 °C/h}} kwaye kwi-{{2269 °F; 1243 °C}} inyuka ngo-{{270 °F/h; 150 °C/h}}. Ngoko ukutshiswa ngobushushu kuthetha lobo bushushu bufikelelwe ngesantya esichazwayo, kunye nayiphi na i-hold umenzi ayinikileyo.
 
 Xa iresiphi inika i-cone endaweni yoko, yifumane kwi-chart engentla, kwikholamu yesantya i-kiln yakho enyuka ngalo ekupheleni kokutshiswa. I-hold nayo iyongeza i-heatwork: bona "I-hold yongeza i-heatwork", ngaphezulu.
 
@@ -146,7 +146,7 @@ I-**cone pack** ngii-witness cones ezintathu ezibekwe ndawonye, zahlukene nge-co
 Table: Ipakethi yee-cone ezintathu
 Label: Ipakethi yee-cone ezintathu
 
-| Cone   | Yeyiphi inani                   | Cone 04 bisque | Cone 6 glaze | Xa ibhukuqa                                |
+| Cone   | Yeyiphi inani                   | Cone 04 bisque | Cone 6 glaze | Xa igoba                                   |
 | ------ | ------------------------------- | -------------- | ------------ | ------------------------------------------ |
 | Guide  | one cone cooler than the target | 05             | 5            | I-ware isondele ku-mature                  |
 | Firing | Injongo                         | 04             | 6            | Ukutshiswa kufikile kwindawo efanelekileyo |
@@ -173,30 +173,30 @@ Lindela umahluko: uOrton uthi "Ngokuqhelekileyo, uya kubona umahluko we-cone eny
 
 ## I-kiln sitter {#kiln-sitter}
 
-I-**kiln sitter** yiswitshi yomatshini, ngaphandle kwee-kiln ezininzi eziyisiseko nezindala, evala i-kiln xa i-cone encinci ibhukuqa. Eyaziwa kakhulu yi-Dawson Kiln-Sitter. Yenza ukutshisa kube lula, kodwa yinto eyenza izinto zibe lula, hayi isixhobo sokhuseleko.
+I-**kiln sitter** yiswitshi yomatshini, ngaphandle kwee-kiln ezininzi eziyisiseko nezindala, evala i-kiln xa i-cone encinci igoba. Eyaziwa kakhulu yi-Dawson Kiln-Sitter. Yenza ukutshisa kube lula, kodwa yinto eyenza izinto zibe lula, hayi isixhobo sokhuseleko.
 
 ### Indlela esebenza ngayo
 
-Ityhubhu yeporcelain ingena kwi-kiln. Ekugqibeleni kwayo, i-cone encinci okanye ibha ilele phezu kwezixhasi ezimbini zentsimbi, phantsi kwe-**sensing rod** ejikeleza njengesikelo. Ngaphandle kwe-kiln, elinye icala le-rod libamba isinzi ngecleyi encinci. Xa i-cone ithambisa ize ibhukuqe malunga ne-90°, i-rod iwela kangangokuba ikhulula isinzi, isinzi siwele, kwaye amandla aya kwii-element ayanqunyulwa.
+Ityhubhu ye-porcelain ingena kwi-kiln. Ekugqibeleni kwayo, i-cone encinci okanye ibha ilele phezu kwezixhasi ezimbini zentsimbi, phantsi kwe-**sensing rod** ejikeleza njenge-seesaw. Ngaphandle kwe-kiln, elinye icala le-rod libamba isisindo nge-claw encinci. Xa i-cone ithamba ize igobe malunga ne-90°, i-rod iwa kangangokuba ikhulula isisindo, isisindo siwe, kwaye amandla aya kwii-element ayanqunyulwa.
 
-Ii-cone ezincinci nebha "zinika unyango olulinganayo lobushushu". UOrton uqaphela ukuba abaqalayo abaninzi bakhetha ibha, kuba ubume bayo obulinganayo lulula ukuyibeka ngendlela efanayo ngalo lonke ixesha. I-cone encinci iyancipha, ngoko indawo yayo ibalulekile: xa icala layo elincinci liphantsi kwe-rod, i-kiln ivala ipholile, kwaye xa icala layo elikhulu liphantsi, ishushu ngakumbi, utshintsho "lukuya kuthi ga kwi-1/2 cone".
+Ii-cone ezincinci neebha "zinika i-heat treatment elinganayo". UOrton uqaphela ukuba abaqalayo abaninzi bakhetha ibha, kuba ubume bayo obulinganayo lulula ukuyibeka ngendlela efanayo ngalo lonke ixesha. I-cone encinci iyancipha, ngoko indawo yayo ibalulekile: xa icala layo elincinci liphantsi kwe-rod, i-kiln ivala ipholile, kwaye xa icala layo elikhulu liphantsi, ishushu ngakumbi, utshintsho "lukuya kuthi ga kwi-1/2 cone".
 
 ### Yeyiphi i-cone efakwa kwi-sitter
 
-Imithombo ayivumelani. U-Dawson, owenze i-sitter, uthi kufuneka kusetyenziswe inani elifanayo nale firing cone kwi-shelf, kwaye one cone hotter kuphela ukuba i-shelf cone ihlala ingabhukuqanga. L&L uthi kufuneka kusetyenziswe one cone hotter kunee-shelf cones, kuba i-sitter ihlala ecaleni kodonga kwaye izinto zokushisa zifumana ubushushu obuninzi, ize ivale ngaphambili. UOrton uzimisela umgaqo: "I-shelf cone ngumgwebi wokugqibela wenkqubo yokutshiswa, hayi i-cone okanye ibha ye-Kiln-Sitter."
+Imithombo ayivumelani. U-Dawson, owenze i-sitter, uthi kufuneka kusetyenziswe inani elifanayo nele-firing cone ekwi-shelf, uze uye kwi-one number hotter kuphela ukuba i-shelf cone ihlala ingagobanga. U-L&L uthi kufuneka kusetyenziswe i-one number hotter kunee-shelf cones, kuba i-sitter ihlala ecaleni kodonga nakwii-element, ifumane ubushushu obuninzi, kwaye idla ngokuvala ngaphambili. UOrton uzimisela umgaqo: "I-shelf cone ngumgwebi wokugqibela wenkqubo yokutshiswa, hayi i-cone okanye ibha ye-Kiln-Sitter."
 
 > [!NOTE]
-> Indawo esiqalisa kuyo: beka i-cone encinci yenani elifanayo nenjongo yakho kwi-sitter, ne-cone pack kwi-shelf. Ukuba i-firing cone yeshelf ingabhukuqanga ngokwaneleyo xa i-kiln ivala, yiya kwi-one cone hotter kwi-sitter ngexesha elilandelayo, okanye beka icala elikhulu le-cone phantsi kwe-rod. Ukuba ibhukuqe ngokugqithisileyo, yenza into ephikisanayo.
+> Indawo esiqalisa kuyo: beka i-cone encinci yenani elifanayo nenjongo yakho kwi-sitter, ne-cone pack kwi-shelf. Ukuba i-firing cone yeshelf ingagobanga ngokwaneleyo xa i-kiln ivala, yiya kwi-one number hotter kwi-sitter ngexesha elilandelayo, okanye beka icala elikhulu le-cone phantsi kwe-rod. Ukuba igobe ngokugqithisileyo, yenza into ephikisanayo.
 
 ### Ukulungiselela, kunye nokujonga ngaphambi kokutshiswa ngalunye
 
 Inkqubo ka-Dawson, eyenza nokujonga ngaphambi kokutshiswa ngalunye:
 
-1. Cima zonke iiswitshi. Jonga ukuba i-sensing rod ihamba ngokukhululekileyo, ihlala embindini we-tube kwaye ayigobanga okanye ayitshizi. Ukuba ihamba kancinane, u-Dawson uthi kufuneka utshintshe i-tube assembly.
-2. Ukhuphe i-coat encinci ye-**kiln wash** yokutshisa okuphezulu (ingubo ethintela izinto ezincibilikileyo ukuba zingancamathi) kwizixhasi ze-cone nakwi-rod apho idibana ne-cone. Ungawubeki nangalinye kwi-cone okanye kwi-tube yeporcelain.
+1. Cima zonke iiswitshi. Jonga ukuba i-sensing rod ihamba ngokukhululekileyo, ihlala embindini we-tube kwaye ayigobanga okanye ayigqwalanga. Ukuba ihamba kancinane, u-Dawson uthi kufuneka utshintshe i-tube assembly.
+2. Qaba umaleko omncinci we-**kiln wash** yokutshisa okuphezulu (i-coating ethintela izinto ezincibilikileyo ukuba zingancamathi) kwizixhasi ze-cone nakwi-rod apho idibana ne-cone. Ungaze uyiqabe kwi-cone okanye kwi-tube ye-porcelain.
 3. Faka ii-shelf nezitya ubuncinane nge-1 intshi (25 mm) ngaphezulu okanye ngaphantsi kwe-tube, ukuze into ingadibani, ingawi ngakuyo okanye ingayivalela.
-4. Phakamisa isinzi, ucinezele i-claw phezu kwe-trigger, ubeke i-cone okanye ibha ithe tyaba kwizixhasi ngakwinyathelo lentsimbi, njengoko umyalelo wesitter yakho ubonisa, ngendlela efanayo ngalo lonke ixesha. Yiphinde ujonge ngaphambi kokuvala isiciko: "I-CONE OKANYE IBHA EBEKWE NGENDLELA ENGEYO INGABANGELA UKUTSHISWA NGOKUGQITHISILEYO."
-5. Misela i-limit timer uze utyhale i-plunger de ibambeke. Gcina i-kiln ilingene, kwaye isithuba esingaphantsi kwesinzi sicocekile, ukuze isinzi sikwazi ukuwa.
+4. Phakamisa isisindo, ucinezele i-claw phezu kwe-trigger, ubeke i-cone okanye ibha ithe tyaba kwizixhasi ngakwinyathelo lentsimbi, njengoko umyalelo we-sitter yakho ubonisa, ngendlela efanayo ngalo lonke ixesha. Yiphinde ujonge ngaphambi kokuvala isiciko: "I-CONE OKANYE IBHA EBEKWE NGENDLELA ENGEYO INGABANGELA UKUTSHISWA NGOKUGQITHISILEYO."
+5. Misela i-limit timer uze utyhale i-plunger de ibambeke. Gcina i-kiln ilingene, kwaye isithuba esingaphantsi kwesisindo sicocekile, ukuze isisindo sikwazi ukuwa.
 
 ### I-limit timer
 
@@ -221,17 +221,17 @@ Emva kokutshiswa ngakunye, funda i-sitter cone ecaleni kwee-shelf cones.
 Table: Ukufunda i-sitter emva kokutshiswa
 Label: Iingxaki ze-kiln sitter
 
-| Oko ubonayo                                                  | Unobangela onokwenzeka                                                                                                               | Okufanele wenze                                                                  |
-| ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------- |
-| Isitter ivalile, i-shelf firing cone ibhukuqe kancinane      | Isitter ishushu ngakumbi kunee-shelf (ihlala ecaleni kodonga)                                                                        | Enye i-cone eshushu ngakumbi kwi-sitter, okanye icala elikhulu phantsi kwe-rod   |
-| I-sitter cone yehle kakhulu ngaphaya kwe-90°                 | I-kiln inyuka ngokukhawuleza ekupheleni                                                                                              | Yehlisa izetingi zeswitshi, ukuze ukunyuka kube kancinane (Dawson)               |
-| I-sitter cone ayibhukuqanga, okanye yancibilika yaba yibhola | Isitter ngokwayo: ulungelelwaniso olungalunganga, i-rod egobileyo okanye etshizi, okanye into egqunywe kwi-tube okanye ecaleni kwayo | Jonga kwaye ulungelelanise isitter ngomyalelo wayo ngaphambi kokutshisa kwakhona |
-| Ngaphambili okanye emva njalo                                | Ayilungelelaniswanga, okanye i-rod iyagugileyo                                                                                       | Jonga nge-firing gauge; hambisa i-trigger plate                                  |
+| Oko ubonayo                                               | Unobangela onokwenzeka                                                                                                                         | Okufanele wenze                                                                   |
+| --------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| I-sitter ivalile, i-shelf firing cone igobe kancinane     | I-sitter ishushu ngakumbi kunee-shelf (ihlala ecaleni kodonga)                                                                                 | Enye i-cone eshushu ngakumbi kwi-sitter, okanye icala elikhulu phantsi kwe-rod    |
+| I-sitter cone yehle kakhulu ngaphaya kwe-90°              | I-kiln inyuka ngokukhawuleza ekupheleni                                                                                                        | Yehlisa izetingi zeswitshi, ukuze ukunyuka kube kancinane (Dawson)                |
+| I-sitter cone ayigobanga, okanye yancibilika yaba yibhola | I-sitter ngokwayo: ulungelelwaniso olungalunganga, i-rod egobileyo okanye egqwalileyo, okanye into ebambeke kwi-tube okanye exingileyo ngakuyo | Jonga kwaye ulungelelanise i-sitter ngomyalelo wayo ngaphambi kokutshisa kwakhona |
+| Ngaphambili okanye emva njalo                             | Ayilungelelaniswanga, okanye i-rod egugileyo                                                                                                   | Jonga nge-firing gauge; hambisa i-trigger plate                                   |
 
-Ukujonga ulungelelwano, u-Dawson usebenzisa i-**firing gauge** ebamba i-rod apho i-cone egobe ngokupheleleyo yayiya kuyishiya khona; kufuneka kubekho "1/16th-inch clearance" (malunga ne-1.6 mm) kwi-claw. Yijonge yonke ukutshiswa okungama-30. Umgaqo weCeramics Monthly: ukuba i-kiln ivala ngaphambili, hambisa i-trigger plate phezulu kancinane; ukuba ivala emva kwexesha, yihambise phantsi kancinane. Nokuba isitter yenza ntoni, "Thembela ngoko nangoko kwii-witness cones ezinkulu ngaphezu kwee-sitter cones ezincinci."
+Ukujonga ulungelelwano, u-Dawson usebenzisa i-**firing gauge** ebamba i-rod apho i-cone egobe ngokupheleleyo yayiya kuyishiya khona; kufuneka kubekho "1/16th-inch clearance" (malunga ne-1.6 mm) kwi-claw. Yijonge kuko konke ukutshiswa okungama-30. Umgaqo weCeramics Monthly: ukuba i-kiln ivala ngaphambili, hambisa i-trigger plate phezulu kancinane; ukuba ivala emva kwexesha, yihambise phantsi kancinane. Nokuba i-sitter yenza ntoni, "Soloko uthembela kwii-witness cones ezinkulu ngaphezu kwee-sitter cones ezincinci."
 
 > [!WARNING]
-> **I-kiln sitter ayisiyo isixhobo sokhuseleko.** Umyalelo ka-Dawson uthi ayijolelwanga ukusebenza njengesixhobo sokuvala sokhuseleko, kwaye i-kiln yakho akufanele ishiywe ingajongwanga ngaphaya kwexesha lokutshiswa elilinganisiweyo. Into elula njengokuba i-greenware iwela ngakwi-tube "ingabangela ukutshiswa ngokugqithisileyo". Kuhle ube lapho ukuze ujonge i-kiln xa kufuneka igqibe, kwaye ungaze uyitshise phezu kwento etshayo okanye ecaleni kwayo, njengomgangatho wokhuni okanye ikhaphethi.
+> **I-kiln sitter ayisiyo isixhobo sokhuseleko.** Umyalelo ka-Dawson uthi "AYIJOLISWANGA ekusebenzeni njengesixhobo sokuvala esingenakusilela (fail-safe) kwaye i-kiln yakho AKUFANELE ishiywe ingajongwanga ngaphaya kwexesha lokutshiswa eliqikelelweyo." Into elula njenge-greenware ewela ngakwi-tube "ingabangela ukutshiswa ngokugqithisileyo". Yiba khona ukuze ujonge i-kiln xa kufuneka igqibe, kwaye ungaze uyitshise phezu kwento enokutsha okanye ecaleni kwayo, njengomgangatho wokhuni okanye ikhaphethi.
 
 Isitter yakhelwe ukutshisa "ukuya kuthi ga kwaye kubandakanya i-Cone 8". Ayinakubamba bubushushu okanye ipholise kancinane yodwa. Nangona kunjalo, ngoqeqesho nerekhodi, ungaba "ngumlawuli" njengoko iDigitalfire ichaza: jonga ii-cone uze uphendule iiswitshi ngesandla.
 
@@ -247,8 +247,8 @@ Ii-cone ziyafundwa kabini: ngepeephole ngelixa i-kiln itshisa, nangesandla sakho
 
 I-**peephole** yimingxunya emincinci edlula kudonga le-kiln, evalwe ngeplagi esusekayo. Ungaze ukhangele ngaphakathi ngaphandle kokhuseleko lwamehlo. UOrton uthi "Iiglasi zokuwelda kufuneka zisetyenziswe ukuthintela ukulimala okunokwenzeka kumehlo. Iiglasi zelanga azicetyiswa." Iiglasi zokuwelda zeshedi 3, ezigunyaziswe kwi-infrared, ezona zicetyiswa rhoqo; zibe mnyama ngakumbi ukuba uyabona amachaphaza emva koko.
 
-- I-**guide cone** eqalisa ukubhukuqa ithetha ukuba ukuphela kusondele: jonga ngokucokisekileyo ukusuka apha.
-- Xa i-cone iqalile, ithatha imizuzu ye-15 ukuya kwe-25 ukubhukuqa (incwadana entsha ka-Orton ithi 15 ukuya kwe-22), kancinane ekuqaleni, emva koko ngokukhawuleza xa idlula isiqingatha, ngentsimbi yesi-3.
+- I-**guide cone** eqalisa ukugoba ithetha ukuba ukuphela kusondele: jonga ngokucokisekileyo ukusuka apha.
+- Xa i-cone iqalile, ithatha imizuzu ye-15 ukuya kwe-25 ukugoba (incwadana entsha ka-Orton ithi 15 ukuya kwe-22), kancinane ekuqaleni, emva koko ngokukhawuleza xa idlula isiqingatha, ngentsimbi yesi-3.
 - I-**firing cone** igqibile xa intloko yayo ilingana nesiseko sayo.
 
 Kwi-kiln yesandla, i-peephole ngumqondiso wakho wexesha lokwenyani kuphela, yiyo loo nto ipack kufuneka ibe apho ubona khona.
@@ -263,12 +263,12 @@ Label: Ukufunda i-cone pack
 | Oko ubonayo                                                                                                                       | Oko kuthetha                                                                                   |
 | --------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
 | Cone 5 yehlile; intloko ye-cone 6 ilingana nesiseko sayo okanye isezantsi kancinane; cone 7 ime ngqo okanye iyathambeka kancinane | Ikwi-target: i-cone 6 ifikelelwe                                                               |
-| Cone 5 ibhukuqe; cone 6 ibhukuqe kwinxalenye kuphela, ku-2 okanye ku-3 ngentsimbi, okanye ime ngqo                                | Ayishushanga ngokwaneleyo: ukutshiswa kumise kakhulu kwangoko                                  |
+| Cone 5 igobile; cone 6 igobe kwinxalenye kuphela, ku-2 okanye ku-3 ngentsimbi, okanye ime ngqo                                    | Ayishushanga ngokwaneleyo: ukutshiswa kumise kakhulu kwangoko                                  |
 | I-cone 5 ayitshukumanga nakancinane                                                                                               | Ayishushanga ngokwaneleyo, ngaphezu kwe-cone enye okanye ngaphezulu                            |
-| Ii-cone 5 ne-6 zilele phantsi; i-cone 7 ibhukuqe                                                                                  | Ishushe ngokugqithisileyo: "udlule kwisimo esiphambili sexesha nobushushu"                     |
+| Ii-cone 5 ne-6 zilele phantsi; i-cone 7 igobile                                                                                   | Ishushe ngokugqithisileyo: "udlule kwisimo esiphambili sexesha nobushushu"                     |
 | Zonke ezintathu zilele phantsi okanye zancibilika zangena kwi-plaque                                                              | Ishushe kakhulu ngokugqithisileyo; jonga i-sitter kunye ne-timer ngaphambi kokutshisa kwakhona |
 | Ii-cone eziluhlaza, okanye i-bisque egrey                                                                                         | Ukungakhuphi umoya kakuhle, okanye ukutshiswa kukhawuleza kakhulu                              |
-| Ipack ephezulu ibhukuqe ngaphezu kwephantsi                                                                                       | I-kiln engalinganiyo; umahluko we-cone enye uqhelekile                                         |
+| Ipack ephezulu igobe ngaphezu kwephantsi                                                                                          | I-kiln engalinganiyo; umahluko we-cone enye uqhelekile                                         |
 
 ### Ukulungisa ngexesha elilandelayo
 
@@ -281,7 +281,7 @@ Label: Ukulungisa ukutshiswa okulandelayo
 | Over-fired                                              | One cone cooler, okanye icala elincinci phantsi kwe-rod; ukuba i-sitter cone yehle kakhulu ngaphaya kwe-90°, yehlisa izetingi zeswitshi | Sebenzisa i-cone offset ukutshisa ngokupholileyo kancinci, okanye futshanisa okanye susa i-hold                                                    |
 | Ezi-phezulu nezisezantsi zahluka ngaphezu kwe-cone enye | Tshintsha indlela yeeswitshi (bona "Iikiln zesandla ngokweenkcukacha")                                                                  | Layisha indawo epholileyo ngokukhanyayo; landela umyalelo wakho                                                                                    |
 
-I-**cone offset** sisetingi se-controller esihambisa ubushushu bayo be-cone phezulu okanye phantsi ukuze bulingane nento ezibonisa ii-witness cones zakho. Gcina yonke ipack etshisiweyo kwaye ubhale ukuba nganye ibhukuqe njani (bona "Emva kokutshiswa", ngezantsi).
+I-**cone offset** sisetingi se-controller esihambisa ubushushu bayo be-cone phezulu okanye phantsi ukuze bulingane nento ezibonisa ii-witness cones zakho. Gcina yonke ipack etshisiweyo kwaye ubhale ukuba nganye igobe njani (bona "Emva kokutshiswa", ngezantsi).
 
 :::
 
@@ -289,10 +289,10 @@ I-**cone offset** sisetingi se-controller esihambisa ubushushu bayo be-cone phez
 
 ## Ukutshisa nge-SK cones {#sk-cones}
 
-Ii-SK cones ziyi-pyrometric cones eyenziwe ngokwemigaqo yaseJapan, JIS R 8101, kwaye zithengiswa eJapan ngabathengisi abanjengeYuko Trading (有恒商事). Njengayo nayiphi na i-cone, i-SK cone ilinganisa i-heatwork, hayi ubushushu bodwa: iyathambisa ize ibhukuqe xa izitya sele zifumene ubushushu obwaneleyo, kwaye ufunda ukuba ibhukuqe kangakanani. Ii-witness cones, ezifunda ukuba i-cone ibhukuqe kangakanani, kunye neeholds zisebenza kuyo njengakwenye nayiphi na i-cone. Esi sahluko sichaza inkqubo nganye ye-cone, kwaye asisoze sisiguqule inani le-SK libe lelinye inani lenkqubo enye: amanani eethothe ezahlukeneyo ze-cone awatshintshwa.
+Ii-SK cones ziyi-pyrometric cones eyenziwe ngokwemigaqo yaseJapan, JIS R 8101, kwaye zithengiswa eJapan ngabathengisi abanjengeYuko Trading (有恒商事). Njengayo nayiphi na i-cone, i-SK cone ilinganisa i-heatwork, hayi ubushushu bodwa: iyathamba ize igobe xa izitya sele zifumene ubushushu obwaneleyo, kwaye ufunda ukuba igobe kangakanani. Ii-witness cones, ezifunda ukuba i-cone igobe kangakanani, kunye neeholds zisebenza kuyo njengakwenye nayiphi na i-cone. Esi sahluko sichaza inkqubo nganye ye-cone, kwaye asisoze sisiguqule inani le-SK libe lelinye inani lenkqubo enye: amanani eethothe ezahlukeneyo ze-cone awatshintshwa.
 
 > [!NOTE]
-> Ngaphambi kwenani, bhala ngalo lonke ixesha "SK". Iiresiphi ezininzi zakudala zaseJapan zithi "SK 8" okanye "SK 9" ngaphandle kokuchaza ukuba yeyiphi i-cone. Ii-Kyoto cones kunye ne-SK cones ngokweJIS zinamanani afanayo kodwa zibhukuqa kubushushu obahlukeneyo (bona "Ii-Kyoto cones", ngezantsi).
+> Ngaphambi kwenani, bhala ngalo lonke ixesha "SK". Iiresiphi ezininzi zakudala zaseJapan zithi "SK 8" okanye "SK 9" ngaphandle kokuchaza ukuba yeyiphi i-cone. Ii-Kyoto cones kunye ne-SK cones ngokweJIS zinamanani afanayo kodwa zigoba kubushushu obahlukeneyo (bona "Ii-Kyoto cones", ngezantsi).
 
 ### Ii-cone ezinkulu
 
@@ -302,13 +302,13 @@ Amanani ahamba ukusuka kwi-SK 022, eyona ipholileyo, ukuya kwi-SK 20 apha. Phaka
 
 ### Ukubeka ii-cone ezinkulu
 
-Beka nganye i-cone enkulu kwi-plaque okanye kwi-pat yodongo, idikiza ngasemphethweni wayo wokugoba. Njengakwayo nayiphi na i-cone, gcina ubude kunye nedikiza kufana ukususela kutshiso ukuya kutshiso, kuba nawuphi na umahluko kwezi zimbini utshintsha ukuba ibhukuqe kangakanani. Beka ii-cone ezintathu zepack (ngezantsi) kunye, ngaphakathi kakhulu kwi-kiln ecaleni kwembindi yomthwalo, apho zifumana khona ubushushu ezifumana ngalo izitya, kodwa apho uzibona khona ngepeephole; ngaphambi kokuvala i-kiln, qinisekisa ukuba uyazibona zonke ezintathu.
+Beka nganye i-cone enkulu kwi-plaque okanye kwi-pat yodongo, idikiza ngasemphethweni wayo wokugoba. Njengakwayo nayiphi na i-cone, gcina ubude kunye nedikiza kufana ukususela kutshiso ukuya kutshiso, kuba nawuphi na umahluko kwezi zimbini utshintsha ukuba igoba kangakanani. Beka ii-cone ezintathu zepack (ngezantsi) kunye, ngaphakathi kakhulu kwi-kiln ecaleni kwembindi yomthwalo, apho zifumana khona ubushushu ezifumana ngalo izitya, kodwa apho uzibona khona ngepeephole; ngaphambi kokuvala i-kiln, qinisekisa ukuba uyazibona zonke ezintathu.
 
 Asifumananga miyalelo yomenzi okanye yomthengisi malunga nokuba i-cone ingene kangakanani okanye ingayiphi i-engile yokubeka ii-SK cones. Eyona ikufutshane yi-laboratory standard, JIS R 2204, uvavanyo lwaseJapan lokuba imathiriyeli ye-refractory imelana nobushushu obungakanani: ibeka nganye i-SK cone ngobuso bayo obuphawuliweyo kwi-80° kwisiseko esithe tyaba, kwaye isiseko sayo singene malunga ne-4 mm kuso. Yavavanyo lwe-refractories, hayi umgaqo wokutshisa izitya, kwaye sayifunda kwinguqulelo yesitandade, hayi kwisitandade ngokwaso.
 
 ### Ii-guide, ii-firing kunye ne-guard cones
 
-Ii-cone zithengiswa kwaye zibekwe zintathu: i-guide cone, i-firing cone kwinjongo, kunye ne-guard cone. Thatha i-firing cone njengenani le-SK eliphawulwe yiresiphi okanye udongo lwakho, i-guide cone njenge-cone epholileyo elandelayo (umgca omnye ngasentla kwithebhile) kwaye i-guard cone njenge-cone eshushu elandelayo. Xa i-guide cone iqalisa ukubhukuqa, ukuphela kusondele; xa i-guard cone ibhukuqa, ukutshiswa sekudlulile.
+Ii-cone zithengiswa kwaye zibekwe zintathu: i-guide cone, i-firing cone kwinjongo, kunye ne-guard cone. Thatha i-firing cone njengenani le-SK eliphawulwe yiresiphi okanye udongo lwakho, i-guide cone njenge-cone epholileyo elandelayo (umgca omnye ngasentla kwithebhile) kwaye i-guard cone njenge-cone eshushu elandelayo. Xa i-guide cone iqalisa ukugoba, ukuphela kusondele; xa i-guard cone igoba, ukutshiswa sekudlulile.
 
 ### Ichart ye-SK
 
@@ -360,11 +360,11 @@ Label: Ichart ye-SK
 | SK 19   |         {{2768 °F; 1520 °C}} |
 | SK 20   |         {{2786 °F; 1530 °C}} |
 
-Zonke izinani ziqikelelwe (JIS): ubushushu esinikwa yisitandade kwi-cone, njengoko buprintiwe kwithebhile yeYuko Trading. Ithebhile ayiprintanga isantya sokufudumala. Isitandade sinika ubushushu bereferensi. Kwisantya somenzi wezitya malunga ne-100 °C/h, iziko likamasipala laseKyoto lalinganisa ii-cone zalo zaseKyoto zibhukuqa ngama-47–79 °C ngaphantsi kwenani le-JIS kwinani elifanayo; asifumananga miyalelo yoko kwii-SK cones zeJIS. Beka i-witness cone uthelekise.
+Zonke izinani ziqikelelwe (JIS): ubushushu esinikwa yisitandade kwi-cone, njengoko buprintiwe kwithebhile yeYuko Trading. Ithebhile ayiprintanga isantya sokufudumala. Isitandade sinika ubushushu bereferensi. Kwisantya somenzi wezitya malunga ne-100 °C/h, iziko likamasipala laseKyoto lalinganisa ii-cone zalo zaseKyoto zigoba ngama-47–79 °C ngaphantsi kwenani le-JIS kwinani elifanayo; asifumananga miyalelo yoko kwii-SK cones zeJIS. Beka i-witness cone uthelekise.
 
 ### Ii-Kyoto cones
 
-Ii-Kyoto cones (京都ゼーゲル), ezenziwa liziko likamasipala laseKyoto, azisenziwa nje: iindaba zithi iziko lamisa ukuzenza ekupheleni konyaka wezimali ka-2009. Zinamanani afanayo nee-SK cones zeJIS kodwa zibhukuqa zipholile: i-Kyoto cone ibhukuqa malunga nobushushu be-SK cone yeJIS ethe ibe ngamanani amabini okanye amathathu ngaphantsi. Iresiphi evela eKyoto ethi "SK 8" ingathetha i-Kyoto cone. Iziko lapapasha isiluleko kubabumbi abahamba besuka kwii-Kyoto cones baye kwii-Orton cones, kwaye lithatha i-Orton cone 10 endaweni ye-Kyoto SK 12 yalo. Yeyokhetho lweziko elisuka kwiimilinganiso zalo: lawubhukuquisa ii-Kyoto cones kunye ne-Orton cones kwi-kiln enye kwi-100 °C/h, kwaye i-Kyoto SK 12 (1290 °C) yabhukuqa apho i-Orton 10 (1290 °C) yabhukuqa khona. Kuloo thebhile ifanayo i-Kyoto SK 8 (1198 °C) yabhukuqa malunga ne-Orton 5 (1207 °C), kwaye i-Kyoto SK 10 (1232 °C) apho i-Orton 7 (1232 °C) yabhukuqa khona. I-Glazecalc isebenzisa le thebhile, hayi ichart ye-Orton kwi-60 °C/h, xa ibonisa i-SK cone ecaleni kwe-Orton cone, kwaye ithi umtshato ngamnye uqikelelwe.
+Ii-Kyoto cones (京都ゼーゲル), ezenziwa liziko likamasipala laseKyoto, azisenziwa nje: iindaba zithi iziko lamisa ukuzenza ekupheleni konyaka wezimali ka-2009. Zinamanani afanayo nee-SK cones zeJIS kodwa zigoba zipholile: i-Kyoto cone igoba malunga nobushushu be-SK cone yeJIS ethe ibe ngamanani amabini okanye amathathu ngaphantsi. Iresiphi evela eKyoto ethi "SK 8" ingathetha i-Kyoto cone. Iziko lapapasha isiluleko kubabumbi abahamba besuka kwii-Kyoto cones baye kwii-Orton cones, kwaye lithatha i-Orton cone 10 endaweni ye-Kyoto SK 12 yalo. Yeyokhetho lweziko elisuka kwiimilinganiso zalo: lazigoba ii-Kyoto cones kunye ne-Orton cones kwi-kiln enye kwi-100 °C/h, kwaye i-Kyoto SK 12 (1290 °C) yagoba apho i-Orton 10 (1290 °C) yagoba khona. Kuloo thebhile ifanayo i-Kyoto SK 8 (1198 °C) yagoba malunga ne-Orton 5 (1207 °C), kwaye i-Kyoto SK 10 (1232 °C) apho i-Orton 7 (1232 °C) yagoba khona. I-Glazecalc isebenzisa le thebhile, hayi ichart ye-Orton kwi-60 °C/h, xa ibonisa i-SK cone ecaleni kwe-Orton cone, kwaye ithi umtshato ngamnye uqikelelwe.
 
 ### Ii-Orton cones ezithengiswa eJapan
 
@@ -386,7 +386,7 @@ Ukutshiswa kwe-**bisque** (ye-UK ibizwa ngokuba yi-biscuit) kukutshiswa kokuqala
 
 ### Kutheni inxalenye yokuqala ihamba kancinane
 
-Amanzi andisa ngaphezu kwamaxesha ali-1000 xa etyeba abe lusi, ngoko izitya ezinamanzi kufuneka zomiswe kancinane. I-L&L noOrton bacebisa ukuba "Kufuneka kuthathelwe ingqalelo ngokukhethekileyo ngaphantsi kwe-1500°F (815°C) ukufudumeza umzimba ngokulinganayo", kwaye ikhabhoni kufuneka itshiswe ngaphambi kwe-{{1200 °F; 650 °C}} malunga. Ngaphezu kwe-{{1500 °F; 816 °C}} i-kiln ingakhula ngokukhawuleza.
+Amanzi andisa ngaphezu kwamaxesha ali-1000 xa etyeba abe lusi, ngoko izitya ezinamanzi kufuneka zomiswe kancinane. I-L&L noOrton bacebisa ukuba "Kufuneka kuthathelwe ingqalelo ngokukhethekileyo ngaphantsi kwe-1500°F (815°C) ukufudumeza udongo ngokulinganayo", kwaye ikhabhoni kufuneka itshiswe ngaphambi kwe-{{1200 °F; 650 °C}} malunga. Ngaphezu kwe-{{1500 °F; 816 °C}} i-kiln ingakhula ngokukhawuleza.
 
 Table: Okwenzekayo xa i-bisque ifudumala
 Label: Okwenzekayo kwi-bisque
@@ -465,7 +465,7 @@ Ukutshiswa kwe-glaze kuncibilikisa i-glaze ibe yingilazi kwi-bisque. Uninzi lwee
 ### Ukulayisha ukutshiswa kwe-glaze
 
 - Izitya ezinesiglaze akufanele zidibane omnye nomnye okanye nodonga: shiya malunga ne-½ intshi (13 mm).
-- Gcina i-glaze ingekho kwisiseko (**dry-footing**), okanye ubeke izitya ze-low-fire kwii-**stilts**, izixhasi ezincinci ezinamacici. I-stoneware neporcelain akufanele zime kwii-stilts, kuba zingena kwezo bushushu; sebenzisa i-kiln wash yokutshisa okuphezulu okanye i-silica sand endaweni yoko.
+- Gcina i-glaze ingekho kwisiseko (**dry-footing**), okanye ubeke izitya ze-low-fire kwii-**stilts**, izixhasi ezincinci ezineencam ezibukhali. I-stoneware ne-porcelain akufanele zime kwii-stilts, kuba zingena kudongo okanye kwi-glaze kumaqondo obushushu anjalo; sebenzisa i-kiln wash yokutshisa okuphezulu okanye i-silica sand endaweni yoko.
 - Shiya ubuncinane i-1 intshi (25 mm) phakathi kwemiphetho ye-shelf kunye nodonga okanye i-sitter.
 
 ### Iishedyuli zecontroller
@@ -617,10 +617,10 @@ Ukukhupha umoya egumbini, nangee-alamu ze-carbon monoxide, bona [Safe mixing and
 ### Ngelixa i-kiln itshisa
 
 - Khangela ngepeephole kuphela ngeeglasi zokuwelda zeshedi 3 ezigunyaziswe kwi-IR; iiglasi zelanga azanele. U-Skutt ucebisa ukuba uzithoba iiplagi ukuze zingawi.
-- Hlala kufuphi kwaye ujonge i-kiln ngelixa itshisa, ingakumbi ngaphambi kwexesha lokugqiba elilindelweyo; i-sitter ayisiyo isixhobo sokhuseleko. Tshisa kuphela xa umntu omdala eya kuba ekhaya kwaye evuka kutshiso lonke.
+- Hlala kufuphi kwaye ujonge i-kiln ngelixa itshisa, ingakumbi ngaphambi kwexesha lokugqiba elilindelweyo; i-sitter ayisiyo isixhobo sokhuseleko esingenakusilela (fail-safe). Tshisa kuphela xa umntu omdala eya kuba ekhaya kwaye evuka kutshiso lonke.
 - Ungaze utshise phezu okanye ecaleni kwento etshayo, njengomgangatho wokhuni okanye ikhaphethi.
 - Gcina imikhondo kumyalelo wakho. Iinani ezipapashiweyo zisuka kwi-12 intshi (30 cm) ukuya kwi-3 ifithi (91 cm); apho umyalelo uthule, i-18 intshi (46 cm) ukusuka kodonga kunye ne-3 ifithi (91 cm) ukusuka kwinto etshayo yeyona ndlela ikhuselekileyo.
-- Gcina isithuba esijikeleze isinzi sesitter sicocekile ukuze sikwazi ukuwa.
+- Gcina isithuba esijikeleze isisindo se-sitter sicocekile ukuze sikwazi ukuwa.
 - Xa ukutshiswa kugqibile, cima iiswitshi kwaye ucime ne-breaker.
 
 ## Ukupholisa nokukhupha {#cooling}
@@ -648,7 +648,7 @@ Funda ii-witness cones ngoko nangoko xa uvula i-kiln, ngaphambi kokuba kuhanjisw
 
 ### Bhala irekhodi
 
-Bhala phantsi ukutshiswa ngakunye: umhla, i-kiln, umthwalo, ishedyuli okanye amaxesha eeswitshi, ukufunda kwe-timer, kunye nendlela yonke i-witness cone kunye ne-sitter cone ebhukuqe ngayo, i-shelf ngayinye. Gcina nee-cone ezitshisiweyo. UOrton uqaphela ukuba "Ukuthelekisa iziphumo zokutshiswa kwe-6 ukuya kwi-10 zakutshanje kuya kubonisa utshintsho olungxamaleyo oluye lwenzeka kwi-kiln, njengokuguga kwezinto zokushisa". I-[firing logs](/firing) ye-Glazecalc ingabamba la marekhodi, ineekholamu oziKhethayo ezifana nexesha, ubushushu, i-cone, i-ramp kunye ne-hold; iziphumo ze-glaze zingangena kwi-[notes](/notes).
+Bhala phantsi ukutshiswa ngakunye: umhla, i-kiln, umthwalo, ishedyuli okanye amaxesha eeswitshi, ukufunda kwe-timer, kunye nendlela yonke i-witness cone kunye ne-sitter cone egobe ngayo, i-shelf ngayinye. Gcina nee-cone ezitshisiweyo. UOrton uqaphela ukuba "Ukuthelekisa iziphumo zokutshiswa kwe-6 ukuya kwi-10 zakutshanje kuya kubonisa utshintsho olungxamaleyo oluye lwenzeka kwi-kiln, njengokuguga kwee-element zokufudumeza". I-[firing logs](/firing) ye-Glazecalc ingabamba la marekhodi, ineekholamu oziKhethayo ezifana nexesha, ubushushu, i-cone, i-ramp kunye ne-hold; iziphumo ze-glaze zingangena kwi-[notes](/notes).
 
 :::orton
 
@@ -657,13 +657,13 @@ Bhala phantsi ukutshiswa ngakunye: umhla, i-kiln, umthwalo, ishedyuli okanye ama
 - Hlamba izixhasi ze-cone "emva kokutshiswa ngakunye ngebrashi encinci yentsimbi". Ukuba i-wash okanye i-cone enyibilikileyo ayiphumi, zijikele okanye utshintshe izixhasi; u-Dawson ucebisa ukugcina iipeyari ezimbini.
 - "UNGAZE USEBENZISE LUBRICANTS NAYIPHI NA INTLOBO KWI-KILN-SITTER."
 - Hlola i-pivot yonke iinyanga ezi-6–12, uze utshintshe i-rod egobileyo okanye egugileyo.
-- Jonga ulungelelwano nge-firing gauge yonke ukutshiswa okungama-30.
+- Jonga ulungelelwano nge-firing gauge kuko konke ukutshiswa okungama-30.
 
 :::
 
 ### Ii-shelf kunye ne-kiln wash
 
-I-kiln wash ikhusela ii-shelf kwiglaze ethonyelayo kwaye ivumela izitya ezitshisiweyo ukuba zikhutshwe kulapho. Yibeke phezulu kwi-shelf nganye nakumgangatho we-kiln kuphela, "malunga nobukhulu bekhadi lokuposa". Ukusebenza okuhle kwe-L&L kukuba zibekwe ii-coat ezintathu ezincinci, zitshiswe phakathi kwazo ukuba kunokwenzeka. Abenzi besitya abaninzi bakwabeka izitya ezinee-glaze ezinamanzi kwi-**cookie**, idiski ye-bisque ebamba amathontsi. Yinto eqhelekileyo, nangona singafumananga siluleko somenzi we-kiln ngayo.
+I-kiln wash ikhusela ii-shelf kwiglaze ethonyelayo kwaye ivumela izitya ezitshisiweyo ukuba zikhutshwe kuzo. Yibeke phezulu kwi-shelf nganye nakumgangatho we-kiln kuphela, "malunga nobukhulu bekhadi lokuposa". Ukusebenza okuhle kwe-L&L kukuba zibekwe ii-coat ezintathu ezincinci, zitshiswe phakathi kwazo ukuba kunokwenzeka. Abenzi besitya abaninzi bakwabeka izitya ezinee-glaze ezinamanzi kwi-**cookie**, idiski ye-bisque ebamba amathontsi. Yinto eqhelekileyo, nangona singafumananga siluleko somenzi we-kiln ngayo.
 
 ### Ii-element
 

@@ -1069,15 +1069,6 @@
     "temperatureProblem": "{min}ରୁ {max} ପର୍ଯ୍ୟନ୍ତ ଏକ ତାପମାତ୍ରା ଦିଅନ୍ତୁ.",
     "rateProblem": "ହାରକୁ ଘଣ୍ଟାକୁ ଡିଗ୍ରୀର ଏକ ପୂର୍ଣ୍ଣ ସଂଖ୍ୟା ଭାବେ ଦିଅନ୍ତୁ.",
     "holdProblem": "ହୋଲ୍ଡକୁ ପୂର୍ଣ୍ଣ ମିନିଟରେ ଦିଅନ୍ତୁ, ସର୍ବାଧିକ ଏକ ଦିନ.",
-    "one": {
-      "orton": "କୋନ୍ {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "କୋନ୍ {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low}ରୁ {high}"
-    },
     "testedAt": "ପରୀକ୍ଷିତ: {cones}",
     "testedOne": "ମୁଁ ଏହାକୁ {cone}ରେ ପୋଡ଼ି ପରୀକ୍ଷା କରିଛି",
     "statedUntested": "ଉଲ୍ଲେଖିତ {cone}; ପରୀକ୍ଷିତ ଭାବେ ଟିକ୍ ହୋଇନାହିଁ",

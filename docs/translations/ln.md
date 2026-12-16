@@ -195,7 +195,7 @@ Rows marked **show English** take `<en>...</en>` in tagged UI messages and `{{en
 
 | English                                                                                | Lingala (`ln`)                                                             | Notes                                                                      |
 | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| electric / gas / manual kiln                                                           | four ya kura / ya gaze / ya mabɔkɔ                                         | `four` is standard in Kinshasa; distinguish from `lituka` (kitchen stove). |
+| electric / gas / manual kiln                                                           | four ya kura / ya gaz / ya mabɔkɔ                                          | `four` is standard in Kinshasa; distinguish from `lituka` (kitchen stove). |
 | firing, to fire, load                                                                  | kotumba; bokɔtisi na four (charge)                                         | Attested `kotumba` (to fire/bake).                                         |
 | kiln shelf, element                                                                    | plateau ya four, résistance ya four                                        | Never `étagère` or `élément` (chemical). **Native check**.                 |
 | cone (pyrometric cone) **show English**                                                | cône pyrométrique (cône)                                                   | Keep leading zero (`cône 06`).                                             |
@@ -233,7 +233,7 @@ Rows marked **show English** take `<en>...</en>` in tagged UI messages and `{{en
 | sieve, mesh                                                                                          | kiyungulu / tamis, mesh                                                                          | Attested `kiyungulu` / DRC French `tamis`. **Native check**. |
 | specific gravity (SG) **show English**, °Bé                                                          | densité spécifique (SG), degrés Baumé (°Bé)                                                      | Keep `SG`. **Native check**.                                 |
 | thixotropy **show English**, flocculant **show English**, deflocculant **show English**              | thixotropie, floculant, défloculant                                                              | DRC French chemistry. **Native check**.                      |
-| dipping, pouring, brushing, spraying                                                                 | kozindisa, kosopa, kopakola na pinceau, kopupola (spraying)                                      | **Native check**.                                            |
+| dipping, pouring, brushing, spraying                                                                 | kozindisa, kosopa, kopakola na pinceau, pulvérisation (spraying)                                 | **Native check**.                                            |
 | wax resist **show English**, test tile **show English**, line blend **show English**, triaxial blend | cire ya kobatela (wax resist), tuile ya momekano (test tile), mélange en ligne, mélange triaxial | **Native check**.                                            |
 
 ### 2.7 Health and safety
@@ -261,7 +261,7 @@ Never soften warnings or change modal verbs (`must` / `should` / `may` / `never`
 | recipe, Recipes           | recette; Ba-recette                                                  | **Native check**                                    |
 | studio notebook           | kaye ya atelie (carnet d’atelier)                                    | **Native check**                                    |
 | Materials, Additives      | Biloko ya émail (Biloko); Babakisi mpe ba-colorant                   | **Native check**                                    |
-| Compare, Settings         | Kokanisa; Paramètres                                                 | **Native check**                                    |
+| Compare, Settings         | Kokanisá (kokokanisa); Paramètres                                    | **Native check**                                    |
 | Library, Standard         | Bibliotɛkɛ; Standard                                                 | **Native check**                                    |
 | My materials              | Biloko na ngai                                                       | **Native check**                                    |
 | Save, Save as a copy      | Bomba; Bomba lokola kopi                                             | **Native check**                                    |
@@ -273,3 +273,30 @@ Never soften warnings or change modal verbs (`must` / `should` / `may` / `never`
 ## 3. Never translated
 
 Formulas (`SiO₂`, `Al₂O₃`, `B₂O₃`, `PbO`, `R₂O`, `RO`), cone numbers (`022` to `42`), mesh numbers (`80`, `325 mesh`), unit symbols (`°C`, `°F`, `°Bé`, `g`, `kg`, `mg`, `µg`, `mL`, `L`, `lb`, `oz`, `%`, `ppm`, `mg/m³`, `kWh`), codes and standards (`N95`, `P100`, `FFP2`, `FFP3`, `P2`, `P3`, `EN 149`, `HEPA`, `Class M`, `ASTM C738`, `ISO 6486`, `84/500/EEC` / `84/500/CEE`, `(EU) 2017/2398`, `H360FD`, `GHS08`), trade names (`Ferro 3134`, `Custer Spar`, `Gerstley Borate`, `Orton`, `Seger`, `Skutt`, `Dawson`, `Glazecalc`), placeholders (`{name}`, `{count}`), tags (`<settings>`, `<en>`), and guide marks (`{{SG 1.45}}`, `{{2232 °F; 1222 °C}}`, `:::orton`, `::poison-lines`).
+
+## Clay labels (2026-12)
+
+| English                                         | Lingala (`ln`)                                    | Note                                                                                 |
+| ----------------------------------------------- | ------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| water of plasticity                             | mai ya plasticité                                 | As `workspace.waterHeading` and `materialSheet.waterOfPlasticity`. **Native check**. |
+| particle size                                   | bonene ya biteni                                  | As the records. **Native check**.                                                    |
+| finer than 1 µm                                 | biteni mike koleka 1 µm                           | Data-sheet heading. **Native check**.                                                |
+| dry strength                                    | makasi nsima ya kokauka                           | Data-sheet heading. No source, **Native check**.                                     |
+| density of the solids                           | densité ya biloko ya makasi                       | _biloko ya makasi_ (solids) as the records. **Native check**.                        |
+| terra cotta, red earthenware, white earthenware | terre cuite, faïence ya motane, faïence ya mpɛmbɛ | Terre cuite and faïence ya mpɛmbɛ as the clay guide. **Native check**.               |
+| flameware                                       | banzungu ya mɔtɔ                                  | As the records. No source, **Native check**.                                         |
+| sculpture                                       | bikeko; kosala bikeko (forming)                   | As the records. **Native check**.                                                    |
+| paper clay                                      | mabele ya lima ya papye                           | No source, **Native check**.                                                         |
+| throwing, handbuilding                          | kosala na tour, kosala na mabɔkɔ                  | Throwing as the clay guide. **Native check**.                                        |
+| slip casting, pressing                          | kosopa barbotine na moule, kofina na moule        | _moule_ as the clay guide, _kofina_ (press) as the records. **Native check**.        |
+| jiggering, jollying                             | calibrage                                         | DRC French bridge; covers both. **Native check**.                                    |
+| extruding                                       | extrusion                                         | DRC French; the clay guide and the records say "extrusion" too. **Native check**.    |
+| terra sigillata                                 | terre sigillée                                    | DRC French bridge. **Native check**.                                                 |
+| fire clay                                       | argile réfractaire                                | As the records.                                                                      |
+| plasticizer                                     | plastifiant                                       | As the chemistry and the records.                                                    |
+| grog                                            | chamotte                                          | As `fields.grog` ("Chamotte (grog)").                                                |
+| kyanite, molochite, pyrophyllite                | kyanite, molochite, pyrophyllite                  | Mineral and trade names, as the records.                                             |
+| ice water, boiling water                        | mai ya glace, mai ya kotɔka                       | As the clay guide. **Native check**.                                                 |
+| pressure cooker                                 | cocotte-minute                                    | DRC French. **Native check**.                                                        |
+| bend test                                       | momekano ya kogumba                               | _kogumba_ (bend) as the clay guide. **Native check**.                                |
+| passed, crazed, shivered (fit result)           | elongi, esali tressaillage, esali écaillage       | As the clay guide and `recipeFit.warnFoodCrazed`. **Native check**.                  |

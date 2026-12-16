@@ -725,17 +725,17 @@
       "semi-matte": "semi-matte",
       "bright": "ɛhyerɛn (bright)",
       "underfired": "wɔnhyee no nnuruu",
-      "crazed": "ɛpaepae (crazed)"
+      "crazed": "ɛnyaa crazing"
     },
     "at": "Glaze yi, SiO₂ {silica} ne Al₂O₃ {alumina} (nkitahodie {ratio}), wɔ {region} mantam mu.",
-    "inCrazed": "Ɛwɔ faako a Stull glaze ahodoɔ paepaeeɛ.",
+    "inCrazed": "Ɛwɔ faako a Stull glaze ahodoɔ nyaa crazing.",
     "offChart": "Glaze yi, SiO₂ {silica} ne Al₂O₃ {alumina} (nkitahodie {ratio}), wɔ chart no abɔnten.",
     "unclassified": "Glaze yi, SiO₂ {silica} ne Al₂O₃ {alumina} (nkitahodie {ratio}), wɔ alumina kakraa bi kyɛn Stull mmeaemmeae biara, enti chart no nka deɛ n’ani bɛyɛ.",
     "noPoint": "Pɔnt biara nni hɔ a wɔbɛtwerɛ a silica ne alumina mmienu nyinaa nni mu.",
     "keyPoint": "Pɔnt kɛseɛ: glaze yi.",
     "keyBright": "Nsensaneeɛ nketewa: faako a Stull glaze ahodoɔ hyerɛn paa.",
     "keyLimits": "Nsensaneeɛ a atwitwa mu ne sunsuma: {name} silica ne alumina ntam.",
-    "keyCrazed": "Nsensaneeɛ a ɛtwitwa mu: faako a wɔpaepaeeɛ.",
+    "keyCrazed": "Nsensaneeɛ a ɛtwitwa mu: faako a wɔnyaa crazing.",
     "note": "Akwankyerɛ na ɛyɛ, ɛnyɛ nkɔmhyɛ. R. T. Stull (Transactions of the American Ceramic Society, 1912) hyee bɛyɛ cone 11 a fluxes no gyina pɛpɛɛpɛ wɔ 0.3 K₂O ne 0.7 CaO; fluxes foforɔ ne ogya-hye foforɔ twa mmeaemmeae no, na glaze a ɛyɛ matte efiri sɛ wɔnhyee no nnuruu nko ara bɛtumi ada adi sɛ ɛhyerɛn. Mmeaemmeae no te sɛdeɛ Glazy twerɛ wɔn no."
   },
   "slurry": {
@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Ma ɔhyew bi firi {min} kɔsi {max}.",
     "rateProblem": "Ma ntɛmntɛm no sɛ nɔma mũ ma degrees dɔnhwerewa baako.",
     "holdProblem": "Ma kura-mu no wɔ simma mũ mu, kɔsi da baako.",
-    "one": {
-      "orton": "cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} kɔsi {high}"
-    },
     "testedAt": "Wɔasɔ ahwɛ wɔ {cones}",
     "testedOne": "Mahye sɔhwɛ yei wɔ {cone}",
     "statedUntested": "Wɔaka {cone}; wɔnnkyeaa sɛ wɔasɔ ahwɛ",

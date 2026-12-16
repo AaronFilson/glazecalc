@@ -1,17 +1,7 @@
 {
   "language": "ms",
-  "priority": "P0",
-  "itemsAudited": 918,
-  "model": "stage-a:gemini-flash / stage-b:gemini-pro",
-  "auditedAt": "2026-12-03",
-  "resolutionSummary": {
-    "criticalFound": 0,
-    "majorFound": 8,
-    "minorFound": 43,
-    "resolved": 51,
-    "unresolvedCritical": 0,
-    "unresolvedMajor": 0
-  },
+  "model": "gemini-4-neon-xhigh",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "guide:home-safety:if-something-is-swallowed#817",

@@ -44,7 +44,7 @@
     "clayInfo": "{name}: loy massasi qisqarishi, suv shimishi va TDS - Glazecalc",
     "clay": "Loylar va loy massalari - Glazecalc",
     "shrinkage": "Loy qisqarishi va qopqoq oʻlchami kalkulyatori - Glazecalc",
-    "vitrification": "Loy shishalanishi, suv shimishi va shliker SG kalkulyatori - Glazecalc",
+    "vitrification": "Loy shishalanishi, suv shimishi va quyma shliker SG kalkulyatori - Glazecalc",
     "materialsCompare": "Keramika materiallari va loylarni yonma-yon taqqoslash - Glazecalc",
     "clayAndGlazeFit": "Loy massalari, shishalanish va sir mosligi - Glazecalc"
   },
@@ -225,8 +225,8 @@
     "clays": "Dunyo ishlab chiqaruvchilarining tijorat loy massalari va shlikerlari: qisqarish, suv shimishi, pishirish oraligʻi, kengayish va TDS.",
     "clayInfo": "{name}: Glazecalc standart loy kutubxonasidagi TDS qisqarishi, suv shimishi, pishirish oraligʻi va loy massasi qaydlari.",
     "shrinkage": "Kulollar uchun bepul loy qisqarishi kalkulyatori: nam va pishgan oʻlchamlarni hisoblang, qopqoq va oʻtirgich boʻshligʻini toping.",
-    "vitrification": "Loy shishalanishi va namlanuvchi krujkalarni tekshiring: qaynatib suv shimishi, SHAB qisqarishi, ASTM C373 boʻyicha gʻovaklik va shliker SG.",
-    "materialsCompare": "Keramika xomashyosi va loylarni yonma-yon taqqoslang: qisqarish, suv shimishi, plastiklik, zichlik, oksidlar va xom LOI.",
+    "vitrification": "Loy shishalanishi va namlanuvchi krujkalarni tekshiring: qaynatib suv shimishi, SHAB qisqarishi, gʻovaklik (ASTM C373), hajmiy zichlik va quyma shliker SG.",
+    "materialsCompare": "Keramika xomashyosi va loylarni yonma-yon taqqoslang: qisqarish, suv shimishi, plastiklik, zarracha oʻlchami, zichlik, oksidlar va xom LOI.",
     "clayAndGlazeFit": "Loy qisqarishi, shishalanish, namlanuvchi krujkalar, BWIW va IWCT termik zarba sinovlari hamda toʻq temirli loylarni pishirish qoʻllanmasi.",
     "imageAlt": "Glazecalc logotipi va kulollar uchun bepul sir kimyosi sarlavhasi, pishirilgan konuslar toʻplami fotosurati yonida."
   },
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Kalkulyatorda ochish va sozlash"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "konus {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "konus {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} dan {high} gacha"
+    }
   }
 }

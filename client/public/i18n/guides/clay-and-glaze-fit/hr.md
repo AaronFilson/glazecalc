@@ -91,7 +91,7 @@ Ne trebate recept sa sirovinama da biste upotrebljavali alate za gline u Glazeca
 
 - Pregledajte objavljene tehničke podatke u [Imeniku standardnih glina](/clays) ili usporedite sirove glinene minerale jedne uz druge na stranici [Usporedba sirovina](/materials/compare).
 - Počnite od standardne komercijalne mase ili dodajte vlastitu radioničku ili recikliranu glinu samo po nazivu, bilježite SHAB probne šipke i testove kuhanja te povežite ispitane glazure izravno s masom na kojoj su pečene.
-- Ako sami sastavljate keramičke mase, mase za lijevanje ili engobe od sirovina, proširite neobvezne postavke recepta i vode za lijevanje kako biste izračunali oksidnu kemiju, omjer plastičnih i neplastičnih sirovina te ciljne relativne gustoće.
+- Ako sami sastavljate keramičke mase, mase za lijevanje ili engobe od sirovina, proširite neobvezne postavke recepta i vode za glinenu kašu kako biste izračunali oksidnu kemiju, omjer plastičnih i neplastičnih sirovina te ciljne relativne gustoće.
 
 ## Izvori {#sources}
 

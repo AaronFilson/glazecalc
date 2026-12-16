@@ -222,7 +222,7 @@
     "materialInfoLong": "{name} u standardnoj biblioteci sirovina za glazure aplikacije Glazecalc: oksidna analiza, doprinos Segerovoj formuli, gubitak žarenjem i opasnosti.",
     "famousGlazes": "Poznate glazure iz cijelog svijeta: tradicionalni recepti ili povijesne analize, Segerove formule i inačice od sirovina dostupnih u vašoj blizini.",
     "famousGlaze": "Glazura {name} ({native}): tradicionalni recept ili povijesna analiza, pečenje, Segerova formula i izvori te inačica od sirovina koje se prodaju ondje gdje ste vi.",
-    "clays": "Komercijalne gline i mase za lijevanje iz cijelog svijeta: skupljanje, upijanje vode, rasponi pečenja, toplinsko rastezanje i tehnički listovi.",
+    "clays": "Komercijalne gline i glinene kaše iz cijelog svijeta: skupljanje, upijanje vode, rasponi pečenja, toplinsko rastezanje i tehnički listovi.",
     "clayInfo": "{name}: izvorni podatci iz tehničkog lista o skupljanju, upijanju vode, rasponu pečenja i napomenama za keramičku masu u biblioteci standardnih glina Glazecalca.",
     "shrinkage": "Besplatni kalkulator skupljanja gline za keramičare: preračunajte sirove u pečene dimenzije, odredite mjere za kolo i poklopce sa zazorom.",
     "vitrification": "Provjerite sinteriranje i šalice koje propuštaju: upijanje kuhanjem, SHAB skupljanje, ASTM C373 poroznost, volumnu gustoću i SG mase za lijevanje.",
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Otvori i prilagodi u kalkulatoru"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "stožac {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "stožac {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} do {high}"
+    }
   }
 }

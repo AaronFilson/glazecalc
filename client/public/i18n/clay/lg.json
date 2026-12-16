@@ -25,7 +25,7 @@
   "fields": {
     "name": "Erinnya",
     "kind": "Ekika",
-    "manufacturer": "Omukola",
+    "manufacturer": "Omukozi",
     "aliases": "Era kiyitibwa",
     "bodyClass": "Ekibinja ky’ebbumba",
     "forming": "Engeri y’okubumba",
@@ -39,7 +39,79 @@
     "dryingShrinkage": "Okufunyira mu kukala",
     "firingShrinkage": "Okufunyira mu kwokya",
     "totalShrinkage": "Okufunyira kwonna",
-    "absorption": "Okuyingiza amazzi"
+    "absorption": "Okuyingiza amazzi",
+    "firedAtCone": "Kyokeddwa ku cone",
+    "waterOfPlasticity": "Amazzi g’obugonvu",
+    "finer1um": "Wansi wa 1 µm",
+    "finer2um": "Wansi wa 2 µm",
+    "mesh": "Obunene bw’obuweke",
+    "dryStrength": "Amaanyi g’ebbumba ekkalu",
+    "density": "Obukwafu bw’ebikalu",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terra cotta oba earthenware emmyufu",
+    "whiteEarthenware": "Earthenware enjeru",
+    "stoneware": "Stoneware",
+    "porcelain": "Porcelain",
+    "flameware": "Flameware",
+    "sculptureOrRaku": "Okubumba ebifaananyi oba raku",
+    "paperClay": "Ebbumba ery’empapula"
+  },
+  "forming": {
+    "throwing": "Okubumba ku nnamuziga",
+    "handbuilding": "Okubumba n’emikono",
+    "casting": "Okufuka slip mu moolodi",
+    "pressing": "Okunyiga mu moolodi",
+    "jiggering": "Jiggering oba jollying",
+    "extruding": "Okufulumya n’ekyuma",
+    "sculpture": "Okubumba ebifaananyi"
+  },
+  "kinds": {
+    "clayBody": "Ebbumba ly’ekibumbe",
+    "slip": "Slip",
+    "engobe": "Engobe",
+    "castingSlip": "Casting slip",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g ku buli 100 g ekkalu",
+    "wet": "% y’ebbumba ebbisi"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Fire clay",
+    "stonewareClay": "Ebbumba lya stoneware",
+    "earthenwareClay": "Ebbumba lya earthenware oba erya langi emmyufu",
+    "plasticizer": "Bentonite oba ekigonza ekirala",
+    "feldspar": "Feldspar",
+    "nephelineSyenite": "Nepheline syenite",
+    "silica": "Silica",
+    "talc": "Talc",
+    "wollastonite": "Wollastonite",
+    "grog": "Grog oba molochite",
+    "refractory": "Kyanite, pyrophyllite oba ekigumira omuliro omungi",
+    "deflocculant": "Ekisaasaanya ekitabule (deflocculant)",
+    "flocculant": "Ekikwasa ekitabule (flocculant)",
+    "other": "Ebirala"
+  },
+  "fitTests": {
+    "iwct": "Okuva ku 300 °F okudda mu mazzi g’omuzira (IWCT)",
+    "bwiw": "Okuva mu mazzi ageesera okudda mu mazzi g’omuzira (BWIW)",
+    "pressure": "Pressure cooker oba autoclave",
+    "gbbt": "Okugezesa okw’okuweta glaze n’ebbumba (GBBT)",
+    "other": "Okugezesa okulala"
+  },
+  "fitResults": {
+    "passed": "Yayita",
+    "crazed": "Yafuna crazing",
+    "shivered": "Yafuna shivering"
+  },
+  "summary": {
+    "shrinkage": "okufunyira {value}%",
+    "absorption": "okuyingiza amazzi {value}%"
   },
   "materialSheet": {
     "heading": "Ebisonjola by’omubiri (olupapula lw’ebipimo by’ebbumba / ejjinja)",
@@ -78,7 +150,7 @@
   "directory": {
     "crumb": "Amabumba ag’omutindo",
     "title": "Olukalala lw’amabumba ag’omutindo",
-    "lead": "Empapula z’ebipimo by’abakola ezikakasiddwa ku mabumba g’amagoba n’ag’okujulizaako, mu lulimi buli bbumba lwe litundibwamu.",
+    "lead": "Empapula z’ebipimo by’abakozi ezikakasiddwa ku mabumba g’amagoba n’ag’okujulizaako, mu lulimi buli bbumba lwe litundibwamu.",
     "findHeading": "Zuula ebbumba ly’ekibumbe",
     "nativeNote": "Amannya n’ebiwandiiko by’amabumba g’amagoba biragibwa mu lulimi gye gatundibwa osobole okugakwataganya butereevu n’ensawo ne koodi z’abatunzi (okuvvuunula kwa browser kukola ku buli lupapula lw’ebbumba).",
     "notListedHeading": "Teriri ku lukalala? Ggattako ebbumba ly’omu kkolero oba eriddiddwa okutabulwa mu butikitiki 10",
@@ -89,7 +161,8 @@
     "compareBtn": "Geraageranya",
     "comparing": "Kigeraageranya",
     "removeCompare": "Ggya {name} mu kugeraageranya",
-    "catalogHeading": "Kebera amabumba gonna {count} okusinziira ku kibinja ky’ebbumba"
+    "catalogHeading": "Kebera amabumba gonna {count} okusinziira ku kibinja ky’ebbumba",
+    "otherClass": "Ebirala"
   },
   "info": {
     "overviewHeading": "Okulambika okw’awamu",
@@ -118,7 +191,7 @@
     "allClaysLink": "Amabumba gonna ag’omutindo",
     "sourceHeading": "Ensibuko n’okulabula",
     "accessed": "kyakeberebwa {date}",
-    "disclaimer": "Emiwendo gy’abakola egifulumiziddwa miwendo gya kugezesa egya bulijjo era gyawukana okuva ku kitabule okutuuka ku kitabule n’ekyoto ku kyoto. Kola bulijjo ebigezo byo eby’okufunyira n’okuyingiza amazzi nga tonnakozesa ku bibumbe by’emmere. Glazecalc terina nkolagana na mukola wa bbumba yenna."
+    "disclaimer": "Emiwendo gy’abakozi egifulumiziddwa miwendo gya kugezesa egya bulijjo era gyawukana okuva ku kitabule okutuuka ku kitabule n’ekyoto ku kyoto. Kola bulijjo ebigezo byo eby’okufunyira n’okuyingiza amazzi nga tonnakozesa ku bibumbe by’emmere. Glazecalc terina nkolagana na mukozi wa bbumba yenna."
   },
   "compare": {
     "title": "Geraageranya ebbumba ebbisi n’ebikozesebwa mu bibumbe",
@@ -175,7 +248,6 @@
     "lead": "Kebera oba ebbumba ly’ekibumbe eriyokeddwa lifuuse endabirwamu ekimala eri ebibumbe by’okunywera n’okugezesa kw’obuzito 2 mu kufumba, okubala okujjuvu okwa ASTM C373 ne SG ya casting slip.",
     "boilHeading": "Okugezesa okw’amangu okw’obuzito 2 mu kufumba",
     "boilHelp": "Pima ekibumbe ekikalu ekitaliiko glaze ekyokeddwa, kifumbe okumala essaawa 2 (oba kifumbe ssaawa 1 okiwoze mu mazzi), siimuula amazzi agali ku ngulu n’olugoye olubisi, oddemu opime.",
-    "bodyClassLabel": "Ekibinja ky’ebbumba",
     "dryWeight": "Obuzito obukalu obwokeddwa (g)",
     "boiledWeight": "Obuzito oluvannyuma lw’okufumba / okunnyika (g)",
     "soakedWeight": "Obuzito oluvannyuma lw’okunnyika (g)",
@@ -197,9 +269,6 @@
     "suspendedWeight": "Kiwanikiddwa (g)",
     "bowMm": "Okuweta (mm)",
     "sagMm": "Okukka wansi (mm)",
-    "dryingShrinkage": "Okufunyira mu kukala",
-    "firingShrinkage": "Okufunyira mu kwokya",
-    "totalShrinkage": "Okufunyira kwonna",
     "porosity": "Obulimba obulabika (Apparent porosity)",
     "bulkDensity": "Obukwafu bwonna (Bulk density)",
     "deformation": "Okukyuka kw’enkula",
@@ -277,7 +346,7 @@
     "sgTarget": "SG ey’ekigendererwa",
     "addSlipStep": "Ggattako omutendera gwa deflocculation / slip",
     "stepDate": "Ennaku z’omwezi",
-    "stepDefloc": "Deflocculant",
+    "stepDefloc": "Ekisaasaanya ekitabule (deflocculant)",
     "stepWater": "Amazzi agagattiddwako",
     "stepSg": "SG epimiddwa",
     "shareHeading": "Akagatta k’okugaba akasomesa bwokisi bwokka",
@@ -290,7 +359,8 @@
     "saveFailed": "Tekyasobodde kutereka bbumba lino.",
     "trashed": "Ebbumba litwaliddwa mu Bisuuliddwa.",
     "deleteFailed": "Tekyasobodde kutwala bbumba lino mu Bisuuliddwa.",
-    "unsavedConfirm": "Olina enkyukakyuka ezitannaterekebwa ku bbumba lino. Ogende nga totesse?"
+    "unsavedConfirm": "Olina enkyukakyuka ezitannaterekebwa ku bbumba lino. Ogende nga totesse?",
+    "standardClay": "{name} (ery’omutindo)"
   },
   "shared": {
     "kicker": "Ebbumba ly’ekibumbe erigabiddwa",
@@ -335,7 +405,7 @@
     "needTwoClays": "Tereka waakiri amabumba oba slips bbiri ezirina enkola z’ebikozesebwa okuzimba okutabula kw’olunyiriri, biaxial oba triaxial.",
     "openClays": "Genda ku mabumba gange",
     "chooseClay": "Londa ebbumba oba slip",
-    "chemistryHeading": "Obukemiko bw’ebbumba ku buli kakate",
+    "chemistryHeading": "Obukemiko bw’ebbumba ku buli tayiro",
     "plasticCol": "Egonvu (Plastic)"
   },
   "import": {

@@ -39,7 +39,79 @@
     "dryingShrinkage": "শুকোৱাৰ সংকোচন",
     "firingShrinkage": "পোৰাৰ সংকোচন",
     "totalShrinkage": "মুঠ সংকোচন",
-    "absorption": "পানী শোষণ"
+    "absorption": "পানী শোষণ",
+    "firedAtCone": "ক’নত পোৰা",
+    "waterOfPlasticity": "নমনীয়তাৰ পানী",
+    "finer1um": "1 µm তকৈ সূক্ষ্ম",
+    "finer2um": "2 µm তকৈ সূক্ষ্ম",
+    "mesh": "কণাৰ আকাৰ",
+    "dryStrength": "শুকান অৱস্থাৰ শক্তি",
+    "density": "কঠিন পদাৰ্থৰ ঘনত্ব",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "টেৰাকোটা বা ৰঙা আৰ্থেনৱেৰ",
+    "whiteEarthenware": "বগা আৰ্থেনৱেৰ",
+    "stoneware": "ষ্ট’নৱেৰ",
+    "porcelain": "পৰ্চেলিন",
+    "flameware": "ফ্লেমৱেৰ",
+    "sculptureOrRaku": "ভাস্কৰ্য বা ৰাকু",
+    "paperClay": "পেপাৰ ক্লে"
+  },
+  "forming": {
+    "throwing": "চাকত গঢ় দিয়া",
+    "handbuilding": "হাতেৰে গঢ় দিয়া",
+    "casting": "স্লিপ কাষ্টিং",
+    "pressing": "ছাঁচত হেঁচি গঢ় দিয়া",
+    "jiggering": "জিগাৰিং বা জলিইং",
+    "extruding": "এক্সট্ৰুড কৰা",
+    "sculpture": "ভাস্কৰ্য"
+  },
+  "kinds": {
+    "clayBody": "মাটিৰ বডি",
+    "slip": "স্লিপ",
+    "engobe": "এংগ’ব",
+    "castingSlip": "কাষ্টিং স্লিপ",
+    "terraSigillata": "টেৰা চিগিলাটা"
+  },
+  "waterBases": {
+    "dry": "প্ৰতি 100 g শুকান মাটিত g",
+    "wet": "তিতা মাটিৰ %"
+  },
+  "materialClasses": {
+    "ballClay": "বল ক্লে",
+    "kaolin": "কেওলিন",
+    "fireClay": "ফায়াৰ ক্লে",
+    "stonewareClay": "ষ্ট’নৱেৰ মাটি",
+    "earthenwareClay": "আৰ্থেনৱেৰ মাটি বা ৰঙা মাটি",
+    "plasticizer": "বেণ্টোনাইট বা আন প্লাষ্টিচাইজাৰ",
+    "feldspar": "ফেল্ডস্পাৰ",
+    "nephelineSyenite": "নেফেলিন চায়েনাইট",
+    "silica": "চিলিকা",
+    "talc": "টেল্ক",
+    "wollastonite": "ৱোলাষ্টোনাইট",
+    "grog": "গ্ৰগ বা Molochite",
+    "refractory": "কায়ানাইট, পাইৰোফিলাইট বা তাপ-সহনশীল উপকৰণ",
+    "deflocculant": "ডিফ্লকুলেণ্ট",
+    "flocculant": "ফ্লকুলেণ্ট",
+    "other": "আন"
+  },
+  "fitTests": {
+    "iwct": "300 °F ৰ পৰা বৰফ পানীলৈ (IWCT)",
+    "bwiw": "উতলা পানীৰ পৰা বৰফ পানীলৈ (BWIW)",
+    "pressure": "প্ৰেছাৰ কুকাৰ বা অট’ক্লেভ",
+    "gbbt": "গ্লেজ-বডি বেঁকা হোৱাৰ পৰীক্ষা (GBBT)",
+    "other": "আন এটা পৰীক্ষা"
+  },
+  "fitResults": {
+    "passed": "উত্তীৰ্ণ",
+    "crazed": "ক্ৰেজিং হোৱা",
+    "shivered": "ছিভাৰিং হোৱা"
+  },
+  "summary": {
+    "shrinkage": "সংকোচন {value}%",
+    "absorption": "শোষণ {value}%"
   },
   "materialSheet": {
     "heading": "ভৌতিক ধৰ্ম (মাটি / খনিজ তথ্য-পত্ৰ)",
@@ -89,7 +161,8 @@
     "compareBtn": "তুলনা কৰক",
     "comparing": "তুলনা কৰি থকা হৈছে",
     "removeCompare": "তুলনাৰ পৰা {name} আঁতৰাওক",
-    "catalogHeading": "বডিৰ শ্ৰেণী অনুসৰি সকলো {count} টা মাটি চাওক"
+    "catalogHeading": "বডিৰ শ্ৰেণী অনুসৰি সকলো {count} টা মাটি চাওক",
+    "otherClass": "আন"
   },
   "info": {
     "overviewHeading": "সামগ্ৰিক বিৱৰণ",
@@ -175,7 +248,6 @@
     "lead": "2-ওজনৰ উতলোৱা পৰীক্ষা, সম্পূৰ্ণ ASTM C373 পৰীক্ষা দণ্ড গণনা আৰু কাষ্টিং স্লিপ SG ৰ সহায়ত পোৰা মাটিৰ বডি ব্যৱহাৰিক পানীয় পাত্ৰৰ বাবে ভিট্ৰিফাইড হৈছে নে নাই পৰীক্ষা কৰক।",
     "boilHeading": "দ্ৰুত 2-ওজনৰ উতলোৱা পৰীক্ষা",
     "boilHelp": "গ্লেজ নলগোৱা শুকান পোৰা টুকুৰা এটা ওজন কৰক, 2 ঘণ্টা উতলাওক (বা 1 ঘণ্টা উতলাই পানীতে ঠাণ্ডা হ’বলৈ দিয়ক), তিতা কাপোৰেৰে মচি আকৌ ওজন কৰক।",
-    "bodyClassLabel": "মাটিৰ বডিৰ শ্ৰেণী",
     "dryWeight": "পোৰা শুকান ওজন (g)",
     "boiledWeight": "উতলোৱা / তিওৱা ওজন (g)",
     "soakedWeight": "তিওৱা ওজন (g)",
@@ -197,9 +269,6 @@
     "suspendedWeight": "ওলোমোৱা ওজন (g)",
     "bowMm": "ধনুৰ দৰে বেঁকা (mm)",
     "sagMm": "তললৈ দো খোৱা (mm)",
-    "dryingShrinkage": "শুকোৱাৰ সংকোচন",
-    "firingShrinkage": "পোৰাৰ সংকোচন",
-    "totalShrinkage": "মুঠ সংকোচন",
     "porosity": "প্ৰতীয়মান ছিদ্ৰতা",
     "bulkDensity": "সামগ্ৰিক ঘনত্ব",
     "deformation": "বিকৃতি",
@@ -290,7 +359,8 @@
     "saveFailed": "এই মাটিটো সংৰক্ষণ কৰিব পৰা নগ’ল।",
     "trashed": "মাটি জাবৰৰ পাত্ৰলৈ পঠোৱা হ’ল।",
     "deleteFailed": "এই মাটিটো জাবৰৰ পাত্ৰলৈ পঠাব পৰা নগ’ল।",
-    "unsavedConfirm": "এই মাটিত অসংৰক্ষিত পৰিৱৰ্তন আছে। সংৰক্ষণ নকৰাকৈ এৰি যাবনে?"
+    "unsavedConfirm": "এই মাটিত অসংৰক্ষিত পৰিৱৰ্তন আছে। সংৰক্ষণ নকৰাকৈ এৰি যাবনে?",
+    "standardClay": "{name} (মানক)"
   },
   "shared": {
     "kicker": "শ্বেয়াৰ কৰা মাটিৰ বডি",

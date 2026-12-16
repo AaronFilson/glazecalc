@@ -91,7 +91,7 @@ Ou pa bezwen yon resèt matyè premyè pou itilize zouti ajil Glazecalc yo:
 
 - Gade done teknik ki pibliye nan [Anyè ajil estanda](/clays) oswa konpare mineral ajil kri kòt a kòt nan [Konpare materyèl](/materials/compare).
 - Kòmanse apati yon kò ajil komèsyal estanda oswa ajoute pwòp ajil atelye/resikle ou pa non li sèlman, anrejistre ba tès SHAB ak tès bouyi, epi lye emay ou teste yo dirèkteman ak kò ajil kote yo te kwit la.
-- Si ou fòmile pwòp kò ajil ou, ajil likid pou koule oswa angòb apati matyè premyè, ouvri kontwòl opsyonèl resèt ak dlo slip la pou kalkile chimi oksid, ekilib plastik/non-plastik ak sib dansite espesifik.
+- Si ou fòmile pwòp kò ajil ou, ajil likid pou koule oswa angòb apati matyè premyè, ouvri kontwòl opsyonèl resèt ak dlo ajil likid la pou kalkile chimi oksid, ekilib plastik/non-plastik ak sib dansite espesifik.
 
 ## Sous {#sources}
 

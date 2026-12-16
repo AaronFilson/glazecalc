@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Andke temperatuur vahemikus {min} kuni {max}.",
     "rateProblem": "Andke kiirus täisarvuna kraadides tunnis.",
     "holdProblem": "Andke hoid täisminutites, kuni ööpäev.",
-    "one": {
-      "orton": "koonus {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "koonused {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} kuni {high}"
-    },
     "testedAt": "Katsetatud: {cones}",
     "testedOne": "Olen seda katsetanud põletades: {cone}",
     "statedUntested": "Märgitud {cone}; pole katsetatuks märgitud",

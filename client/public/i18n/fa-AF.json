@@ -44,7 +44,7 @@
     "clayInfo": "{name}: انقباض، جذب آب و برگه فنی بدنه رسی - Glazecalc",
     "clay": "رس‌ها و بدنه‌های رسی - Glazecalc",
     "shrinkage": "ماشین‌حساب انقباض رس و اندازه درپوش - Glazecalc",
-    "vitrification": "ماشین‌حساب شیشه‌ای‌شدن رس، جذب آب و SG دوغاب - Glazecalc",
+    "vitrification": "ماشین‌حساب شیشه‌ای‌شدن رس، جذب آب و SG دوغاب ریخته‌گری - Glazecalc",
     "materialsCompare": "مقایسه پهلوبه‌پهلوی مواد سرامیکی و رس‌ها - Glazecalc",
     "clayAndGlazeFit": "بدنه‌های رسی، شیشه‌ای‌شدن و انطباق لعاب - Glazecalc"
   },
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "بازکردن و تنظیم در ماشین‌حساب"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "مخروط {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "مخروط {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} تا {high}"
+    }
   }
 }

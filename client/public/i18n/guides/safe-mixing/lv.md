@@ -116,13 +116,13 @@ Putekļi, kas nosēžas uz grīdas, darbgaldiem un apģērba, katru reizi, kad t
 ### Mitrā uzkopšana
 
 - **Mazgājiet un slaukiet ar ūdeni.** Jūtas Universitāte iesaka grīdas un darba virsmas katru dienu mazgāt ar mitru lupatu, un HSE aicina darba vietās katras dienas beigās visu nomazgāt. Mājās iesakām noslaucīt virsmas un nomazgāt grīdu pēc katras jaukšanas reizes.
-- **Nekad neslaukiet ar slotu sausā veidā, netīriet ar sausu suku un neizmantojiet saspiestu gaisu.** OSHA šos paņēmienus aizliedz, ja tie palielina ekspozīciju, un HSE norāda: nekad nenobirstiet un nenopūtiet putekļus no ādas vai apģērba.
+- **Nekad neslaukiet ar slotu sausā veidā, netīriet ar sausu suku un neizmantojiet saspiestu gaisu.** OSHA šos paņēmienus aizliedz, ja tie palielina ekspozīciju, un HSE norāda: nekad nenobirstējiet un nenopūtiet putekļus no ādas vai apģērba.
 - **Putekļus sūciet tikai ar putekļsūcēju, kas paredzēts smalkiem bīstamiem putekļiem:** ASV – ar **HEPA** filtru (filtrs, kas aiztur vismaz 99,97% daļiņu ar 0,3 µm diametru), Apvienotajā Karalistē un ES – vismaz **M putekļu klases**. Citur meklējiet līdzvērtīgu klasi. Parastie darbnīcas un mājsaimniecības putekļsūcēji šādi nav klasificēti, un mēs tos neizmantotu, jo smalki putekļi var izkļūt tiem cauri un nonākt gaisā ar izplūdes gaisu. Iztukšojot putekļsūcēju, lietojiet respiratoru.
 
 ### Apģērbs, ēdiens un rokas
 
 - **Valkājiet drēbes, ko lietojat tikai darbnīcā,** no blīvi austa auduma, kurā neuzkrājas putekļi, un mazgājiet tās bieži (Jūtas Universitāte iesaka reizi nedēļā), atsevišķi no pārējās veļas. HSE norāda, ka putekļains apģērbs turpina jūs pakļaut putekļu iedarbībai arī pēc darba beigām, tāpēc iesakām pārģērbties, pirms ejat uz pārējām mājas telpām.
-- **Darbnīcā neēdiet, nedzeriet un nesmēķējiet.** Kā raksta Digitalfire, “gatavojot kafiju, nevajadzētu sajaukt bārija karbonātu ar galda cukuru”. Katram traukam uzlīmējiet etiķeti.
+- **Darbnīcā neēdiet, nedzeriet un nesmēķējiet.** Kā raksta Digitalfire, “gatavojot kafiju, nevajadzētu noturēt bārija karbonātu par galda cukuru”. Katram traukam uzlīmējiet etiķeti.
 - **Nomazgājiet rokas** pirms ēšanas, dzeršanas, smēķēšanas vai tualetes apmeklējuma un iztīriet zem nagiem. Lietojiet siltu ūdeni un maigas ziepes, nevis abrazīvu tīrīšanas līdzekli.
 
 Kā pasargāt bērnus un mājdzīvniekus no putekļiem un izejvielām, skatiet ceļvedī [Nesaindējiet savu ģimeni](/guides/home-safety).

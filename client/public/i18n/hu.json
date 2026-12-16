@@ -222,7 +222,7 @@
     "materialInfoLong": "{name} a Glazecalc beépített mázanyag-könyvtárában: oxidos összetétele, hozzájárulása a Seger-képlethez, izzítási vesztesége és veszélyei.",
     "famousGlazes": "Híres kerámia mázak világszerte: hagyományos receptek és történeti elemzések, Seger-képlet (UMF) és helyben kapható nyersanyagokra épülő változatok.",
     "famousGlaze": "{name} ({native}) máz: hagyományos receptje vagy történeti összetétele, égetése, Seger-képlete és forrásai, valamint egy változata azokból a nyersanyagokból, amelyeket ott forgalmaznak, ahol Ön él.",
-    "clays": "Kereskedelmi agyagmasszák és öntőiszapok a világ gyártóitól: zsugorodás, vízfelvétel, égetési tartományok, hőtágulás és elsődleges műszaki adatlapok.",
+    "clays": "Kereskedelmi agyagmasszák és agyagiszapok a világ gyártóitól: zsugorodás, vízfelvétel, égetési tartományok, hőtágulás és elsődleges műszaki adatlapok.",
     "clayInfo": "{name}: elsődleges műszaki adatlap szerinti zsugorodás, vízfelvétel, égetési tartomány és agyagmassza-jegyzetek a Glazecalc beépített agyagkönyvtárában.",
     "shrinkage": "Ingyenes agyagzsugorodás-kalkulátor keramikusoknak: nyers és égetett méretek átszámítása, korongozási méretek és fedők méretezése hézaggal.",
     "vitrification": "Agyagtömörödés és átázó bögrék ellenőrzése: forralásos vízfelvétel, SHAB zsugorodás, ASTM C373 porozitás, térfogatsűrűség és öntőiszap-fajsúly.",
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Megnyitás és módosítás a kalkulátorban"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "gúla {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "gúla {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low}–{high}"
+    }
   }
 }

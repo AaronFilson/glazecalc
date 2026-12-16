@@ -1,6 +1,6 @@
 ---
 title: Mabele ya lima, vitrification mpe bokokani ya émail
-lead: Ndenge bokɛmi ya mabele ya lima, bomeli ya mai, inversion du quartz mpe chimie ya mabele ya moindo ekataka soki kɔpɔ ebimisaka mai, soki ezipeli ekokani, to soki émail esalaka tressaillage to écaillage.
+lead: Ndenge retrait ya mabele ya lima, bomeli ya mai, inversion du quartz mpe chimie ya mabele ya moindo ekataka soki kɔpɔ ebimisaka mai, soki ezipeli ekokani, to soki émail esalaka tressaillage to écaillage.
 ---
 
 ## Mpo na nini mabele ya lima mpe émail ezali système mɔkɔ {#one-system}
@@ -8,22 +8,22 @@ lead: Ndenge bokɛmi ya mabele ya lima, bomeli ya mai, inversion du quartz mpe c
 > [!NOTE]
 > Meka ntango nyɔnsɔ saki na yo ya mabele ya lima, manaka na yo ya kotumba mpe batch na yo ya émail liboso ya kosalela mbɛki ya mesa. Ba-fiches techniques ya basali (TDS) oyo ebimisami ezali mituya ya momeseno uta na bamekano, mpe mabele ya lima ya bomoi ekeseni lot na lot.
 
-Mbɛki oyo etumbami ezali émail oyo efandi kaka likolo ya briki te. Ntango ya kotumba, émail oyo enyangwi enyangwisaka silice mpe alumine uta na pâte ya mabele, mpe esalaka **eteni ya bokutani (interface layer)**. Ntango mɔlunge ezali kokita, émail ekómaka makasi mpe ekɛmaka elongo na pâte—wana silice cristalline libre (quartz) na kati ya mabele ezali kokɛma na mbala mɔkɔ. Ntango obongoli pâte ya mabele, mbala mingi obongolaka ndenge émail ekokanaka, enyangwaka mpe epesaka langi, ata soki recette ya émail ezali mɔkɔ.
+Mbɛki oyo etumbami ezali émail oyo efandi kaka likolo ya briki te. Ntango ya kotumba, émail oyo enyangwi enyangwisaka silice mpe alumine uta na pâte ya mabele, mpe esalaka **eteni ya bokutani (interface layer)**. Ntango mɔlunge ezali kokita, émail ekómaka makasi mpe ekómaka moke elongo na pâte—wana silice cristalline libre (quartz) na kati ya mabele ezali kokóma moke na mbala mɔkɔ. Ntango obongoli pâte ya mabele, mbala mingi obongolaka ndenge émail ekokanaka, enyangwaka mpe epesaka langi, ata soki recette ya émail ezali mɔkɔ.
 
-## Bokɛmi, kokauka mpe bonene ya ezipeli {#shrinkage-and-sizing}
+## Retrait, kokauka mpe bonene ya ezipeli {#shrinkage-and-sizing}
 
-Mabele ya lima ekɛmaka mbala mibale: liboso ntango mai ebimaka kati na biteni mikɛmikɛ (**bokɛmi ya kokauka**), mpe lisusu ntango ba-fondants enyangwaka mpe ebendaka biteni yango esika mɔkɔ na kati ya four (**bokɛmi ya kotumba**). **Bokɛmi mobimba** ezali mbongwana ya pourcentage ya semba uta na mai tee na nsima ya kotumba:
+Mabele ya lima ekómaka moke mbala mibale: liboso ntango mai ebimaka kati na biteni mikɛmikɛ (**retrait ya kokauka**), mpe lisusu ntango ba-fondants enyangwaka mpe ebendaka biteni yango esika mɔkɔ na kati ya four (**retrait ya kotumba**). **Retrait mobimba** ezali mbongwana ya pourcentage ya semba uta na mai tee na nsima ya kotumba:
 
 - **Bonene ya mai uta na bonene oyo olingi nsima ya kotumba:** `wet = fired / (1 - totalShrinkage / 100)`
 - **Bonene nsima ya kotumba uta na bonene ya mai oyo emekami:** `fired = wet * (1 - totalShrinkage / 100)`
 
-Tala libunga ya momeseno: kobakisa 12% na mokano ya 10 cm epesaka 11,2 cm, oyo nsima ya bokɛmi ya 12% etumbamaka tee na **9,86 cm**—moke koleka. Kokabola na `1 - 0,12 = 0,88` epesaka **11,36 cm**, oyo etumbamaka tee na mokano ya solo ya **10,00 cm**.
+Tala libunga ya momeseno: kobakisa 12% na mokano ya 10 cm epesaka 11,2 cm, oyo nsima ya retrait ya 12% etumbamaka tee na **9,86 cm**—moke koleka. Kokabola na `1 - 0,12 = 0,88` epesaka **11,36 cm**, oyo etumbamaka tee na mokano ya solo ya **10,00 cm**.
 
-Mpo na **mbɛki ya ezipeli mpe ba-théières**, meka bonene ya kati ya monɔkɔ mpe bakisa mwa esika ya polele nsima ya kotumba (mingimingi 2–3 mm) mpo émail ekangisa ezipeli te to ekómisa yango mokɛ te. Salela [Etangeli ya Bokɛmi ya Mabele mpe Bonene ya Ezipeli](/shrinkage) mpo na kotanga bonene ya kosala ntango ezali ya mai, to meka mabele na yo moko na barre ya momekano ya 100 mm na [Etangeli ya Vitrification mpe Bomeli ya Mai](/vitrification).
+Mpo na **mbɛki ya ezipeli mpe ba-théières**, meka bonene ya kati ya monɔkɔ mpe bakisa mwa esika ya polele nsima ya kotumba (mingimingi 2–3 mm) mpo émail ekangisa ezipeli te to ekómisa yango mokɛ te. Salela [Etangeli ya Retrait ya Mabele mpe Bonene ya Ezipeli](/shrinkage) mpo na kotanga bonene ya kosala ntango ezali ya mai, to meka mabele na yo moko na barre ya momekano ya 100 mm na [Etangeli ya Vitrification mpe Bomeli ya Mai](/vitrification).
 
-### Komeka barre na yo moko ya bokɛmi (SHAB)
+### Komeka barre na yo moko ya retrait (SHAB)
 
-Motuya ya bokɛmi mobimba ya mosali ekanisaka motuya mɔkɔ ya mai, ndenge mɔkɔ ya kosala mpe cône mɔkɔ. Kosala na tour ebendaka biteni ya mabele na nzela ya kobaluka; mbɛki oyo ebimisami na machine to esopami na moule ekoki kokɛma ndenge ekeseni na bolai mpe na bonene. Mpo na komeka bokɛmi na yo moko ya atelie:
+Motuya ya retrait mobimba ya mosali ekanisaka motuya mɔkɔ ya mai, ndenge mɔkɔ ya kosala mpe cône mɔkɔ. Kosala na tour ebendaka biteni ya mabele na nzela ya kobaluka; mbɛki oyo esalami na extrusion to esopami na moule ekoki kokóma moke ndenge ekeseni na bolai mpe na bonene. Mpo na komeka retrait na yo moko ya atelie:
 
 1. Bongisa barre ya lolenge mɔkɔ mpe tya bilembo mibale ya polele oyo ekabwani mpenza na **100 mm** ntango mabele ezali makasi kasi ya mwa mai to ya pɛtɛɛ.
 2. Meka kati na bilembo ntango ekauki nyɔnsɔ (`drying shrinkage = (wet - dry) / wet * 100`).
@@ -59,8 +59,8 @@ Okoki kosala momekano ya mbangu ya kotɔkisa ya bakilo 2 mpe mituya mobimba ya p
 
 **Bokokani ya émail mpe mabele** elimbolaka nguya ya mécanique kati na couche ya émail oyo ekiti mɔlunge mpe pâte ya mabele:
 
-- **Tressaillage (émail na tension):** Émail ekɛmaki _koleka_ mabele ntango ya kokita mɔlunge mpe emibendaki tee na kosala mikɔlɔtɔ mikɛmikɛ. Tressaillage ya mbala mɔkɔ esalemaka na kati ya four; **tressaillage ya nsima** ekoki kobima nsima ya bapɔsɔ to basanza—mingimingi na ba-pâtes ya mabulu oyo evimbaka malɛmbɛ ntango emelaka mwa mai uta na mopepe to kosukola basani.
-- **Écaillage (émail na compression):** Mabele ekɛmaki _koleka_ émail ntango ya kokita mɔlunge, mpe epusaki émail egumbama mpe epanzana na minsɔngɛ, basimbeli mpe bangambo ya mpia. Écaillage ezali likama monene mpo na bokɛngi ya bilei mpamba te biteni ya verre ya mpia lokola mbɛli ekoki kokwea na kati ya bilei.
+- **Tressaillage (émail na tension):** Émail ekómaki moke _koleka_ mabele ntango ya kokita mɔlunge mpe emibendaki tee na kosala mikɔlɔtɔ mikɛmikɛ. Tressaillage ya mbala mɔkɔ esalemaka na kati ya four; **tressaillage ya nsima** ekoki kobima nsima ya bapɔsɔ to basanza—mingimingi na ba-pâtes ya mabulu oyo evimbaka malɛmbɛ ntango emelaka mwa mai uta na mopepe to kosukola basani.
+- **Écaillage (émail na compression):** Mabele ekómaki moke _koleka_ émail ntango ya kokita mɔlunge, mpe epusaki émail egumbama mpe epanzana na minsɔngɛ, basimbeli mpe bangambo ya mpia. Écaillage ezali likama monene mpo na bokɛngi ya bilei mpamba te biteni ya verre ya mpia lokola mbɛli ekoki kokwea na kati ya bilei.
 - **Compression moke (bokokani malamu):** Mwa compression likolo ya émail elendisaka mbɛki mpe epekisaka tressaillage kozanga kokóma na écaillage.
 
 ### Mpo na nini okoki te kolongola kaka COE ya émail na WAK ya mabele
@@ -81,15 +81,15 @@ Ba-fiches ya mabele na Mpoto mpe na biteni mosusu ya Azia ebimisaka mbala mingi 
 
 Ba-pâtes ya mabele ya couleur marron ya moindo, ya matɔnɔ mpe ya moindo ezwaka langi na yango na nivo makasi ya **oxyde ya ebende (Fe₂O₃)**, **ilménite na mbuma**, to **dioxyde de manganèse (MnO₂)**. Ezalaka kitoko mingi, kasi esɛngaka bokɛngi mosusu ntango ya kotumba mpe kotya émail:
 
-- **Kobima ya gaze mpe ba-trous mikɛmikɛ (pinholing):** Carbone, soufre mpe réduction ya ebende/manganèse ebimisaka gaze na nsuka ya kotumba. Tumba biscuit malɛmbɛ na kati ya 700–950 °C elongo na mopepe malamu ya four (mabulu ya kotala efungwami to aspiration na nse ezali kosala) mpo na kozikisa nyɔnsɔ ya bomoi liboso ya kotya émail.
-- **Kovimba (bloating) mpe kotumba eleki mɔtɔ:** Mabele ya ebende mingi ezali na ndelo moke ya vitrification. Kotumba kaka ndambo ya cône mɔtɔ koleka—to kokanga palier ntango mingi na nsɔngɛ—ekoki kokanga ba-bulles ya gaze na kati ya pâte oyo ekómi pɛtɛɛ, mpe kobimisa mabimba ya libela (**bloating**).
+- **Kobima ya gaz mpe ba-trous mikɛmikɛ (pinholing):** Carbone, soufre mpe réduction ya ebende/manganèse ebimisaka gaz na nsuka ya kotumba. Tumba biscuit malɛmbɛ na kati ya 700–950 °C elongo na mopepe malamu ya four (mabulu ya kotala efungwami to aspiration na nse ezali kosala) mpo na kozikisa nyɔnsɔ ya bomoi liboso ya kotya émail.
+- **Kovimba (bloating) mpe kotumba eleki mɔtɔ:** Mabele ya ebende mingi ezali na ndelo moke ya vitrification. Kotumba kaka ndambo ya cône mɔtɔ koleka—to kokanga palier ntango mingi na nsɔngɛ—ekoki kokanga ba-bulles ya gaz na kati ya pâte oyo ekómi pɛtɛɛ, mpe kobimisa mabimba ya libela (**bloating**).
 - **Mbongwana ya langi ya émail mpe ba-bulles:** Ebende mpe manganèse ekɔtaka na eteni ya bokutani pâte-émail tee na ba-émaux ya polele, ekómisaka ba-émaux ya polele langi ya ambre to marron mpe ntango mosusu ekómisaka ba-émaux ya mpɛmbɛ ya étain/zircon ya matɔnɔ to ya ba-bulles. Meka ntango nyɔnsɔ ba-émaux mbala mɔkɔ na mabele na yo ya moindo liboso ya kotondisa four mobimba.
 
 ## Kolanda mabele ya lima na Glazecalc {#tracking-clays}
 
 Osengeli na recette ya batch ya biloko ya ebandeli te mpo na kosalela bisaleli ya mabele ya lima ya Glazecalc:
 
-- Tala ba-données techniques oyo ebimisami na [Liste ya Mabele ya Lima ya Standard](/clays) to kokanisa ba-minéraux ya mabele ya lima pembeni na pembeni na [Kokanisa Biloko](/materials/compare).
+- Tala ba-données techniques oyo ebimisami na [Liste ya Mabele ya Lima ya Standard](/clays) to kokanisá ba-minéraux ya mabele ya lima pembeni na pembeni na [Kokanisá Biloko](/materials/compare).
 - Banda uta na pâte ya mombongo ya standard to bakisa mabele na yo ya atelie/ezongisami kaka na kombo, koma ba-barres ya momekano SHAB mpe bamekano ya kotɔkisa, mpe kangisa ba-émaux oyo emekami mbala mɔkɔ na pâte ya mabele oyo etumbami na yango.
 - Soki osalaka yo moko ba-pâtes ya mabele, ba-barbotines ya kosopa to ba-engobes uta na biloko ya ebandeli, fungola biteni ya kopona ya recette mpe mai ya barbotine mpo na kotanga chimie ya ba-oxydes, bokokani plastique/plastique te mpe mikano ya densité spécifique.
 
@@ -97,7 +97,7 @@ Osengeli na recette ya batch ya biloko ya ebandeli te mpo na kosalela bisaleli y
 
 - [ASTM C373-18: Banzela ya momekano ya standard mpo na kotanga bomeli ya mai mpe bilembo ya biloko ya céramique ya mpɛmbɛ oyo etumbami](https://www.astm.org/c0373-18.html)
 - [Orton Ceramic Foundation: Bokokanisi ya ba-cônes pyrométriques mpe mosala ya mɔtɔ](https://www.ortonceramic.com/pyrometric-cones)
-- [Digitalfire Reference: Momekano ya SHAB (Nzela ya barre ya momekano ya bokɛmi mpe bomeli ya mai)](https://digitalfire.com/test/shab)
+- [Digitalfire Reference: Momekano ya SHAB (Nzela ya barre ya momekano ya retrait mpe bomeli ya mai)](https://digitalfire.com/test/shab)
 - [Digitalfire Reference: Momekano ya choc thermique BWIW mpo na bokokani ya émail](https://digitalfire.com/test/bwiw)
 - [Digitalfire Reference: Momekano ya tressaillage na mai ya glace IWCT](https://digitalfire.com/test/iwct)
 - [Digitalfire Reference: Vitrification ya pâte ya mabele mpe bomeli ya mai](https://digitalfire.com/glossary/vitrification)

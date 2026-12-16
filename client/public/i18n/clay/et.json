@@ -39,7 +39,79 @@
     "dryingShrinkage": "Kuivamiskokkutõmme",
     "firingShrinkage": "Põletuskokkutõmme",
     "totalShrinkage": "Kogukokkutõmme",
-    "absorption": "Veeimavus"
+    "absorption": "Veeimavus",
+    "firedAtCone": "Põletatud koonuseni",
+    "waterOfPlasticity": "Vormimisvesi",
+    "finer1um": "Osakesed alla 1 µm",
+    "finer2um": "Osakesed alla 2 µm",
+    "mesh": "Terasuurus",
+    "dryStrength": "Kuivtugevus",
+    "density": "Tahke aine tihedus",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terrakota või punane madalkuumusmass",
+    "whiteEarthenware": "Valge madalkuumusmass",
+    "stoneware": "Kivikeraamika",
+    "porcelain": "Portselan",
+    "flameware": "Leegikindel mass",
+    "sculptureOrRaku": "Skulptuuri- või rakumass",
+    "paperClay": "Paberisavi"
+  },
+  "forming": {
+    "throwing": "Treimine",
+    "handbuilding": "Käsitsi vormimine",
+    "casting": "Valamine",
+    "pressing": "Vormi pressimine",
+    "jiggering": "Šablooniga vormimine",
+    "extruding": "Ekstrudeerimine",
+    "sculpture": "Skulptuur"
+  },
+  "kinds": {
+    "clayBody": "Savimass",
+    "slip": "Lobri",
+    "engobe": "Angoob",
+    "castingSlip": "Valumass",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g 100 g kuivaine kohta",
+    "wet": "% märja savi massist"
+  },
+  "materialClasses": {
+    "ballClay": "Pallsavi",
+    "kaolin": "Kaoliin",
+    "fireClay": "Tulekindel savi",
+    "stonewareClay": "Kivikeraamikasavi",
+    "earthenwareClay": "Madalkuumussavi või punane savi",
+    "plasticizer": "Bentoniit või muu plastifikaator",
+    "feldspar": "Põldpagu",
+    "nephelineSyenite": "Nefeliinsüeniit",
+    "silica": "Kvarts",
+    "talc": "Talk",
+    "wollastonite": "Vollastoniit",
+    "grog": "Šamott või Molochite",
+    "refractory": "Küaniit, pürofülliit või tulekindel tooraine",
+    "deflocculant": "Deflokulant",
+    "flocculant": "Flokulant",
+    "other": "Muu"
+  },
+  "fitTests": {
+    "iwct": "Temperatuurilt 300 °F jääkülma vette (IWCT)",
+    "bwiw": "Keevast veest jääkülma vette (BWIW)",
+    "pressure": "Kiirkeedupott või autoklaav",
+    "gbbt": "Glasuuri ja savimassi paindekatse (GBBT)",
+    "other": "Muu katse"
+  },
+  "fitResults": {
+    "passed": "Sobinud",
+    "crazed": "Juuspragunenud",
+    "shivered": "Maha koorunud"
+  },
+  "summary": {
+    "shrinkage": "kokkutõmme {value}%",
+    "absorption": "veeimavus {value}%"
   },
   "materialSheet": {
     "heading": "Füüsikalised omadused (savi / mineraali andmeleht)",
@@ -89,7 +161,8 @@
     "compareBtn": "Võrdle",
     "comparing": "Võrdluses",
     "removeCompare": "Eemalda {name} võrdlusest",
-    "catalogHeading": "Sirvige kõiki {count} savi massi klassi järgi"
+    "catalogHeading": "Sirvige kõiki {count} savi massi klassi järgi",
+    "otherClass": "Muud"
   },
   "info": {
     "overviewHeading": "Ülevaade",
@@ -175,7 +248,6 @@
     "lead": "Kontrollige 2-kaalu keetmiskatse, täieliku ASTM C373 proovipulga arvutuse ja valumassi suhtelise tihedusega, kas põletatud savimass on jooginõude jaoks paakunud.",
     "boilHeading": "Kiire 2-kaalu keetmiskatse",
     "boilHelp": "Kaaluge kuiv glasuurimata põletatud ese, keetke 2 tundi (või keetke 1 tund ja laske vees jahtuda), tupsutage pind niiske lapiga kuivaks ja kaaluge uuesti.",
-    "bodyClassLabel": "Massi klass",
     "dryWeight": "Põletatud kuivmass (g)",
     "boiledWeight": "Keedetud / küllastunud mass (g)",
     "soakedWeight": "Küllastunud mass (g)",
@@ -197,9 +269,6 @@
     "suspendedWeight": "Vees (g)",
     "bowMm": "Kõverdumine (mm)",
     "sagMm": "Läbipaine (mm)",
-    "dryingShrinkage": "Kuivamiskokkutõmme",
-    "firingShrinkage": "Põletuskokkutõmme",
-    "totalShrinkage": "Kogukokkutõmme",
     "porosity": "Näiv poorsus",
     "bulkDensity": "Mahutihedus",
     "deformation": "Deformatsioon",
@@ -217,7 +286,7 @@
   },
   "workspace": {
     "title": "Savid ja savimassid",
-    "lead": "Jälgige kaubanduslikke masse, töökoja taaskasutussavi, SHAB-proovipulki, keetmiskatseid ning valikulisi massi- või valumassiretsepte.",
+    "lead": "Jälgige kaubanduslikke masse, töökoja taaskasutussavi, SHAB-proovipulki, keetmiskatseid ning valikulisi massi- või lobriretsepte.",
     "newClay": "Uus töökojasavi",
     "newClayHeading": "Uus savimass",
     "addFromStandard": "Lisa standardsete savide hulgast",
@@ -231,7 +300,7 @@
     "reclaimEstimateNote": "Kaalutud hinnangud on üksnes lähtepunkt – tehke töökoja taaskasutussegudest alati kokkutõmbepulk ja keetmiskatse.",
     "useReclaimMix": "Alusta uut savi sellest segust",
     "openBlends": "Katserida / kolmnurkkatse",
-    "openImport": "Kleebi savi / valumassi retsept",
+    "openImport": "Kleebi savi / lobri retsept",
     "myClays": "Minu savid ({count})",
     "filterMyClays": "Filtreeri minu savisid…",
     "noClaysYet": "Ühtki savi pole veel salvestatud. Lisage savi nime järgi või kopeerige standardsete savide hulgast.",
@@ -260,7 +329,7 @@
     "vitrificationSummary": "Paakumise kokkuvõte koonuste kaupa",
     "maturityWindow": "Sihtvahemikus: koonused {low}–{high}",
     "barsCount": "Pulgad",
-    "tier3Heading": "Retsept, oksiidikeemia, vesi / valumassi suhteline tihedus ja jagamine (valikuline)",
+    "tier3Heading": "Retsept, oksiidikeemia, vesi / lobri suhteline tihedus ja jagamine (valikuline)",
     "baseClayLabel": "Põhisavimass (lobri / angoobi kokkutõmbe sobitamiseks)",
     "materialsHeading": "Toorained",
     "batchGrams": "Segu (g)",
@@ -271,7 +340,7 @@
     "gramsCol": "Kaaluge",
     "chemistryHeading": "Arvutatud massi keemia",
     "makeupLine": "Koostis: {plastic}% plastilised · {nonPlastic}% mitteplastilised · {silica}% vaba kvarts",
-    "waterHeading": "Vormimisvesi ja valumassi suhteline tihedus",
+    "waterHeading": "Vormimisvesi ja lobri suhteline tihedus",
     "waterAmount": "Vesi (%)",
     "waterBasis": "Vee alus",
     "sgTarget": "Siht-suhteline tihedus",
@@ -290,7 +359,8 @@
     "saveFailed": "Seda savi ei õnnestunud salvestada.",
     "trashed": "Savi viidi prügikasti.",
     "deleteFailed": "Seda savi ei õnnestunud prügikasti viia.",
-    "unsavedConfirm": "Selles savis on salvestamata muudatusi. Kas lahkuda salvestamata?"
+    "unsavedConfirm": "Selles savis on salvestamata muudatusi. Kas lahkuda salvestamata?",
+    "standardClay": "{name} (standardne)"
   },
   "shared": {
     "kicker": "Jagatud savimass",
@@ -316,10 +386,10 @@
     "warnHighIron": "Tume raua-/mangaanisavi: eelpõletage aeglaselt tugeva väljatõmbega ning jälgige nõelaauke, pundumist või värvimuutusi.",
     "benchmark": {
       "above-crazed": "Empiiriline sobivusmärkus ({peers} katsetatud glasuuri sellel savil): selle glasuuri paisumine on võrdne või suurem kui glasuuril, mis siin juuspragunes.",
-      "within-passed": "Empiiriline sobivusmärkus ({peers} katsetatud glasuuri sellel savil): selle glasuuri paisumine jääb teie sobivate katsete vahemikku sellel savil.",
+      "within-passed": "Empiiriline sobivusmärkus ({peers} katsetatud glasuuri sellel savil): selle glasuuri paisumine jääb teie sobinud katsete vahemikku sellel savil.",
       "below-shivered": "Empiiriline sobivusmärkus ({peers} katsetatud glasuuri sellel savil): selle glasuuri paisumine on võrdne või väiksem kui glasuuril, mis siin maha koorus.",
-      "between": "Empiiriline sobivusmärkus ({peers} katsetatud glasuuri sellel savil): selle glasuuri paisumine jääb sobivate ja ebaõnnestunud proovide vahele – tehke BWIW-katse.",
-      "mixed": "Empiiriline sobivusmärkus ({peers} katsetatud glasuuri sellel savil): sobivad ja ebaõnnestunud proovid kattuvad paisumise poolest – katsetage otse sellel savil."
+      "between": "Empiiriline sobivusmärkus ({peers} katsetatud glasuuri sellel savil): selle glasuuri paisumine jääb sobinud ja ebaõnnestunud proovide vahele – tehke BWIW-katse.",
+      "mixed": "Empiiriline sobivusmärkus ({peers} katsetatud glasuuri sellel savil): sobinud ja ebaõnnestunud proovid kattuvad paisumise poolest – katsetage otse sellel savil."
     },
     "caveats": {
       "matte-crystalline": "Hoiatus: matid ja kristallglasuurid moodustavad kristalle, mille tegelik paisumine erineb arvutatud oksiidide soojuspaisumistegurist.",
@@ -341,7 +411,7 @@
   "import": {
     "saveAsLabel": "Salvesta kleebitud retseptid kui",
     "saveAsGlaze": "Glasuuriretsept",
-    "saveAsClay": "Savimass / valumass"
+    "saveAsClay": "Savimass / lobri"
   },
   "firing": {
     "claysHeading": "Savid ja proovipulgad selles põletuses"

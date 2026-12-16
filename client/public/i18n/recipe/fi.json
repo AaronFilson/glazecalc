@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Anna lämpötila väliltä {min}–{max}.",
     "rateProblem": "Anna nousunopeus kokonaislukuna asteina tunnissa.",
     "holdProblem": "Anna haudutus kokonaisina minuutteina, enintään vuorokausi.",
-    "one": {
-      "orton": "keila {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "keilat {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low}–{high}"
-    },
     "testedAt": "Testattu: {cones}",
     "testedOne": "Olen koepoltanut tämän: {cone}",
     "statedUntested": "Ilmoitettu {cone}; ei merkitty testatuksi",

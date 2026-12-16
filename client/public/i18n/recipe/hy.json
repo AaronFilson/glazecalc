@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Տվեք ջերմաստիճան {min} և {max} արժեքների միջև։",
     "rateProblem": "Տվեք արագությունը՝ ժամում ամբողջ աստիճաններով։",
     "holdProblem": "Տվեք պահումը ամբողջ րոպեներով՝ մինչև մեկ օր։",
-    "one": {
-      "orton": "կոնուս {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "կոնուս {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low}–{high}"
-    },
     "testedAt": "Փորձարկված է՝ {cones}",
     "testedOne": "Փորձնական թրծել եմ՝ {cone}",
     "statedUntested": "Նշված է {cone}՝ նշված չէ որպես փորձարկված",

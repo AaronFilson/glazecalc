@@ -39,7 +39,79 @@
     "dryingShrinkage": "सुकताना होणारे आकुंचन",
     "firingShrinkage": "भाजताना होणारे आकुंचन",
     "totalShrinkage": "एकूण आकुंचन",
-    "absorption": "पाणी शोषण"
+    "absorption": "पाणी शोषण",
+    "firedAtCone": "कोनवर भाजलेले",
+    "waterOfPlasticity": "सुघट्यतेचे पाणी",
+    "finer1um": "1 µm पेक्षा बारीक",
+    "finer2um": "2 µm पेक्षा बारीक",
+    "mesh": "कणांचा आकार",
+    "dryStrength": "कोरड्या मातीची ताकद",
+    "density": "घन भागाची घनता",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "टेराकोटा किंवा लाल अर्दनवेअर",
+    "whiteEarthenware": "पांढरे अर्दनवेअर",
+    "stoneware": "स्टोनवेअर",
+    "porcelain": "पोर्सिलेन",
+    "flameware": "फ्लेमवेअर",
+    "sculptureOrRaku": "शिल्पकाम किंवा राकू",
+    "paperClay": "पेपर क्ले"
+  },
+  "forming": {
+    "throwing": "चाकावर घडवणे",
+    "handbuilding": "हाताने घडवणे",
+    "casting": "स्लिप कास्टिंग",
+    "pressing": "दाबून घडवणे",
+    "jiggering": "जिगरिंग किंवा जॉलीइंग",
+    "extruding": "एक्सट्रूड करणे",
+    "sculpture": "शिल्पकाम"
+  },
+  "kinds": {
+    "clayBody": "क्ले बॉडी",
+    "slip": "स्लिप",
+    "engobe": "एंगोब",
+    "castingSlip": "कास्टिंग स्लिप",
+    "terraSigillata": "टेरा सिगिलाटा"
+  },
+  "waterBases": {
+    "dry": "100 g कोरड्या मातीमागे g",
+    "wet": "ओल्या मातीचे %"
+  },
+  "materialClasses": {
+    "ballClay": "बॉल क्ले",
+    "kaolin": "काओलिन",
+    "fireClay": "फायर क्ले",
+    "stonewareClay": "स्टोनवेअर क्ले",
+    "earthenwareClay": "अर्दनवेअर क्ले किंवा लाल माती",
+    "plasticizer": "बेंटोनाइट किंवा इतर प्लास्टिसायझर",
+    "feldspar": "फेल्डस्पार",
+    "nephelineSyenite": "नेफेलीन सायनाइट",
+    "silica": "सिलिका",
+    "talc": "टॅल्क",
+    "wollastonite": "वोलास्टोनाइट",
+    "grog": "ग्रॉग किंवा Molochite",
+    "refractory": "कायानाइट, पायरोफिलाइट किंवा रिफ्रॅक्टरी",
+    "deflocculant": "डिफ्लॉक्युलंट",
+    "flocculant": "फ्लॉक्युलंट",
+    "other": "इतर"
+  },
+  "fitTests": {
+    "iwct": "300 °F वरून बर्फाच्या पाण्यात (IWCT)",
+    "bwiw": "उकळत्या पाण्यातून बर्फाच्या पाण्यात (BWIW)",
+    "pressure": "प्रेशर कुकर किंवा ऑटोक्लेव्ह",
+    "gbbt": "ग्लेझ-बॉडी वाक चाचणी (GBBT)",
+    "other": "इतर चाचणी"
+  },
+  "fitResults": {
+    "passed": "यशस्वी",
+    "crazed": "क्रेझिंग झाले",
+    "shivered": "शिव्हरिंग झाले"
+  },
+  "summary": {
+    "shrinkage": "आकुंचन {value}%",
+    "absorption": "शोषण {value}%"
   },
   "materialSheet": {
     "heading": "भौतिक गुणधर्म (माती / खनिज डेटा शीट)",
@@ -89,7 +161,8 @@
     "compareBtn": "तुलना करा",
     "comparing": "तुलना सुरू",
     "removeCompare": "तुलनेतून {name} काढून टाका",
-    "catalogHeading": "बॉडी वर्गानुसार सर्व {count} माती पहा"
+    "catalogHeading": "बॉडी वर्गानुसार सर्व {count} माती पहा",
+    "otherClass": "इतर"
   },
   "info": {
     "overviewHeading": "सारांश",
@@ -175,7 +248,6 @@
     "lead": "2-वजनाची उकळवून तपासणी, पूर्ण ASTM C373 चाचणी बार गणित आणि कास्टिंग स्लिप विशिष्ट गुरुत्व वापरून भाजलेली क्ले बॉडी पिण्याच्या भांड्यांसाठी व्हिट्रिफाइड झाली आहे का ते तपासा.",
     "boilHeading": "जलद 2-वजनाची उकळवून तपासणी",
     "boilHelp": "कोरड्या ग्लेझ न लावलेल्या भाजलेल्या तुकड्याचे वजन करा, 2 तास उकळा (किंवा 1 तास उकळून पाण्यातच थंड करा), ओलसरपणा पुसून पुन्हा वजन करा.",
-    "bodyClassLabel": "बॉडी वर्ग",
     "dryWeight": "भाजलेले कोरडे वजन (g)",
     "boiledWeight": "उकळलेले / भिजवलेले वजन (g)",
     "soakedWeight": "भिजवलेले वजन (g)",
@@ -197,9 +269,6 @@
     "suspendedWeight": "लटकलेले वजन (g)",
     "bowMm": "वाक (mm)",
     "sagMm": "झुकणे (mm)",
-    "dryingShrinkage": "सुकताना होणारे आकुंचन",
-    "firingShrinkage": "भाजताना होणारे आकुंचन",
-    "totalShrinkage": "एकूण आकुंचन",
     "porosity": "दृश्य सच्छिद्रता",
     "bulkDensity": "एकूण घनता",
     "deformation": "विकृती",
@@ -290,7 +359,8 @@
     "saveFailed": "ही माती जतन करता आली नाही.",
     "trashed": "माती कचरापेटीत हलवली.",
     "deleteFailed": "ही माती कचरापेटीत हलवता आली नाही.",
-    "unsavedConfirm": "या मातीमध्ये तुमचे न जतन केलेले बदल आहेत. जतन न करता बाहेर पडायचे का?"
+    "unsavedConfirm": "या मातीमध्ये तुमचे न जतन केलेले बदल आहेत. जतन न करता बाहेर पडायचे का?",
+    "standardClay": "{name} (मानक)"
   },
   "shared": {
     "kicker": "शेअर केलेली क्ले बॉडी",

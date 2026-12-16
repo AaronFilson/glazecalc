@@ -134,12 +134,14 @@ Goods
 Grand
 Grande
 grês
+Grog
 gtige
 Guan
 haft
 Hala
 halloysiet
 handbak
+Handbou
 handelsentrums
 Hanoi
 hari
@@ -289,6 +291,7 @@ oorlose
 opkwas
 or
 Palts
+Papierklei
 Paris
 passings
 pasvorm
@@ -422,6 +425,7 @@ vervangings
 veselagtige
 Veterans
 Vistenks
+vlamvaste
 vlamware
 vlugtiger
 Volumetriese

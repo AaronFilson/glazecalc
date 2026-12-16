@@ -285,7 +285,7 @@ Mit Wasser angerührtes Glasurpulver ist ein **Glasurschlicker**{{en: slurry}}. 
 
 Die Zielwerte unterscheiden sich je nach Quelle. Digitalfire nennt für Tauchglasuren 1,40–1,50 und für gekaufte Streichglasuren 1,25–1,55, Potclays dagegen 1,71–1,81 zum Streichen und 1,71 zum Spritzen. Unser Rat: Tauchen Sie bei etwa 1,45 mit leicht angedickter Glasur, folgen Sie bei einer Streichglasur dem Etikett, und schreiben Sie auf, was funktioniert.
 
-Ein **Flockungsmittel**{{en: flocculant}} (ein Stellmittel: Bittersalz, Essig oder Calciumchlorid) dickt einen Glasurschlicker leicht an und macht ihn **thixotrop**{{en: thixotropic}}: Beim Rühren fließt er, in Ruhe steift er an, für einen „gleichmäßigen, tropffreien Glasurauftrag“. Ein **Verflüssigungsmittel**{{en: deflocculant}} (Natronwasserglas oder Darvan) verdünnt ihn. Die Anleitung [Eine Glasur ansetzen](/guides/making-a-glaze) erklärt das Anrühren und Einstellen.
+Ein **Flockungsmittel**{{en: flocculant}} (ein Stellmittel: Bittersalz, Essig oder Calciumchlorid) dickt einen Glasurschlicker leicht an und macht ihn **thixotrop**{{en: thixotropic}}: Beim Rühren fließt er, in Ruhe steift er an, für einen „gleichmäßigen, tropffreien Glasurauftrag“. Ein **Verflüssiger**{{en: deflocculant}} (Natronwasserglas oder Darvan) verdünnt ihn. Die Anleitung [Eine Glasur ansetzen](/guides/making-a-glaze) erklärt das Anrühren und Einstellen.
 
 ### Glasur auftragen
 
@@ -347,7 +347,7 @@ Färbemittel und Farbkörper (colorant, stain)
 Feldspat (feldspar)
 : Ein Mineral, das Alkalien als Flussmittel zusammen mit Tonerde und Kieselsäure liefert: Kalifeldspat, Natronfeldspat oder Nephelin-Syenit.
 
-Flockungsmittel und Verflüssigungsmittel (flocculant, deflocculant)
+Flockungsmittel und Verflüssiger (flocculant, deflocculant)
 : Zusätze, die einen Glasurschlicker andicken (Bittersalz, Essig) oder verdünnen (Natronwasserglas, Darvan).
 
 Flussmittel (flux)

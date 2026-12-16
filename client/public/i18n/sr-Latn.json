@@ -225,8 +225,8 @@
     "clays": "Komercijalne keramičke mase i šlikeri širom sveta: skupljanje, upijanje vode, rasponi pečenja, toplotno širenje i podaci iz tehničkih listova.",
     "clayInfo": "{name}: tehnički podaci o skupljanju, upijanju vode, rasponu pečenja i napomene u standardnoj biblioteci glina aplikacije Glazecalc.",
     "shrinkage": "Besplatni kalkulator skupljanja gline: preračunajte mokre i pečene mere, dimenzije za izvlačenje na točku i zazore poklopaca sa žlebom.",
-    "vitrification": "Proverite sinterovanje gline i propuštanje šolja: izračunajte upijanje vode kuvanjem, SHAB skupljanje, poroznost po ASTM C373, gustinu i SG šlikera.",
-    "materialsCompare": "Uporedite keramičke sirovine i gline jednu pored druge: skupljanje, upijanje, plastičnost, veličinu zrna, gustinu, okside i gubitak žarenjem.",
+    "vitrification": "Proverite sinterovanje gline i propuštanje šolja: izračunajte upijanje vode kuvanjem, SHAB skupljanje, poroznost po ASTM C373, gustinu i SG šlikera za livenje.",
+    "materialsCompare": "Uporedite keramičke sirovine i gline jednu pored druge: skupljanje, upijanje, plastičnost, veličinu čestica, gustinu, okside i gubitak žarenjem.",
     "clayAndGlazeFit": "Vodič na jednostavnom jeziku o skupljanju gline, sinterovanju, šoljama koje propuštaju, testovima BWIW i IWCT i pečenju tamnih glina sa gvožđem.",
     "imageAlt": "Logotip aplikacije Glazecalc i njen naslov, besplatna hemija glazura za keramičare, pored fotografije pečenih skupova kontrolnih kupa."
   },
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Otvori i prilagodi u kalkulatoru"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "kupa {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "kupa {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} do {high}"
+    }
   }
 }

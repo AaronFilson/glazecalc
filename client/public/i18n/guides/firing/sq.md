@@ -19,11 +19,11 @@ Numrat e koneve shkojnë nga 022, më i ftohti, deri në 42. Një zero në filli
 Table: Zonat e zakonshme të pjekjes, për konet vetëmbështetëse në {{108 °F/h; 60 °C/h}}
 Label: Zonat e pjekjes
 
-| Zona           | Konet |                    Temperatura | Përdorimi tipik                             |
-| -------------- | ----- | -----------------------------: | ------------------------------------------- |
-| Pjekje e ulët  | 06–04 |  {{1828–1945 °F; 998–1063 °C}} | Glazura terrakote; biskuit                  |
-| Pjekje e mesme | 5–6   | {{2167–2232 °F; 1186–1222 °C}} | Gres dhe porcelan në furrë elektrike        |
-| Pjekje e lartë | 9–10  | {{2300–2345 °F; 1260–1285 °C}} | Kryesisht gres dhe porcelan i pjekur me gaz |
+| Zona           | Konet |                    Temperatura | Përdorimi tipik                                 |
+| -------------- | ----- | -----------------------------: | ----------------------------------------------- |
+| Pjekje e ulët  | 06–04 |  {{1828–1945 °F; 998–1063 °C}} | Glazura për qeramikë me pjekje të ulët; biskuit |
+| Pjekje e mesme | 5–6   | {{2167–2232 °F; 1186–1222 °C}} | Gres dhe porcelan në furrë elektrike            |
+| Pjekje e lartë | 9–10  | {{2300–2345 °F; 1260–1285 °C}} | Kryesisht gres dhe porcelan i pjekur me gaz     |
 
 Furnizuesit në MB, Evropë, Australi dhe Zelandën e Re shpesh japin temperaturën në °C në vend të një koni: gjeni konin më të afërt në tabelën më poshtë dhe konfirmojeni me një kon dëshmitar. Konet Seger dhe Staffordshire, seritë më të vjetra evropiane, nuk duhen supozuar se ndajnë numrat e Orton, prandaj ky udhëzues përdor konet Orton.
 

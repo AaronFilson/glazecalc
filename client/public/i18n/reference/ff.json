@@ -5,7 +5,7 @@
     "heading": "Kuutorɗe standard",
     "lead": "Kuutorɗe {count} gonɗe e bibliyoteek standard Glazecalc, gila e feldspaths e loopal haa e frittes e iwdiiji bore, kala heen ina jogii analyse oxydes mum e caɗeele mum.",
     "intro": "Kala resoo e Glazecalc ina waawi huutoraade ɗee kuutorɗe. Kala hello ina rokka analyse oxydes e ballal formule unitaire ɗo Glazecalc gollortoo gila heen, caɗeele ɗee no bibliyoteek oo winndiri ɗum en nii, e ɗo limooje ɗee ngummii.",
-    "careAbout": "Ko adii nde memataa hay kuutorgal émail gootal, janngu <mixing>Jillude e hisnaade e henndu moƴƴu</mixing> e <home>Hoto tooke ɓesngu maa</home>.",
+    "careAbout": "Ko adii nde memataa hay kuutorgal émail gootal, janngu <mixing>Jillude e hisnaade e henndu moƴƴu</mixing> e <home>Woto tooknu ɓesngu maa</home>.",
     "own": "Kuutorɗe maa, mooftaaɗe e konte maa, ngonii ko e <own>hello Kuutorɗe ndee</own>. <cones>Tablo cônes oo</cones> ina limta nguleeki cônes.",
     "filterLabel": "Seɗ kuutorɗe",
     "filterPlaceholder": "Innde, innde nanndunde walla formule"
@@ -45,7 +45,7 @@
     "hazards": "Caɗeele: {hazards}",
     "noHazards": "Bibliyoteek oo alaa konngol caɗeele ngam ngal kuutorgal. Ƴeewto ɗereeji kisal (SDS) ummoriiɗi e yeeyoowo maa.",
     "hasLead": "Ngal kuutorgal ina waɗi oxyde de plomb (PbO).",
-    "care": "Glazecalc ina hollira konnguɗi caɗeele no binndol mum rokkiri ɗum en nii. Wonaa ƴeewndo caɗeele timmungo, ko noon janngu ɗereeji kisal (SDS) ummoriiɗi e yeeyoowo maa. Ko adii nde memataa hay kuutorgal émail gootal, janngu <mixing>Jillude e hisnaade e henndu moƴƴu</mixing> e <home>Hoto tooke ɓesngu maa</home>.",
+    "care": "Glazecalc ina hollira konnguɗi caɗeele no binndol mum rokkiri ɗum en nii. Wonaa ƴeewndo caɗeele timmungo, ko noon janngu ɗereeji kisal (SDS) ummoriiɗi e yeeyoowo maa. Ko adii nde memataa hay kuutorgal émail gootal, janngu <mixing>Jillude e hisnaade e henndu moƴƴu</mixing> e <home>Woto tooknu ɓesngu maa</home>.",
     "useHeading": "Huutoro ngal e resoo",
     "use": "Ɓeydu {name} e resoo e kuutorɗo hiisa Glazecalc ngam yiyde ko o waɗata e formule unitaire émail.",
     "useLink": "Uddit kuutorɗo hiisa resoo oo",

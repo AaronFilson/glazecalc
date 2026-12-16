@@ -725,7 +725,7 @@
       "semi-matte": "نیمچە-مات",
       "bright": "بریقەدار",
       "underfired": "کەم-سووتاو",
-      "crazed": "قڵیشبردوو"
+      "crazed": "قڵیشاو"
     },
     "at": "ئەم گڵەیزە، SiO₂ {silica} و Al₂O₃ {alumina} (ڕێژەی {ratio})، لە ناوچەی {region} دایە.",
     "inCrazed": "لەو ناوچەیەدایە کە گڵەیزەکانی Stull تێیدا قڵیشی وردیان بردووە.",
@@ -1069,15 +1069,6 @@
     "temperatureProblem": "پلەیەکی گەرمی لە {min} تا {max} بدەن.",
     "rateProblem": "خێراییەکە وەک ژمارەیەکی تەواوی پلە لە کاتژمێرێکدا بدەن.",
     "holdProblem": "ڕاگرتنەکە بە خولەکی تەواو بدەن، هەتا یەک ڕۆژ.",
-    "one": {
-      "orton": "قوچەکی {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "قوچەکی {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} تا {high}"
-    },
     "testedAt": "تاقیکراوە لە {cones}",
     "testedOne": "ئەمەم لە {cone} بە تاقیکردنەوە سووتاندووە",
     "statedUntested": "دیاریکراو {cone}؛ وەک تاقیکراوە نیشانە نەکراوە",

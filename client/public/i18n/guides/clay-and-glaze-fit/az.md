@@ -75,7 +75,7 @@ Avropada və Asiyanın bəzi bölgələrində gil məlumat vərəqləri tez-tez 
 
 1. **Qaynar sudan buzlu suya (BWIW) termik şok sınağı:** Şirlənmiş sınaq nümunəsini 5–10 dəqiqə qaynar suya salın, sonra dərhal buzlu suya batırın. Bunu bir neçə dövr təkrarlayın və incə çatları aşkar etmək üçün səthə mürəkkəb və ya tünd çay sürtün.
 2. **Buzlu sudan qaynar suya (IWCT) / avtoklav sınağı:** Gecikmiş çatlamaları daha tez aşkar etmək üçün soyuq və isti dövrləri (və ya buxar təzyiqini) növbələşdirin.
-3. **Öz gilinizdə empirik müqayisə:** Öz konusunuzda konkret gil kütləsində 3–4 şiri sınadıqdan sonra Glazecalc hər yeni şirin hesablanmış genişlənməsini həmin gildəki **uğurlu**, **çatlamış** və **qopub tökülmüş** nümunələrinizlə müqayisə edir — eyni zamanda hesablanmış COE-nin daha az proqnozlaşdırıcı olduğu mat, yüksək borlu və litiumlu şirləri açıq şəkildə işarələyir.
+3. **Öz gilinizdə empirik müqayisə:** Öz konusunuzda konkret gil kütləsində 3–4 şiri sınadıqdan sonra Glazecalc hər yeni şirin hesablanmış genişlənməsini həmin gildəki **uğurlu**, **xırda çatlamış** və **qopub tökülmüş** nümunələrinizlə müqayisə edir — eyni zamanda hesablanmış COE-nin daha az proqnozlaşdırıcı olduğu mat, yüksək borlu və litiumlu şirləri açıq şəkildə işarələyir.
 
 ## Tünd dəmir və manqan gilləri {#dark-clays}
 

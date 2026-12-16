@@ -225,8 +225,8 @@
     "clays": "Mhando dzedongo neslips dzekutengesa kubva kuvagadziri pasi rose: kudzikira, kunwa mvura, huwandu hwekupisa, thermal expansion neruzivo rweTDS.",
     "clayInfo": "{name}: kudzikira kweTDS, kunwa mvura, huwandu hwekupisa nemanotsi edongo muraibhurari yemadongo akajairwa yeGlazecalc.",
     "shrinkage": "Kalkuleta yemahara yekudzikira kwedongo: shandura zviyero zvinyoro kuva zvakapiswa, uyere saizi dzekuumba nezvivharo zvine nzvimbo yakasara.",
-    "vitrification": "Ongorora vitrification yedongo nemakapu anobuda mvura: kunwa mvura nekubikisa, kudzikira kweSHAB, porosity yeASTM C373, bulk density neSG yeslip.",
-    "materialsCompare": "Enzanisa zvinhu zveceramics nemadongo padivi nepadivi: kudzikira, kunwa mvura, plasticity, saizi yezvidimbu, density, oxides neLOI.",
+    "vitrification": "Ongorora vitrification yedongo nemakapu anobuda mvura: kunwa mvura nekubikisa, kudzikira kweSHAB, porosity yeASTM C373, bulk density neSG yeslip yekudira.",
+    "materialsCompare": "Enzanisa zvinhu zveceramics nemadongo padivi nepadivi: kudzikira, kunwa mvura, plasticity, hukuru hwezvidimbu, density, oxides neLOI.",
     "clayAndGlazeFit": "Nhungamiro yekudzikira kwedongo, vitrification, makapu anobuda mvura, miedzo yecrazing (BWIW, IWCT) nekupisa dongo dema rine iron kana manganese.",
     "imageAlt": "Logo yeGlazecalc nemusoro wayo, kemistry yeglaze yemahara kuvapfuri, pedyo nemufananidzo wema cone packs akapiswa."
   },
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Vhura uye gadzirisa mukalkuleta"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "cone {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "cone {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} kusvika ku {high}"
+    }
   }
 }

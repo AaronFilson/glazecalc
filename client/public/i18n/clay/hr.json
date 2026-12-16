@@ -39,7 +39,79 @@
     "dryingShrinkage": "Skupljanje pri sušenju",
     "firingShrinkage": "Skupljanje pri pečenju",
     "totalShrinkage": "Ukupno skupljanje",
-    "absorption": "Upijanje vode"
+    "absorption": "Upijanje vode",
+    "firedAtCone": "Pečeno na stošcu",
+    "waterOfPlasticity": "Voda plastičnosti",
+    "finer1um": "Čestice sitnije od 1 µm",
+    "finer2um": "Čestice sitnije od 2 µm",
+    "mesh": "Veličina čestica",
+    "dryStrength": "Čvrstoća u suhom stanju",
+    "density": "Gustoća suhe tvari",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terakota ili crvena zemljana keramika",
+    "whiteEarthenware": "Bijela zemljana keramika",
+    "stoneware": "Kamenina",
+    "porcelain": "Porculan",
+    "flameware": "Vatrostalno posuđe",
+    "sculptureOrRaku": "Kiparstvo ili raku",
+    "paperClay": "Papirna glina"
+  },
+  "forming": {
+    "throwing": "Oblikovanje na kolu",
+    "handbuilding": "Ručno oblikovanje",
+    "casting": "Lijevanje u kalupe",
+    "pressing": "Prešanje",
+    "jiggering": "Oblikovanje kalupom i šablonom",
+    "extruding": "Istiskivanje",
+    "sculpture": "Kiparstvo"
+  },
+  "kinds": {
+    "clayBody": "Keramička masa",
+    "slip": "Glinena kaša",
+    "engobe": "Engoba",
+    "castingSlip": "Masa za lijevanje",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g na 100 g suhe gline",
+    "wet": "% vlažne gline"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Vatrostalna glina",
+    "stonewareClay": "Glina za kameninu",
+    "earthenwareClay": "Glina za zemljanu keramiku ili crvena glina",
+    "plasticizer": "Bentonit ili drugi plastifikator",
+    "feldspar": "Feldspat",
+    "nephelineSyenite": "Nefelinski sijenit",
+    "silica": "Kvarc",
+    "talc": "Talk",
+    "wollastonite": "Volastonit",
+    "grog": "Šamot ili molochite",
+    "refractory": "Kijanit, pirofilit ili vatrostalna sirovina",
+    "deflocculant": "Deflokulant",
+    "flocculant": "Flokulant",
+    "other": "Ostalo"
+  },
+  "fitTests": {
+    "iwct": "Sa 300 °F u ledenu vodu (IWCT)",
+    "bwiw": "Iz kipuće u ledenu vodu (BWIW)",
+    "pressure": "Lonac pod tlakom ili autoklav",
+    "gbbt": "Test savijanja glazure i mase (GBBT)",
+    "other": "Drugi test"
+  },
+  "fitResults": {
+    "passed": "Uspješan",
+    "crazed": "Pucanje glazure",
+    "shivered": "Ljuštenje glazure"
+  },
+  "summary": {
+    "shrinkage": "skupljanje {value} %",
+    "absorption": "upijanje {value} %"
   },
   "materialSheet": {
     "heading": "Fizička svojstva (tehnički list gline / minerala)",
@@ -89,7 +161,8 @@
     "compareBtn": "Usporedi",
     "comparing": "U usporedbi",
     "removeCompare": "Ukloni {name} iz usporedbe",
-    "catalogHeading": "Pregledajte sve gline ({count}) po klasi mase"
+    "catalogHeading": "Pregledajte sve gline ({count}) po klasi mase",
+    "otherClass": "Ostalo"
   },
   "info": {
     "overviewHeading": "Pregled",
@@ -175,7 +248,6 @@
     "lead": "Provjerite je li pečena keramička masa sinterirana za uporabno posuđe za piće brzim testom kuhanja s 2 vaganja, potpunim izračunom ASTM C373 probne šipke i relativnom gustoćom mase za lijevanje.",
     "boilHeading": "Brzi test kuhanja s 2 vaganja",
     "boilHelp": "Izvažite suhi neglazirani pečeni komad, kuhajte 2 sata (ili kuhajte 1 sat i ohladite u vodi), obrišite površinsku vlagu i ponovno izvažite.",
-    "bodyClassLabel": "Klasa keramičke mase",
     "dryWeight": "Suha pečena masa (g)",
     "boiledWeight": "Kuhana / natopljena masa (g)",
     "soakedWeight": "Natopljena masa (g)",
@@ -197,19 +269,16 @@
     "suspendedWeight": "Uronjeno (g)",
     "bowMm": "Zakrivljenost (mm)",
     "sagMm": "Ulegnuće (mm)",
-    "dryingShrinkage": "Skupljanje pri sušenju",
-    "firingShrinkage": "Skupljanje pri pečenju",
-    "totalShrinkage": "Ukupno skupljanje",
     "porosity": "Prividna poroznost",
     "bulkDensity": "Volumna gustoća",
     "deformation": "Deformacija",
     "slipHeading": "Relativna gustoća mase za lijevanje",
     "slipHelp": "Preračunajte između ciljne relativne gustoće mase za lijevanje i količine vode na 100 g suhe gline.",
-    "targetSg": "Ciljna relativna gustoća mase",
+    "targetSg": "Ciljna relativna gustoća mase za lijevanje",
     "solidsSg": "Relativna gustoća suhe gline",
     "waterPer100": "Voda na 100 g suhe gline (g)",
     "waterNeeded": "Približno potrebna voda",
-    "sgFromWater": "Procijenjena relativna gustoća mase",
+    "sgFromWater": "Procijenjena relativna gustoća mase za lijevanje",
     "castingRange": "Tipičan raspon relativne gustoće mase za lijevanje: {min} – {max}",
     "ctaText": "Spremite ovu probnu šipku kako biste pratili krivulju sinteriranja svoje gline kroz stošce i pečenja.",
     "ctaButton": "Spremi probnu šipku u moje gline",
@@ -217,7 +286,7 @@
   },
   "workspace": {
     "title": "Gline i keramičke mase",
-    "lead": "Pratite komercijalne mase, recikliranu radioničku glinu, SHAB probne šipke, testove kuhanja i neobvezne recepte keramičkih masa ili masa za lijevanje.",
+    "lead": "Pratite komercijalne mase, recikliranu radioničku glinu, SHAB probne šipke, testove kuhanja i neobvezne recepte keramičkih masa ili glinenih kaša.",
     "newClay": "Nova radionička glina",
     "newClayHeading": "Nova keramička masa",
     "addFromStandard": "Dodaj iz standardnih glina",
@@ -231,7 +300,7 @@
     "reclaimEstimateNote": "Ponderirane procjene samo su polazište – uvijek napravite šipku za skupljanje i test kuhanja na radioničkim mješavinama reciklirane gline.",
     "useReclaimMix": "Započni novu glinu iz ove mješavine",
     "openBlends": "Nizovi proba / trokutni nizovi",
-    "openImport": "Zalijepi recept gline / mase za lijevanje",
+    "openImport": "Zalijepi recept gline / glinene kaše",
     "myClays": "Moje gline ({count})",
     "filterMyClays": "Filtrirajte moje gline…",
     "noClaysYet": "Još nema spremljenih glina. Dodajte jednu po nazivu ili kopirajte iz standardnih glina.",
@@ -260,7 +329,7 @@
     "vitrificationSummary": "Sažetak sinteriranja po stošcu",
     "maturityWindow": "Unutar ciljnog raspona: stožac {low} – {high}",
     "barsCount": "Šipke",
-    "tier3Heading": "Recept, oksidna kemija, voda / relativna gustoća mase za lijevanje i dijeljenje (neobvezno)",
+    "tier3Heading": "Recept, oksidna kemija, voda / relativna gustoća glinene kaše i dijeljenje (neobvezno)",
     "baseClayLabel": "Osnovna keramička masa (za usklađivanje skupljanja glinene kaše / engobe)",
     "materialsHeading": "Sirovine",
     "batchGrams": "Smjesa (g)",
@@ -271,7 +340,7 @@
     "gramsCol": "Izvagati",
     "chemistryHeading": "Izračunana kemija mase",
     "makeupLine": "Sastav: {plastic} % plastičnih · {nonPlastic} % neplastičnih · {silica} % slobodnog kvarca",
-    "waterHeading": "Voda za oblikovanje i relativna gustoća mase za lijevanje",
+    "waterHeading": "Voda plastičnosti i relativna gustoća glinene kaše",
     "waterAmount": "Voda (%)",
     "waterBasis": "Osnova za vodu",
     "sgTarget": "Ciljna rel. gustoća",
@@ -290,7 +359,8 @@
     "saveFailed": "Ovu glinu nije moguće spremiti.",
     "trashed": "Glina je premještena u Koš za smeće.",
     "deleteFailed": "Ovu glinu nije moguće premjestiti u Koš za smeće.",
-    "unsavedConfirm": "Imate nespremljene promjene na ovoj glini. Želite li otići bez spremanja?"
+    "unsavedConfirm": "Imate nespremljene promjene na ovoj glini. Želite li otići bez spremanja?",
+    "standardClay": "{name} (standardna)"
   },
   "shared": {
     "kicker": "Podijeljena keramička masa",
@@ -317,7 +387,7 @@
     "benchmark": {
       "above-crazed": "Empirijska napomena o usklađenosti ({peers} ispitanih usporednih glazura na ovoj glini): rastezanje ove glazure jednako je ili veće od glazure koja je ovdje popucala.",
       "within-passed": "Empirijska napomena o usklađenosti ({peers} ispitanih usporednih glazura na ovoj glini): rastezanje ove glazure nalazi se unutar vašeg uspješnog raspona na ovoj glini.",
-      "below-shivered": "Empirijska napomena o usklađenosti ({peers} ispitanih usporednih glazura na ovoj glini): rastezanje ove glazure jednako je ili manje od glazure koja se ovdje ljuštila.",
+      "below-shivered": "Empirijska napomena o usklađenosti ({peers} ispitanih usporednih glazura na ovoj glini): rastezanje ove glazure jednako je ili manje od glazure koja se ovdje oljuštila.",
       "between": "Empirijska napomena o usklađenosti ({peers} ispitanih usporednih glazura na ovoj glini): rastezanje ove glazure nalazi se između vaših uspješnih i neuspješnih proba – provedite BWIW test.",
       "mixed": "Empirijska napomena o usklađenosti ({peers} ispitanih usporednih glazura na ovoj glini): uspješne i neuspješne probe preklapaju se u rastezanju – ispitajte izravno na ovoj glini."
     },

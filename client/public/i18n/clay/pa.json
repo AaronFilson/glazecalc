@@ -39,7 +39,79 @@
     "dryingShrinkage": "ਸੁੱਕਣ ਵੇਲੇ ਸੁੰਗੜਨ",
     "firingShrinkage": "ਪੱਕਣ ਵੇਲੇ ਸੁੰਗੜਨ",
     "totalShrinkage": "ਕੁੱਲ ਸੁੰਗੜਨ",
-    "absorption": "ਪਾਣੀ ਸੋਖਣ"
+    "absorption": "ਪਾਣੀ ਸੋਖਣ",
+    "firedAtCone": "ਪਕਾਉਣ ਦਾ ਕੋਨ",
+    "waterOfPlasticity": "ਲਚਕ ਲਈ ਪਾਣੀ",
+    "finer1um": "1 µm ਤੋਂ ਬਰੀਕ",
+    "finer2um": "2 µm ਤੋਂ ਬਰੀਕ",
+    "mesh": "ਕਣਾਂ ਦਾ ਆਕਾਰ",
+    "dryStrength": "ਸੁੱਕੀ ਮਜ਼ਬੂਤੀ",
+    "density": "ਠੋਸ ਪਦਾਰਥਾਂ ਦੀ ਘਣਤਾ",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "ਟੈਰਾਕੋਟਾ ਜਾਂ ਲਾਲ ਅਰਥਨਵੇਅਰ",
+    "whiteEarthenware": "ਚਿੱਟਾ ਅਰਥਨਵੇਅਰ",
+    "stoneware": "ਸਟੋਨਵੇਅਰ",
+    "porcelain": "ਪੋਰਸਲੀਨ",
+    "flameware": "ਫ਼ਲੇਮਵੇਅਰ",
+    "sculptureOrRaku": "ਮੂਰਤੀਕਾਰੀ ਜਾਂ ਰਾਕੂ",
+    "paperClay": "ਪੇਪਰ ਕਲੇ"
+  },
+  "forming": {
+    "throwing": "ਚੱਕ ਉੱਤੇ ਬਣਾਉਣਾ",
+    "handbuilding": "ਹੱਥ ਨਾਲ ਬਣਾਉਣਾ",
+    "casting": "ਸਲਿੱਪ ਕਾਸਟਿੰਗ",
+    "pressing": "ਸਾਂਚੇ ਵਿੱਚ ਦਬਾਉਣਾ",
+    "jiggering": "ਜਿਗਰਿੰਗ ਜਾਂ ਜੌਲੀਇੰਗ",
+    "extruding": "ਐਕਸਟ੍ਰੂਡ ਕਰਨਾ",
+    "sculpture": "ਮੂਰਤੀਕਾਰੀ"
+  },
+  "kinds": {
+    "clayBody": "ਕਲੇ ਬਾਡੀ",
+    "slip": "ਸਲਿੱਪ",
+    "engobe": "ਐਂਗੋਬ",
+    "castingSlip": "ਕਾਸਟਿੰਗ ਸਲਿੱਪ",
+    "terraSigillata": "ਟੈਰਾ ਸਿਗਿਲਾਟਾ"
+  },
+  "waterBases": {
+    "dry": "g ਪ੍ਰਤੀ 100 g ਸੁੱਕੀ ਮਿੱਟੀ",
+    "wet": "ਗਿੱਲੀ ਮਿੱਟੀ ਦਾ %"
+  },
+  "materialClasses": {
+    "ballClay": "ਬਾਲ ਕਲੇ",
+    "kaolin": "ਕਾਓਲਿਨ",
+    "fireClay": "ਫ਼ਾਇਰਕਲੇ",
+    "stonewareClay": "ਸਟੋਨਵੇਅਰ ਕਲੇ",
+    "earthenwareClay": "ਅਰਥਨਵੇਅਰ ਕਲੇ ਜਾਂ ਲਾਲ ਮਿੱਟੀ",
+    "plasticizer": "ਬੈਂਟੋਨਾਈਟ ਜਾਂ ਲਚਕ ਦੇਣ ਵਾਲੀ ਹੋਰ ਸਮੱਗਰੀ",
+    "feldspar": "ਫੈਲਡਸਪਾਰ",
+    "nephelineSyenite": "ਨੈਫ਼ੇਲੀਨ ਸਾਇਨਾਈਟ",
+    "silica": "ਸਿਲਿਕਾ",
+    "talc": "ਟੈਲਕ",
+    "wollastonite": "ਵੋਲਾਸਟੋਨਾਈਟ",
+    "grog": "ਗ੍ਰਾਗ ਜਾਂ Molochite",
+    "refractory": "ਕਾਇਆਨਾਈਟ, ਪਾਈਰੋਫ਼ਾਈਲਾਈਟ ਜਾਂ ਰਿਫ੍ਰੈਕਟਰੀ ਸਮੱਗਰੀ",
+    "deflocculant": "ਡੀਫ਼ਲਾਕੂਲੈਂਟ",
+    "flocculant": "ਫ਼ਲਾਕੂਲੈਂਟ",
+    "other": "ਹੋਰ"
+  },
+  "fitTests": {
+    "iwct": "300 °F ਤੋਂ ਬਰਫ਼ ਵਾਲੇ ਪਾਣੀ ਵਿੱਚ (IWCT)",
+    "bwiw": "ਉਬਲਦੇ ਪਾਣੀ ਤੋਂ ਬਰਫ਼ ਵਾਲੇ ਪਾਣੀ ਵਿੱਚ (BWIW)",
+    "pressure": "ਪ੍ਰੈਸ਼ਰ ਕੁੱਕਰ ਜਾਂ ਆਟੋਕਲੇਵ",
+    "gbbt": "ਗਲੇਜ਼-ਬਾਡੀ ਝੁਕਾਅ ਜਾਂਚ (GBBT)",
+    "other": "ਕੋਈ ਹੋਰ ਜਾਂਚ"
+  },
+  "fitResults": {
+    "passed": "ਪਾਸ ਹੋਇਆ",
+    "crazed": "ਕ੍ਰੇਜ਼ ਹੋਇਆ",
+    "shivered": "ਸ਼ਿਵਰ ਹੋਇਆ"
+  },
+  "summary": {
+    "shrinkage": "ਸੁੰਗੜਨ {value}%",
+    "absorption": "ਪਾਣੀ ਸੋਖਣ {value}%"
   },
   "materialSheet": {
     "heading": "ਭੌਤਿਕ ਗੁਣ (ਮਿੱਟੀ / ਖਣਿਜ ਡਾਟਾ ਸ਼ੀਟ)",
@@ -89,7 +161,8 @@
     "compareBtn": "ਤੁਲਨਾ ਕਰੋ",
     "comparing": "ਤੁਲਨਾ ਵਿੱਚ",
     "removeCompare": "ਤੁਲਨਾ ਵਿੱਚੋਂ {name} ਹਟਾਓ",
-    "catalogHeading": "ਬਾਡੀ ਸ਼੍ਰੇਣੀ ਅਨੁਸਾਰ ਸਾਰੀਆਂ {count} ਮਿੱਟੀਆਂ ਵੇਖੋ"
+    "catalogHeading": "ਬਾਡੀ ਸ਼੍ਰੇਣੀ ਅਨੁਸਾਰ ਸਾਰੀਆਂ {count} ਮਿੱਟੀਆਂ ਵੇਖੋ",
+    "otherClass": "ਹੋਰ"
   },
   "info": {
     "overviewHeading": "ਸੰਖੇਪ ਜਾਣਕਾਰੀ",
@@ -175,7 +248,6 @@
     "lead": "2-ਭਾਰ ਉਬਾਲ ਜਾਂਚ, ਪੂਰੇ ASTM C373 ਟੈਸਟ ਬਾਰ ਹਿਸਾਬ ਅਤੇ ਕਾਸਟਿੰਗ ਸਲਿੱਪ SG ਨਾਲ ਪਰਖੋ ਕਿ ਪੱਕੀ ਕਲੇ ਬਾਡੀ ਰੋਜ਼ਾਨਾ ਪੀਣ ਵਾਲੇ ਭਾਂਡਿਆਂ ਲਈ ਵਿਟ੍ਰੀਫ਼ਾਈਡ ਹੈ ਜਾਂ ਨਹੀਂ.",
     "boilHeading": "ਤੇਜ਼ 2-ਭਾਰ ਉਬਾਲ ਜਾਂਚ",
     "boilHelp": "ਬਿਨਾਂ ਗਲੇਜ਼ ਵਾਲੇ ਸੁੱਕੇ ਪੱਕੇ ਟੁਕੜੇ ਨੂੰ ਤੋਲੋ, 2 ਘੰਟੇ ਉਬਾਲੋ (ਜਾਂ 1 ਘੰਟਾ ਉਬਾਲ ਕੇ ਪਾਣੀ ਵਿੱਚ ਹੀ ਠੰਢਾ ਹੋਣ ਦਿਓ), ਸਿੱਲ੍ਹੇ ਕੱਪੜੇ ਨਾਲ ਪੂੰਝੋ ਅਤੇ ਦੁਬਾਰਾ ਤੋਲੋ.",
-    "bodyClassLabel": "ਬਾਡੀ ਸ਼੍ਰੇਣੀ",
     "dryWeight": "ਪੱਕਿਆ ਸੁੱਕਾ ਭਾਰ (g)",
     "boiledWeight": "ਉਬਲਿਆ / ਭਿੱਜਿਆ ਭਾਰ (g)",
     "soakedWeight": "ਭਿੱਜਿਆ ਭਾਰ (g)",
@@ -197,9 +269,6 @@
     "suspendedWeight": "ਲਟਕਦਾ ਭਾਰ (g)",
     "bowMm": "ਵਿੰਗਾਪਣ (mm)",
     "sagMm": "ਝੁਕਾਅ (mm)",
-    "dryingShrinkage": "ਸੁੱਕਣ ਵੇਲੇ ਸੁੰਗੜਨ",
-    "firingShrinkage": "ਪੱਕਣ ਵੇਲੇ ਸੁੰਗੜਨ",
-    "totalShrinkage": "ਕੁੱਲ ਸੁੰਗੜਨ",
     "porosity": "ਦਿਸਦਾ ਛੇਕਦਾਰਪਣ",
     "bulkDensity": "ਬਲਕ ਘਣਤਾ",
     "deformation": "ਆਕਾਰ ਵਿਗਾੜ",
@@ -240,7 +309,7 @@
     "coneHigh": "ਵੱਧ ਗਰਮ ਕੋਨ",
     "targetAbsMax": "ਟੀਚਾ ਵੱਧ ਤੋਂ ਵੱਧ ਪਾਣੀ ਸੋਖਣ",
     "highIronLabel": "ਵੱਧ ਆਇਰਨ ਜਾਂ ਮੈਂਗਨੀਜ਼ ਬਾਡੀ (ਗੂੜ੍ਹੀ / ਧੱਬੇਦਾਰ ਮਿੱਟੀ ਦੀਆਂ ਸਾਵਧਾਨੀਆਂ)",
-    "sizingHeading": "ਚਾਕ ਉੱਤੇ ਬਣਾਉਣ ਅਤੇ ਢੱਕਣ ਦਾ ਮਾਪ",
+    "sizingHeading": "ਚੱਕ ਉੱਤੇ ਬਣਾਉਣ ਅਤੇ ਢੱਕਣ ਦਾ ਮਾਪ",
     "shrinkFromBars": "ਤੁਹਾਡੇ ਮਾਪੇ ਗਏ ਟੈਸਟ ਬਾਰ ਵਰਤੇ ਜਾ ਰਹੇ ਹਨ ({rate}% ਔਸਤ ਕੁੱਲ ਸੁੰਗੜਨ)",
     "shrinkFromSheet": "ਪ੍ਰਕਾਸ਼ਿਤ / ਡਾਟਾ ਸ਼ੀਟ ਕੁੱਲ ਸੁੰਗੜਨ ਵਰਤਿਆ ਜਾ ਰਿਹਾ ਹੈ ({rate}%)",
     "lidFiredCm": "ਟੀਚੇ ਵਾਲੀ ਪੱਕੀ ਗੈਲਰੀ (cm)",
@@ -290,7 +359,8 @@
     "saveFailed": "ਇਹ ਮਿੱਟੀ ਸੇਵ ਨਹੀਂ ਹੋ ਸਕੀ.",
     "trashed": "ਮਿੱਟੀ ਰੱਦੀ ਵਿੱਚ ਭੇਜ ਦਿੱਤੀ ਗਈ.",
     "deleteFailed": "ਇਹ ਮਿੱਟੀ ਰੱਦੀ ਵਿੱਚ ਨਹੀਂ ਭੇਜੀ ਜਾ ਸਕੀ.",
-    "unsavedConfirm": "ਤੁਹਾਡੇ ਕੋਲ ਇਸ ਮਿੱਟੀ ਵਿੱਚ ਸੇਵ ਨਾ ਕੀਤੀਆਂ ਤਬਦੀਲੀਆਂ ਹਨ. ਕੀ ਸੇਵ ਕੀਤੇ ਬਿਨਾਂ ਛੱਡਣਾ ਹੈ?"
+    "unsavedConfirm": "ਤੁਹਾਡੇ ਕੋਲ ਇਸ ਮਿੱਟੀ ਵਿੱਚ ਸੇਵ ਨਾ ਕੀਤੀਆਂ ਤਬਦੀਲੀਆਂ ਹਨ. ਕੀ ਸੇਵ ਕੀਤੇ ਬਿਨਾਂ ਛੱਡਣਾ ਹੈ?",
+    "standardClay": "{name} (ਮਿਆਰੀ)"
   },
   "shared": {
     "kicker": "ਸਾਂਝੀ ਕੀਤੀ ਕਲੇ ਬਾਡੀ",

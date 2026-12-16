@@ -222,7 +222,7 @@
     "materialInfoLong": "{name} v standardni knjižnici glazurnih surovin Glazecalc: oksidna analiza, prispevek k Segerjevi formuli, izguba pri žarenju in nevarnosti.",
     "famousGlazes": "Znane glazure z vsega sveta: tradicionalni recept ali zgodovinska analiza vsake glazure, Segerjeva formula in različica iz lokalno dostopnih surovin.",
     "famousGlaze": "Glazura {name} ({native}): tradicionalni recept ali zgodovinska analiza, žganje, Segerjeva formula in viri ter različica iz surovin, ki se prodajajo tam, kjer ste.",
-    "clays": "Komercialne glinene in livne mase z vsega sveta: skrček, vpojnost vode, območja žganja, toplotno raztezanje in izvorni podatki tehničnih listov.",
+    "clays": "Komercialne glinene mase in glineni prelivi z vsega sveta: skrček, vpojnost vode, območja žganja, toplotno raztezanje in izvorni podatki tehničnih listov.",
     "clayInfo": "{name}: izvorni podatki iz tehničnega lista za skrček, vpojnost vode, območje žganja in opombe glinene mase v knjižnici standardnih glin Glazecalc.",
     "shrinkage": "Brezplačen kalkulator skrčka gline za lončarje: pretvorite mokre mere v žgane, določite mere pri drejanju in zračnost pokrovov v ležišču.",
     "vitrification": "Vitrifikacija gline in puščanje skodelic: vpojnost vode s kuhanjem, skrček SHAB, poroznost po ASTM C373, prostorninska gostota in SG livne mase.",
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Odpri in prilagodi v kalkulatorju"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "stožec {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "stožci {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "od {low} do {high}"
+    }
   }
 }

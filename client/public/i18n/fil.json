@@ -40,7 +40,7 @@
     "materialInfo": "{name}: oxide analysis at panganib - Glazecalc",
     "famousGlazes": "Mga kilalang glaze - Glazecalc",
     "famousGlaze": "Glaze na {name} - Glazecalc",
-    "clays": "Mga karaniwang luwad: pagliit, pagsipsip ng tubig at saklaw ng pagpapaputok - Glazecalc",
+    "clays": "Mga karaniwang luwad: pagliit, pagsipsip ng tubig at saklaw ng pagluluto - Glazecalc",
     "clayInfo": "{name}: pagliit ng luwad, pagsipsip ng tubig at TDS - Glazecalc",
     "clay": "Mga luwad at katawan ng luwad - Glazecalc",
     "shrinkage": "Kalkulador ng pagliit ng luwad at sukat ng takip - Glazecalc",
@@ -202,15 +202,15 @@
   },
   "meta": {
     "description": "Maglagay ng recipe ng ceramic glaze para makita ang UMF (pormula ng Seger), Stull chart at flux balance, o hanapin ang target na UMF. Libre at open source.",
-    "guides": "Mga gabay para sa mga bagong magpapalayok: ano ang glaze, ligtas na paghahalo, proteksyon ng pamilya, at pagpapaputok ng kiln.",
+    "guides": "Mga gabay para sa mga bagong magpapalayok: ano ang glaze, ligtas na paghahalo, proteksyon ng pamilya, at pagluluto sa kiln.",
     "glazingBasics": "Ano ang bumubuo sa ceramic glaze, paano ito nagiging salamin sa hurno, at kahulugan ng pyrometric cone, frit, UMF (pormula ng Seger) at mga depekto.",
     "makingAGlaze": "Paano magtimbang, magsala at maghalo ng ceramic glaze, suriin ang specific gravity, magsubok ng test tile sa clay body at magtala sa studio notebook.",
     "safeMixing": "Ilayo ang alikabok ng glaze sa baga at usok ng kiln sa bahay: ligtas na gawi, respirator, paglilinis, bentilasyon at delikadong materials.",
     "homeSafety": "Ano ang gagawin kung makalunok ng glaze material ang bata o alaga, at paano panatilihing ligtas ang materials, dust, kiln at handmade ware sa pamilya.",
-    "firing": "Paano magpaputok ng electric kiln: pagpili, paglagay at pagbasa ng cone, at mga iskedyul ng bisque at glaze firing, may chart ng cone.",
+    "firing": "Paano magluto sa electric kiln: pagpili, paglagay at pagbasa ng cone, at mga iskedyul ng bisque at glaze firing, may chart ng cone.",
     "learnWithJohnBritt": "Kasama ng libreng online Glaze Course ni John Britt: mga video kada yunit, mga gabay ng Glazecalc at mga ehersisyo sa calculator.",
     "teachingGlazeCalculation": "6 na sesyon sa pagtuturo ng UMF (pormula ng Seger): materials, triaxial blend, moles, recipe-to-UMF at paghanap sa target, mga depekto at worksheets.",
-    "advice": "Praktikal na tips sa paghahalo, paglalagay ng glaze at pagpapaputok, mula sa Glazecalc, kasama ang sariling payo. Libre para sa mga magpapalayok at ceramicist.",
+    "advice": "Praktikal na tips sa paghahalo, paglalagay ng glaze at pagluluto, mula sa Glazecalc, kasama ang sariling payo. Libre para sa mga magpapalayok at ceramicist.",
     "about": "Ang Glazecalc ay libre at open-source na ceramic glaze calculator at studio notebook: UMF (pormula ng Seger), paghanap sa target, Stull chart at LOI.",
     "privacy": "Paano hinahawakan ng Glazecalc ang data: walang ad, analytics o tracking, at walang ibinebenta. Ano ang itinatabi, bakit, at mga karapatan.",
     "terms": "Ang mga tuntunin sa paggamit ng Glazecalc: libre para sa sariling glaze at gawa, patas sa shared na server, at ibinibigay as is.",
@@ -221,13 +221,13 @@
     "materialInfo": "{name}: oxide analysis, unity formula, loss on ignition at panganib sa standard na library ng Glazecalc.",
     "materialInfoLong": "{name} sa standard na library ng Glazecalc ng mga material ng glaze: ang oxide analysis nito, ambag sa unity formula, loss on ignition at panganib.",
     "famousGlazes": "Mga sikat na ceramic glaze sa mundo: tradisyonal na recipe at makasaysayang oxide analysis, UMF (pormula ng Seger) at bersyon mula sa lokal na materyal.",
-    "famousGlaze": "Glaze na {name} ({native}): tradisyonal na recipe o makasaysayang analysis, pagpapaputok, UMF (pormula ng Seger), mga sanggunian at bersyon mula sa lokal na materyal.",
-    "clays": "Mga komersyal na luwad at slip sa buong mundo: pagliit, pagsipsip ng tubig, saklaw ng pagpapaputok, paglawak sa init at pangunahing datos ng TDS.",
-    "clayInfo": "{name}: pagliit mula sa pangunahing TDS, pagsipsip ng tubig, saklaw ng pagpapaputok at mga tala sa luwad sa aklatan ng karaniwang luwad ng Glazecalc.",
-    "shrinkage": "Libreng kalkulador ng pagliit ng luwad para sa magpapalayok: kalkulahin ang basa hanggang pinaputok na sukat, sukat sa paghubog at puwang ng takip.",
-    "vitrification": "Bitripikasyon ng luwad at mga tasang nagpapawis: pagsipsip sa pagpapakulo, pagliit na SHAB, pagkabutas na ASTM C373, bulk density at SG ng slip.",
-    "materialsCompare": "Ihambing ang hilaw na materyales sa seramika at luwad: pagliit sa TDS, pagsipsip, plastisidad, laki ng butil, densidad, mga oxide at hilaw na LOI.",
-    "clayAndGlazeFit": "Gabay sa pagliit ng luwad, bitripikasyon, tasang nagpapawis, bitak (BWIW at IWCT) at pagpapaputok ng maitim na luwad na may bakal o manganese.",
+    "famousGlaze": "Glaze na {name} ({native}): tradisyonal na recipe o makasaysayang analysis, pagluluto, UMF (pormula ng Seger), sanggunian at bersyon sa lokal na materyal.",
+    "clays": "Mga komersyal na luwad at slip sa buong mundo: pagliit, pagsipsip ng tubig, saklaw ng pagluluto, paglawak sa init at pangunahing datos ng TDS.",
+    "clayInfo": "{name}: pagliit mula sa pangunahing TDS, pagsipsip ng tubig, saklaw ng pagluluto at mga tala sa luwad sa aklatan ng karaniwang luwad ng Glazecalc.",
+    "shrinkage": "Libreng kalkulador ng pagliit ng luwad para sa magpapalayok: kalkulahin ang basa hanggang nilutong sukat, sukat sa paghubog sa gulong at puwang ng takip.",
+    "vitrification": "Bitripikasyon ng luwad at mga tasang nagpapawis: pagsipsip sa pagpapakulo, pagliit na SHAB, ASTM C373 porosity, bulk density at SG ng casting slip.",
+    "materialsCompare": "Ihambing ang hilaw na materyales sa seramika at luwad: pagliit sa TDS, pagsipsip, plastisidad, laki ng butil, density, mga oxide at hilaw na LOI.",
+    "clayAndGlazeFit": "Gabay sa pagliit ng luwad, bitripikasyon, tasang nagpapawis, bitak (BWIW at IWCT) at pagluluto ng maitim na luwad na may bakal o manganese.",
     "imageAlt": "Ang logo ng Glazecalc at ang heading nito, libreng kimika ng glaze para sa mga magpapalayok, katabi ng larawan ng mga nasunog na cone pack."
   },
   "notices": {
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Buksan at baguhin sa calculator"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "cone {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "cone {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} hanggang {high}"
+    }
   }
 }

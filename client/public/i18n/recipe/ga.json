@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Tabhair teocht ó {min} go {max}.",
     "rateProblem": "Tabhair an ráta mar líon slánuimhir céimeanna san uair.",
     "holdProblem": "Tabhair an choinneáil i nóiméid slána, suas le lá.",
-    "one": {
-      "orton": "cón {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cón {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} go {high}"
-    },
     "testedAt": "Tástáilte ag {cones}",
     "testedOne": "Rinne mé tástáil bácála air ag {cone}",
     "statedUntested": "Luaite {cone}; gan tic mar thástáilte",

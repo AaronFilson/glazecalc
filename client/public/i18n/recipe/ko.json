@@ -1069,15 +1069,6 @@
     "temperatureProblem": "{min}~{max} 사이의 온도를 입력하세요.",
     "rateProblem": "시간당 도 수를 정수로 입력하세요.",
     "holdProblem": "유지 시간을 정수인 분 단위로, 최대 하루까지 입력하세요.",
-    "one": {
-      "orton": "오튼 콘 {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "오튼 콘 {low}~{high}",
-      "sk": "SK {low}~{high}",
-      "temperature": "{low}~{high}"
-    },
     "testedAt": "{cones}에서 시험함",
     "testedOne": "{cone}에서 시험 소성했음",
     "statedUntested": "기재된 값 {cone}, 시험함으로 체크되지 않음",

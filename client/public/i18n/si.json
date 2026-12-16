@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "ගණකයේ විවෘත කර සකසන්න"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "කෝන් {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "කෝන් {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} සිට {high} දක්වා"
+    }
   }
 }

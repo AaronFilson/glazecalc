@@ -5,15 +5,15 @@ lead: Unsa ang gihimo nga glaze, unsaon sa kiln paghimo niini nga salamin, ug an
 
 ## Unsa ang glaze {#what-a-glaze-is}
 
-Ang **glaze** usa ka nipis nga patong sa salamin nga gitunaw ngadto sa palayok. Ang Glazy, ang bukas nga database sa resipe sa glaze, nagtawag niini nga “usa ka pormula sa salamin nga gihimo aron matunaw ug mo-fuse sa luwad sa piho nga temperatura”. Gibutang kini isip layer sa pulbos, ug sa kiln matunaw kini ngadto sa salamin nga patong nga nagseal sa luwad, busa dili kaayo mo-tulo, mo-mantsa o mo-guba ang palayok. Sa pinakataas sa pagpaputok, ang tunaw nakig-reaksyon usab sa luwad, kasagaran nagporma ug layer tali nila nga nagka-lock sa glaze. Sa earthenware, nga gipaputok nga mas bugnaw, nipis kini nga layer ug kasagaran nagpabilin sa ibabaw ang glaze. Sa stoneware ug porcelain, nga gipaputok nga mas init, mas baga ang layer ug mas lig-on nga mokupot ang glaze sa luwad. Bisan pa niana, nagpabilin nga salamin ang glaze: dili kini mahimong bahin sa luwad.
+Ang **glaze** usa ka nipis nga patong sa salamin nga gitunaw ngadto sa palayok. Ang Glazy, ang bukas nga database sa resipe sa glaze, nagtawag niini nga “usa ka pormula sa salamin nga gihimo aron matunaw ug mo-fuse sa luwad sa piho nga temperatura”. Gibutang kini isip layer sa pulbos, ug sa kiln matunaw kini ngadto sa salamin nga patong nga nagseal sa luwad, busa dili kaayo mo-tulo, mo-mantsa o mo-guba ang palayok. Sa pinakataas sa pagluto sa kiln, ang tunaw nakig-reaksyon usab sa luwad, kasagaran nagporma ug layer tali nila nga nagka-lock sa glaze. Sa earthenware, nga giluto nga mas bugnaw, nipis kini nga layer ug kasagaran nagpabilin sa ibabaw ang glaze. Sa stoneware ug porcelain, nga giluto nga mas init, mas baga ang layer ug mas lig-on nga mokupot ang glaze sa luwad. Bisan pa niana, nagpabilin nga salamin ang glaze: dili kini mahimong bahin sa luwad.
 
-Ang resipe nagtala ug raw materials, sama sa feldspar, whiting ug kaolin. Sa kiln, ang bahin sa matag usa mogawas isip gas (tubig o carbon dioxide) ug ang nahabilin mahimong **oksido**: mga compound sa usa ka elemento uban sa oxygen, sama sa silica (SiO₂) o calcium oxide (CaO). Ang gipaputok nga salamin gihimo sa mga oksido, busa gihulagway sa mga magbalobalay ang glaze pinaagi niini. Ang matag oksido adunay usa sa tulo ka trabaho.
+Ang resipe nagtala ug raw materials, sama sa feldspar, whiting ug kaolin. Sa kiln, ang bahin sa matag usa mogawas isip gas (tubig o carbon dioxide) ug ang nahabilin mahimong **oksido**: mga compound sa usa ka elemento uban sa oxygen, sama sa silica (SiO₂) o calcium oxide (CaO). Ang naluto nga salamin gihimo sa mga oksido, busa gihulagway sa mga magkukulon ang glaze pinaagi niini. Ang matag oksido adunay usa sa tulo ka trabaho.
 
 - Ang **silica** (SiO₂) mao ang **glass former**: nagtukod sa salamin. Ang puro nga silica matunaw labaw sa {{3100 °F; 1700 °C}}, labaw kaayo ka init kay sa kiln sa palayok, ug ang glaze nga taas ug silica sagad mas lig-on.
 - Ang **fluxes** nagpaubos sa punto sa pagkatunaw ngadto sa temperatura nga maabot sa kiln. Ang **alkalis**, gisulat nga **R₂O**, mao ang mga oksido sa sodium, potassium ug lithium (Na₂O, K₂O, Li₂O); molihok sila gikan sa cone 06 hangtod sa mid ug high fire. Ang **alkaline earths**, gisulat nga **RO**, mao ang mga oksido sa calcium, magnesium, barium ug strontium (CaO, MgO, BaO, SrO), uban ang zinc oxide (ZnO) nga gihiusa usab; labing maayo sila molihok gikan sa cone 5 hangtod cone 10. Ang R nagrepresentar sa bisan unsang metal sa pamilya.
 - Ang **alumina** (Al₂O₃) mao ang **stabilizer**. Gipalig-on niini ang tunaw aron magpabilin kini sa tuwid nga mga dingding, ug nagdugang ug gahi ug kalig-on. Pasidaan sa Glazy: kung gamay ra kaayo ang alumina, “mahimong mo-run ang imong glaze; kung sobra, mahimong mapig-ot ang tunaw ngadto sa matte”. Ang alumina kasagaran gikan sa luwad ug feldspar.
 
-Ang **boron** (B₂O₃) nagpalahi sa linya. Giklasipika sa mga kemista isip glass former, apan sa temperatura sa studio molihok kini isip flux, ug giisip usab kini sa mga magbalobalay ingon ana. Panguna kini nga flux sa low ug mid fire: mas bugnaw ang pagpaputok, mas daghang boron ang gikinahanglan sa glaze. Sa cone 10 kasagaran dili na kini kinahanglan. (Ang mga cone, ang paagi sa pagtawag sa magbalobalay sa usa ka pagpaputok, gipatin-aw sa ubos.)
+Ang **boron** (B₂O₃) nagpalahi sa linya. Giklasipika sa mga kemista isip glass former, apan sa temperatura sa studio molihok kini isip flux, ug giisip usab kini sa mga magkukulon ingon ana. Panguna kini nga flux sa low ug mid fire: mas bugnaw ang pagluto, mas daghang boron ang gikinahanglan sa glaze. Sa cone 10 kasagaran dili na kini kinahanglan. (Ang mga cone, ang paagi sa pagtawag sa magkukulon sa usa ka pagluto sa kiln, gipatin-aw sa ubos.)
 
 > [!NOTE]
 > Usa ka paagi aron mahinumdoman kini: ang silica mao ang salamin, ang fluxes nagtugot niini nga matunaw sa temperatura nga maabot sa imong kiln, ug ang alumina nagpalig-on niini aron magpabilin kini diin nimo kini gibutang.
@@ -24,45 +24,45 @@ Ang **boron** (B₂O₃) nagpalahi sa linya. Giklasipika sa mga kemista isip gla
 
 Ang **clay body** (luwad) mao ang luwad nga gihimo ang palayok. Tulo ka panguna nga klase ang anaa.
 
-- **Earthenware**: usa ka low-fire nga body, mga cone 06–02, nga porous sa ubos nga cone ug mas baga samtang mas init ang pagpaputok. Kasagaran pula o kolor-tahaw, kinahanglan kini ug glaze aron makapugong sa tubig.
+- **Earthenware**: usa ka low-fire nga body, mga cone 06–02, nga porous sa ubos nga cone ug mas baga samtang mas init ang pagluto. Kasagaran pula o kolor-tahaw, kinahanglan kini ug glaze aron makapugong sa tubig.
 - **Stoneware**: usa ka mid- ngadto sa high-fire nga body, mga cone 5–10, nga mahimong vitreous o hapit na ana.
 - **Porcelain**: puti nga body nga daghan ug kaolin, kasagaran tin-aw. Kadaghanan sa porcelain high fire, apan adunay usab mga cone 6 nga porcelain.
 
-Ang **vitreous** nagpasabot nga salamin-sama ug dili porous; ang **vitrification** mao ang pagmahimong ingon niana sa body samtang gipaputok. Ang mga magbalobalay sa UK kasagaran nagbahin sa linya pinaagi sa temperatura: ang stoneware gipaputok labaw sa {{2192 °F; 1200 °C}}, ang earthenware ubos niana. Ang mid fire, cone 5–6, mahulog mismo sa duha ka kilid sa maong linya.
+Ang **vitreous** nagpasabot nga salamin-sama ug dili porous; ang **vitrification** mao ang pagmahimong ingon niana sa body samtang giluto. Ang mga magkukulon sa UK kasagaran nagbahin sa linya pinaagi sa temperatura: ang stoneware giluto labaw sa {{2192 °F; 1200 °C}}, ang earthenware ubos niana. Ang mid fire, cone 5–6, mahulog mismo sa duha ka kilid sa maong linya.
 
 ### Mga patong ug pagpauga
 
 Ang **slip** mao ang luwad nga gisuspinde sa tubig, para sa casting, pag-joinan o dekorasyon. Ang **engobe** usa ka patong nga susama sa slip, kasagaran kolor, nga adunay mas daghang dili-luwad nga materyales. Ang **underglaze** mao ang kolor nga slip o dekorasyon sa oksido, kasagaran gitabonan ug tin-aw nga glaze.
 
-Ang piyesa nga wala pa gipaputok mao ang **greenware** (magkalahi ang mga tinubdan kung ang pulong naglakip sa tanang wala pa gipaputok nga piyesa o ang uga ra nga piyesa). Samtang mouga kini mahimong **leather-hard**, gahi apan gamay ra ang kaumog, ang yugto para sa pag-trim ug mga handle; unya **bone dry**, walay libre nga tubig nga nahabilin, hilabihan ka huyang, ug andam nang paputokan.
+Ang piyesa nga wala pa maluto mao ang **greenware** (magkalahi ang mga tinubdan kung ang pulong naglakip sa tanang wala pa maluto nga piyesa o ang uga ra nga piyesa). Samtang mouga kini mahimong **leather-hard**, gahi apan gamay ra ang kaumog, ang yugto para sa pag-trim ug mga handle; unya **bone dry**, walay libre nga tubig nga nahabilin, hilabihan ka huyang, ug andam nang lutuon.
 
-### Ang duha ka pagpaputok
+### Ang duha ka pagluto sa kiln
 
-Ang una, mas ubos nga pagpaputok mao ang **bisque** (UK: **biscuit**), kasagaran cone 08–04 (kasagaran labi nga 06–04), mga {{1728–1945 °F; 942–1063 °C}}. Nagbilin kini ug piyesa nga lig-on apan porous. Nagsugyot ang Digitalfire, usa ka reference site sa glaze, nga sagad labaw sa 15% ka porosity, busa ang bisque mosuyop ug tubig gikan sa glaze samtang ibutang kini. Ang malumo nga bisque (cone 08–06) mas porous; ang gahi nga bisque (kasagaran cone 04) mas lig-on apan dili kaayo mosuyop sa glaze.
+Ang una, mas ubos nga pagluto mao ang **bisque** (UK: **biscuit**), kasagaran cone 08–04 (kasagaran labi nga 06–04), mga {{1728–1945 °F; 942–1063 °C}}. Nagbilin kini ug piyesa nga lig-on apan porous. Nagsugyot ang Digitalfire, usa ka reference site sa glaze, nga sagad labaw sa 15% ka porosity, busa ang bisque mosuyop ug tubig gikan sa glaze samtang ibutang kini. Ang malumo nga bisque (cone 08–06) mas porous; ang gahi nga bisque (kasagaran cone 04) mas lig-on apan dili kaayo mosuyop sa glaze.
 
 Table: Unsaon pag-usab sa bisque ang pag-glaze (Digitalfire)
 Label: Unsaon sa bisque pag-usab ang glazing
 
-| Bisque                                                    | Unsa ang mahitabo                                                                   |
-| --------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| Kulang ang paputok, hilabihan ka mosuyop                  | Mopilit ang glaze nga sobra ka baga, unya mo-crack ug crawl                         |
-| Sobra ang paputok, siksik                                 | Mas dugay ang pag-dip ug pagpauga                                                   |
-| Gipaputok nga mas init, o gipabilin nga mas dugay sa taas | Mas daghang gas ang masunog karon, busa mas gamay nang mo-bubble ang glaze sa ulahi |
+| Bisque                                                 | Unsa ang mahitabo                                                                   |
+| ------------------------------------------------------ | ----------------------------------------------------------------------------------- |
+| Kulang ang pagluto, hilabihan ka mosuyop               | Mopilit ang glaze nga sobra ka baga, unya mo-crack ug crawl                         |
+| Sobra ang pagluto, siksik                              | Mas dugay ang pag-dip ug pagpauga                                                   |
+| Giluto nga mas init, o gipabilin nga mas dugay sa taas | Mas daghang gas ang masunog karon, busa mas gamay nang mo-bubble ang glaze sa ulahi |
 
 Ang Potclays, usa ka supplier sa UK, naglarawan sa biscuit firing ngadto sa mga {{1000 °C; 1832 °F}}, mga cone 06. Pag-basa niining mga tinubdan nga magkauban, nagsugyot kami ug cone 06–04 para sa unang bisque: {{1828–1945 °F; 998–1063 °C}} sa medium nga tulin sa Orton.
 
-Ang **glaze firing** (ang mga magbalobalay sa Britanya mahimong moingon ug **glost** firing) nagtunaw sa glaze ug, para sa stoneware, nagpahimo usab sa luwad nga mahimong mature. Ang **once-firing** naglagay ug glaze sa piyesa nga wala pa paputoka ug paputokon kini makausa ra. Nagtaho ang Digitalfire ug usa ka kaso sa produksyon diin ang raw-glazed nga piyesa mo-crawl sa ngilit hangtod nga ang bisque firing mitambal niini, busa sugdi sa duha ka pagpaputok. [Pagpaputok sa yano nga kiln](/guides/firing) naghatag ug iskedyul para sa duha.
+Ang **glaze firing** (ang mga magkukulon sa Britanya mahimong moingon ug **glost** firing) nagtunaw sa glaze ug, para sa stoneware, nagpahimo usab sa luwad nga mahimong mature. Ang **once-firing** nagbutang ug glaze sa piyesa nga wala pa maluto ug lutuon kini makausa ra. Nagtaho ang Digitalfire ug usa ka kaso sa produksyon diin ang raw-glazed nga piyesa mo-crawl sa ngilit hangtod nga ang bisque firing mitambal niini, busa sugdi sa duha ka pagluto. [Pagluto sa yano nga kiln](/guides/firing) naghatag ug iskedyul para sa duha.
 
 ## Cones and heatwork {#cones}
 
-Ang mga magbalobalay nagngalan sa pagpaputok pinaagi sa **cone**: usa ka nipis nga ceramic nga piramide nga moyuko kung nakadawat na kini ug gitakdang kainit. Ang Orton, nga naghimo niini, nagtawag sa mga cone ug mga indicator sa oras ug temperatura (heatwork): nagpakita sila sa pinagsamang epekto sa oras ug temperatura, dili sa temperatura ra.
+Ang mga magkukulon nagngalan sa pagluto sa kiln pinaagi sa **cone**: usa ka nipis nga ceramic nga piramide nga moyuko kung nakadawat na kini ug gitakdang kainit. Ang Orton, nga naghimo niini, nagtawag sa mga cone ug mga indicator sa oras ug temperatura (heatwork): nagpakita sila sa pinagsamang epekto sa oras ug temperatura, dili sa temperatura ra.
 
-Ang **heatwork** mao ang hinungdan: ang glaze, luwad ug cone tanan motubag sa kung pila ka dugay silang init ug kung pila ka init. Ang hinay nga pagpaputok nagpayuko sa cone sa mas ubos nga temperatura, ang dali sa mas taas. Ang chart sa Orton nagpakita nga ang cone 6 moyuko sa {{2165 °F; 1185 °C}} kung ang pagpaputok matapos nga motaas ug {{27 °F; 15 °C}} matag oras, sa {{2232 °F; 1222 °C}} sa {{108 °F; 60 °C}} matag oras, ug sa {{2269 °F; 1243 °C}} sa {{270 °F; 150 °C}} matag oras, ang tulin gikuha sa kataposang {{180 °F; 100 °C}}. Tapos na ang cone kung ang tumoy niini nakayuko na sa 90°. Kasagaran gitawag kini sa mga magbalobalay nga 5 o'clock nga posisyon.
+Ang **heatwork** mao ang hinungdan: ang glaze, luwad ug cone tanan motubag sa kung pila ka dugay silang init ug kung pila ka init. Ang hinay nga pagluto nagpayuko sa cone sa mas ubos nga temperatura, ang dali sa mas taas. Ang chart sa Orton nagpakita nga ang cone 6 moyuko sa {{2165 °F; 1185 °C}} kung ang pagluto matapos nga motaas ug {{27 °F; 15 °C}} matag oras, sa {{2232 °F; 1222 °C}} sa {{108 °F; 60 °C}} matag oras, ug sa {{2269 °F; 1243 °C}} sa {{270 °F; 150 °C}} matag oras, ang tulin gikuha sa kataposang {{180 °F; 100 °C}}. Tapos na ang cone kung ang tumoy niini nakayuko na sa 90°. Kasagaran gitawag kini sa mga magkukulon nga 5 o'clock nga posisyon.
 
 Ang mga numero sa cone magsugod sa 022 hangtod 42. Ang nag-unang zero nagpakita sa mas bugnaw nga serye, diin ang mas dakong numero mas bugnaw: ang cone 06 mas bugnaw kay sa cone 04, ug ang cone 01 mas bugnaw kay sa cone 1.
 
-Table: Mga range sa pagpaputok: Orton self-supporting cones sa {{108 °F; 60 °C}} matag oras
-Label: Range sa pagpaputok
+Table: Mga range sa pagluto: Orton self-supporting cones sa {{108 °F; 60 °C}} matag oras
+Label: Range sa pagluto
 
 | Range     | Cones |          °F |          °C | Gigamit para sa               |
 | --------- | ----- | ----------: | ----------: | ----------------------------- |
@@ -71,27 +71,27 @@ Label: Range sa pagpaputok
 | High fire | 9–10  | 2,300–2,345 | 1,260–1,285 | Stoneware ug porcelain        |
 
 > [!NOTE]
-> Ngalanan ug i-program ang imong mga pagpaputok pinaagi sa cone, ug isipa nga gibanabana lang ang mga temperatura. Ang **witness cone** sa shelf tupad sa mga palayok, o ang **cone pack** nga tulo (guide, firing ug guard cones), nagpakita sa heatwork nga tinuod nga nadawat sa imong mga palayok.
+> Ngalanan ug i-program ang imong mga pagluto sa kiln pinaagi sa cone, ug isipa nga gibanabana lang ang mga temperatura. Ang **witness cone** sa shelf tupad sa mga palayok, o ang **cone pack** nga tulo (guide, firing ug guard cones), nagpakita sa heatwork nga tinuod nga nadawat sa imong mga palayok.
 
 Magkalahi ang gipatik nga temperatura. Ang Glazy nagtudlo sa high fire, cone 9–11, mga {{2336–2390 °F; 1280–1310 °C}}, nga mohaom sa fast column sa Orton, ug ang Digitalfire nagtudlo sa cone 6 nga mga {{2200 °F; 1204 °C}}. Ang among tambag: gamita ang medium-rate nga mga figure sa Orton, sama sa niini nga giya, i-program pinaagi sa cone, ug ipabilin ang witness cone ang magdesisyon.
 
-Gawas sa North America, kasagaran magtudlo ug °C ang mga supplier imbes sa cone. Si Hermann Seger ang nakaugmad sa modernong cone, unang gigamit sa Berlin niadtong 1886, ug ang UK naay kaugalingong Staffordshire cones; dili angayng isipon nga parehas ang ilang mga numero sa Orton, ug walay table nga nakit-an nga makakonberte niini. [Pagpaputok sa yano nga kiln](/guides/firing) naglangkob sa mga cone sa mas detalyado.
+Gawas sa North America, kasagaran magtudlo ug °C ang mga supplier imbes sa cone. Si Hermann Seger ang nakaugmad sa modernong cone, unang gigamit sa Berlin niadtong 1886, ug ang UK naay kaugalingong Staffordshire cones; dili angayng isipon nga parehas ang ilang mga numero sa Orton, ug walay table nga nakit-an nga makakonberte niini. [Pagluto sa yano nga kiln](/guides/firing) naglangkob sa mga cone sa mas detalyado.
 
 ## From recipe to unity formula {#unity-formula}
 
-Ang **batch recipe** nagtala sa raw materials pinaagi sa gibug-aton, kasagaran gi-scale aron ang base mo-sum og 100. Ang **additives** (colorants, opacifiers ug suspenders) gibutang ibabaw sa 100, kasagaran isip porsiyento sa base. Aron makita kung unsa ang glaze, gihimo sa mga magbalobalay nga **unity molecular formula** (**UMF**, o **Seger formula**, pinasukad kang Hermann Seger, nga unang naggamit sa tulo ka column nga layout niini) ang resipe.
+Ang **batch recipe** nagtala sa raw materials pinaagi sa gibug-aton, kasagaran gi-scale aron ang base mo-sum og 100. Ang **additives** (colorants, opacifiers ug suspenders) gibutang ibabaw sa 100, kasagaran isip porsiyento sa base. Aron makita kung unsa ang glaze, gihimo sa mga magkukulon nga **unity molecular formula** (**UMF**, o **Seger formula**, pinasukad kang Hermann Seger, nga unang naggamit sa tulo ka column nga layout niini) ang resipe.
 
 Table: Gikan sa resipe ngadto sa unity formula: ang worked example sa Glazy
 Label: Gikan sa resipe ngadto sa unity formula
 
-| Lakang            | Unsa ang mahitabo                                                                                                                                           | Sa pananglitan                                                                                                                            |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| 1. Batch recipe   | Raw materials pinaagi sa gibug-aton, gi-scale ngadto sa 100                                                                                                 | Feldspar 40%, ug uban pa                                                                                                                  |
-| 2. Oxide analysis | Sama sa nutrition label: ang mga oksido sa matag materyales gidugang isip porsiyento sa gibug-aton, ug ang mga gas gitangtang                               | Ang feldspar 64.8% silica, busa ang 40% niini nagdala ug 25.9% SiO₂. Ang gipaputok nga glaze 67.4% SiO₂, 12.6% Al₂O₃, 7.5% K₂O, 12.5% CaO |
-| 3. Moles          | Ang gibug-aton mahimong **moles**, ihap sa mga molekula, tungod kay “Ang gramo mahimong makapasayop tungod kay ang pipila ka oksido mas bug-at kay sa uban” | 60.1 g sa SiO₂ usa ka mole, busa ang 67.4 g mga 1.12 moles                                                                                |
-| 4. Unity          | Ang tanan gibahin sa total sa fluxes, busa ang fluxes mo-sum og 1                                                                                           | Ang fluxes mo-total og 0.303; kung bahinon, K₂O 0.26, CaO 0.74, Al₂O₃ 0.41, SiO₂ 3.70                                                     |
+| Lakang            | Unsa ang mahitabo                                                                                                                                           | Sa pananglitan                                                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. Batch recipe   | Raw materials pinaagi sa gibug-aton, gi-scale ngadto sa 100                                                                                                 | Feldspar 40%, ug uban pa                                                                                                               |
+| 2. Oxide analysis | Sama sa nutrition label: ang mga oksido sa matag materyales gidugang isip porsiyento sa gibug-aton, ug ang mga gas gitangtang                               | Ang feldspar 64.8% silica, busa ang 40% niini nagdala ug 25.9% SiO₂. Ang naluto nga glaze 67.4% SiO₂, 12.6% Al₂O₃, 7.5% K₂O, 12.5% CaO |
+| 3. Moles          | Ang gibug-aton mahimong **moles**, ihap sa mga molekula, tungod kay “Ang gramo mahimong makapasayop tungod kay ang pipila ka oksido mas bug-at kay sa uban” | 60.1 g sa SiO₂ usa ka mole, busa ang 67.4 g mga 1.12 moles                                                                             |
+| 4. Unity          | Ang tanan gibahin sa total sa fluxes, busa ang fluxes mo-sum og 1                                                                                           | Ang fluxes mo-total og 0.303; kung bahinon, K₂O 0.26, CaO 0.74, Al₂O₃ 0.41, SiO₂ 3.70                                                  |
 
-Ang [recipe page](/recipe) sa Glazecalc nagbuhat sa tanang upat ka lakang samtang nagtipa ka, ug nagpakita sa resulta sa tulo ka column: fluxes (R₂O ug RO) nga mo-sum og 1; stabilizers (R₂O₃: alumina, nga kasagaran gibutang dinhi ang boron); ug glass formers (RO₂: silica). “Ang unification usa lang ka himan sa pag-scale,” sumala sa Glazy: ang duha ka resipe nga gihimo gikan sa lain-laing materyales apan parehas ang unity formula “mogawi halos parehas kung gipaputok na”. Busa ang 1 usa ka komon nga sukatan, dili usa ka gidaghanon nga timbangon. Dugang sa Digitalfire nga ang pamaagi “dili kaayo molihok sa ubos nga temperatura”, diin ang boron dili yano nga flux, ug nga ang unity formulas “comparative ug labing maayo tan-awon sa konteksto”. Ang **Compare** nagpahanay sa formula sa duha ka resipe, oxide kada oxide.
+Ang [recipe page](/recipe) sa Glazecalc nagbuhat sa tanang upat ka lakang samtang nagtipa ka, ug nagpakita sa resulta sa tulo ka column: fluxes (R₂O ug RO) nga mo-sum og 1; stabilizers (R₂O₃: alumina, nga kasagaran gibutang dinhi ang boron); ug glass formers (RO₂: silica). “Ang unification usa lang ka himan sa pag-scale,” sumala sa Glazy: ang duha ka resipe nga gihimo gikan sa lain-laing materyales apan parehas ang unity formula “mogawi halos parehas kung naluto na”. Busa ang 1 usa ka komon nga sukatan, dili usa ka gidaghanon nga timbangon. Dugang sa Digitalfire nga ang pamaagi “dili kaayo molihok sa ubos nga temperatura”, diin ang boron dili yano nga flux, ug nga ang unity formulas “comparative ug labing maayo tan-awon sa konteksto”. Ang **Compare** nagpahanay sa formula sa duha ka resipe, oxide kada oxide.
 
 ### Ang ratio sa silica ngadto sa alumina
 
@@ -110,7 +110,7 @@ Wala isulti sa Glazy kung unsang cone kini ang mga figure. Basaha kini isip hapi
 
 ### Loss on ignition
 
-Ang **loss on ignition** (**LOI**) mao ang gibug-aton nga nawala sa materyales sa kiln samtang mogawas isip gas ang tubig, carbon dioxide, organic matter o sulfur. Ang gipaputok nga glaze wala niini, busa gilaktawan kini sa unity formula.
+Ang **loss on ignition** (**LOI**) mao ang gibug-aton nga nawala sa materyales sa kiln samtang mogawas isip gas ang tubig, carbon dioxide, organic matter o sulfur. Ang naluto nga glaze wala niini, busa gilaktawan kini sa unity formula.
 
 Table: Kasagarang loss on ignition (Digitalfire)
 Label: Loss on ignition
@@ -123,7 +123,7 @@ Label: Loss on ignition
 | Kaolin                                | Mga 12–14%, kasagaran tubig nga nakagapos sa iyang mga kristal                                |
 | Feldspar                              | Ubos sa 1%                                                                                    |
 
-Ang gas nga mogawas human magsugod matunaw ang glaze kinahanglan nga moagi sa tunaw ug mo-bubble, nga, sumala sa Digitalfire, mohatag ug “bubbles, blisters, pinholes, crawling”. Sa usa ka test sa Digitalfire, ang talc padayon nga nagbuga ug gas hangtod mga {{1650 °F; 899 °C}}. Ang **frit**, **calcined** nga materyales (gipainit daan aron mawala ang ilang gas) ug ang mga kausaban sa pagpaputok makatabang tanan.
+Ang gas nga mogawas human magsugod matunaw ang glaze kinahanglan nga moagi sa tunaw ug mo-bubble, nga, sumala sa Digitalfire, mohatag ug “bubbles, blisters, pinholes, crawling”. Sa usa ka test sa Digitalfire, ang talc padayon nga nagbuga ug gas hangtod mga {{1650 °F; 899 °C}}. Ang **frit**, **calcined** nga materyales (gipainit daan aron mawala ang ilang gas) ug ang mga kausaban sa pagluto sa kiln makatabang tanan.
 
 Ang mas daan nga mga libro nagbuhat niini nga aritmetika pinaagi sa kamot, uban ang **molecular weight** (ang gibug-aton sa usa ka mole nga materyales o oksido) ug **equivalent weight** (ang gibug-aton sa materyales nga naghatag ug usa ka mole sa oksido). Sumala sa among aritmetika, mga 100 g nga whiting naghatag ug usa ka mole, 56 g, sa calcium oxide. Ang calculator mohimo sa duha.
 
@@ -133,11 +133,11 @@ Ang **Stull chart** usa ka mapa sa mga glaze. Duha ka axis niini, ang duha gikan
 
 ::stull-chart
 
-Gihimo ni R. T. Stull ang chart gikan sa mga test nga iyang gipatik niadtong 1912. Gipaputok niya kini sa mga cone 11, ug ang matag test parehas ang fluxes: 0.3 potash (K₂O) ug 0.7 calcium oxide (CaO). Ang silica ug alumina ra ang nausab. Busa ang chart tinuod para niadtong mga glaze niadtong kainit.
+Gihimo ni R. T. Stull ang chart gikan sa mga test nga iyang gipatik niadtong 1912. Giluto niya kini sa mga cone 11, ug ang matag test parehas ang fluxes: 0.3 potash (K₂O) ug 0.7 calcium oxide (CaO). Ang silica ug alumina ra ang nausab. Busa ang chart tinuod para niadtong mga glaze niadtong kainit.
 
 Lagmit lain ang imong glaze. Ang boron, ang uban nga fluxes ug ang ubos nga cone tanan mo-usab sa mga region. Niadtong 2025, usa ka artikulo sa Ceramics Monthly nagsulay sa cone 6 nga glaze nga gi-flux sa borates ug daghang iron. Gibutang kini sa chart nga crazed, matte ug underfired. Sa tinuod, hingpit kini nga natunaw, satin ug dili crazed. Nag-ingon ang mga tagsulat nga ang mga glaze nga adunay borates dili maayo ang pag-plot sa chart. Busa gamita ang mga region isip giya, dili isip tagna.
 
-Ang **crazed** region mao ang dapit diin nag-crazed ang mga test ni Stull, sa iyang luwad. Dili kini nagsulti kung unsa ka maayo nga mo-fit ang imong glaze sa imong clay body. Ang crazing nagdepende sa thermal expansion sa glaze ug luwad. Ang expansion figure sa Glazecalc makatabang nga itandi ang mga glaze, ug ang tinuod nga test ang magdesisyon: ang ice-water test sa [Glaze fit ug mga depekto](/guides/glazing-basics#fit-and-defects).
+Ang **crazed** region mao ang dapit diin nagka-crazing ang mga test ni Stull, sa iyang luwad. Dili kini nagsulti kung unsa ka maayo nga mo-fit ang imong glaze sa imong clay body. Ang crazing nagdepende sa thermal expansion sa glaze ug luwad. Ang expansion figure sa Glazecalc makatabang nga itandi ang mga glaze, ug ang tinuod nga test ang magdesisyon: ang ice-water test sa [Glaze fit ug mga depekto](/guides/glazing-basics#fit-and-defects).
 
 Ang **limit formulas** usa ka lahi nga himan para sa parehas nga pangutana: mga range sa silica, alumina ug sa fluxes para sa stable nga glaze sa usa ka cone. Gipatin-aw sa [Kaluwasan sa pagkaon](/guides/glazing-basics#food-safety) kini, ug ngano nga wala silay mapamatud-an nga sila ra.
 
@@ -171,7 +171,7 @@ Label: Kasagarang glaze nga materyales
 | Bentonite                                         | Suspensyon               | Pinong kaayo nga luwad, kasagaran 1–2%, aron mopugong sa pag-settle. Ang labaw sa 3% mahimong mo-crack sa glaze samtang muuga                                                                       |
 
 > [!WARNING]
-> Ang mga materyales sa glaze pinong pulbos. Ang silica dust makadaot sa baga nga walay timaan sa sinugdan, ug ang pipila ka materyales, sama sa barium carbonate ug lithium carbonate, makahilo kung malunok. Guniti pag-ayo ang mga pulbos, limpyohi nga basa, ug isul-ob ang respirator nga husto ang pagka-fit kung magtrabaho nga uga. Gipatin-aw sa [Luwas nga pagsagol ug bentilasyon](/guides/safe-mixing) ug sa [Ayaw hiloi ang pamilya](/guides/home-safety) kung unsaon.
+> Ang mga materyales sa glaze pinong pulbos. Ang silica dust makadaot sa baga nga walay timaan sa sinugdan, ug ang pipila ka materyales, sama sa barium carbonate ug lithium carbonate, makahilo kung matulon. Guniti pag-ayo ang mga pulbos, limpyohi nga basa, ug isul-ob ang respirator nga husto ang pagka-fit kung magtrabaho nga uga. Gipatin-aw sa [Luwas nga pagsagol ug bentilasyon](/guides/safe-mixing) ug sa [Ayaw hiloi ang pamilya](/guides/home-safety) kung unsaon.
 
 ### Mga lokal nga ngalan
 
@@ -181,13 +181,13 @@ Label: Kasagarang glaze nga materyales
 - Ang **whiting** mao ang calcium carbonate, ginaling tisa o limestone.
 
 > [!NOTE]
-> Hukman ang materyales pinaagi sa mga oksido nga gihatag niini, dili pinaagi sa ngalan. Ingon niana ang paggana sa Glazecalc: mahimo nimo isulod ang analysis sa imong supplier sa [panid sa Mga materyales](/material), ug ang **Try modern materials and compare**, **Suggest amounts and compare** ug **Match with what I have** tanan nagtandi sa gipaputok nga mga oksido, dili sa mga ngalan.
+> Hukman ang materyales pinaagi sa mga oksido nga gihatag niini, dili pinaagi sa ngalan. Ingon niana ang paggana sa Glazecalc: mahimo nimo isulod ang analysis sa imong supplier sa [panid sa Mga materyales](/material), ug ang **Try modern materials and compare**, **Suggest amounts and compare** ug **Match with what I have** tanan nagtandi sa naluto nga mga oksido, dili sa mga ngalan.
 
 Mausab usab ang mga materyales. Nagtaho ang US Geological Survey nga ang mga minahan ug planta nga naghimo sa Custer feldspar, sa South Dakota, mihunong sa operasyon niadtong Nobyembre 2023. Ang orihinal nga Gerstley Borate nga minahan misira mga 1999–2000; ang Laguna nagbaligya gihapon ug produkto ubos sa maong ngalan, ug ang Gillespie Borate mao ang panguna nga puli. Magkalahi ang mga tinubdan kung ang Gillespie mopuli sa Gerstley Borate libra sa libra (ang maghimo niini ug ang Potclays nag-ingon oo, ang Digitalfire ug uban nag-ingon dili), busa itandi ang duha sa Glazecalc, unya test ug gamay nga batch.
 
 ## Colorant ug opacifier {#color}
 
-Ang **colorant** usa ka metal oxide o carbonate nga nagkolor sa glaze; ang **stain** usa ka colorant nga gihimo sa pabrika, mas lig-on ug mas parehas kay sa raw nga mga oksido. Ang mga colorant kasagaran ubos sa 5% sa base, daghan ubos sa 1%, ug ang carbonate mas huyang kay sa katugbang nga oksido, tungod kay ang bahin niini mogawas isip gas. Sumala sa among aritmetika, ang 100 g sa cobalt carbonate mohatag ug mga 63 g sa cobalt oxide, ug ang 100 g sa copper carbonate nga gipalit sa mga magbalobalay (basic copper carbonate) mga 72 g sa copper oxide. Busa gamita ang mga 1.4 hangtod 1.6 ka pilo nga carbonate kay sa oxide.
+Ang **colorant** usa ka metal oxide o carbonate nga nagkolor sa glaze; ang **stain** usa ka colorant nga gihimo sa pabrika, mas lig-on ug mas parehas kay sa raw nga mga oksido. Ang mga colorant kasagaran ubos sa 5% sa base, daghan ubos sa 1%, ug ang carbonate mas huyang kay sa katugbang nga oksido, tungod kay ang bahin niini mogawas isip gas. Sumala sa among aritmetika, ang 100 g sa cobalt carbonate mohatag ug mga 63 g sa cobalt oxide, ug ang 100 g sa copper carbonate nga gipalit sa mga magkukulon (basic copper carbonate) mga 72 g sa copper oxide. Busa gamita ang mga 1.4 hangtod 1.6 ka pilo nga carbonate kay sa oxide.
 
 Table: Kasagarang colorant, isip porsiyento sa base
 Label: Kasagarang colorant
@@ -228,7 +228,7 @@ Ang **crazing** usa ka network sa nipis nga mga kisa. Ang expansion sa glaze mas
 
 Magkalahi ang mga tinubdan sa unang ayo. Nagsugyot ang Glazy ug pagdugang ug silica o alumina; nagtubag ang Digitalfire nga ang dugang nga silica “nagpa-dilute lang sa KNaO” (ang sodium ug potassium); si Linda Bloomfield nagdugang ug boron o nagkunhod sa feldspar, usa ka materyales kada higayon. Ang among tambag: sa [recipe calculator](/recipe), ilisan ang pipila ka sodium ug potassium ngadto sa mga flux nga ubos ang expansion (boron, lithium, magnesium, calcium), susiha ang kausaban pinaagi sa **Compare**, ug kumpirmahi pinaagi sa ice-water test.
 
-Ang **shivering** baliktad: ang expansion sa glaze mas ubos kaayo kay sa body, busa sobra ang pagka-compress niini ug mo-flake kini gikan sa mga ngilit ug rim. Nagpasidaan ang Digitalfire nga ang mga flake mahimong hait kaayo ug mahimong malunok, ug ang Glazy nagtawag sa shivering nga “labi pa ka peligroso kay sa crazing sa functional ware”. Ang ayo mao ang glaze nga taas ang expansion o ang body nga ubos ang expansion.
+Ang **shivering** baliktad: ang expansion sa glaze mas ubos kaayo kay sa body, busa sobra ang pagka-compress niini ug mo-flake kini gikan sa mga ngilit ug rim. Nagpasidaan ang Digitalfire nga ang mga flake mahimong hait kaayo ug mahimong matulon, ug ang Glazy nagtawag sa shivering nga “labi pa ka peligroso kay sa crazing sa functional ware”. Ang ayo mao ang glaze nga taas ang expansion o ang body nga ubos ang expansion.
 
 > [!WARNING]
 > Ayaw gamita ang crazed o shivered nga piyesa para sa pagkaon o ilimnon. Magkalahi ang mga tinubdan kung mahimo bang limpyohan pag-ayo ang crazed nga palayok (ang usa nag-ingon nga igo ang dishwasher; ang lain nag-ingon nga depekto ang crazed nga functional ware), busa kami mopili sa mas maampingon nga kilid.
@@ -244,21 +244,21 @@ Usba ang usa ka butang sa usa ka higayon, ug ipabilin ang imong test tile.
 Table: Kasagarang depekto sa glaze, ang kasagarang hinungdan ug ang unang ayo
 Label: Kasagarang depekto sa glaze
 
-| Depekto    | Mahimong                                                             | Kasagarang hinungdan                                                                                                                                                  | Unang ayo                                                                                                  |
-| ---------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| Crawling   | Ang glaze mobalik ngadto sa mga lusok, nga mobilin sa hubo nga luwad | Abog o mamantika nga bisque; baga, clay-rich nga patong nga nag-crack samtang nagpauga; zinc, zircon o tin                                                            | Limpyohi ang bisque; manipis ang patong; calcine ang pipila ka luwad; idugang ug binder sama sa CMC gum    |
-| Pinholing  | Gagmay nga lungag o lungag-lungag                                    | Gas gikan sa body o glaze nga wala maayo mag-ayo sa ibabaw; underfired o gahi nga glaze                                                                               | Hold sa taas nga temperatura mga half oras; manipis ang patong; gamay nga zinc o rutile                    |
-| Blistering | Hait ang ngilit nga mga lungag                                       | Kasagaran sobrang pagpaputok; baga kaayo nga patong; volatile fluxes labaw sa mga {{2192 °F; 1200 °C}}                                                                | Paputoka nga mas bugnaw; manipis ang patong. Ang hait nga ngilit mohimo nga dili luwas ang functional ware |
-| Running    | Ang glaze moagos ngadto sa shelf                                     | Gamay ra kaayo ang alumina; baga kaayo, sama sa dapit diin nag-overlap ang pagbubo; daghang iron                                                                      | Manipis ang patong; idugang ang alumina; ipabilin ang glaze nga layo gayud sa tiil                         |
-| Dunting    | Mga kisa sa palayok gikan sa pagbugnaw o pagpainit                   | Paspas nga pagbugnaw sa quartz inversion, {{1063 °F; 573 °C}}, o sa cristobalite inversion, mga {{428 °F; 220 °C}}; dili parehas nga mga dingding; dili maayo nga fit | Hinay nga pagpaputok sa duha, pataas ug paubos; parehas nga mga dingding                                   |
+| Depekto    | Mahimong                                                             | Kasagarang hinungdan                                                                                                                                                  | Unang ayo                                                                                               |
+| ---------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| Crawling   | Ang glaze mobalik ngadto sa mga lusok, nga mobilin sa hubo nga luwad | Abog o mamantika nga bisque; baga, clay-rich nga patong nga nag-crack samtang nagpauga; zinc, zircon o tin                                                            | Limpyohi ang bisque; manipis ang patong; calcine ang pipila ka luwad; idugang ug binder sama sa CMC gum |
+| Pinholing  | Gagmay nga lungag o lungag-lungag                                    | Gas gikan sa body o glaze nga wala maayo mag-ayo sa ibabaw; underfired o gahi nga glaze                                                                               | Hold sa taas nga temperatura mga half oras; manipis ang patong; gamay nga zinc o rutile                 |
+| Blistering | Hait ang ngilit nga mga lungag                                       | Kasagaran sobrang pagluto; baga kaayo nga patong; volatile fluxes labaw sa mga {{2192 °F; 1200 °C}}                                                                   | Lutoa nga mas bugnaw; manipis ang patong. Ang hait nga ngilit mohimo nga dili luwas ang functional ware |
+| Running    | Ang glaze moagos ngadto sa shelf                                     | Gamay ra kaayo ang alumina; baga kaayo, sama sa dapit diin nag-overlap ang pagbubo; daghang iron                                                                      | Manipis ang patong; idugang ang alumina; ipabilin ang glaze nga layo gayud sa tiil                      |
+| Dunting    | Mga kisa sa palayok gikan sa pagbugnaw o pagpainit                   | Paspas nga pagbugnaw sa quartz inversion, {{1063 °F; 573 °C}}, o sa cristobalite inversion, mga {{428 °F; 220 °C}}; dili parehas nga mga dingding; dili maayo nga fit | Hinay nga pagluto sa duha, pataas ug paubos; parehas nga mga dingding                                   |
 
 ## Kaluwasan sa pagkaon {#food-safety}
 
-Ang **leaching** mao ang metal nga matunaw gikan sa gipaputok nga glaze ngadto sa pagkaon o ilimnon, ug ang glaze mahimong morag hingpit ug mahimo gihapon kini. Ang legal nga test nagbabad sa gipaputok nga piyesa sa acid nga solusyon ug nagsukod sa lead ug cadmium nga mogawas.
+Ang **leaching** mao ang metal nga matunaw gikan sa naluto nga glaze ngadto sa pagkaon o ilimnon, ug ang glaze mahimong morag hingpit ug mahimo gihapon kini. Ang legal nga test nagbabad sa naluto nga piyesa sa acid nga solusyon ug nagsukod sa lead ug cadmium nga mogawas.
 
 ### Ang lead-free dili parehas sa food safe
 
-Ang mga lagda sa US, EU, UK ug Australia naglimit sa lead ug cadmium nga mogawas sa gipaputok nga piyesa, dili sa naglangkob sa glaze. Ang “lead-free” nagtangtang sa usa ka peligro; dili kini rating sa kaluwasan sa pagkaon. Ang ubang oksido nag-leach usab: nagpasidaan ang Glazy nga ang glaze nga taas ug barium “mahimong mo-leach ug kasagaran dili food safe”, nag-ingon ang Digitalfire nga ang copper “mahimong makapa-leachable sa glaze; test kini”, ug ang Glazy wala na magsugyot ug lead nga glaze para sa functional ware.
+Ang mga lagda sa US, EU, UK ug Australia naglimit sa lead ug cadmium nga mogawas sa naluto nga piyesa, dili sa naglangkob sa glaze. Ang “lead-free” nagtangtang sa usa ka peligro; dili kini rating sa kaluwasan sa pagkaon. Ang ubang oksido nag-leach usab: nagpasidaan ang Glazy nga ang glaze nga taas ug barium “mahimong mo-leach ug kasagaran dili food safe”, nag-ingon ang Digitalfire nga ang copper “mahimong makapa-leachable sa glaze; test kini”, ug ang Glazy wala na magsugyot ug lead nga glaze para sa functional ware.
 
 Ang **liner glaze** usa ka lig-on, kasagaran tin-aw o puti nga glaze para sa mga nawong nga nakaadto sa pagkaon. Sumala sa among hunahuna, ang usa nga walay colorant, barium, lead o lithium, nga hingpit nga matunaw, dili mo-crazing ug dili dali maguba, mao ang mas ubos nga peligro nga pilian. Ang mas ubos nga peligro dili pamatuod.
 
@@ -268,24 +268,24 @@ Magkalahi ang legal nga limit sa matag nasod. Ang table nagpakita niadtong naa s
 
 ::food-limits
 
-Sa US, ang dekoratibong ceramic nga palayok nga morag magamit sa pagkaon gituohan nga food ware gawas kung may dala kini nga stick-on label ug permanenteng pahibalo nga gihulma o gipaputok sa ilalum niini, sama sa “Not for Food Use. May Poison Food”, o may lungag sa nawong nga magamit sa pagkaon. Gitakda sa EU ang lead ug cadmium nga limit para sa ceramic nga palayok sa Directive 84/500/EEC, ug gipadayon sa UK ang samang mga figure sa iyang kaugalingong balaod. Ang desisyon sa Benelux nga nasod niadtong 2024 nagtakda ug mas ubos nga limit para sa ceramic nga palayok. Gipadapat sa Netherlands kini gikan sa 29 Mayo 2026: mga 130 hangtod 150 ka pilo nga mas gamay nga lead ug mga 14 hangtod 18 ka pilo nga mas gamay nga cadmium kay sa mga EU nga figure. Ang piyesa nga nakatagbo sa karaang lagda ug unang gibaligya sa wala pa ang 1 Disyembre 2026 mahimong ibaligya hangtod maubos ang stock. Nagtaho ang mga testing lab nga gipadapat sa Luxembourg ang samang limit gikan sa 29 Mayo 2026, ug nga gi-adopt sa Belgium kini sa royal decree niadtong 19 Hulyo 2026; wala pa kami mobasa niadtong mga teksto mismo. Nagtakda ang Australia ug limit para sa gi-import nga palayok; wala kami makakita ug opisyal nga limit para sa palayok nga gihimo sa Australia o New Zealand.
+Sa US, ang dekoratibong ceramic nga palayok nga morag magamit sa pagkaon gituohan nga food ware gawas kung may dala kini nga stick-on label ug permanenteng pahibalo nga gihulma o giluto sa ilalum niini, sama sa “Not for Food Use. May Poison Food”, o may lungag sa nawong nga magamit sa pagkaon. Gitakda sa EU ang lead ug cadmium nga limit para sa ceramic nga palayok sa Directive 84/500/EEC, ug gipadayon sa UK ang samang mga figure sa iyang kaugalingong balaod. Ang desisyon sa Benelux nga nasod niadtong 2024 nagtakda ug mas ubos nga limit para sa ceramic nga palayok. Gipadapat sa Netherlands kini gikan sa 29 Mayo 2026: mga 130 hangtod 150 ka pilo nga mas gamay nga lead ug mga 14 hangtod 18 ka pilo nga mas gamay nga cadmium kay sa mga EU nga figure. Ang piyesa nga nakatagbo sa karaang lagda ug unang gibaligya sa wala pa ang 1 Disyembre 2026 mahimong ibaligya hangtod maubos ang stock. Nagtaho ang mga testing lab nga gipadapat sa Luxembourg ang samang limit gikan sa 29 Mayo 2026, ug nga gi-adopt sa Belgium kini sa royal decree niadtong 19 Hulyo 2026; wala pa kami mobasa niadtong mga teksto mismo. Nagtakda ang Australia ug limit para sa gi-import nga palayok; wala kami makakita ug opisyal nga limit para sa palayok nga gihimo sa Australia o New Zealand.
 
 ### Pagsulay
 
-Nagtaho ang FDA nga ang home swab kits makapakita ug leachable nga lead, apan nagpakita ang mga pagtuon nga kasagaran sayop kini sa glazed nga palayok: mahimo nilang ipakita ang lead nga wala gayud anaa, ug mahimo nilang dili makit-an ang lead nga mo-leach. Ang positibo basahon isip rason aron mohunong sa paggamit sa piyesa, ug ang negatibo dili magpamatuod ug bisan unsa. Ang laboratory leach test sa gipaputok nga piyesa (ASTM C738 sa US; EN 1388 o ISO 6486 sa Europe) mao ang tinuod nga tubag.
+Nagtaho ang FDA nga ang home swab kits makapakita ug leachable nga lead, apan nagpakita ang mga pagtuon nga kasagaran sayop kini sa glazed nga palayok: mahimo nilang ipakita ang lead nga wala gayud anaa, ug mahimo nilang dili makit-an ang lead nga mo-leach. Ang positibo basahon isip rason aron mohunong sa paggamit sa piyesa, ug ang negatibo dili magpamatuod ug bisan unsa. Ang laboratory leach test sa naluto nga piyesa (ASTM C738 sa US; EN 1388 o ISO 6486 sa Europe) mao ang tinuod nga tubag.
 
 > [!WARNING]
-> “Food safe” nagpasabot nga kini nga glaze, sa kini nga luwad, gipaputok ngadto sa kini nga cone sa kini nga kiln ug gipahamtang kini niini nga paagi, nagpagawas ug mas gamay kay sa legal nga limit. Makatabang ang Glazecalc nimo sa pagtukod ug lig-on nga glaze, ug ang **Replace lead** makatukod usab pag-usab ug karaang resipe nga lead nga walay lead, apan wala'y calculator nga makapamatuod sa usa ka palayok. Ang test lang sa gipaputok nga piyesa ang makahimo niana.
+> “Food safe” nagpasabot nga kini nga glaze, sa kini nga luwad, giluto ngadto sa kini nga cone sa kini nga kiln ug gipahamtang kini niini nga paagi, nagpagawas ug mas gamay kay sa legal nga limit. Makatabang ang Glazecalc nimo sa pagtukod ug lig-on nga glaze, ug ang **Replace lead** makatukod usab pag-usab ug karaang resipe nga lead nga walay lead, apan wala'y calculator nga makapamatuod sa usa ka palayok. Ang test lang sa naluto nga piyesa ang makahimo niana.
 
 ## Specific gravity ug aplikasyon {#application}
 
 ### Specific gravity
 
-Ang glaze nga pulbos nga gihalo sa tubig mao ang **slurry**. Ang **specific gravity** (**SG**) mao ang gibug-aton niini kumpara sa parehas nga gidak-on sa tubig, nga adunay SG nga 1.0: mas taas kini, mas daghang pulbos sa balde. Nagtawag ang Glazy sa 1.4–1.5 nga “maayong sugdanan para sa kadaghanan sa mga glaze”. Aron masukod, timbangi ang eksaktong 100 mL nga slurry (nagsugyot ang Glazy ug syringe) ug bahina sa 100: ang 145 g nagpasabot nga SG 1.45. Dili kasaligan ang hydrometer sa gelled nga glaze, ug mo-alisngaw ang tubig, busa susiha usab sa wala pa ka mo-glaze.
+Ang glaze nga pulbos nga gisagol sa tubig mao ang **slurry**. Ang **specific gravity** (**SG**) mao ang gibug-aton niini kumpara sa parehas nga gidak-on sa tubig, nga adunay SG nga 1.0: mas taas kini, mas daghang pulbos sa balde. Nagtawag ang Glazy sa 1.4–1.5 nga “maayong sugdanan para sa kadaghanan sa mga glaze”. Aron masukod, timbangi ang eksaktong 100 mL nga slurry (nagsugyot ang Glazy ug syringe) ug bahina sa 100: ang 145 g nagpasabot nga SG 1.45. Dili kasaligan ang hydrometer sa gelled nga glaze, ug mo-alisngaw ang tubig, busa susiha usab sa wala pa ka mo-glaze.
 
 Magkalahi ang target sumala sa tinubdan. Ang Digitalfire nagbutang sa dipping nga glaze sa 1.40–1.50 ug sa komersyal nga brushing nga glaze sa 1.25–1.55, samtang ang Potclays naghatag ug 1.71–1.81 para sa brushing ug 1.71 para sa spraying. Ang among tambag: i-dip sa mga 1.45 nga gamay ra ang gel sa glaze, sunda ang label para sa brushing nga glaze, ug isulat kung unsa ang molihok.
 
-Ang **flocculant** (Epsom salts, suka o calcium chloride) gamay nga mogel sa slurry, nga mahimong **thixotropic**: moagos kini kung gihalo ug mo-set kung dili gihalo, para sa “parehas, walay tulo nga glaze coverage”. Ang **deflocculant** (sodium silicate o Darvan) mopagnipis niini. [Unsaon paghimo ug glaze](/guides/making-a-glaze) naglangkob sa pagsagol ug pag-adjust.
+Ang **flocculant** (Epsom salts, suka o calcium chloride) gamay nga mogel sa slurry, nga mahimong **thixotropic**: moagos kini kung giukay ug mo-set kung dili giukay, para sa “parehas, walay tulo nga glaze coverage”. Ang **deflocculant** (sodium silicate o Darvan) mopagnipis niini. [Unsaon paghimo ug glaze](/guides/making-a-glaze) naglangkob sa pagsagol ug pag-adjust.
 
 ### Pagpahamtang sa glaze
 
@@ -305,7 +305,7 @@ Sobra ka baga nga patong mahimong mag-crawl, mo-blister o mo-run. Ang mga lagda 
 
 Ang mga gas sa kiln, ang **atmosphere** niini, mo-usab kung unsa ang mahimong resulta sa glaze. Ang **oxidation** nagpasabot ug daghang oxygen. “Ang electric kiln sinonimo sa oxidation firing,” sumala sa Digitalfire, ug ang mga oxidation glaze kasagaran mas hayag kay sa reduction, labi na sa mas ubos nga temperatura. Sa oxidation, ang copper naghatag ug berde ug turkesa, ug ang iron mohatag ug brown, tahaw ug pula. Ang electric kiln nga dili maayo ang bentilasyon ug puno sa piyesa nga nagbuga ug gas mahimong mas neutral kay sa gituyo; makatabang ang vent nga direktang konektado sa kiln.
 
-Ang **reduction** tinuyo nga naglimit sa oxygen, kasagaran sa gas, kahoy o espesyal nga kiln. Ang copper mahimong pula, ug ang iron mahimong mas kusgan nga flux ug naghatag ug **celadon** (asul-berde hangtod gray-berde, gikan sa mga ½–2% nga iron) ug **tenmoku** (temmoku: brown-itom, mga 5–10% nga iron). Nag-ingon ang Glazy nga ang celadon ug copper red “nagsalig sa reduction”. Mausab usab ang luwad: sa usa ka pagtandi sa Digitalfire, ang stoneware body nga gipaputok sa reduction nahimong abohon ug sa oxidation nahimong dalag-dalag. Ang silicon carbide sa glaze mahimong makapatungha ug gagmay nga dapit sa reduction bisan sa electric kiln. Para sa reduction gikan sa cone 010 hangtod cone 3, nagtambag ang Orton ug iyang iron-free nga cone.
+Ang **reduction** tinuyo nga naglimit sa oxygen, kasagaran sa gas, kahoy o espesyal nga kiln. Ang copper mahimong pula, ug ang iron mahimong mas kusgan nga flux ug naghatag ug **celadon** (asul-berde hangtod gray-berde, gikan sa mga ½–2% nga iron) ug **tenmoku** (temmoku: brown-itom, mga 5–10% nga iron). Nag-ingon ang Glazy nga ang celadon ug copper red “nagsalig sa reduction”. Mausab usab ang luwad: sa usa ka pagtandi sa Digitalfire, ang stoneware body nga giluto sa reduction nahimong abohon ug sa oxidation nahimong dalag-dalag. Ang silicon carbide sa glaze mahimong makapatungha ug gagmay nga dapit sa reduction bisan sa electric kiln. Para sa reduction gikan sa cone 010 hangtod cone 3, nagtambag ang Orton ug iyang iron-free nga cone.
 
 > [!NOTE]
 > Asaha nga ang resipe nga gisulat para sa gas reduction nga kiln mogawas nga lahi sa electric kiln: ang celadon o copper red nga nagsalig sa reduction dili gayud parehas ang hitsura sa oxidation. Susiha kung unsang atmosphere ang resipe gihimo, ug itala ang imoha, uban ang cone, sa mga nota sa resipe sa Glazecalc.
@@ -330,7 +330,7 @@ Bentonite
 : Pinong kaayo nga luwad nga gidugang sa mga 1–2% aron mopugong sa pag-settle sa glaze. Ang labaw sa 3% mahimong mo-crack sa glaze samtang muuga.
 
 Bisque (UK: biscuit)
-: Ang una, mas ubos nga pagpaputok, kasagaran cone 08–04 (kasagaran 06–04), nga nagbilin ug piyesa nga lig-on apan porous.
+: Ang una, mas ubos nga pagluto sa kiln, kasagaran cone 08–04 (kasagaran 06–04), nga nagbilin ug piyesa nga lig-on apan porous.
 
 Boron (B₂O₃)
 : Sa teorya usa ka glass former apan gigamit isip flux; kinahanglanon gikan sa cone 06 hangtod cone 6.
@@ -345,7 +345,7 @@ Cone
 : Usa ka calibrated nga ceramic nga piramide nga moyuko sa gitakdang heatwork. Ang witness cone nagpakita sa nadawat sa mga palayok.
 
 Crawling
-: Ang glaze mo-balik ngadto sa mga lusok samtang nagpaputok, nga mobilin sa hubo nga luwad.
+: Ang glaze mo-balik ngadto sa mga lusok samtang nagluto sa kiln, nga mobilin sa hubo nga luwad.
 
 Crazing
 : Nipis nga mga kisa sa glaze nga mas daghan ug mo-urong kay sa body; crackle kung gitinguha.
@@ -357,7 +357,7 @@ Dunting
 : Mga kisa sa palayok gikan sa stress sa pagbugnaw o pagpainit, kasagaran sa quartz inversion, {{1063 °F; 573 °C}}.
 
 Earthenware
-: Low-fire nga body (mga cone 06–02), porous sa ubos nga cone ug mas baga kung mas init ang pagpaputok.
+: Low-fire nga body (mga cone 06–02), porous sa ubos nga cone ug mas baga kung mas init ang pagluto.
 
 Feldspar
 : Mineral nga naghatag ug alkali flux uban ang alumina ug silica: potash, soda o nepheline syenite.
@@ -378,10 +378,10 @@ Glass former
 : Ang oksido nga nagtukod sa salamin, kasagaran silica.
 
 Glaze
-: Patong sa salamin nga matunaw sa pagpaputok aron i-seal ug dekorahan ang palayok.
+: Patong sa salamin nga matunaw sa pagluto sa kiln aron i-seal ug dekorahan ang palayok.
 
 Glaze firing (UK: glost firing)
-: Ang pagpaputok nga nagtunaw sa glaze.
+: Ang pagluto sa kiln nga nagtunaw sa glaze.
 
 Glaze fit
 : Kung unsa ka maayo ang pagtugma sa expansion sa glaze ug body; ang maayong fit nagpabilin nga gamay ra ang compression sa glaze.
@@ -390,7 +390,7 @@ Gloss, satin and matte
 : Nagsilaw ug hapsay; gamay ra ang sinaw; walay sinaw.
 
 Greenware
-: Wala pa gipaputok nga piyesa: leather-hard kung gahi apan basa, bone dry kung wala nay libre nga tubig.
+: Wala pa maluto nga piyesa: leather-hard kung gahi apan basa, bone dry kung wala nay libre nga tubig.
 
 Heatwork
 : Ang pinagsamang epekto sa temperatura ug oras sa kiln; kini ang gisukod sa mga cone.
@@ -402,7 +402,7 @@ Kiln wash
 : Heat-resisting nga patong nga nagpanalipod sa mga kiln shelf gikan sa mga tulo.
 
 Leaching
-: Mga metal nga mo-dissolve gikan sa gipaputok nga glaze ngadto sa pagkaon o ilimnon.
+: Mga metal nga mo-dissolve gikan sa naluto nga glaze ngadto sa pagkaon o ilimnon.
 
 Limit formula (target formula)
 : Kasagarang range sa unity formula para sa stable nga glaze sa usa ka cone; giya, dili garantiya.
@@ -414,16 +414,16 @@ Liner glaze
 : Lig-on, kasagaran tin-aw o puti nga glaze para sa mga nawong nga nakaadto sa pagkaon.
 
 LOI (loss on ignition)
-: Gibug-aton nga nawala sa pagpaputok isip tubig, carbon dioxide, organic matter o sulfur.
+: Gibug-aton nga nawala sa pagluto sa kiln isip tubig, carbon dioxide, organic matter o sulfur.
 
 Once-firing (single firing)
-: Paglagay ug glaze sa wala pa paputoka nga piyesa ug pagpaputok niini makausa ra.
+: Pagbutang ug glaze sa wala pa maluto nga piyesa ug pagluto niini makausa ra.
 
 Opacifier
 : Materyales, sama sa zircon, tin oxide o titanium dioxide, nga naghimo nga opaque ang glaze.
 
 Oxidation and reduction
-: Pagpaputok nga adunay daghang oxygen (electric kiln), o nga limitado ang oxygen (kasagaran gas o kahoy).
+: Pagluto sa kiln nga adunay daghang oxygen (electric kiln), o nga limitado ang oxygen (kasagaran gas o kahoy).
 
 Oxide
 : Compound sa usa ka elemento uban ang oxygen; ang oxide analysis nagtala niini pinaagi sa porsiyento sa gibug-aton.
@@ -459,7 +459,7 @@ Stoneware
 : Mid- ngadto sa high-fire nga body (mga cone 5–10) nga mahimong vitreous o hapit na ana.
 
 Thixotropy
-: Moagos kung gihalo, mo-set ngadto sa malumo nga gel kung dili gihalo.
+: Moagos kung giukay, mo-set ngadto sa malumo nga gel kung dili giukay.
 
 Underglaze
 : Kolor nga slip o dekorasyon sa oksido, kasagaran ilalom sa tin-aw nga glaze.
@@ -468,13 +468,13 @@ Unity molecular formula (UMF, Seger formula)
 : Ang mga oksido sa glaze isip ihap sa molekula, gi-scale aron ang fluxes mo-sum og 1.
 
 Vitrification
-: Ang body mahimong salamin-sama ug dili porous sa pagpaputok.
+: Ang body mahimong salamin-sama ug dili porous sa pagluto sa kiln.
 
 Wax resist
 : Wax nga gipintal diin dili angay moadto ang glaze, kasagaran ang tiil.
 
 Whiting
-: Calcium carbonate, ang panguna nga calcium flux; mawala ang mga 44% sa gibug-aton niini sa pagpaputok, isip carbon dioxide.
+: Calcium carbonate, ang panguna nga calcium flux; mawala ang mga 44% sa gibug-aton niini sa pagluto sa kiln, isip carbon dioxide.
 
 ## Mga tinubdan {#sources}
 

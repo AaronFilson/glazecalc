@@ -1069,15 +1069,6 @@
     "temperatureProblem": "{min} から {max} の温度を入力してください。",
     "rateProblem": "昇温速度は、一時間あたりの度数を整数で入力してください。",
     "holdProblem": "保持時間は、最長で一日までの整数の分で入力してください。",
-    "one": {
-      "orton": "オルトンコーン {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "オルトンコーン {low}〜{high}",
-      "sk": "SK {low}〜{high}",
-      "temperature": "{low}〜{high}"
-    },
     "testedAt": "試験したコーン: {cones}",
     "testedOne": "{cone}で試し焼きした",
     "statedUntested": "記載は{cone}。試験済みにはチェックされていません",

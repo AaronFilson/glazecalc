@@ -728,14 +728,14 @@
       "crazed": "crazed"
     },
     "at": "Iri koti, SiO₂ {silica} na Al₂O₃ {alumina} (ratio {ratio}), riri mu karere ka {region}.",
-    "inCrazed": "Riri mu gace aho amakoti ya Stull yakoze crazing.",
+    "inCrazed": "Riri mu gace aho amakoti ya Stull yagize crazing.",
     "offChart": "Iri koti, SiO₂ {silica} na Al₂O₃ {alumina} (ratio {ratio}), riri hanze y’ishusho.",
     "unclassified": "Iri koti, SiO₂ {silica} na Al₂O₃ {alumina} (ratio {ratio}), rifite alumina nke kurusha uturere twose twa Stull, ni yo mpamvu ishusho itavuga uko hejuru yaryo hazaba hameze.",
     "noPoint": "Nta kintu cyo gushushanya hatabayeho silica na alumina zombi.",
     "keyPoint": "Akadomo: iri koti.",
     "keyBright": "Umurongo w’utudomo: aho amakoti ya Stull yari asusurutse cyane.",
     "keyLimits": "Imirongo ihagaritse n’igicucu: imipaka ya silica na alumina ya {name}.",
-    "keyCrazed": "Imirongo yambukiranya: aho yakoze crazing.",
+    "keyCrazed": "Imirongo yambukiranya: aho amakoti yagize crazing.",
     "note": "Ni inama, si ihanurwa. R. T. Stull (Transactions of the American Ceramic Society, 1912) yatwitse hafi cone 11 hamwe na fluxes zifite 0,3 K₂O na 0,7 CaO; izindi fluxes n’andi matwikwa byimura uturere, kandi ikoti rirabagirana gusa kubera ko ryatwitswe nabi rishobora kugaragara nk’irisusurutse. Uturere dushushanyijwe nk’uko Glazy ibishushanya."
   },
   "slurry": {
@@ -1069,15 +1069,6 @@
     "temperatureProblem": "Tanga ubushyuhe buri hagati ya {min} na {max}.",
     "rateProblem": "Tanga umuvuduko nk’umubare wose w’iminota ku isaha.",
     "holdProblem": "Tanga igihe cyo kugumisha mu minota yose, kugeza ku munsi umwe.",
-    "one": {
-      "orton": "cone {cone}",
-      "sk": "SK {cone}"
-    },
-    "span": {
-      "orton": "cone {low}–{high}",
-      "sk": "SK {low}–{high}",
-      "temperature": "{low} kugeza {high}"
-    },
     "testedAt": "Yagerejwe kuri {cones}",
     "testedOne": "Nayitwikiye kuri {cone} nk’igerageza",
     "statedUntested": "Yavuzwe {cone}; ntiyashyirwaho nk’iyagerejweho",

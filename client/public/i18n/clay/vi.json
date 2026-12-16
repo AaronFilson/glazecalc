@@ -39,7 +39,79 @@
     "dryingShrinkage": "Độ co khô",
     "firingShrinkage": "Độ co nung",
     "totalShrinkage": "Độ co tổng",
-    "absorption": "Độ hút nước"
+    "absorption": "Độ hút nước",
+    "firedAtCone": "Nung ở côn",
+    "waterOfPlasticity": "Lượng nước tạo dẻo",
+    "finer1um": "Hạt nhỏ hơn 1 µm",
+    "finer2um": "Hạt nhỏ hơn 2 µm",
+    "mesh": "Cỡ hạt",
+    "dryStrength": "Độ bền khô",
+    "density": "Khối lượng riêng của chất rắn",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Đất nung đỏ hoặc gốm đất nung đỏ",
+    "whiteEarthenware": "Gốm đất nung trắng",
+    "stoneware": "Gốm sành",
+    "porcelain": "Sứ",
+    "flameware": "Gốm chịu lửa trực tiếp",
+    "sculptureOrRaku": "Điêu khắc hoặc raku",
+    "paperClay": "Đất sét trộn bột giấy"
+  },
+  "forming": {
+    "throwing": "Vuốt trên bàn xoay",
+    "handbuilding": "Nặn tay",
+    "casting": "Rót khuôn",
+    "pressing": "Ép khuôn",
+    "jiggering": "Tạo hình bằng jigger hoặc jolly",
+    "extruding": "Ép đùn",
+    "sculpture": "Điêu khắc"
+  },
+  "kinds": {
+    "clayBody": "Xương gốm",
+    "slip": "Hồ đất",
+    "engobe": "Engobe",
+    "castingSlip": "Hồ đất rót khuôn",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g trên 100 g khô",
+    "wet": "% của đất sét ướt"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Cao lanh",
+    "fireClay": "Đất sét chịu lửa",
+    "stonewareClay": "Đất sét gốm sành",
+    "earthenwareClay": "Đất sét gốm đất nung hoặc đất sét đỏ",
+    "plasticizer": "Bentonit hoặc chất hóa dẻo khác",
+    "feldspar": "Trường thạch",
+    "nephelineSyenite": "Nephelin xienit",
+    "silica": "Silica",
+    "talc": "Bột talc",
+    "wollastonite": "Wollastonit",
+    "grog": "Sa mốt hoặc Molochite",
+    "refractory": "Kyanit, pyrophylit hoặc vật liệu chịu lửa",
+    "deflocculant": "Chất khử keo tụ",
+    "flocculant": "Chất keo tụ",
+    "other": "Khác"
+  },
+  "fitTests": {
+    "iwct": "300 °F sang nước đá (IWCT)",
+    "bwiw": "Nước sôi sang nước đá (BWIW)",
+    "pressure": "Nồi áp suất hoặc nồi hấp tiệt trùng",
+    "gbbt": "Thử nghiệm độ cong men–xương (GBBT)",
+    "other": "Thử nghiệm khác"
+  },
+  "fitResults": {
+    "passed": "Đạt",
+    "crazed": "Rạn nứt men",
+    "shivered": "Bong tróc men"
+  },
+  "summary": {
+    "shrinkage": "độ co {value}%",
+    "absorption": "độ hút nước {value}%"
   },
   "materialSheet": {
     "heading": "Tính chất vật lý (phiếu dữ liệu đất sét / khoáng vật)",
@@ -89,7 +161,8 @@
     "compareBtn": "So sánh",
     "comparing": "Đang so sánh",
     "removeCompare": "Bỏ {name} khỏi so sánh",
-    "catalogHeading": "Duyệt tất cả {count} loại đất sét theo nhóm xương gốm"
+    "catalogHeading": "Duyệt tất cả {count} loại đất sét theo nhóm xương gốm",
+    "otherClass": "Khác"
   },
   "info": {
     "overviewHeading": "Tổng quan",
@@ -175,7 +248,6 @@
     "lead": "Kiểm tra xem xương gốm sau nung đã thiêu kết cho đồ uống thực phẩm chưa bằng thử đun sôi 2 lần cân, tính toán thanh thử ASTM C373 đầy đủ và tỷ trọng hồ đất rót khuôn.",
     "boilHeading": "Thử đun sôi 2 lần cân nhanh",
     "boilHelp": "Cân một mẫu nung khô không tráng men, đun sôi 2 giờ (hoặc đun sôi 1 giờ rồi để nguội trong nước), thấm khô mặt ngoài bằng khăn ẩm rồi cân lại.",
-    "bodyClassLabel": "Nhóm xương gốm",
     "dryWeight": "Khối lượng khô sau nung (g)",
     "boiledWeight": "Khối lượng sau đun sôi / ngâm (g)",
     "soakedWeight": "Khối lượng ngậm nước (g)",
@@ -197,20 +269,17 @@
     "suspendedWeight": "Treo trong nước (g)",
     "bowMm": "Độ cong (mm)",
     "sagMm": "Độ võng (mm)",
-    "dryingShrinkage": "Độ co khô",
-    "firingShrinkage": "Độ co nung",
-    "totalShrinkage": "Độ co tổng",
     "porosity": "Độ xốp biểu kiến",
     "bulkDensity": "Khối lượng thể tích",
     "deformation": "Độ biến dạng",
     "slipHeading": "Tỷ trọng hồ đất rót khuôn",
-    "slipHelp": "Chuyển đổi giữa tỷ trọng hồ rót mục tiêu và lượng nước trên 100 g đất sét khô.",
-    "targetSg": "Tỷ trọng hồ mục tiêu",
+    "slipHelp": "Chuyển đổi giữa tỷ trọng hồ đất rót khuôn mục tiêu và lượng nước trên 100 g đất sét khô.",
+    "targetSg": "Tỷ trọng hồ đất rót khuôn mục tiêu",
     "solidsSg": "Tỷ trọng chất rắn đất sét khô",
     "waterPer100": "Nước trên 100 g khô (g)",
     "waterNeeded": "Lượng nước ước tính cần",
-    "sgFromWater": "Tỷ trọng hồ ước tính",
-    "castingRange": "Khoảng tỷ trọng hồ rót khuôn điển hình: {min}–{max}",
+    "sgFromWater": "Tỷ trọng hồ đất rót khuôn ước tính",
+    "castingRange": "Khoảng tỷ trọng hồ đất rót khuôn điển hình: {min}–{max}",
     "ctaText": "Lưu thanh thử này để theo dõi đường cong thiêu kết của đất sét qua các côn và mẻ nung.",
     "ctaButton": "Lưu thanh thử vào đất sét của tôi",
     "defaultClayName": "Đất sét thử tại xưởng"
@@ -260,7 +329,7 @@
     "vitrificationSummary": "Tóm tắt thiêu kết theo côn",
     "maturityWindow": "Trong khoảng mục tiêu: Côn {low}–{high}",
     "barsCount": "Thanh thử",
-    "tier3Heading": "Công thức, hóa học oxit, nước / tỷ trọng hồ và chia sẻ (tùy chọn)",
+    "tier3Heading": "Công thức, hóa học oxit, nước / tỷ trọng hồ đất và chia sẻ (tùy chọn)",
     "baseClayLabel": "Xương gốm nền (để khớp độ co hồ đất / engobe)",
     "materialsHeading": "Nguyên liệu thô",
     "batchGrams": "Mẻ (g)",
@@ -275,7 +344,7 @@
     "waterAmount": "Nước (%)",
     "waterBasis": "Cơ sở tính nước",
     "sgTarget": "Tỷ trọng mục tiêu",
-    "addSlipStep": "Thêm bước khử keo tụ / hồ đất",
+    "addSlipStep": "Thêm bước khử keo tụ / hồ đất rót khuôn",
     "stepDate": "Ngày",
     "stepDefloc": "Chất khử keo tụ",
     "stepWater": "Nước đã thêm",
@@ -290,7 +359,8 @@
     "saveFailed": "Không thể lưu đất sét này.",
     "trashed": "Đã chuyển đất sét vào Thùng rác.",
     "deleteFailed": "Không thể chuyển đất sét này vào Thùng rác.",
-    "unsavedConfirm": "Bạn có thay đổi chưa lưu đối với đất sét này. Rời đi mà không lưu?"
+    "unsavedConfirm": "Bạn có thay đổi chưa lưu đối với đất sét này. Rời đi mà không lưu?",
+    "standardClay": "{name} (tiêu chuẩn)"
   },
   "shared": {
     "kicker": "Xương gốm được chia sẻ",

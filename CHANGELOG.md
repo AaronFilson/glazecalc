@@ -31,6 +31,24 @@ Notable changes to Glazecalc. Versions before 0.3.0 were numbered afterwards, fr
   name (a theoretical mineral, calcined, raw whiting or dolomite, a colorant's kind, a kaolin or ball clay, the
   fallback clay and silica, its mineral for the dry SG). A potter's own material is still read by its name.
 
+- **The clay pages speak every language** ([plan](docs/clay-labels-i18n-plan.md)): the data-sheet headings
+  ("Particle size", "Dry strength"), body classes, forming methods, clay kinds, water bases, material classes and the
+  glaze-fit tests and results were the catalog's English on every page. They are now 58 messages in the clay scope,
+  translated into the 104 languages by the normal process (translated, reviewed, made consistent, and the safety
+  lines they touched back-translated blind), and a firing range, a fired-at-cone row and a clay's one-line summary
+  are built from them, with numbers and temperatures in the reader's region. `npm run check:i18n` now wants the whole
+  clay scope in every live language. Making each language consistent, and back-translating the safety lines it
+  touched, also fixed older words that read as something else, among them Swahili "motor vehicles" for flameware,
+  Hausa "ulcer" for a mould, Burmese "bicycle" and Punjabi "chalk" for the potter's wheel, Fula "cool water" for
+  boiling water, Italian "a little" for "some" (fine quartz, sulfur, cristobalite), a Sindhi cleaning line that
+  allowed an abrasive cleaner, and Digitalfire's warning in the safe-mixing guide, which in 16 languages said not to
+  mix barium carbonate with sugar (in one, "table salt/sugar") where it says not to mistake it for sugar. A full
+  104-language Tier 3 cross-model proofing pass then audited all changed entries, fixed verified terminology and
+  safety defects across 74 languages (including Hausa lead-free wording, Filipino reclaim, Wolof `< 1%` silica
+  thresholds and copper/hazard terms, Luganda wet-cleanup and respirator guidance, Sindhi kiln/mixing rules, Xhosa
+  kiln-sitter warnings, Kikuyu frit softening, and Cebuano swallowing/firing verbs), and blindly re-verified every
+  edited safety entry to zero critical or major findings.
+
 ### Fixed
 
 - **Clays popular in your region find you in Britain and the EU:** the standard clays said where they are sold with

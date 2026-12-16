@@ -791,3 +791,33 @@ Added for Japanese:
   日本産業衛生学会 (JSOH), 中央労働災害防止協会 (JAISH).
 - **Shops**: 陶芸百貨店, 丸二陶料, ヤマニファーストセラミック.
 - **The law's names**: 食品衛生法, 食品、添加物等の規格基準, 労働安全衛生法, 粉じん障害防止規則, 作業環境評価基準, 防じんマスクの規格, じん肺法.
+
+## Clay labels (2026-12)
+
+| English                                     | 日本語                                              | Note                                                                                                          |
+| ------------------------------------------- | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| fired at cone (data-sheet heading)          | 焼成コーン（オルトン）                              | The sheet's bare number is an Orton cone: name it (Style sheet, Cones), or it reads as SK.                    |
+| water of plasticity                         | 可塑性含水率                                        | As `materialSheet.waterOfPlasticity`.                                                                         |
+| finer than 1 µm, 2 µm                       | 1 µm 未満の粒子, 2 µm 未満の粒子                    | "finer than" is 未満.                                                                                         |
+| particle size                               | 粒度                                                | As the root `meta.materialsCompare` and the records.                                                          |
+| dry strength                                | 乾燥強度                                            | As the records.                                                                                               |
+| density of the solids                       | 固形分の密度                                        | In g/cm³, so 密度, not 比重.                                                                                  |
+| terra cotta, red earthenware                | テラコッタ; 赤土の陶器                              | "Terra cotta or red earthenware" → 「テラコッタまたは赤土の陶器」; テラコッタ as the clay guide's table.      |
+| white earthenware                           | 低火度の白陶器                                      | No bracket; the clay guide's table writes the same.                                                           |
+| flameware                                   | 直火用耐熱陶器                                      | Usage (耐熱陶器 for donabe). The kyanite record writes the same.                                              |
+| sculpture (body class, forming)             | 彫刻用; 彫刻                                        | "Sculpture or raku" → 「彫刻用または楽焼用」.                                                                 |
+| paper clay                                  | ペーパークレイ                                      | As the shops sell it; not 紙粘土 (the craft clay). Usage.                                                     |
+| throwing, handbuilding, pressing, extruding | ろくろ成形, 手びねり, 型押し成形, 押出成形          | Forming methods; ろくろ成形 and 押出成形 as the clay guide.                                                   |
+| slip casting                                | 鋳込み成形                                          | As the clay guide.                                                                                            |
+| jiggering, jollying                         | 機械ろくろ成形                                      | 機械ろくろ covers both (外ごて and 内ごて); a badge, so no gloss. Usage.                                      |
+| slip, casting slip (a clay record's kind)   | 泥漿, 鋳込み泥漿                                    | As the clay file, the chemistry file and the records; engobe stays エンゴーベ（化粧土）, so the kinds differ. |
+| terra sigillata                             | テラシギラタ                                        | Usage.                                                                                                        |
+| fire clay                                   | 耐火粘土                                            | As the records.                                                                                               |
+| stoneware clay, earthenware clay, red clay  | 炻器用粘土, 陶器用粘土, 赤土                        | As the records.                                                                                               |
+| plasticizer                                 | 可塑剤                                              | As the chemistry file and the records.                                                                        |
+| grog, molochite                             | シャモット; Molochite                               | シャモット as `fields.grog`; Molochite is a trade name, kept.                                                 |
+| kyanite, pyrophyllite                       | カイヤナイト, パイロフィライト                      | As the records.                                                                                               |
+| IWCT, BWIW                                  | 300 °F から氷水へ（IWCT）; 沸騰水から氷水へ（BWIW） | The tests keep their names.                                                                                   |
+| pressure cooker, autoclave                  | 圧力鍋, オートクレーブ                              | オートクレーブ as the clay guide.                                                                             |
+| glaze-body bend test (GBBT)                 | 釉・素地の曲げ試験（GBBT）                          | No source.                                                                                                    |
+| fit result: passed                          | 合格                                                | With 貫入 and 釉はがれ, as the clay guide's 「合格、貫入、釉はがれ」.                                         |

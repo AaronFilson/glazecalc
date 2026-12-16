@@ -46,7 +46,7 @@ Label: Beginnerstel
 | Silika (ook flint genoem; sien hieronder) | 325 mesh, die fyner graad wat Glazy vir glasure verkies                                                |
 | Kaolien (china clay in die VK)            | EPK in die VSA; Grolleg of 'n ander china clay in die VK; NZ kaolin in Nieu-Seeland                    |
 | Kaliveldspaat                             | Watter een ook al waar jy woon tans gebruik word, soos Mahavir in die VSA                              |
-| Nefelien-sieniet                          | Enige een; Glazy merk op dat dit 'n sterker vloeikrag het, dikwels by lae en middeltemperatuur gebruik |
+| Nefeliensiëniet                           | Enige een; Glazy merk op dat dit 'n sterker vloeikrag het, dikwels by lae en middeltemperatuur gebruik |
 | Kalksteen (whiting)                       | Enige een                                                                                              |
 | Talk                                      | Enige asbesvrye graad; kyk na sy veiligheidsdatablad (sien Veilig meng)                                |
 | 'n Boorfrit, vir middeltemperatuur        | Ferro 3134, 3124 of 3195; in die VK, Potterycrafts P3124 of P3195                                      |
@@ -83,7 +83,7 @@ Hou poeiers droog, in houers met deksels wat toe bly wanneer jy nie skep nie; Gl
 
 ### Gemengde glasure
 
-'n Glasuur in 'n emmer bly verander. Effens oplosbare grondstowwe (nefelien-sieniet, litiumkarbonaat, Gerstley Borate, kolemaniet, strontiumkarbonaat, en frits in die algemeen) verander hoe dit vloei oor tyd en kan klein kristalle kweek, meer in 'n warm kamer. Gerstley Borate laat 'n slurrie gel, "selfs teen kleiner persentasies". Bruinerige water op 'n gesette glasuur is opgeloste yster: giet dit af en vervang dit met skoon water. Verwag ook:
+'n Glasuur in 'n emmer bly verander. Effens oplosbare grondstowwe (nefeliensiëniet, litiumkarbonaat, Gerstley Borate, kolemaniet, strontiumkarbonaat, en frits in die algemeen) verander hoe dit vloei oor tyd en kan klein kristalle kweek, meer in 'n warm kamer. Gerstley Borate laat 'n slurrie gel, "selfs teen kleiner persentasies". Bruinerige water op 'n gesette glasuur is opgeloste yster: giet dit af en vervang dit met skoon water. Verwag ook:
 
 - **Hardlaagvorming**: 'n glasuur wat dik genoeg gemeng is om geen bymiddels nodig te hê nie, sak dikwels in 'n harde laag uit. Dit verdun en laat gel help (sien Soortlike gewig).
 - **Reuke**, van mikrobes wat op gomme soos CMC voed. 'n Glasuur wat ruik kan steeds gebruik word as dit goed aangewend word.

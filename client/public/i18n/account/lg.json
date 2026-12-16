@@ -392,19 +392,19 @@
       "help": "Okutuusa ng’olonze, kino kigoberera ekitundu kyo: Orton cones mu US, UK, Ireland, Australia ne New Zealand, SK cones mu Japan, ebbugumu mu Bulaaya ebisigadde."
     },
     "density": {
-      "legend": "Obuzito bwa glaze",
+      "legend": "Obukwafu bwa glaze",
       "sg": {
         "label": "Obuzito ku bw’amazzi (specific gravity)",
-        "saved": "Kiterekeddwa: obuzito bwa glaze nga specific gravity.",
+        "saved": "Kiterekeddwa: obukwafu bwa glaze nga specific gravity.",
         "example": "SG 1.45"
       },
       "baume": {
         "label": "Degrees Baumé, okuva ku hydrometer",
-        "saved": "Kiterekeddwa: obuzito bwa glaze mu degrees Baumé."
+        "saved": "Kiterekeddwa: obukwafu bwa glaze mu degrees Baumé."
       },
       "pint": {
         "label": "Obuzito bwa pint, ounces mu imperial pint",
-        "saved": "Kiterekeddwa: obuzito bwa glaze ng’obuzito bwa pint."
+        "saved": "Kiterekeddwa: obukwafu bwa glaze ng’obuzito bwa pint."
       },
       "help": "Engeri ebiragirira gye biwaamu obukwafu bwa glaze. Okutuusa ng’olonze, kino kigoberera ekitundu kyo: degrees Baumé mu Italy ne Japan, specific gravity awalala wonna."
     },

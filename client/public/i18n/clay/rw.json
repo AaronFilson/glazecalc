@@ -39,7 +39,79 @@
     "dryingShrinkage": "Kwiyegeranya mu kumisha",
     "firingShrinkage": "Kwiyegeranya mu gutwika",
     "totalShrinkage": "Kwiyegeranya kose",
-    "absorption": "Kunywa amazi"
+    "absorption": "Kunywa amazi",
+    "firedAtCone": "Cyatwitswe kuri cone",
+    "waterOfPlasticity": "Amazi yo koroha",
+    "finer1um": "Munsi ya 1 µm",
+    "finer2um": "Munsi ya 2 µm",
+    "mesh": "Ingano y’uduce",
+    "dryStrength": "Imbaraga z’ibumba ryumye",
+    "density": "Density y’ibintu byumye",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terra cotta cyangwa earthenware itukura",
+    "whiteEarthenware": "Earthenware yera",
+    "stoneware": "Stoneware",
+    "porcelain": "Porcelain",
+    "flameware": "Flameware",
+    "sculptureOrRaku": "Sculpture cyangwa raku",
+    "paperClay": "Paper clay"
+  },
+  "forming": {
+    "throwing": "Kubumba ku ruziga",
+    "handbuilding": "Kubumba n’intoki",
+    "casting": "Gusuka slip",
+    "pressing": "Gukanda",
+    "jiggering": "Jiggering cyangwa jollying",
+    "extruding": "Gusohora mu mashini",
+    "sculpture": "Sculpture"
+  },
+  "kinds": {
+    "clayBody": "Ibumba",
+    "slip": "Slip",
+    "engobe": "Engobe",
+    "castingSlip": "Casting slip",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g kuri 100 g yumye",
+    "wet": "% y’ibumba ritose"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Fire clay",
+    "stonewareClay": "Ibumba rya stoneware",
+    "earthenwareClay": "Ibumba rya earthenware cyangwa ibumba ritukura",
+    "plasticizer": "Bentonite cyangwa indi plasticizer",
+    "feldspar": "Feldspar",
+    "nephelineSyenite": "Nepheline syenite",
+    "silica": "Silica",
+    "talc": "Talc",
+    "wollastonite": "Wollastonite",
+    "grog": "Grog cyangwa molochite",
+    "refractory": "Kyanite, pyrophyllite cyangwa refractory",
+    "deflocculant": "Deflocculant",
+    "flocculant": "Flocculant",
+    "other": "Ibindi"
+  },
+  "fitTests": {
+    "iwct": "Kuva kuri 300 °F kujya mu mazi y’urubura (IWCT)",
+    "bwiw": "Amazi abira ajya mu mazi y’urubura (BWIW)",
+    "pressure": "Pressure cooker cyangwa autoclave",
+    "gbbt": "Igerageza ryo guheta ry’ikoti n’ibumba (GBBT)",
+    "other": "Irindi gerageza"
+  },
+  "fitResults": {
+    "passed": "Ryatsinze",
+    "crazed": "Ryagize crazing",
+    "shivered": "Ryagize shivering"
+  },
+  "summary": {
+    "shrinkage": "kwiyegeranya {value}%",
+    "absorption": "kunywa amazi {value}%"
   },
   "materialSheet": {
     "heading": "Imiterere y’umubiri (urupapuro rw’amakuru y’ibumba / amabuye)",
@@ -89,7 +161,8 @@
     "compareBtn": "Gereranya",
     "comparing": "Hagereranywa",
     "removeCompare": "Kura {name} mu igereranya",
-    "catalogHeading": "Reba amabumba yose {count} ukurikije icyiciro"
+    "catalogHeading": "Reba amabumba yose {count} ukurikije icyiciro",
+    "otherClass": "Ibindi"
   },
   "info": {
     "overviewHeading": "Incamake",
@@ -175,7 +248,6 @@
     "lead": "Suzuma niba ibumba ryatwitswe ryahindutse vitrified ku bikombe byo kunyweramo ukoresheje igerageza ryo gutogosa ry’ibipimo 2, imibare yuzuye ya ASTM C373 test bar, na casting slip SG.",
     "boilHeading": "Igerageza ryihuse ryo gutogosa ry’ibipimo 2",
     "boilHelp": "Pima uburemere bw’igice cyatwitswe cyumye kitasizwe ikoti, ugitogose amasaha 2 (cyangwa ugitogose isaha 1 maze gihorere mu mazi), ugihanagure amazi yo hejuru n’igitambaro gitose, hanyuma wongere ukipime.",
-    "bodyClassLabel": "Icyiciro cy’ibumba",
     "dryWeight": "Uburemere bwumye bw’icyatwitswe (g)",
     "boiledWeight": "Uburemere bw’icyatogoshejwe / cyinitswe (g)",
     "soakedWeight": "Uburemere bw’icyinitswe (g)",
@@ -197,9 +269,6 @@
     "suspendedWeight": "Bureze (g)",
     "bowMm": "Guheta hejuru (mm)",
     "sagMm": "Guheta hasi (mm)",
-    "dryingShrinkage": "Kwiyegeranya mu kumisha",
-    "firingShrinkage": "Kwiyegeranya mu gutwika",
-    "totalShrinkage": "Kwiyegeranya kose",
     "porosity": "Porosity igaragara",
     "bulkDensity": "Bulk density",
     "deformation": "Guhinduka kw’ishusho",
@@ -290,7 +359,8 @@
     "saveFailed": "Ntibyashobotse kubika iri bumba.",
     "trashed": "Ibumba ryimuriwe muri Trash.",
     "deleteFailed": "Ntibyashobotse kwimura iri bumba muri Trash.",
-    "unsavedConfirm": "Hari impinduka zitarabikwa kuri iri bumba. Gusohoka utabibitse?"
+    "unsavedConfirm": "Hari impinduka zitarabikwa kuri iri bumba. Gusohoka utabibitse?",
+    "standardClay": "{name} (risanzwe)"
   },
   "shared": {
     "kicker": "Ibumba ryasangiwe",

@@ -224,9 +224,9 @@
     "famousGlaze": "Esmalt {name} ({native}): recepta tradicional o anàlisi històrica, cocció, fórmula de Seger i fonts, i una versió amb els materials venuts on treballeu.",
     "clays": "Pastes ceràmiques i barbotines comercials d’arreu del món: contracció, absorció d’aigua, rangs de cocció, dilatació tèrmica i fitxes tècniques.",
     "clayInfo": "{name}: contracció, absorció d’aigua, rang de cocció i notes de fitxa tècnica a la biblioteca d’argiles estàndard de Glazecalc.",
-    "shrinkage": "Calculadora gratuïta de contracció per a ceramistes: convertiu mides en humit i cuites, calculeu el torneig i la folgança de tapes.",
-    "vitrification": "Comproveu la vitrificació i les tasses que traspuen: absorció per ebullició, contracció SHAB, porositat ASTM C373, densitat i SG de barbotina.",
-    "materialsCompare": "Compareu matèries primeres ceràmiques i argiles cara a cara: contracció, absorció, plasticitat, densitat, òxids i pèrdua al foc.",
+    "shrinkage": "Calculadora gratuïta de contracció per a ceramistes: convertiu mides en humit i cuites, calculeu el tornejat i la folgança de tapes.",
+    "vitrification": "Comproveu la vitrificació i les tasses que traspuen: absorció per ebullició, contracció SHAB, porositat ASTM C373, densitat i SG de barbotina de colada.",
+    "materialsCompare": "Compareu matèries primeres ceràmiques i argiles cara a cara: contracció, absorció, plasticitat, granulometria, densitat, òxids i pèrdua al foc.",
     "clayAndGlazeFit": "Guia planera sobre contracció, vitrificació, tasses que traspuen, proves BWIW i IWCT i cocció d’argiles fosques de ferro o manganès.",
     "imageAlt": "El logotip de Glazecalc i el seu titular, química d’esmalts gratuïta per a ceramistes, al costat d’una fotografia de trios de cons cuits."
   },
@@ -440,5 +440,16 @@
   },
   "actions": {
     "openAndAdjust": "Obrir i ajustar a la calculadora"
+  },
+  "firingScale": {
+    "one": {
+      "orton": "con {cone}",
+      "sk": "SK {cone}"
+    },
+    "span": {
+      "orton": "con {low}–{high}",
+      "sk": "SK {low}–{high}",
+      "temperature": "{low} a {high}"
+    }
   }
 }

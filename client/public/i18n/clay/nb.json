@@ -39,7 +39,79 @@
     "dryingShrinkage": "Tørkesvinn",
     "firingShrinkage": "Brennsvinn",
     "totalShrinkage": "Totalsvinn",
-    "absorption": "Vannabsorpsjon"
+    "absorption": "Vannabsorpsjon",
+    "firedAtCone": "Brent til kjegle",
+    "waterOfPlasticity": "Plastisitetsvann",
+    "finer1um": "Finere enn 1 µm",
+    "finer2um": "Finere enn 2 µm",
+    "mesh": "Kornstørrelse",
+    "dryStrength": "Tørrstyrke",
+    "density": "Tørrstoffenes egenvekt",
+    "coneAt": "{cone} ({temperature})",
+    "withUnit": "{label} ({unit})"
+  },
+  "bodyClasses": {
+    "terraCotta": "Terrakotta eller rødt leirgods",
+    "whiteEarthenware": "Hvitt leirgods",
+    "stoneware": "Steingods",
+    "porcelain": "Porselen",
+    "flameware": "Flammebestandig gods",
+    "sculptureOrRaku": "Skulptur eller raku",
+    "paperClay": "Papirleire"
+  },
+  "forming": {
+    "throwing": "Dreiing",
+    "handbuilding": "Håndbygging",
+    "casting": "Støping med støpemasse",
+    "pressing": "Pressing",
+    "jiggering": "Sjablongdreiing",
+    "extruding": "Ekstrudering",
+    "sculpture": "Skulptur"
+  },
+  "kinds": {
+    "clayBody": "Leirmasse",
+    "slip": "Begitning",
+    "engobe": "Engobe",
+    "castingSlip": "Støpemasse",
+    "terraSigillata": "Terra sigillata"
+  },
+  "waterBases": {
+    "dry": "g per 100 g tørr leire",
+    "wet": "% av den våte leiren"
+  },
+  "materialClasses": {
+    "ballClay": "Ball clay",
+    "kaolin": "Kaolin",
+    "fireClay": "Ildfast leire",
+    "stonewareClay": "Steingodsleire",
+    "earthenwareClay": "Leirgodsleire eller rød leire",
+    "plasticizer": "Bentonitt eller annet plastiseringsmiddel",
+    "feldspar": "Feltspat",
+    "nephelineSyenite": "Nefelinsyenitt",
+    "silica": "Kvarts",
+    "talc": "Talk",
+    "wollastonite": "Wollastonitt",
+    "grog": "Chamotte eller Molochite",
+    "refractory": "Kyanitt, pyrofyllitt eller ildfast materiale",
+    "deflocculant": "Deflokkuleringsmiddel",
+    "flocculant": "Flokkuleringsmiddel",
+    "other": "Annet"
+  },
+  "fitTests": {
+    "iwct": "300 °F til isvann (IWCT)",
+    "bwiw": "Kokende vann til isvann (BWIW)",
+    "pressure": "Trykkoker eller autoklav",
+    "gbbt": "Bøyetest for glasur og leirmasse (GBBT)",
+    "other": "Annen test"
+  },
+  "fitResults": {
+    "passed": "Godkjent",
+    "crazed": "Krakelert",
+    "shivered": "Avskallet"
+  },
+  "summary": {
+    "shrinkage": "svinn {value} %",
+    "absorption": "vannabsorpsjon {value} %"
   },
   "materialSheet": {
     "heading": "Fysiske egenskaper (datablad for leire / mineral)",
@@ -89,7 +161,8 @@
     "compareBtn": "Sammenlign",
     "comparing": "Sammenlignes",
     "removeCompare": "Fjern {name} fra sammenligningen",
-    "catalogHeading": "Bla gjennom alle {count} leirer etter godstype"
+    "catalogHeading": "Bla gjennom alle {count} leirer etter godstype",
+    "otherClass": "Annet"
   },
   "info": {
     "overviewHeading": "Oversikt",
@@ -175,7 +248,6 @@
     "lead": "Kontroller om en brent leirmasse er tettbrent for drikkekar med en 2-vekts koketest, full ASTM C373-beregning for teststav og egenvekt for støpemasse.",
     "boilHeading": "Rask 2-vekts koketest",
     "boilHelp": "Vei en tørr, uglasert brent prøve, kok i 2 timer (eller kok i 1 time og avkjøl i vannet), tørk lett av overflaten og vei på nytt.",
-    "bodyClassLabel": "Godstype",
     "dryWeight": "Brent tørrvekt (g)",
     "boiledWeight": "Kokt / gjennomtrukket vekt (g)",
     "soakedWeight": "Gjennomtrukket vekt (g)",
@@ -197,9 +269,6 @@
     "suspendedWeight": "Nedsenket (g)",
     "bowMm": "Krumning (mm)",
     "sagMm": "Nedbøyning (mm)",
-    "dryingShrinkage": "Tørkesvinn",
-    "firingShrinkage": "Brennsvinn",
-    "totalShrinkage": "Totalsvinn",
     "porosity": "Tilsynelatende porøsitet",
     "bulkDensity": "Romvekt",
     "deformation": "Deformasjon",
@@ -217,7 +286,7 @@
   },
   "workspace": {
     "title": "Leirer og leirmasser",
-    "lead": "Følg kommersielle leirmasser, gjenvunnet verkstedleire, SHAB-teststaver, koketester og valgfrie oppskrifter for leirmasse eller støpemasse.",
+    "lead": "Følg kommersielle leirmasser, gjenvunnet verkstedleire, SHAB-teststaver, koketester og valgfrie oppskrifter for leirmasse eller begitning.",
     "newClay": "Ny verkstedleire",
     "newClayHeading": "Ny leirmasse",
     "addFromStandard": "Legg til fra standardleirer",
@@ -231,7 +300,7 @@
     "reclaimEstimateNote": "Vektede anslag er bare utgangspunkter – lag alltid en svinnstav og gjør en koketest på gjenvinningsblandinger.",
     "useReclaimMix": "Start ny leire fra denne blandingen",
     "openBlends": "Linje- / trekomponentblandinger",
-    "openImport": "Lim inn leire- / støpemasseoppskrift",
+    "openImport": "Lim inn leire- / begitningsoppskrift",
     "myClays": "Mine leirer ({count})",
     "filterMyClays": "Filtrer mine leirer …",
     "noClaysYet": "Ingen leirer lagret ennå. Legg til en med navn eller kopier fra standardleirer.",
@@ -260,7 +329,7 @@
     "vitrificationSummary": "Sintringsoversikt per kjegle",
     "maturityWindow": "Innenfor målintervallet: kjegle {low}–{high}",
     "barsCount": "Staver",
-    "tier3Heading": "Oppskrift, oksidkjemi, vann / støpemasse-SG og deling (valgfritt)",
+    "tier3Heading": "Oppskrift, oksidkjemi, vann / begitnings-SG og deling (valgfritt)",
     "baseClayLabel": "Grunnleirmasse (for svinntilpasning av begitning / engobe)",
     "materialsHeading": "Råvarer",
     "batchGrams": "Sats (g)",
@@ -271,7 +340,7 @@
     "gramsCol": "Vei",
     "chemistryHeading": "Beregnet leirmassekjemi",
     "makeupLine": "Sammensetning: {plastic} % plastisk · {nonPlastic} % ikke-plastisk · {silica} % fri kvarts",
-    "waterHeading": "Plastisk vann og egenvekt for støpemasse",
+    "waterHeading": "Plastisitetsvann og egenvekt for begitning",
     "waterAmount": "Vann (%)",
     "waterBasis": "Vanngrunnlag",
     "sgTarget": "Mål for SG",
@@ -290,7 +359,8 @@
     "saveFailed": "Kunne ikke lagre denne leiren.",
     "trashed": "Leiren ble flyttet til papirkurven.",
     "deleteFailed": "Kunne ikke flytte denne leiren til papirkurven.",
-    "unsavedConfirm": "Du har ulagrede endringer i denne leiren. Vil du forlate siden uten å lagre?"
+    "unsavedConfirm": "Du har ulagrede endringer i denne leiren. Vil du forlate siden uten å lagre?",
+    "standardClay": "{name} (standard)"
   },
   "shared": {
     "kicker": "Delt leirmasse",
@@ -316,7 +386,7 @@
     "warnHighIron": "Mørk jern-/manganleire: råbrenn langsomt med godt avtrekk og se etter nålestikk, blæring eller fargeendringer.",
     "benchmark": {
       "above-crazed": "Erfaringsmerknad ({peers} testede sammenligningsglasurer på denne leiren): denne glasurens utvidelse er lik eller høyere enn en glasur som krakelerte her.",
-      "within-passed": "Erfaringsmerknad ({peers} testede sammenligningsglasurer på denne leiren): denne glasurens utvidelse ligger innenfor området som har bestått på denne leiren.",
+      "within-passed": "Erfaringsmerknad ({peers} testede sammenligningsglasurer på denne leiren): denne glasurens utvidelse ligger innenfor området for godkjente prøver på denne leiren.",
       "below-shivered": "Erfaringsmerknad ({peers} testede sammenligningsglasurer på denne leiren): denne glasurens utvidelse er lik eller lavere enn en glasur som skallet av her.",
       "between": "Erfaringsmerknad ({peers} testede sammenligningsglasurer på denne leiren): denne glasurens utvidelse ligger mellom godkjente og underkjente prøver – gjør en BWIW-test.",
       "mixed": "Erfaringsmerknad ({peers} testede sammenligningsglasurer på denne leiren): godkjente og underkjente prøver overlapper i utvidelse – test direkte på denne leiren."
@@ -330,18 +400,18 @@
   "blends": {
     "modeLabel": "Hva som skal blandes",
     "modeGlazes": "Glasurer",
-    "modeClays": "Leirer og støpemasser",
+    "modeClays": "Leirer og begitninger",
     "backToClays": "Tilbake til leirer",
-    "needTwoClays": "Lagre minst to leirer eller støpemasser med råvareoppskrift for å lage en linje-, tokomponent- eller trekomponentblanding.",
+    "needTwoClays": "Lagre minst to leirer eller begitninger med råvareoppskrift for å lage en linjeblanding, biaksial blanding eller trekomponentblanding.",
     "openClays": "Gå til mine leirer",
-    "chooseClay": "Velg en leire eller støpemasse",
+    "chooseClay": "Velg en leire eller begitning",
     "chemistryHeading": "Leirmassekjemi per flis",
     "plasticCol": "Plastisk"
   },
   "import": {
     "saveAsLabel": "Lagre innlimte oppskrifter som",
     "saveAsGlaze": "Glasuroppskrift",
-    "saveAsClay": "Leirmasse / støpemasse"
+    "saveAsClay": "Leirmasse / begitning"
   },
   "firing": {
     "claysHeading": "Leirer og teststaver i denne brenningen"
