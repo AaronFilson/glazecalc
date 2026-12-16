@@ -34,7 +34,7 @@ Hab wuxuu taxaa walxo ceyriin ah, sida feldspar, whiting iyo kaolin. Kiln-ka gud
 
 **Slip** waa dhoobo biyo ku sabbaynaysa, oo loogu talagalay shubid, isku xirid ama qurxin. **Engobe** waa lakab slip u eg, inta badan midab leh, oo leh walxo aan dhoobo ahayn oo badan. **Underglaze** waa slip midab leh ama qurxin oksaydh ah, oo badanaa lagu daboolo glaze hufan.
 
-Weelasha aan la gubin waa **greenware** (ilaha isma raacsana in ereygu daboolayo dhammaan weelasha aan la gubin ama kuwa qalalan keliya). Markay qallalayaan waxay noqdaan **leather-hard**, adag laakiin wax yar qoyan, heerka la jarjaro oo la saaro gacmo; kadibna **bone dry**, biyo xor ah oo haray ma jiraan, aad u jilicsan oo diyaar u ah gubid.
+Weelasha aan la gubin waa **greenware** (ilaha isma raacsana in ereygu daboolayo dhammaan weelasha aan la gubin ama kuwa qalalan keliya). Markay qallalayaan waxay noqdaan **leather-hard**, adag laakiin wax yar qoyan, heerka la jarjaro oo la saaro gacmo; kadibna **bone dry**, biyo xor ah oo haray ma jiraan, aad ugu nugul jabitaanka oo diyaar u ah gubid.
 
 ### Labada gubid
 
@@ -214,7 +214,7 @@ Table: Iftiin-celiyeyaal
 
 | Iftiin-celiye                       | Qaddarka caadiga ah                  | Qoraallo                                                                                                                                                                     |
 | ----------------------------------- | ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Zircon (Zircopax, Superpax, Ultrox) | 10–15% si buuxda iftiinka loo celiyo | Doorashada raqiiska ah; astaamahani waa zirconium silicate oo cabbirro kala duwan loo shiiday, heerarka jilicsanina way ka xoog badan yihiin                                 |
+| Zircon (Zircopax, Superpax, Ultrox) | 10–15% si buuxda iftiinka loo celiyo | Doorashada raqiiska ah; astaamahani waa zirconium silicate oo cabbirro kala duwan loo shiiday, heerarka qurubyada yaryarina way ka xoog badan yihiin                         |
 | Tin oxide                           | Qiyaastii 5–7% (qiyaastayada)        | Qaali; ka daciifsan kulaylka sare, Digitalfire-na waxay sheegtay in 4% aanay iftiin celin glaze reduction cone 10 ah oo hufan                                                |
 | Titanium dioxide                    | Qiyaastii 5% (qiyaastayada)          | Iftiin-celin xariir u jilicsan oo wax yar gudbisa; qiyaastii 5% ayaa dusha kala duwan kara, ka badan aad u badanna inta badan wuxuu bixiyaa dusha aan ifayn oo kiristaal leh |
 

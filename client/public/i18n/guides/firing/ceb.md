@@ -1,6 +1,6 @@
 ---
-title: Pagpaputok sa yano nga kiln
-lead: Unsaon pagpaputok sa electric kiln nga adunay kiln sitter o manual nga switch: pagpili, pagbutang ug pagbasa sa mga cone, uban ang gipatik nga iskedyul para sa bisque ug glaze firing.
+title: Pagluto sa yano nga kiln
+lead: Unsaon pagluto sa electric kiln nga adunay kiln sitter o manual nga switch: pagpili, pagbutang ug pagbasa sa mga cone, uban ang gipatik nga iskedyul para sa bisque ug glaze firing.
 ---
 
 ## Cones: unsa ang gisukod niini {#cones}

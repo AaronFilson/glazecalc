@@ -36,12 +36,12 @@ Nhamba yekudzikira kwese yemugadziri inofungidzira huwandu hwemvura, nzira yekuu
 Table: Mahwindo akajairika ekunwa mvura neboka redongo
 Label: Kunwa mvura kwakajairika neboka redongo
 
-| Boka redongo      | Kunwa mvura kwakajairika | Zvazvinoreva pamidziyo yekushandisa                                  |
-| ----------------- | -----------------------: | -------------------------------------------------------------------- |
-| Porcelain         |                   0–0.5% | Yakanyatsoita vitrification, yakakora, inopenya kana iri nhete       |
-| Stoneware         |                 0.5–2.5% | Yakaita vitrification; pasi pe ~2% ndiyo mwero wemakapu ezuva nezuva |
-| Earthenware chena |                    8–15% | Ine maburi; inovimba zvachose neglaze yakakwana isina crazing        |
-| Terra cotta       |                    6–15% | Ine maburi; hari dzemaruva nemidziyo yekupisa kwakaderera            |
+| Boka redongo      | Kunwa mvura kwakajairika | Zvazvinoreva pamidziyo yekushandisa                                                    |
+| ----------------- | -----------------------: | -------------------------------------------------------------------------------------- |
+| Porcelain         |                   0–0.5% | Yakanyatsoita vitrification, yakakora, inopfuudza chiedza (translucent) kana iri nhete |
+| Stoneware         |                 0.5–2.5% | Yakaita vitrification; pasi pe ~2% ndiyo mwero wemakapu ezuva nezuva                   |
+| Earthenware chena |                    8–15% | Ine maburi; inovimba zvachose neglaze yakakwana isina crazing                          |
+| Terra cotta       |                    6–15% | Ine maburi; hari dzemaruva nemidziyo yekupisa kwakaderera                              |
 
 ### Musungo wedongo reCone 5–10
 

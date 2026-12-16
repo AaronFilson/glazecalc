@@ -199,7 +199,7 @@ Türkiye (`TR`) follows EU food-contact ceramic rules via **Türk Gıda Kodeksi 
 
 | English                         | Kurmanji Kurdish                                  | Notes                                      |
 | ------------------------------- | ------------------------------------------------- | ------------------------------------------ |
-| clay body (body)                | laşê heriyê (clay body)                           | **show English**. No source. Native check. |
+| clay body (body)                | hevîrê heriyê (clay body)                         | **show English**. No source. Native check. |
 | ware (pot, piece)               | firaxên heriyê (kûze, parçe)                      | ku.wikipedia («kûze»).                     |
 | functional ware                 | firaxên bikaranînê (firaxên xwarinê)              | No source. Native check.                   |
 | hollowware, flatware            | firaxên kûr; firaxên pehn                         | No source. Native check.                   |
@@ -280,7 +280,7 @@ Türkiye (`TR`) follows EU food-contact ceramic rules via **Türk Gıda Kodeksi 
 | defect                      | kêmasiya pêjandinê (kêmasî)            | No source. Native check.                   |
 | crazing (craze)             | qelşên hûr (crazing)                   | **show English**. No source. Native check. |
 | crackle                     | qelşên xemilî (crackle)                | No source. Native check.                   |
-| shivering                   | qepaxbûn û perçebûn (shivering)        | **show English**. No source. Native check. |
+| shivering                   | hilqetîn û perçebûn (shivering)        | **show English**. No source. Native check. |
 | crawling (crawl)            | vekişîna glazeyê (crawling)            | **show English**. No source. Native check. |
 | pinholing (pinholes)        | kunikên derziyê (pinholes)             | **show English**. No source. Native check. |
 | blistering (blisters)       | bilbilok (peqik)                       | No source. Native check.                   |
@@ -488,5 +488,5 @@ From [terms.md](terms.md), unchanged:
 | grog, molochite                                  | şamot; molokît                                            | Grog as `clay.fields.grog`. Native check.                                                          |
 | kyanite, pyrophyllite                            | kiyanît; pîrofîlît                                        | As the materials' notes.                                                                           |
 | pressure cooker, autoclave                       | beroşa zextê; otoklav                                     | Glaze-fit tests. No source. Native check.                                                          |
-| glaze-body bend test (GBBT)                      | ceribandina xwarbûna glaze û laş (GBBT)                   | GBBT, IWCT and BWIW keep their names. Native check.                                                |
-| fit result: passed, crazed, shivered             | derbasbûyî; bi qelşên hûr; qepaxbûyî                      | Crazed as crazing (2.5) and the Stull chart, not bare `qelşdayî` (cracked). Native check.          |
+| glaze-body bend test (GBBT)                      | ceribandina xwarbûna glaze û hevîrê heriyê (GBBT)         | GBBT, IWCT and BWIW keep their names. Native check.                                                |
+| fit result: passed, crazed, shivered             | derbasbûyî; bi qelşên hûr; hilqetî û perçebûyî            | Crazed as crazing (2.5) and the Stull chart, not bare `qelşdayî` (cracked). Native check.          |

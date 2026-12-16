@@ -73,7 +73,7 @@ Waraqaaleen odeeffannoo suphee Awurooppaa fi kutaalee Eeshiyaa keessatti yeroo b
 
 ### Karaalee amansiisoo walsimannaa glaze itti qoratan
 
-1. **Qorannoo rukuttaa hoo’aa Bishaan Danfaa-gara-Bishaan Cabbii (BWIW):** Kutaan qorannoo glaze qabu bishaan danfu keessa daqiiqaa 5–10f cuuphaa, sana booda kallattiin bishaan cabbii keessa lixaa. Marsaa hedduuf irra deebi’aatii dhoohinsa akka rifeensaa mul’isuuf qalama ykn shaayii cimaa irra rirriitaa.
+1. **Qorannoo rukuttaa hoo’aa Bishaan Danfaa-gara-Bishaan Cabbii (BWIW):** Kutaan qorannoo glaze qabu bishaan danfu keessa daqiiqaa 5–10f cuuphaa, sana booda kallattiin bishaan cabbii keessa gadi cuuphaa. Marsaa hedduuf irra deebi’aatii dhoohinsa akka rifeensaa mul’isuuf qalama ykn shaayii cimaa irra rirriitaa.
 2. **Qorannoo Bishaan Cabbii-gara-Bishaan Danfaa (IWCT) / autoclave:** Crazing duubatti hafe dursanii qabachuuf marsaa qorraa fi hoo’aa wal jijjiiraa (ykn dhiibbaa hurkaa) fayyadamaa.
 3. **Madaallii qabatamaa suphee keessan ofii irratti:** Erga cone keessan irratti qaama suphee murtaa’aa tokko irratti glaze 3–4 qorattanii booda, Glazecalc babal’ina shallagame glaze haaraa kamiyyuu madaallii **milkaa’e**, **crazing uume** fi **shivering uume** keessan ofii suphee sana irraa waliin walbira qaba—yeroo sanatti glaze matte, boron guddaa fi lithium bakka COE shallagame tilmaamni isaa xiqqaatu ifatti akeekkachiisa.
 

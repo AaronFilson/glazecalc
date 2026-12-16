@@ -20,9 +20,9 @@ Nkyerɛkyerɛmu bobɔ nneɛma mono din, te sɛ feldspar, whiting ne kaolin. Wɔ 
 
 ## Dɔteɛ, nsɔano ne ogya-hye mmienu no {#clay-and-firings}
 
-### Dɔteɛ nipadua (clay bodies)
+### Dɔteɛ ahodoɔ (clay bodies)
 
-**Dɔteɛ nipadua** yɛ dɔteɛ a wɔde yɛɛ kukuo. Ahodoɔ atitiriw mmiɛnsa na ɛwɔ hɔ.
+**Dɔteɛ (clay body)** yɛ dɔteɛ a wɔde yɛɛ kukuo. Ahodoɔ atitiriw mmiɛnsa na ɛwɔ hɔ.
 
 - **Earthenware**: low-fire dɔteɛ, bɛyɛ cone 06–02, a ɛwɔ ntokuru nketewa wɔ cone a ɛwɔ aseɛ mu na ɛyɛ den bere a wɔhye no hyew kɛseɛ. Mpɛn pii no ɛyɛ kɔkɔɔ anaa buff, na ɛhia glaze na atumi akura nsuo.
 - **Stoneware**: mid- kɔsi high-fire dɔteɛ, bɛyɛ cone 5–10, a ɛbɛyɛ vitreous anaa bɛn saa.
@@ -91,7 +91,7 @@ Label: Firi nkyerɛkyerɛmu kɔ unity formula
 | 3. Moles           | Mu duru bɛyɛ **moles**, molecules dodow, efisɛ "Grams bɛtumi adaadaa efisɛ oxides bi mu duru kyɛn afoforɔ" | 60.1 g SiO₂ yɛ mole baako, enti 67.4 g yɛ bɛyɛ 1.12 moles                                                                    |
 | 4. Unity           | Wɔkyɛ biribiara mu denam fluxes nyinaa so, sɛdeɛ fluxes no ka bɔ mu yɛ 1                                   | Fluxes nyinaa yɛ 0.303; nkyekyɛmu ma K₂O 0.26, CaO 0.74, Al₂O₃ 0.41, SiO₂ 3.70                                               |
 
-Glazecalc [nkyerɛkyerɛmu krataafa](/recipe) yɛ anammɔn nnan no nyinaa bere a worebɔ mu, na ɛkyerɛ nsunsuansoɔ no wɔ afã mmiɛnsa mu: fluxes (R₂O ne RO) a ɛka bɔ mu yɛ 1; stabilizers (R₂O₃: alumina, a boron taa hyɛ ha); ne glass formers (RO₂: silica). "Unification yɛ susudua adwinnadeɛ kɛkɛ," Glazy ka: nkyerɛkyerɛmu mmienu a wɔde nneɛma ahodoɔ ayɛ nanso ɛwɔ unity formula korɔ no ara "yɛ wɔn adeɛ bɛyɛ pɛ bere a wɔahye awie". Enti 1 no yɛ susudua a wɔkyɛ, ɛnyɛ dodow a wokari. Digitalfire de ka ho sɛ kwan no "nyɛ adwuma yie saa wɔ hyew a ɛwɔ aseɛ mu", baabi a boron nyɛ flux kɛkɛ, na unity formulas yɛ "nsusu-toto-ho na ɛyɛ papa sɛ wohwɛ wɔ ne tebea mu". **Toto ho (Compare)** de nkyerɛkyerɛmu mmienu formulas toto ho oxide biara.
+Glazecalc [recipe kratafa](/recipe) yɛ anammɔn nnan no nyinaa bere a worebɔ mu, na ɛkyerɛ nsunsuansoɔ no wɔ afã mmiɛnsa mu: fluxes (R₂O ne RO) a ɛka bɔ mu yɛ 1; stabilizers (R₂O₃: alumina, a boron taa hyɛ ha); ne glass formers (RO₂: silica). "Unification yɛ susudua adwinnadeɛ kɛkɛ," Glazy ka: nkyerɛkyerɛmu mmienu a wɔde nneɛma ahodoɔ ayɛ nanso ɛwɔ unity formula korɔ no ara "yɛ wɔn adeɛ bɛyɛ pɛ bere a wɔahye awie". Enti 1 no yɛ susudua a wɔkyɛ, ɛnyɛ dodow a wokari. Digitalfire de ka ho sɛ kwan no "nyɛ adwuma yie saa wɔ hyew a ɛwɔ aseɛ mu", baabi a boron nyɛ flux kɛkɛ, na unity formulas yɛ "nsusu-toto-ho na ɛyɛ papa sɛ wohwɛ wɔ ne tebea mu". **Toto ho (Compare)** de nkyerɛkyerɛmu mmienu formulas toto ho oxide biara.
 
 ### Silica kɔ alumina nkyekyɛmu-nsusoɔ (ratio)
 
@@ -129,7 +129,7 @@ Nwoma dada de nsa yɛ saa nkontabuo yi, fa **molecular weight** (adeɛ anaa oxid
 
 ## Nhyɛsoɔ ne Stull chart {#stull-chart}
 
-**Stull chart** yɛ glaze mfonini (map). Ɛwɔ afã mmienu, mmienu no nyinaa firi unity formula mu: silica (SiO₂) wɔ aseɛ ne alumina (Al₂O₃) wɔ nkyɛn kɔ soro. Glaze biara yɛ pɔnt baako. Wɔakyekyɛ mfonini no mu ayɛ mmeaeɛ, te sɛ matte, hyerɛn (glossy), wɔanhye no ansi so ne ɛnyaa crazing. Glazecalc [nkyerɛkyerɛmu krataafa](/recipe) twa wo glaze wɔ so.
+**Stull chart** yɛ glaze mfonini (map). Ɛwɔ afã mmienu, mmienu no nyinaa firi unity formula mu: silica (SiO₂) wɔ aseɛ ne alumina (Al₂O₃) wɔ nkyɛn kɔ soro. Glaze biara yɛ pɔnt baako. Wɔakyekyɛ mfonini no mu ayɛ mmeaeɛ, te sɛ matte, hyerɛn (glossy), wɔanhye no ansi so ne ɛnyaa crazing. Glazecalc [recipe kratafa](/recipe) twa wo glaze wɔ so.
 
 ::stull-chart
 
@@ -137,7 +137,7 @@ R. T. Stull yɛɛ mfonini no firii sɔhwɛ a ɔtintimiiɛ wɔ 1912 mu. Ɔhyee w�
 
 Wo glaze bɛyɛ soronko ebia. Boron, fluxes afoforɔ ne cones a ɛwɔ aseɛ nyinaa pia mmeaeɛ no. Wɔ 2025 mu no, Ceramics Monthly asɛm bi sɔɔ cone 6 glaze a wɔde borates yɛɛ no flux a iron pii wɔ mu hwɛɛ. Mfonini no de too hɔ sɛ ɛnyaa crazing, matte ne wɔanhye no ansi so. Nokorɛm no, na anan koraa, ɛyɛ satin na ɛnni crazing. Akyerɛwfoɔ no ka sɛ glaze a borates wɔ mu ntwa yie wɔ mfonini no so. Enti fa mmeaeɛ no di dwuma sɛ akwankyerɛ, ɛnyɛ nkɔmhyɛ.
 
-**Ɛnyaa crazing** fã no ne baabi a Stull ankasa sɔhwɛ yɛɛ crazing, wɔ ne dɔteɛ so. Ɛnkyerɛ wo sɛdeɛ wo glaze hyia wo dɔteɛ nipadua. Crazing gyina glaze ne dɔteɛ nyinaa thermal expansion so. Glazecalc trɛw nɔma boa ma wototo glazes ho, na sɔhwɛ paara na ɛsi gyinaeɛ: nsukyenee nsuo sɔhwɛ a ɛwɔ [Glaze fit ne mfomsoɔ](/guides/glazing-basics#fit-and-defects) mu.
+**Ɛnyaa crazing** fã no ne baabi a Stull ankasa sɔhwɛ yɛɛ crazing, wɔ ne dɔteɛ so. Ɛnkyerɛ wo sɛdeɛ wo glaze hyia wo dɔteɛ (clay body). Crazing gyina glaze ne dɔteɛ nyinaa thermal expansion so. Glazecalc trɛw nɔma boa ma wototo glazes ho, na sɔhwɛ paara na ɛsi gyinaeɛ: nsukyenee nsuo sɔhwɛ a ɛwɔ [Glaze fit ne mfomsoɔ](/guides/glazing-basics#fit-and-defects) mu.
 
 **Limit formulas** yɛ adwinnadeɛ foforɔ ma asɛmmisa korɔ no ara: silica, alumina ne fluxes ntam ma glazes a ɛgyina yie wɔ cone bi mu. [Aduane ahobammɔ](/guides/glazing-basics#food-safety) kyerɛkyerɛ wɔn mu, ne deɛ nti a wɔn nko ara nkyerɛ hwee.
 
@@ -224,11 +224,11 @@ Dɔteɛ ne glaze mmienu nyinaa trɛw bere a wɔrehyehye na wɔtwe wɔn ho bere a
 
 ### Crazing ne shivering
 
-**Crazing** yɛ ntokuru-ntwa fefeefe santen. Glaze no trɛw kɔ soro kyɛn nipadua no deɛ, enti wɔ nwunu mu no ɛtwe ne ho kɛseɛ, ɛtwe mu na ɛpaapae, mpɛn pii no efisɛ sodium ne potassium (Na₂O, K₂O) dɔɔso dodo. Ɛbɛtumi nso apue akyire yi, wɔ dwumadie mu, bere a wɔadwo no mpofirim mpɛn pii te sɛ nsuo nwunu ka ho. Sɛ wɔpɛ no saa, te sɛ raku mu a, wɔfrɛ no **crackle**. Digitalfire ka sɛ "bere no 95% no ano aduru ne sɛ wobɛsesa glaze no thermal expansion"; nwunu brɛoo twentwɛn crazing ase kɛkɛ. Ne sɔhwɛ: hyehye kukuo no kɔsi bɛyɛ {{300 °F; 149 °C}}, bɔ mu gu nsuo-aboɔ nsuo mu, na twitwi felt pen fa so sɛ ɛbɛkyerɛ mpaepae.
+**Crazing** yɛ ntokuru-ntwa fefeefe santen. Glaze no trɛw kɔ soro kyɛn dɔteɛ no deɛ, enti wɔ nwunu mu no ɛtwe ne ho kɛseɛ, ɛtwe mu na ɛpaapae, mpɛn pii no efisɛ sodium ne potassium (Na₂O, K₂O) dɔɔso dodo. Ɛbɛtumi nso apue akyire yi, wɔ dwumadie mu, bere a wɔadwo no mpofirim mpɛn pii te sɛ nsuo nwunu ka ho. Sɛ wɔpɛ no saa, te sɛ raku mu a, wɔfrɛ no **crackle**. Digitalfire ka sɛ "bere no 95% no ano aduru ne sɛ wobɛsesa glaze no thermal expansion"; nwunu brɛoo twentwɛn crazing ase kɛkɛ. Ne sɔhwɛ: hyehye kukuo no kɔsi bɛyɛ {{300 °F; 149 °C}}, bɔ mu gu nsuo-aboɔ nsuo mu, na twitwi felt pen fa so sɛ ɛbɛkyerɛ mpaepae.
 
 Nsɛm-bea nnye ntom wɔ ano aduru a ɛdi kan ho. Glazy hyɛ nyansa sɛ fa silica anaa alumina ka ho; Digitalfire bua sɛ silica foforɔ "tew KNaO (sodium ne potassium) no so kɛkɛ"; Linda Bloomfield de boron ka ho anaa ɔte feldspar so, adeɛ baako bere biara. Yɛn afotu: wɔ [nkyerɛkyerɛmu akontabuo-afidie](/recipe) mu no, sesa sodium ne potassium bi ma fluxes a ne trɛw wɔ aseɛ (boron, lithium, magnesium, calcium), hwɛ nsesaeɛ no fa **Toto ho (Compare)**, na fa nsuo-aboɔ nsuo sɔhwɛ no si pi.
 
-**Shivering** ne n’abɔsoɔ: glaze no trɛw wɔ aseɛ koraa kyɛn nipadua no deɛ, enti wɔmia so dodo na ɛhwan firi anoano ne nkyɛn. Digitalfire bɔ kɔkɔ sɛ nkyekyɛmu no bɛtumi ayɛ nnam te sɛ akuma na wɔbɛtumi amene, na Glazy frɛ shivering sɛ "ɛwɔ asiane kɛseɛ mpo kyɛn crazing wɔ nkuku a wɔde yɛ adwuma so". Ano aduru no ne glaze a ɛwɔ trɛw kɛseɛ anaa nipadua a ɛwɔ trɛw ketewa.
+**Shivering** ne n’abɔsoɔ: glaze no trɛw wɔ aseɛ koraa kyɛn dɔteɛ no deɛ, enti wɔmia so dodo na ɛhwan firi anoano ne nkyɛn. Digitalfire bɔ kɔkɔ sɛ nkyekyɛmu no bɛtumi ayɛ nnam te sɛ akuma na wɔbɛtumi amene, na Glazy frɛ shivering sɛ "ɛwɔ asiane kɛseɛ mpo kyɛn crazing wɔ nkuku a wɔde yɛ adwuma so". Ano aduru no ne glaze a ɛwɔ trɛw kɛseɛ anaa dɔteɛ a ɛwɔ trɛw ketewa.
 
 > [!WARNING]
 > Mfa kukuo a ayɛ crazing anaa shivering nni aduane anaa nnom nsuo. Nsɛm-bea nnye ntom sɛ wɔbɛtumi ahohoro crazed nkuku ho atew yie anaa (baako ka sɛ dishwasher bɛyɛ; foforɔ frɛ crazed dwumadie nkuku sɛ deɛ asɛe), enti yɛfa ahwɛyie fã no.
@@ -247,7 +247,7 @@ Label: Glaze mfomsoɔ a ɛtaa si
 | Mfomsoɔ    | Sɛdeɛ ɛteɛ                                 | Nneɛma a ɛtaa de ba                                                                                                                  | Ano aduru a ɛdi kan                                                                  |
 | ---------- | ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
 | Crawling   | Glaze twe ne ho bɔ mpempem, gya dɔteɛ hunu | Bisque a mfuturo anaa ngo wɔ so; coat pipim a dɔteɛ dɔɔso wɔ mu a ɛpaapaee bere a ɛrewo; zinc, zircon anaa tin                       | Popa bisque no ho; ka no tratraa; calcine dɔteɛ no bi; fa binder te sɛ CMC gum ka ho |
-| Pinholing  | Ntokuru nketewa anaa amena                 | Mframa a ɛfiri nipadua anaa glaze mu a ansiesie ansa; glaze a wɔanhye no ansi so anaa ɛyɛ den                                        | Gyina hyew atifi bɛyɛ dɔnhwerew fã; ka no tratraa; zinc anaa rutile kakraa bi        |
+| Pinholing  | Ntokuru nketewa anaa amena                 | Mframa a ɛfiri dɔteɛ anaa glaze mu a ansiesie ansa; glaze a wɔanhye no ansi so anaa ɛyɛ den                                          | Gyina hyew atifi bɛyɛ dɔnhwerew fã; ka no tratraa; zinc anaa rutile kakraa bi        |
 | Blistering | Amena a n’ano yɛ nnam                      | Mpɛn pii no wɔahye aboro so; coat pipim paa; fluxes a ɛtu kɔ mframa mu wɔ bɛyɛ {{2192 °F; 1200 °C}} soro                             | Hye no aseɛ kakra; ka no tratraa. Ano nnam ma dwumadie nkuku yɛ asiane               |
 | Running    | Glaze sen kɔ apam so                       | Alumina sua dodo; pipim dodo, te sɛ baabi a hwie bɔ mu; iron pii                                                                     | Ka no tratraa; fa alumina ka ho; ma glaze no ntra aseɛ hɔ soro yie                   |
 | Dunting    | Mpaepae wɔ kukuo mu firi nwunu anaa hyehye | Nwunu ntɛm fa quartz inversion, {{1063 °F; 573 °C}}, anaa cristobalite inversion, bɛyɛ {{428 °F; 220 °C}}; afasu a ɛnyɛ pɛ; fit bɔne | Hye no brɛoo fa mmienu no nyinaa mu, kɔ soro ne fam; afasu a ɛyɛ pɛ                  |
@@ -305,7 +305,7 @@ Coat a ɛyɛ pipim dodo bɛtumi ayɛ crawling, blistering anaa running. Sotɔɔ 
 
 Mframa a ɛwɔ kiln mu, ne **atmosphere**, sesa sɛdeɛ glazes pue ba. **Oxidation** kyerɛ oxygen pii. "Electric kilns ne oxidation ogya-hye kɔ pɛ," Digitalfire ka, na oxidation glazes taa hyerɛn kyɛn reduction deɛ, titire wɔ hyew a ɛwɔ aseɛ mu. Wɔ oxidation mu no, copper ma ahabanmono ne turquoise, na iron ma browns, tans ne kɔkɔɔ. Electric kiln a mframa nfa mu yie a nkuku a ɛma mframa hyɛ mu ma bɛtumi ayɛ neutral kyɛn deɛ wɔpɛ; vent a ɛbata kiln no ho tẽẽ boa.
 
-**Reduction** si oxygen ano wɔ adwene mu, mpɛn pii no wɔ gas, anyina anaa kiln soronko mu. Copper dan kɔkɔɔ, na iron bɛyɛ flux a ɛyɛ den na ɛma **celadon** (bruu-ahabanmono kɔsi nso-ahabanmono, firi bɛyɛ ½–2% iron) ne **tenmoku** (temmoku: brown-tuntum, bɛyɛ 5–10% iron). Glazy ka sɛ celadons ne copper reds "gyina reduction so". Dɔteɛ no nso sesa: wɔ Digitalfire nsusu-toto-ho baako mu no, stoneware nipadua hye yɛɛ nso wɔ reduction mu na kɔkɔɔ-akokɔsradeɛ wɔ oxidation mu. Silicon carbide wɔ glaze mu bɛtumi ayɛ reduction mmeaeɛ nketewa wɔ electric kiln mu mpo. Ma reduction firi cone 010 kɔsi cone 3 no, Orton hyɛ nyansa sɛ ne iron-free cones.
+**Reduction** si oxygen ano wɔ adwene mu, mpɛn pii no wɔ gas, anyina anaa kiln soronko mu. Copper dan kɔkɔɔ, na iron bɛyɛ flux a ɛyɛ den na ɛma **celadon** (bruu-ahabanmono kɔsi nso-ahabanmono, firi bɛyɛ ½–2% iron) ne **tenmoku** (temmoku: brown-tuntum, bɛyɛ 5–10% iron). Glazy ka sɛ celadons ne copper reds "gyina reduction so". Dɔteɛ no nso sesa: wɔ Digitalfire nsusu-toto-ho baako mu no, stoneware dɔteɛ hye yɛɛ nso wɔ reduction mu na kɔkɔɔ-akokɔsradeɛ wɔ oxidation mu. Silicon carbide wɔ glaze mu bɛtumi ayɛ reduction mmeaeɛ nketewa wɔ electric kiln mu mpo. Ma reduction firi cone 010 kɔsi cone 3 no, Orton hyɛ nyansa sɛ ne iron-free cones.
 
 > [!NOTE]
 > Hwɛ kwan sɛ nkyerɛkyerɛmu a wɔkyerɛw maa gas reduction kiln bɛpue aba soronko wɔ electric kiln mu: celadon anaa copper red a ɛgyina reduction so renyɛ pɛ wɔ oxidation mu. Hwɛ atmosphere ko a wɔyɛɛ nkyerɛkyerɛmu no maa, na kyerɛw wo ankasa deɛ, ne cone no, wɔ nkyerɛkyerɛmu no nsɛm mu wɔ Glazecalc mu.
@@ -348,7 +348,7 @@ Crawling
 : Glaze a ɛtwe ne ho bɔ mpempem wɔ ogya-hye mu, gya dɔteɛ hunu.
 
 Crazing
-: Mpaepae fefeefe wɔ glaze a ɛtwe ne ho kɛseɛ kyɛn ne nipadua mu; crackle bere a wɔpɛ.
+: Mpaepae fefeefe wɔ glaze a ɛtwe ne ho kɛseɛ kyɛn ne dɔteɛ mu; crackle bere a wɔpɛ.
 
 Devitrification
 : Crystals a ɛfiri ahwehwɛ mu nyini ntɛm wɔ nwunu mu, baabi a wɔmpɛ wɔn.
@@ -357,7 +357,7 @@ Dunting
 : Mpaepae wɔ kukuo mu firi nwunu anaa hyehye ahokyere mu, mpɛn pii no wɔ quartz inversion, {{1063 °F; 573 °C}}.
 
 Earthenware
-: Low-fire nipadua (bɛyɛ cone 06–02), ntokuru wɔ mu wɔ cones a ɛwɔ aseɛ mu na ɛyɛ den bere a wɔhye no hyew kɛseɛ.
+: Low-fire dɔteɛ (bɛyɛ cone 06–02), ntokuru wɔ mu wɔ cones a ɛwɔ aseɛ mu na ɛyɛ den bere a wɔhye no hyew kɛseɛ.
 
 Feldspar
 : Abɔdeɛ mu aboɔ a ɛma alkali flux ne alumina ne silica: potash, soda anaa nepheline syenite.
@@ -384,7 +384,7 @@ Glaze firing (UK: glost firing)
 : Ogya-hye a ɛnan glaze no.
 
 Glaze fit
-: Sɛdeɛ glaze ne nipadua trɛw hyia yie fa; fit pa gya glaze no a wɔmia so kakra.
+: Sɛdeɛ glaze ne dɔteɛ trɛw hyia yie fa; fit pa gya glaze no a wɔmia so kakra.
 
 Gloss, satin ne matte
 : Twa mfonini na ɛyɛ toromtorom; hyerɛn brɛoo; nni hyerɛn.
@@ -432,7 +432,7 @@ Pinholing ne blistering
 : Ntokuru nketewa, anaa amena a n’ano yɛ nnam, baabi a mframa firi nnan no mu dwane kɔeɛ.
 
 Porcelain
-: High-fire nipadua fitaa a kaolin dɔɔso wɔ mu, mpɛn pii no hann tumi fa mu.
+: High-fire dɔteɛ fitaa a kaolin dɔɔso wɔ mu, mpɛn pii no hann tumi fa mu.
 
 R₂O ne RO
 : Alkali fluxes (Na₂O, K₂O, Li₂O) ne alkaline-earth fluxes (CaO, MgO, BaO, SrO, ne ZnO).
@@ -456,7 +456,7 @@ Stabilizer
 : Oxide, alumina titiriw, a ɛma nnan no yɛ den na ɛde kyɛ ka ho.
 
 Stoneware
-: Mid- kɔsi high-fire nipadua (bɛyɛ cone 5–10) a ɛbɛyɛ vitreous anaa bɛn saa.
+: Mid- kɔsi high-fire dɔteɛ (bɛyɛ cone 5–10) a ɛbɛyɛ vitreous anaa bɛn saa.
 
 Thixotropy
 : Ɛsen bere a wɔnu mu, ɛsi sɛ gel mmerɛ bere a ɛda hɔ dinn.
@@ -468,7 +468,7 @@ Unity molecular formula (UMF, Seger formula)
 : Glaze oxides sɛ molecule dodow, a wɔabu ma fluxes ka bɔ mu yɛ 1.
 
 Vitrification
-: Nipadua a ɛbɛyɛ te sɛ ahwehwɛ na nsuo ntumi mfa mu wɔ ogya-hye mu.
+: Dɔteɛ a ɛbɛyɛ te sɛ ahwehwɛ na nsuo ntumi mfa mu wɔ ogya-hye mu.
 
 Wax resist
 : Akra a wɔka fa baabi a ɛnsɛ sɛ glaze kɔ, mpɛn pii no aseɛ hɔ.

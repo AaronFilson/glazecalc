@@ -116,7 +116,7 @@ Putekļi, kas nosēžas uz grīdas, darbgaldiem un apģērba, katru reizi, kad t
 ### Mitrā uzkopšana
 
 - **Mazgājiet un slaukiet ar ūdeni.** Jūtas Universitāte iesaka grīdas un darba virsmas katru dienu mazgāt ar mitru lupatu, un HSE aicina darba vietās katras dienas beigās visu nomazgāt. Mājās iesakām noslaucīt virsmas un nomazgāt grīdu pēc katras jaukšanas reizes.
-- **Nekad neslaukiet ar slotu sausā veidā, netīriet ar sausu suku un neizmantojiet saspiestu gaisu.** OSHA šos paņēmienus aizliedz, ja tie palielina ekspozīciju, un HSE norāda: nekad nenobirstiet un nenopūtiet putekļus no ādas vai apģērba.
+- **Nekad neslaukiet ar slotu sausā veidā, netīriet ar sausu suku un neizmantojiet saspiestu gaisu.** OSHA šos paņēmienus aizliedz, ja tie palielina ekspozīciju, un HSE norāda: nekad nenobirstējiet un nenopūtiet putekļus no ādas vai apģērba.
 - **Putekļus sūciet tikai ar putekļsūcēju, kas paredzēts smalkiem bīstamiem putekļiem:** ASV – ar **HEPA** filtru (filtrs, kas aiztur vismaz 99,97% daļiņu ar 0,3 µm diametru), Apvienotajā Karalistē un ES – vismaz **M putekļu klases**. Citur meklējiet līdzvērtīgu klasi. Parastie darbnīcas un mājsaimniecības putekļsūcēji šādi nav klasificēti, un mēs tos neizmantotu, jo smalki putekļi var izkļūt tiem cauri un nonākt gaisā ar izplūdes gaisu. Iztukšojot putekļsūcēju, lietojiet respiratoru.
 
 ### Apģērbs, ēdiens un rokas

@@ -5,9 +5,9 @@ lead: Nini esalaka émail, ndenge four ebongolaka yango ekoma talatala, mpe lilo
 
 ## Nini ezali émail {#what-a-glaze-is}
 
-**Émail** ({{en: glaze}}) ezali libenga ya pɛtɛɛ ya talatala oyo ekangami na mbɛki. Glazy, base ya polele ya ba recette ya émail, ebengi yango «formule ya talatala ebongisami mpo enyangwa mpe ekangama na mabele ya lima na molunge songolo». Epakolamaka lokola libenga ya putulu mpe enyangwaka na kati ya four ekoma libenga ya talatala oyo ekangaka mabele ya lima, mpo mbɛki etanga moke te, ekɔta mbindo te to ebeba te. Na nsɔngɛ ya botumbi, eloko oyo enyangwi esalaka mpe na mabele ya lima, mbala mingi esalaka libenga kati na bango oyo ekangaka émail likolo. Likolo ya **mabele ya pɛtɛɛ (earthenware)** ({{en: earthenware}}), etumbami na malili koleka, libenga oyo ezali ya pɛtɛɛ mpe émail etikalaka mingi mingi na likolo. Likolo ya **grès (stoneware)** ({{en: stoneware}}) mpe porcelaine, etumbami na mɔtɔ koleka, libenga ezali monene koleka mpe émail ekangaka mabele ya lima makasi koleka. Kasi émail etikalaka talatala: ekomaka eteni ya mabele ya lima te.
+**Émail** ({{en: glaze}}) ezali couche ya pɛtɛɛ ya talatala oyo ekangami na mbɛki. Glazy, base ya polele ya ba recette ya émail, ebengi yango «formule ya talatala ebongisami mpo enyangwa mpe ekangama na mabele ya lima na molunge songolo». Epakolamaka lokola couche ya putulu mpe enyangwaka na kati ya four ekoma couche ya talatala oyo ekangaka mabele ya lima, mpo mbɛki etanga moke te, ekɔta mbindo te to ebeba te. Na nsɔngɛ ya botumbi, eloko oyo enyangwi esalaka mpe na mabele ya lima, mbala mingi esalaka couche kati na bango oyo ekangaka émail likolo. Likolo ya **mabele ya pɛtɛɛ (earthenware)** ({{en: earthenware}}), etumbami na malili koleka, couche oyo ezali ya pɛtɛɛ mpe émail etikalaka mingi mingi na likolo. Likolo ya **grès (stoneware)** ({{en: stoneware}}) mpe porcelaine, etumbami na mɔtɔ koleka, couche ezali monene koleka mpe émail ekangaka mabele ya lima makasi koleka. Kasi émail etikalaka talatala: ekomaka eteni ya mabele ya lima te.
 
-Recette etángaka biloko ya mobesu, lokola feldspath ({{en: feldspar}}), whiting ({{en: whiting}}) mpe kaolin ({{en: kaolin}}). Na kati ya four, eteni ya moko na moko ebimaka lokola gaze (mai to dioxyde de carbone) mpe oyo etikali ekomaka **ba oxyde**: bisangani ya eloko moko na oxygène, lokola silice (SiO₂) to oxyde de calcium (CaO). Talatala oyo etumbami esalami na ba oxyde, yango wana basali mbɛki balimbolaka émail na nzela na yango. Oxyde moko na moko esalaka moko na misala misato.
+Recette etángaka biloko ya mobesu, lokola feldspath ({{en: feldspar}}), whiting ({{en: whiting}}) mpe kaolin ({{en: kaolin}}). Na kati ya four, eteni ya moko na moko ebimaka lokola gaz (mai to dioxyde de carbone) mpe oyo etikali ekomaka **ba oxyde**: bisangani ya eloko moko na oxygène, lokola silice (SiO₂) to oxyde de calcium (CaO). Talatala oyo etumbami esalami na ba oxyde, yango wana basali mbɛki balimbolaka émail na nzela na yango. Oxyde moko na moko esalaka moko na misala misato.
 
 - **Silice** ({{en: silica}}) (SiO₂) ezali **mosali ya talatala** ({{en: glass former}}): etongaka talatala. Silice ya pɛtɛɛ enyangwaka likolo ya {{3100 °F; 1700 °C}}, mɔtɔ mosika koleka four ya mbɛki, mpe émail oyo ezali na silice mingi ezalaka mingi mingi makasi koleka.
 - **Banyangwisi** ({{en: flux}}) ekitisaka esika ya konyangwa kino na oyo four ekoki kokóma. **Ba-alcalis**, ekomami **R₂O**, ezali ba oxyde ya sodium, potassium mpe lithium (Na₂O, K₂O, Li₂O); esalaka uta na cône 06 tii na molunge ya kati mpe ya likolo. **Ba-alcalino-terreux**, ekomami **RO**, ezali ba oxyde ya calcium, magnésium, baryum mpe strontium (CaO, MgO, BaO, SrO), na oxyde de zinc (ZnO) etiami pembeni na yango; esalaka malamu koleka uta na cône 5 kino cône 10. R etɛlɛmi mpo na ebende nyonso na kati ya libota.
@@ -18,21 +18,21 @@ Recette etángaka biloko ya mobesu, lokola feldspath ({{en: feldspar}}), whiting
 > [!NOTE]
 > Ndenge moko ya kobomba yango na motó: silice ezali talatala, banyangwisi etikaka yango enyangwa na molunge oyo four na yo ekoki kokóma, mpe alumine ekómisaka yango monene mpo etikala esika otie yango.
 
-## Mabele ya lima, mabenga mpe batumbi mibale {#clay-and-firings}
+## Mabele ya lima, ba-couches mpe batumbi mibale {#clay-and-firings}
 
-### Banzoto ya mabele ya lima
+### Ba-pâtes ya mabele ya lima
 
-**Nzoto ya mabele ya lima** ({{en: clay body}}) ezali mabele ya lima oyo mbɛki esalami na yango. Ezali na mitindo misato ya ntina.
+**Pâte ya mabele ya lima** ({{en: clay body}}) ezali mabele ya lima oyo mbɛki esalami na yango. Ezali na mitindo misato ya ntina.
 
-- **Faïence (earthenware)**: nzoto ya molunge ya nse, pene na cône 06–02, oyo ezali na madusu mike na ba cônes ya nse mpe ekómaka ya kokangama koleka ntango etumbami mɔtɔ koleka. Mbala mingi ya motane to ya mwindo (buff), esɛngaka émail mpo na kokanga mai.
-- **Grès (stoneware)**: nzoto ya molunge ya kati tii ya likolo, pene na cône 5–10, oyo ekomaka vitrifiée to pene na yango.
-- **Porcelaine**: nzoto ya mpɛmbɛ oyo ezali na kaolin mingi, mbala mingi elekisaka mwinda. Mingi ya porcelaine ezali ya molunge ya likolo, kasi ezali mpe na ba porcelaines ya cône 6.
+- **Faïence (earthenware)**: pâte ya molunge ya nse, pene na cône 06–02, oyo ezali na madusu mike na ba cônes ya nse mpe ekómaka ya kokangama koleka ntango etumbami mɔtɔ koleka. Mbala mingi ya motane to ya beige (buff), esɛngaka émail mpo na kokanga mai.
+- **Grès (stoneware)**: pâte ya molunge ya kati tii ya likolo, pene na cône 5–10, oyo ekomaka vitrifiée to pene na yango.
+- **Porcelaine**: pâte ya mpɛmbɛ oyo ezali na kaolin mingi, mbala mingi elekisaka mwinda. Mingi ya porcelaine ezali ya molunge ya likolo, kasi ezali mpe na ba porcelaines ya cône 6.
 
-**Vitrifiée** elingi koloba lokola talatala mpe ezangi madusu; **vitrification** ezali nzoto oyo ekomaka bongo ntango ezali kotumbama. Basali mbɛki ya UK bakataka ndelo na molunge na esika na yango: grès etumbamaka likolo ya {{2192 °F; 1200 °C}}, faïence na nse. Molunge ya kati, cône 5–6, ekweaka kaka na ngambo moko to mosusu ya ndelo yango.
+**Vitrifiée** elingi koloba lokola talatala mpe ezangi madusu; **vitrification** ezali pâte oyo ekomaka bongo ntango ezali kotumbama. Basali mbɛki ya UK bakataka ndelo na molunge na esika na yango: grès etumbamaka likolo ya {{2192 °F; 1200 °C}}, faïence na nse. Molunge ya kati, cône 5–6, ekweaka kaka na ngambo moko to mosusu ya ndelo yango.
 
-### Mabenga mpe kokauka
+### Ba-couches mpe kokauka
 
-**Barbotine (slip)** ezali mabele ya lima ekangami na mai, mpo na kosopa na moule, kokangisa to kokɛma. **Engobe** ezali libenga lokola barbotine, mbala mingi ya langi, na biloko mingi oyo ezali mabele ya lima te. **Engobe ya nse (underglaze)** ezali bokɛmi ya barbotine ya langi to ya oxyde, oyo mbala mingi ezipami na émail ya polele.
+**Barbotine (slip)** ezali mabele ya lima ekangami na mai, mpo na kosopa na moule, kokangisa to kokembisa. **Engobe** ezali couche lokola barbotine, mbala mingi ya langi, na biloko mingi oyo ezali mabele ya lima te. **Sous-émail (underglaze)** ezali bokembisi ya barbotine ya langi to ya oxyde, oyo mbala mingi ezipami na émail ya polele.
 
 Biloko oyo etumbami naino te ezali **biloko ya mobesu (greenware)** ({{en: greenware}}) (mikanda eyokani te soki liloba yango ezipaka biloko nyonso oyo etumbami te to kaka oyo ekauki). Ntango ezali kokauka ekomaka **makasi lokola poso (leather-hard)**, ya makasi kasi mwa pɔtɔpɔtɔ, etambe mpo na kopalola mpe makoko; na nsima **ekauki lokola mokuwa (bone dry)**, ezangi mai ya polele etikali, ya kobukana noki mpe elengami mpo na kotumba.
 
@@ -43,11 +43,11 @@ Botumbi ya liboso, ya nse koleka, ezali **biscuit** ({{en: bisque}}) (UK: **bisc
 Table: Ndenge biscuit ebongolaka kopakola émail (Digitalfire)
 Label: Ndenge biscuit ebongolaka kopakola émail
 
-| Biscuit                                           | Nini esalemaka                                                                 |
-| ------------------------------------------------- | ------------------------------------------------------------------------------ |
-| Etumbami ekoki te, ebendaka mai mingi mpenza      | Émail ekendaka monene mingi, na nsima epasukaka mpe emibalolaka                |
-| Etumbami koleka ndelo, ekangami makasi            | Kozindisa mpe kokauka ezwaka ntango molai koleka                               |
-| Etumbami mɔtɔ koleka, to ekangami molai na nsɔngɛ | Gaze mingi ezikaka sikawa, yango wana ebulukaka moke na kati ya émail na nsima |
+| Biscuit                                           | Nini esalemaka                                                                |
+| ------------------------------------------------- | ----------------------------------------------------------------------------- |
+| Etumbami ekoki te, ebendaka mai mingi mpenza      | Émail ekendaka monene mingi, na nsima epasukaka mpe emibalolaka               |
+| Etumbami koleka ndelo, ekangami makasi            | Kozindisa mpe kokauka ezwaka ntango molai koleka                              |
+| Etumbami mɔtɔ koleka, to ekangami molai na nsɔngɛ | Gaz mingi ezikaka sikawa, yango wana ebulukaka moke na kati ya émail na nsima |
 
 Potclays, motɛkisi ya UK, elimboli botumbi ya biscuit tii pene na {{1000 °C; 1832 °F}}, pene na cône 06. Na kotangaka mikanda oyo elongo, topesi toli ya cône 06–04 mpo na biscuit ya liboso: {{1828–1945 °F; 998–1063 °C}} na mbangu ya kati ya Orton.
 
@@ -87,7 +87,7 @@ Label: Uta na recette kino na formule unitaire
 | Litambe             | Nini esalemaka                                                                                                                             | Na ndakisa                                                                                                                                |
 | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
 | 1. Recette ya lot   | Biloko ya mobesu na kilo, emekami tii 100                                                                                                  | Feldspath 40%, kati na mosusu                                                                                                             |
-| 2. Analyse ya oxyde | Lokola étiquette ya bilei: ba oxyde ya eloko moko na moko ebakisamaka lokola pourcentage ya kilo, mpe bagaze ebwakami                      | Feldspath ezali 64,8% silice, yango wana 40% na yango ememi 25,9% SiO₂. Émail etumbami ezali 67,4% SiO₂, 12,6% Al₂O₃, 7,5% K₂O, 12,5% CaO |
+| 2. Analyse ya oxyde | Lokola étiquette ya bilei: ba oxyde ya eloko moko na moko ebakisamaka lokola pourcentage ya kilo, mpe ba-gaz ebwakami                      | Feldspath ezali 64,8% silice, yango wana 40% na yango ememi 25,9% SiO₂. Émail etumbami ezali 67,4% SiO₂, 12,6% Al₂O₃, 7,5% K₂O, 12,5% CaO |
 | 3. Ba moles         | Bakilo ekomaka **ba moles**, mitango ya ba molécules, mpamba te «Bagramme ekoki kokosa mpamba te ba oxyde mosusu ezali kilo koleka mosusu» | 60,1 g ya SiO₂ ezali mole moko, yango wana 67,4 g ezali pene na 1,12 moles                                                                |
 | 4. Unité            | Nyonso ekabolami na total ya banyangwisi, mpo banyangwisi ebakisama tii 1                                                                  | Banyangwisi ezali na total ya 0,303; kokabola epesi K₂O 0,26, CaO 0,74, Al₂O₃ 0,41, SiO₂ 3,70                                             |
 
@@ -110,7 +110,7 @@ Glazy elobi te mpo na cône nini mituya oyo ezali. Tanga yango lokola motambwisi
 
 ### Bobungisi na mɔtɔ (LOI)
 
-**Bobungisi na mɔtɔ** ({{en: loss on ignition}}, **LOI**) ezali kilo oyo eloko ebungisaka na four ntango mai, dioxyde de carbone, biloko ya bomoi to soufre ebimaka lokola gaze. Émail etumbami ezali na moko te, yango wana formule unitaire etikaka yango libanda.
+**Bobungisi na mɔtɔ** ({{en: loss on ignition}}, **LOI**) ezali kilo oyo eloko ebungisaka na four ntango mai, dioxyde de carbone, biloko ya bomoi to soufre ebimaka lokola gaz. Émail etumbami ezali na moko te, yango wana formule unitaire etikaka yango libanda.
 
 Table: Bobungisi na mɔtɔ ya momeseno (Digitalfire)
 Label: Bobungisi na mɔtɔ
@@ -123,7 +123,7 @@ Label: Bobungisi na mɔtɔ
 | Kaolin                                  | Pene na 12–14%, mingi mingi mai ekangami na ba cristaux na yango                                 |
 | Ba feldspath                            | Na nse ya 1%                                                                                     |
 
-Gaze oyo ebimaka nsima ya émail kobanda konyangwa esengeli kobuluka na kati na yango, kosalaka, na maloba ya Digitalfire, «mabulu ya mopepe, mabulu minene (blisters), madusu mike, komibalola». Na ekɛzamɛ moko ya Digitalfire, talc ekobaki kobimisa gaze kino pene na {{1650 °F; 899 °C}}. Ba frits, biloko **etumbami liboso (calcined)** (epezami mɔtɔ liboso mpo na kobengana bagaze na yango) mpe mbongwana na botumbi nyonso esalisaka.
+Gaz oyo ebimaka nsima ya émail kobanda konyangwa esengeli kobuluka na kati na yango, kosalaka, na maloba ya Digitalfire, «mabulu ya mopepe, mabulu minene (blisters), madusu mike, komibalola». Na ekɛzamɛ moko ya Digitalfire, talc ekobaki kobimisa gaz kino pene na {{1650 °F; 899 °C}}. Ba frits, biloko **etumbami liboso (calcined)** (epezami mɔtɔ liboso mpo na kobengana ba-gaz na yango) mpe mbongwana na botumbi nyonso esalisaka.
 
 Babuku ya kala esalaka mituya oyo na lobɔkɔ, na **poids moléculaire** (kilo ya mole moko ya eloko to oxyde) mpe **poids équivalent** (kilo ya eloko oyo epesaka mole moko ya oxyde). Na mituya na biso, pene na 100 g ya whiting epesaka mole moko, 56 g, ya oxyde de calcium. Calculatrice esalaka mibale.
 
@@ -137,7 +137,7 @@ R. T. Stull asalaki graphique uta na ba-ekɛzamɛ oyo abimisaki na 1912. Atumbak
 
 Émail na yo ekoki kozala ekeseni. Bore, banyangwisi mosusu mpe ba cônes ya nse nyonso etambwisaka bituka. Na 2025 lisolo moko ya Ceramics Monthly emekaki émail ya cône 6 oyo enyangwisami na ba borates mpe na ebende mingi. Graphique etyaki yango lokola ya bamikɔlɔ, mat mpe etumbami ekoki te. Kasi na solo enyangwaki mobimba, satin mpe ezangi bamikɔlɔ. Bakomi balobi ba émail na ba borates etyamaka malamu te likolo ya graphique. Yango wana salela bituka lokola motambwisi, kasi esakoli ya makambo te.
 
-Etuka ya **bamikɔlɔ (crazed)** ezali esika ba-ekɛzamɛ ya Stull moko ekaukaki na bamikɔlɔ, likolo ya mabele na ye ya lima. Eyebisaka yo te ndenge émail na yo ekokani na nzoto ya mabele na yo ya lima. Bamikɔlɔ etaleli **dilatation thermique** ({{en: thermal expansion}}) ya émail mpe ya mabele ya lima. Motuya ya dilatation ya Glazecalc esalisaka yo okokanisa ba émail, mpe ekɛzamɛ ya solo ekataka: ekɛzamɛ ya mai ya malili na [Bokokani ya émail mpe mbeba](/guides/glazing-basics#fit-and-defects).
+Etuka ya **bamikɔlɔ (crazed)** ezali esika ba-ekɛzamɛ ya Stull moko ekaukaki na bamikɔlɔ, likolo ya mabele na ye ya lima. Eyebisaka yo te ndenge émail na yo ekokani na pâte ya mabele na yo ya lima. Bamikɔlɔ etaleli **dilatation thermique** ({{en: thermal expansion}}) ya émail mpe ya mabele ya lima. Motuya ya dilatation ya Glazecalc esalisaka yo okokanisa ba émail, mpe ekɛzamɛ ya solo ekataka: ekɛzamɛ ya mai ya malili na [Bokokani ya émail mpe mbeba](/guides/glazing-basics#fit-and-defects).
 
 **Baformule ya ndelo** ({{en: limit formula}}) ezali esaleli mosusu mpo na motuna kaka moko: bandelo ya silice, alumine mpe banyangwisi mpo na ba émail ekangami malamu na cône moko. [Bokɛngi ya bilei](/guides/glazing-basics#food-safety) elimboli yango, mpe mpo na nini elakisaka eloko te yango moko.
 
@@ -145,7 +145,7 @@ Etuka ya **bamikɔlɔ (crazed)** ezali esika ba-ekɛzamɛ ya Stull moko ekaukaki
 
 ### Ba frits
 
-**Frit** ({{en: frit}}) ezali talatala esalami na izini: mabanga enyangwisami, ezindisami noki na mai mpe enikami. Kosala frit ekomisaka biloko oyo enyangwaka lokola borax oyo enyangwaka te, ekangaka ba oxyde ya ngɛngɛ lokola mbódi mpe baryum na kati ya talatala ekangami malamu, epesaka eloko ya ndenge moko koleka mabanga ya mobesu, mpe ebenganaka bagaze, yango wana ba émail ya frit ezali «ezangi mbeba mingi koleka» (Digitalfire). Ba frits enyangwaka mpe noki: frit ya **soude** ({{en: soda}}) esalaka na cône 06, ntango feldspath «ebandaka kaka kolɛmba na cône 6». Ezali ntalo mingi koleka, esɛngaka mabele ya lima mpo etikala kotɛpa (ndakisa ya Digitalfire ezali 85% frit na 15% mabele ya lima), mpe ezali «na makanisi enyangwaka te, kasi na mosala, te».
+**Frit** ({{en: frit}}) ezali talatala esalami na izini: mabanga enyangwisami, ezindisami noki na mai mpe enikami. Kosala frit ekomisaka biloko oyo enyangwaka lokola borax oyo enyangwaka te, ekangaka ba oxyde ya ngɛngɛ lokola mbódi mpe baryum na kati ya talatala ekangami malamu, epesaka eloko ya ndenge moko koleka mabanga ya mobesu, mpe ebenganaka ba-gaz, yango wana ba émail ya frit ezali «ezangi mbeba mingi koleka» (Digitalfire). Ba frits enyangwaka mpe noki: frit ya **soude** ({{en: soda}}) esalaka na cône 06, ntango feldspath «ebandaka kaka kolɛmba na cône 6». Ezali ntalo mingi koleka, esɛngaka mabele ya lima mpo etikala kotɛpa (ndakisa ya Digitalfire ezali 85% frit na 15% mabele ya lima), mpe ezali «na makanisi enyangwaka te, kasi na mosala, te».
 
 Ba frits ya Amerika ya Nɔrdi etambolaka na mosali mpe nimero: Ferro Frit 3134 (Ferro ezali sikawa Vibrantz) ezali kati na ba frits esalelami mingi koleka na Amerika ya Nɔrdi. Ba recette ya UK mbala mingi etángaka ba frits ya momeseno, lokola standard borax frit.
 
@@ -181,13 +181,13 @@ Label: Biloko ya émail ya momeseno
 - **Whiting** ezali carbonate ya calcium, craie to libanga ya chaux enikami.
 
 > [!NOTE]
-> Sambisa eloko na ba oxyde oyo epesaka, kasi na nkombo na yango te. Glazecalc esalaka bongo: okoki kokɔtisa analyse ya motɛkisi na yo na [lokasa ya Biloko](/material), mpe **Meka biloko ya lelo mpe kokanisa**, **Pesa toli ya mituya mpe kokanisa** mpe **Kokanisa na oyo nazali na yango** nyonso ekokanisaka ba oxyde oyo etumbami, kasi nkombo te.
+> Sambisa eloko na ba oxyde oyo epesaka, kasi na nkombo na yango te. Glazecalc esalaka bongo: okoki kokɔtisa analyse ya motɛkisi na yo na [lokasa ya Biloko](/material), mpe **Meka biloko ya lelo mpe kokanisá**, **Pesa toli ya mituya mpe kokanisá** mpe **Kokanisá na oyo nazali na yango** nyonso ekokanisaka ba oxyde oyo etumbami, kasi nkombo te.
 
-Biloko ebongwanaka mpe. US Geological Survey elobi ete ba mines mpe izini oyo esalaki feldspath Custer, na Dakota du Sud, ekangaki misala na sanza ya zomi na moko 2023. Mine ya ebandeli ya Gerstley Borate ekangamaki pene na 1999–2000; Laguna etɛkaka kaka eloko moko na nkombo yango, mpe Gillespie Borate ezali mokitani ya ntina. Mikanda eyokani te soki Gillespie ekitanyaka Gerstley Borate livre na livre (mosali na yango mpe Potclays balobi ɛɛ, Digitalfire mpe mosusu te), yango wana kokanisa mibale na kati ya Glazecalc, na nsima meka lot moke.
+Biloko ebongwanaka mpe. US Geological Survey elobi ete ba mines mpe izini oyo esalaki feldspath Custer, na Dakota du Sud, ekangaki misala na sanza ya zomi na moko 2023. Mine ya ebandeli ya Gerstley Borate ekangamaki pene na 1999–2000; Laguna etɛkaka kaka eloko moko na nkombo yango, mpe Gillespie Borate ezali mokitani ya ntina. Mikanda eyokani te soki Gillespie ekitanyaka Gerstley Borate livre na livre (mosali na yango mpe Potclays balobi ɛɛ, Digitalfire mpe mosusu te), yango wana kokanisá mibale na kati ya Glazecalc, na nsima meka lot moke.
 
 ## Biloko ya langi mpe ba opacifiants {#color}
 
-**Eloko ya langi** ({{en: colorant}}) ezali oxyde ya ebende to carbonate oyo epesaka émail langi; **pigment (stain)** ({{en: stain}}) ezali eloko ya langi esalami na izini, ekangami malamu mpe ya ndenge moko koleka ba oxyde ya mobesu. Biloko ya langi ezalaka mingi mingi na nse ya 5% ya base, mingi na nse ya 1%, mpe carbonate ezali ya bolɛmbu koleka oxyde oyo ekokani na yango, mpamba te eteni na yango ebimaka lokola gaze. Na mituya na biso, 100 g ya carbonate ya cobalt epesaka pene na 63 g ya oxyde ya cobalt, mpe 100 g ya carbonate ya motako oyo basali mbɛki basombaka (carbonate basique ya motako) pene na 72 g ya oxyde ya motako. Yango wana salela pene na mbala 1,4 kino 1,6 motuya ya carbonate koleka oxyde.
+**Eloko ya langi** ({{en: colorant}}) ezali oxyde ya ebende to carbonate oyo epesaka émail langi; **pigment (stain)** ({{en: stain}}) ezali eloko ya langi esalami na izini, ekangami malamu mpe ya ndenge moko koleka ba oxyde ya mobesu. Biloko ya langi ezalaka mingi mingi na nse ya 5% ya base, mingi na nse ya 1%, mpe carbonate ezali ya bolɛmbu koleka oxyde oyo ekokani na yango, mpamba te eteni na yango ebimaka lokola gaz. Na mituya na biso, 100 g ya carbonate ya cobalt epesaka pene na 63 g ya oxyde ya cobalt, mpe 100 g ya carbonate ya motako oyo basali mbɛki basombaka (carbonate basique ya motako) pene na 72 g ya oxyde ya motako. Yango wana salela pene na mbala 1,4 kino 1,6 motuya ya carbonate koleka oxyde.
 
 Table: Biloko ya langi ya momeseno, lokola pourcentage ya base
 Label: Biloko ya langi ya momeseno
@@ -224,11 +224,11 @@ Mabele ya lima mpe émail nyonso mibale ekolaka ntango ezwi mɔtɔ mpe ekangamak
 
 ### Bamikɔlɔ (crazing) mpe kopasuka libanda (shivering)
 
-**Bamikɔlɔ** ({{en: crazing}}) ezali nkamba ya mipaso ya mike mike. Dilatation ya émail ezali likolo koleka oyo ya nzoto, yango wana na kopɔla ekangamaka mingi koleka, ebendami mpe epasukaka, mingi mingi mpo na sodium mpe potassium (Na₂O, K₂O) mingi koleka. Ekoki mpe kobima na nsima, na bosaleli, nsima ya kopɔla ya mbala moko mbala na mbala lokola kokutana na mai ya malili. Ntango elingami, lokola na raku, ebengami **crackle**. Digitalfire elobi «95% ya ntango nzela ya kosilisa ezali kobongisa dilatation thermique ya émail»; kopɔlisa malɛmbɛ ezongisaka kaka bamikɔlɔ nsima. Ekɛzamɛ na yango: pesa eloko mɔtɔ tii pene na {{300 °F; 149 °C}}, bwaka yango na mai ya glace, mpe pangusa krayo ya feutre likolo na yango mpo na kolakisa mipaso.
+**Bamikɔlɔ** ({{en: crazing}}) ezali nkamba ya mipaso ya mike mike. Dilatation ya émail ezali likolo koleka oyo ya pâte, yango wana na kopɔla ekangamaka mingi koleka, ebendami mpe epasukaka, mingi mingi mpo na sodium mpe potassium (Na₂O, K₂O) mingi koleka. Ekoki mpe kobima na nsima, na bosaleli, nsima ya kopɔla ya mbala moko mbala na mbala lokola kokutana na mai ya malili. Ntango elingami, lokola na raku, ebengami **crackle**. Digitalfire elobi «95% ya ntango nzela ya kosilisa ezali kobongisa dilatation thermique ya émail»; kopɔlisa malɛmbɛ ezongisaka kaka bamikɔlɔ nsima. Ekɛzamɛ na yango: pesa eloko mɔtɔ tii pene na {{300 °F; 149 °C}}, bwaka yango na mai ya glace, mpe pangusa krayo ya feutre likolo na yango mpo na kolakisa mipaso.
 
 Mikanda ekeseni na kobongisa ya liboso. Glazy epesi toli ya kobakisa silice to alumine; Digitalfire eyanoli ete silice ya kobakisa «epɛtɔlisaka kaka KNaO» (sodium mpe potassium); Linda Bloomfield abakisaka bore to akataka feldspath, eloko moko na mbala moko. Toli na biso: na [calculateur ya recette](/recipe), kitanya mwa sodium mpe potassium mpo na banyangwisi ya dilatation ya nse (bore, lithium, magnésium, calcium), tala mbongwana na **Kokokanisa**, mpe ndimisa na ekɛzamɛ ya mai ya glace.
 
-**Kopasuka libanda** ({{en: shivering}}) ezali ngambo mosusu: dilatation ya émail ezali mosika na nse koleka oyo ya nzoto, yango wana efinami koleka ndelo mpe epasukaka libanda na bansuka mpe mipanzi. Digitalfire ekebisi ete biteni yango ekoki kozala ya makasi lokola lame mpe ekoki komɛlama, mpe Glazy ebengi kopasuka libanda «ya likama koleka ata bamikɔlɔ na biloko ya kosalela». Kobongisa ezali émail ya dilatation ya likolo koleka to nzoto ya dilatation ya nse koleka.
+**Kopasuka libanda** ({{en: shivering}}) ezali ngambo mosusu: dilatation ya émail ezali mosika na nse koleka oyo ya pâte, yango wana efinami koleka ndelo mpe epasukaka libanda na bansuka mpe mipanzi. Digitalfire ekebisi ete biteni yango ekoki kozala ya makasi lokola lame mpe ekoki komɛlama, mpe Glazy ebengi kopasuka libanda «ya likama koleka ata bamikɔlɔ na biloko ya kosalela». Kobongisa ezali émail ya dilatation ya likolo koleka to pâte ya dilatation ya nse koleka.
 
 > [!WARNING]
 > Kosalela te biloko ya bamikɔlɔ to ya kopasuka libanda mpo na bilei to masanga. Mikanda eyokani te soki bambɛki ya bamikɔlɔ ekoki kosukolama malamu ekoki (moko elobi masini ya kosukola basani ekoki; mosusu ebengi biloko ya mosala ya bamikɔlɔ ya mbeba), yango wana tozwaka ngambo ya bokɛngi.
@@ -246,9 +246,9 @@ Label: Mbeba ya émail ya momeseno
 
 | Mbeba                                            | Emonani lokola                                                 | Bantina ya momeseno                                                                                                                                              | Kobongisa ya liboso                                                                                     |
 | ------------------------------------------------ | -------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| Komibalola ({{en: crawling}})                    | Émail ebendaka nsima ekoma ba perles, etikaka mabele ya mpamba | Biscuit ya putulu to ya mafuta; libenga ya monene, ya mabele mingi oyo epasuki ntango ekaukaka; zinc, zircon to étain                                            | Pɛtola biscuit; pakola pɛtɛɛ; tumba liboso mwa mabele ya lima; bakisa eloko ya kokanga lokola gomme CMC |
-| Madusu mike ({{en: pinholing}})                  | Madusu mike to mabulu                                          | Gaze uta na nzoto to émail oyo ebikaki te likolo; émail etumbami ekoki te to ya makasi                                                                           | Kanga na molunge ya nsɔngɛ pene na ndambo ya ngonga; pakola pɛtɛɛ; zinc to rutile moke                  |
-| Mabulu minene (blistering)                       | Mabulu ya bansuka ya makasi                                    | Mingi mingi kotumba koleka ndelo; mabenga ya monene mpenza; banyangwisi epumbwaka likolo ya pene na {{2192 °F; 1200 °C}}                                         | Tumba na nse koleka; pakola pɛtɛɛ. Bansuka ya makasi ekomisaka biloko ya kosalela kozanga bokɛngi       |
+| Komibalola ({{en: crawling}})                    | Émail ebendaka nsima ekoma ba perles, etikaka mabele ya mpamba | Biscuit ya putulu to ya mafuta; couche ya monene, ya mabele mingi oyo epasuki ntango ekaukaka; zinc, zircon to étain                                             | Pɛtola biscuit; pakola pɛtɛɛ; tumba liboso mwa mabele ya lima; bakisa eloko ya kokanga lokola gomme CMC |
+| Madusu mike ({{en: pinholing}})                  | Madusu mike to mabulu                                          | Gaz uta na pâte to émail oyo ebikaki te likolo; émail etumbami ekoki te to ya makasi                                                                             | Kanga na molunge ya nsɔngɛ pene na ndambo ya ngonga; pakola pɛtɛɛ; zinc to rutile moke                  |
+| Mabulu minene (blistering)                       | Mabulu ya bansuka ya makasi                                    | Mingi mingi kotumba koleka ndelo; ba-couches ya monene mpenza; banyangwisi epumbwaka likolo ya pene na {{2192 °F; 1200 °C}}                                      | Tumba na nse koleka; pakola pɛtɛɛ. Bansuka ya makasi ekomisaka biloko ya kosalela kozanga bokɛngi       |
 | Kotambola                                        | Émail etambolaka likolo ya etagɛrɛ                             | Alumine moke mingi; monene mingi, lokola esika bosopi elalisami; ebende mingi                                                                                    | Pakola pɛtɛɛ; bakisa alumine; batela émail mosika likolo ya lokolo                                      |
 | **Kopasuka na molunge/malili** ({{en: dunting}}) | Mipaso na mbɛki uta na kopɔla to kopesa mɔtɔ                   | Kopɔla noki na nzela ya mbongwana ya quartz, {{1063 °F; 573 °C}}, to mbongwana ya cristobalite, pene na {{428 °F; 220 °C}}; bifelo ya kokokana te; bokokani mabe | Tumba malɛmbɛ na nzela ya mibale, likolo mpe na nse; bifelo ya kokokana                                 |
 
@@ -268,7 +268,7 @@ Bandelo ya mobeko ekeseni na mboka. Etanda elakisi oyo esika ofandi, na ba unit�
 
 ::food-limits
 
-Na Amerika, biloko ya céramique ya kokɛma oyo emonani lokola ekoki kosalelama mpo na bilei etalelamaka lokola eloko ya bilei longola soki ememaka étiquette ya kokangisa mpe likebisi ya libela oyo etiami na moule to etumbami na nse na yango, lokola «Not for Food Use. May Poison Food», to ezali na lidusu na nzela ya esika ya bilei. EU etyaka bandelo ya mbódi mpe cadmium mpo na biloko ya céramique na Directive 84/500/EEC, mpe UK ebombaka mituya kaka moko na mobeko na yango moko. Mokano moko ya 2024 ya bikólo ya Benelux etyaka bandelo ya nse mingi koleka mpo na biloko ya céramique. Pays-Bas esalelaki yango banda 29 Mayi 2026: pene na mbala 130 kino 150 mbódi moke mpe pene na mbala 14 kino 18 cadmium moke koleka mituya ya EU. Biloko oyo ekokisaki mibeko ya kala mpe etɛkamaki liboso ya 1 Desɛmbɛ 2026 ekoki kotɛkama kino ba stock ekosilisa. Balaboratware ya komeka eyebisi ete Luxembourg esalelaka bandelo kaka moko banda 29 Mayi 2026, mpe ete Belgique endimaki yango na arrêté royal ya 19 Yuli 2026; totangi makomi yango biso moko te. Australie etyaka bandelo mpo na biloko ekɔti uta libanda; tozwaki ndelo ya Leta te mpo na biloko esalami na Australie to Nouvelle-Zélande.
+Na Amerika, biloko ya céramique ya bokembisi oyo emonani lokola ekoki kosalelama mpo na bilei etalelamaka lokola eloko ya bilei longola soki ememaka étiquette ya kokangisa mpe likebisi ya libela oyo etiami na moule to etumbami na nse na yango, lokola «Not for Food Use. May Poison Food», to ezali na lidusu na nzela ya esika ya bilei. EU etyaka bandelo ya mbódi mpe cadmium mpo na biloko ya céramique na Directive 84/500/EEC, mpe UK ebombaka mituya kaka moko na mobeko na yango moko. Mokano moko ya 2024 ya bikólo ya Benelux etyaka bandelo ya nse mingi koleka mpo na biloko ya céramique. Pays-Bas esalelaki yango banda 29 Mayi 2026: pene na mbala 130 kino 150 mbódi moke mpe pene na mbala 14 kino 18 cadmium moke koleka mituya ya EU. Biloko oyo ekokisaki mibeko ya kala mpe etɛkamaki liboso ya 1 Desɛmbɛ 2026 ekoki kotɛkama kino ba stock ekosilisa. Balaboratware ya komeka eyebisi ete Luxembourg esalelaka bandelo kaka moko banda 29 Mayi 2026, mpe ete Belgique endimaki yango na arrêté royal ya 19 Yuli 2026; totangi makomi yango biso moko te. Australie etyaka bandelo mpo na biloko ekɔti uta libanda; tozwaki ndelo ya Leta te mpo na biloko esalami na Australie to Nouvelle-Zélande.
 
 ### Komeka
 
@@ -283,7 +283,7 @@ FDA elobi ete bakiti ya swab ya ndako ekoki kolakisa mbódi oyo ekoki kobima, ka
 
 Putulu ya émail esangisami na mai ezali **pɔtɔpɔtɔ** ({{en: slurry}}). **Densité relative** ({{en: specific gravity}}, **SG**) na yango ezali kilo na yango ekokanisami na bonene kaka moko ya mai, oyo ezali na SG ya 1,0: soki ezali likolo, putulu ezali mingi na kati ya katini. Glazy ebengi 1,4–1,5 «esika ya kobanda ya malamu mpo na mingi ya ba émail». Mpo na komeka yango, meka kilo ya mpenza 100 mL ya pɔtɔpɔtɔ (Glazy epesi toli ya seringue) mpe kabola na 100: 145 g elingi koloba SG 1,45. Ba hydromètres ezali ya kotyela motema te na kati ya ba émail ekangami gel, mpe mai ekaukaka na mopepe, yango wana tala lisusu liboso ya kopakola émail.
 
-Mikano ekeseni na mokanda. Digitalfire etyaka ba émail ya kozindisa na 1,40–1,50 mpe ba émail ya kopakola na pinceau ya zando na 1,25–1,55, ntango Potclays epesaka 1,71–1,81 mpo na pinceau mpe 1,71 mpo na kopupula. Toli na biso: zindisa na pene na 1,45 na émail ekangami mwa moke gel, landa étiquette mpo na émail ya pinceau, mpe koma oyo esalaka.
+Mikano ekeseni na mokanda. Digitalfire etyaka ba émail ya kozindisa na 1,40–1,50 mpe ba émail ya kopakola na pinceau ya zando na 1,25–1,55, ntango Potclays epesaka 1,71–1,81 mpo na pinceau mpe 1,71 mpo na pulvérisation. Toli na biso: zindisa na pene na 1,45 na émail ekangami mwa moke gel, landa étiquette mpo na émail ya pinceau, mpe koma oyo esalaka.
 
 **Floculant** ({{en: flocculant}}) (mungwa ya Epsom, vinaigre to chlorure ya calcium) ekangaka pɔtɔpɔtɔ mwa moke lokola gel, ekomisaka yango **thixotropique** ({{en: thixotropy}}): etambolaka ntango ebalolami mpe efandaka ntango etɛlɛmi kimya, mpo na «kozipama ya émail ya ndenge moko, kozanga matanga». **Défloculant** ({{en: deflocculant}}) (silicate de sodium to Darvan) esalaka yango pɛtɛɛ. [Ndenge ya kosala émail](/guides/making-a-glaze) elobeli kosangisa mpe kobongisa.
 
@@ -291,24 +291,24 @@ Mikano ekeseni na mokanda. Digitalfire etyaka ba émail ya kozindisa na 1,40–1
 
 Pɛtola putulu mpe mafuta uta na biscuit liboso na éponge oyo epɔli mwa moke koleka kosukola yango, oyo epɔlisaka yango mingi. Kopupula putulu te na mopepe ya pression to kokɔmba yango na kokauka: yango etyaka putulu ya silice na mopepe ([Kosangisa na bokɛngi mpe mopepe ya malamu](/guides/safe-mixing#cleaning)).
 
-- **Kozindisa (dipping)** «epesaka mingi mingi libenga ya bozito ya ndenge moko» (Robin Hopper). Ntango ya kozindisa etyaka bozito: Digitalfire emonisi ete ba émail ya kozindisa ya zando esalami na pene na 1,4 mpo na kozindisa ya segɔnde 5 mpe 1,5 mpo na kozindisa ya segɔnde 1.
-- **Kosopa (pouring)** émail esengeli kozala «pɛtɛɛ mwa moke koleka ntango esalelami mpo na kozindisa»; esika bosopi elalisami, libenga ekómaka mbala mibale mpe ekoki kotambola.
-- **Kopakola na pinceau (brushing)** ba émail ezali na gomme lokola **gomme CMC**, oyo esalisaka émail etambola mpe ekangama, na nsima ezikaka mpe ekendaka. Mingi esɛngaka mabenga mingi, mbala mingi mibale to misato; landa étiquette.
-- **Kopupula (spraying)** esalelaka émail ya pɛtɛɛ mingi koleka, etiami na «mabenga mingi ya pɛtɛɛ, kotongaka bozito malɛmbɛ malɛmbɛ».
+- **Kozindisa (dipping)** «epesaka mingi mingi couche ya bozito ya ndenge moko» (Robin Hopper). Ntango ya kozindisa etyaka bozito: Digitalfire emonisi ete ba émail ya kozindisa ya zando esalami na pene na 1,4 mpo na kozindisa ya segɔnde 5 mpe 1,5 mpo na kozindisa ya segɔnde 1.
+- **Kosopa (pouring)** émail esengeli kozala «pɛtɛɛ mwa moke koleka ntango esalelami mpo na kozindisa»; esika bosopi elalisami, couche ekómaka mbala mibale mpe ekoki kotambola.
+- **Kopakola na pinceau (brushing)** ba émail ezali na gomme lokola **gomme CMC**, oyo esalisaka émail etambola mpe ekangama, na nsima ezikaka mpe ekendaka. Mingi esɛngaka ba-couches mingi, mbala mingi mibale to misato; landa étiquette.
+- **Pulvérisation (spraying)** esalelaka émail ya pɛtɛɛ mingi koleka, etiami na «ba-couches mingi ya pɛtɛɛ, kotongaka bozito malɛmbɛ malɛmbɛ».
 
 > [!WARNING]
-> Pupula kaka na kati ya cabine ya kopupula oyo ebendaka mopepe, kolataka masque respiratoire ekangami malamu. Tala [Kosangisa na bokɛngi mpe mopepe ya malamu](/guides/safe-mixing).
+> Salá pulvérisation kaka na kati ya cabine ya pulvérisation oyo ebendaka mopepe, kolataka masque respiratoire ekangami malamu. Tala [Kosangisa na bokɛngi mpe mopepe ya malamu](/guides/safe-mixing).
 
-Libenga ya monene mingi ekoki komibalola, kobimisa mabulu minene to kotambola. Mibeko ya mbangu ya batɛkisi etambolaka uta na bozito ya carte ya crédit kino oyo ya dime ya Amerika, na kokanisa na biso pene na 1 mm ya émail ya kokauka; biteni ya komeka na mabenga moke ezali kotala ya kotyela motema. **Cire ya kopekisa** ({{en: wax resist}}) na lokolo epekisaka émail, mpo mbɛki ekoka te kokangama na etagɛrɛ, mpe **kiln wash**, libenga ya kokanga mɔtɔ mbala mingi ya kaolin mpe silice, ebatelaka ba etagɛrɛ liboso ya matanga.
+Couche ya monene mingi ekoki komibalola, kobimisa mabulu minene to kotambola. Mibeko ya mbangu ya batɛkisi etambolaka uta na bozito ya carte ya crédit kino oyo ya dime ya Amerika, na kokanisa na biso pene na 1 mm ya émail ya kokauka; biteni ya komeka na ba-couches moke ezali kotala ya kotyela motema. **Cire ya kopekisa** ({{en: wax resist}}) na lokolo epekisaka émail, mpo mbɛki ekoka te kokangama na etagɛrɛ, mpe **kiln wash**, couche ya kokanga mɔtɔ mbala mingi ya kaolin mpe silice, ebatelaka ba etagɛrɛ liboso ya matanga.
 
 ## Oxydation mpe réduction {#atmosphere}
 
-Bagaze na kati ya four, **mopepe na yango ya kati (atmosphere)**, ebongolaka ndenge ba émail ebimaka. **Oxydation** ({{en: oxidation}}) elingi koloba oxygène mingi. «Ba four ya kura ekokani na botumbi ya oxydation», Digitalfire elobi, mpe ba émail ya oxydation ezalaka mingi mingi ya kongɛnga koleka oyo ya réduction, mingi mingi na molunge ya nse. Na oxydation, motako epesaka vert mpe turquoise, mpe ebende kafe, tan mpe motane. Four ya kura oyo ebendami mopepe mabe mpe etondi na biloko oyo ezali kobimisa bagaze ekoki kotambola neutre koleka oyo ekanisami; tuyau ya milinga ekangami mbala moko na four esalisaka.
+Ba-gaz na kati ya four, **mopepe na yango ya kati (atmosphere)**, ebongolaka ndenge ba émail ebimaka. **Oxydation** ({{en: oxidation}}) elingi koloba oxygène mingi. «Ba four ya kura ekokani na botumbi ya oxydation», Digitalfire elobi, mpe ba émail ya oxydation ezalaka mingi mingi ya kongɛnga koleka oyo ya réduction, mingi mingi na molunge ya nse. Na oxydation, motako epesaka vert mpe turquoise, mpe ebende kafe, tan mpe motane. Four ya kura oyo ebendami mopepe mabe mpe etondi na biloko oyo ezali kobimisa ba-gaz ekoki kotambola neutre koleka oyo ekanisami; tuyau ya milinga ekangami mbala moko na four esalisaka.
 
-**Réduction** ({{en: reduction}}) epekisaka oxygène na nko, mingi mingi na four ya gaze, ya nkoni to ya sikisiki. Motako ebalukaka motane, mpe ebende ekomaka monyangwisi makasi koleka mpe epesaka **céladon** (bule-vert kino mpɛmbɛ-vert, uta na pene na ½–2% ya ebende) mpe **tenmoku** (temmoku: kafe-moindo, pene na 5–10% ya ebende). Glazy elobi ba céladons mpe motane ya motako «etyelaka motema na réduction». Mabele ya lima ebongwanaka mpe: na kokokanisa moko ya Digitalfire, nzoto ya grès etumbamaki mpɛmbɛ ya putulu (gray) na réduction mpe ya mwindo (yellowish) na oxydation. Carbure ya silicium na émail ekoki kosala bisika mike ya réduction ata na four ya kura. Mpo na réduction uta na cône 010 kino cône 3, Orton epesi toli ya ba cônes na yango ezangi ebende.
+**Réduction** ({{en: reduction}}) epekisaka oxygène na nko, mingi mingi na four ya gaz, ya nkoni to ya sikisiki. Motako ebalukaka motane, mpe ebende ekomaka monyangwisi makasi koleka mpe epesaka **céladon** (bule-vert kino mpɛmbɛ-vert, uta na pene na ½–2% ya ebende) mpe **tenmoku** (temmoku: kafe-moindo, pene na 5–10% ya ebende). Glazy elobi ba céladons mpe motane ya motako «etyelaka motema na réduction». Mabele ya lima ebongwanaka mpe: na kokokanisa moko ya Digitalfire, pâte ya grès etumbamaki mpɛmbɛ ya putulu (gray) na réduction mpe ya mwa mosaka (yellowish) na oxydation. Carbure ya silicium na émail ekoki kosala bisika mike ya réduction ata na four ya kura. Mpo na réduction uta na cône 010 kino cône 3, Orton epesi toli ya ba cônes na yango ezangi ebende.
 
 > [!NOTE]
-> Zela ete recette oyo ekomami mpo na four ya réduction ya gaze ebima ekeseni na four ya kura: céladon to motane ya motako oyo etyelaka motema na réduction ekomonana ndenge moko te na oxydation. Tala mopepe nini recette esalamaki mpo na yango, mpe koma oyo ya yo, elongo na cône, na banɔti ya recette na kati ya Glazecalc.
+> Zela ete recette oyo ekomami mpo na four ya réduction ya gaz ebima ekeseni na four ya kura: céladon to motane ya motako oyo etyelaka motema na réduction ekomonana ndenge moko te na oxydation. Tala mopepe nini recette esalamaki mpo na yango, mpe koma oyo ya yo, elongo na cône, na banɔti ya recette na kati ya Glazecalc.
 
 Four nyonso, ya kura mpe na kati, ebimisaka milinga, yango wana bima milinga na yango. [Kosangisa na bokɛngi mpe mopepe ya malamu](/guides/safe-mixing) elimboli ndenge nini.
 
@@ -348,7 +348,7 @@ Crawling (komibalola)
 : Émail ebendaka nsima ekoma ba perles na botumbi, etikaka mabele ya mpamba.
 
 Crazing (bamikɔlɔ)
-: Mipaso ya mike mike na émail oyo ekangamaka mingi koleka nzoto na yango; crackle ntango elingami.
+: Mipaso ya mike mike na émail oyo ekangamaka mingi koleka pâte na yango; crackle ntango elingami.
 
 Devitrification (dévitrification)
 : Ba cristaux oyo ekolaka uta na talatala noki na kopɔla, esika elingami te.
@@ -357,7 +357,7 @@ Dunting (kopasuka na molunge/malili)
 : Mipaso na mbɛki uta na mpasi ya kopɔla to kopesa mɔtɔ, mbala mingi na mbongwana ya quartz, {{1063 °F; 573 °C}}.
 
 Earthenware (faïence)
-: Nzoto ya molunge ya nse (pene na cône 06–02), na madusu mike na ba cônes ya nse mpe ekangami makasi koleka ntango etumbami mɔtɔ koleka.
+: Pâte ya molunge ya nse (pene na cône 06–02), na madusu mike na ba cônes ya nse mpe ekangami makasi koleka ntango etumbami mɔtɔ koleka.
 
 Feldspar (feldspath)
 : Minéral epesaka monyangwisi ya alcali na alumine mpe silice: potasse, soude to syénite néphélinique.
@@ -378,13 +378,13 @@ Glass former (mosali ya talatala)
 : Oxyde oyo etongaka talatala, mingi mingi silice.
 
 Glaze (émail)
-: Libenga ya talatala oyo enyangwaka na botumbi mpo na kokanga mpe kokɛma mbɛki.
+: Couche ya talatala oyo enyangwaka na botumbi mpo na kokanga mpe kokembisa mbɛki.
 
 Glaze firing (botumbi ya émail; UK: glost firing)
 : Botumbi oyo enyangwisaka émail.
 
 Glaze fit (bokokani ya émail)
-: Ndenge nini dilatation ya émail mpe ya nzoto ekokani malamu; bokokani ya malamu etikaka émail efinami mwa moke.
+: Ndenge nini dilatation ya émail mpe ya pâte ekokani malamu; bokokani ya malamu etikaka émail efinami mwa moke.
 
 Gloss, satin and matte (kongɛnga, satin mpe mat)
 : Ya komilakisa mpe pɛtɛɛ; kongɛnga ya nse; ya kozanga kongɛnga.
@@ -399,7 +399,7 @@ Kaolin (UK: china clay)
 : Mabele ya lima ya mpɛmbɛ ya pɛtɛɛ epesaka alumine mpe silice; esalisaka kobatela émail efanda na nse te. Na Australie, Eckalite ezali marque moko.
 
 Kiln wash
-: Libenga ya kokanga mɔtɔ oyo ebatelaka ba etagɛrɛ ya four liboso ya matanga.
+: Couche ya kokanga mɔtɔ oyo ebatelaka ba etagɛrɛ ya four liboso ya matanga.
 
 Leaching (kobimisa ngɛngɛ)
 : Bibende oyo enyangwaka uta na émail etumbami na kati ya bilei to masanga.
@@ -423,16 +423,16 @@ Opacifier (opacifiant)
 : Eloko, lokola zircon, oxyde d’étain to dioxyde ya titane, oyo ekomisaka émail opaque.
 
 Oxidation and reduction (oxydation mpe réduction)
-: Kotumba na oxygène mingi (ba four ya kura), to na oxygène epekisami (mingi mingi gaze to nkoni).
+: Kotumba na oxygène mingi (ba four ya kura), to na oxygène epekisami (mingi mingi gaz to nkoni).
 
 Oxide (oxyde)
 : Esangani ya eloko moko na oxygène; analyse ya oxyde etángaka yango na pourcentage ya kilo.
 
 Pinholing and blistering (madusu mike mpe mabulu minene)
-: Madusu mike, to mabulu ya bansuka ya makasi, esika gaze ebimaki na kati ya oyo enyangwi.
+: Madusu mike, to mabulu ya bansuka ya makasi, esika gaz ebimaki na kati ya oyo enyangwi.
 
 Porcelain (porcelaine)
-: Nzoto ya mpɛmbɛ, etondi na kaolin, ya molunge ya likolo, mbala mingi elekisaka mwinda.
+: Pâte ya mpɛmbɛ, etondi na kaolin, ya molunge ya likolo, mbala mingi elekisaka mwinda.
 
 R₂O and RO
 : Banyangwisi ya alcali (Na₂O, K₂O, Li₂O) mpe banyangwisi alcalino-terreux (CaO, MgO, BaO, SrO, na ZnO).
@@ -447,7 +447,7 @@ Silica to alumina ratio (rapport silice sur alumine)
 : Silice ekabolami na alumine na formule unitaire: likolo ekendaka epai ya kongɛnga, nse epai ya mat.
 
 Slip and engobe (barbotine mpe engobe)
-: Mabele ya lima na kati ya mai; engobe ezali libenga lokola barbotine na biloko mingi oyo ezali mabele ya lima te.
+: Mabele ya lima na kati ya mai; engobe ezali couche lokola barbotine na biloko mingi oyo ezali mabele ya lima te.
 
 Specific gravity (densité relative, SG)
 : Kilo ya pɔtɔpɔtɔ ekokanisami na bonene kaka moko ya mai.
@@ -456,19 +456,19 @@ Stabilizer (mokangisi)
 : Oxyde, mingi mingi alumine, oyo ekómisaka oyo enyangwi makasi mpe ebakisaka bowumeli.
 
 Stoneware (grès)
-: Nzoto ya molunge ya kati tii ya likolo (pene na cône 5–10) oyo ekomaka vitrifiée to pene na yango.
+: Pâte ya molunge ya kati tii ya likolo (pene na cône 5–10) oyo ekomaka vitrifiée to pene na yango.
 
 Thixotropy (thixotropie)
 : Kotambola ntango ebalolami, kokangama ekoma gel ya pɛtɛɛ ntango etɛlɛmi kimya.
 
-Underglaze (engobe ya nse)
-: Bokɛmi ya barbotine ya langi to oxyde, mingi mingi na nse ya émail ya polele.
+Underglaze (sous-émail)
+: Bokembisi ya barbotine ya langi to oxyde, mingi mingi na nse ya émail ya polele.
 
 Unity molecular formula (formule moléculaire unitaire, UMF, formule ya Seger)
 : Ba oxyde ya émail lokola mitango ya ba molécules, emekami mpo banyangwisi ebakisama tii 1.
 
 Vitrification
-: Nzoto oyo ekomaka lokola talatala mpe ezangi madusu na botumbi.
+: Pâte oyo ekomaka lokola talatala mpe ezangi madusu na botumbi.
 
 Wax resist (cire ya kopekisa)
 : Cire epakolami esika émail esengeli kokende te, mingi mingi lokolo.

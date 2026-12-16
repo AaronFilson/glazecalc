@@ -225,9 +225,9 @@
     "clays": "Dhoobooyin ganacsi iyo slip-yo ka yimid shirkadaha adduunka: yaraanta, nuugista biyaha, xadka gubidda, balaadhinta kulaylka iyo xogta TDS.",
     "clayInfo": "{name}: yaraanta TDS, nuugista biyaha, xadka gubidda iyo qoraallada dhoobada ee maktabadda dhoobada caadiga ah ee Glazecalc.",
     "shrinkage": "Xisaabiye bilaash ah oo yaraanta dhoobada: u beddel cabbirka qoyan kan la gubay, cabbirka samaynta iyo furka weelka si fudud.",
-    "vitrification": "Hubi vitrification-ka dhoobada iyo koobabka qoyaya: xisaabi nuugista karkarinta, yaraanta SHAB, porosity ASTM C373, bulk density iyo casting slip SG.",
-    "materialsCompare": "Isbarbardhig walxaha ceeriin iyo dhoobooyinka: yaraanta xaashida, nuugista, plasticity, cabbirka qaybaha, cufnaanta, oksaydhyada iyo LOI.",
-    "clayAndGlazeFit": "Hage fudud oo ku saabsan yaraanta dhoobada, vitrification, koobabka qoyaya, tijaabooyinka crazing (BWIW iyo IWCT) iyo gubidda dhoobo madow.",
+    "vitrification": "Hubi vitrification-ka dhoobada iyo koobabka biyaha soo dusiya: xisaabi nuugista karkarinta, yaraanta SHAB, porosity ASTM C373, bulk density iyo casting slip SG.",
+    "materialsCompare": "Isbarbardhig walxaha ceeriin iyo dhoobooyinka: yaraanta xaashida, nuugista, plasticity, cabbirka qurubyada, cufnaanta, oksaydhyada iyo LOI.",
+    "clayAndGlazeFit": "Hage fudud oo ku saabsan yaraanta dhoobada, vitrification, koobabka biyaha soo dusiya, tijaabooyinka crazing (BWIW iyo IWCT) iyo gubidda dhoobo madow.",
     "imageAlt": "Astaanta Glazecalc iyo cinwaankeeda, kimistariga glaze oo bilaash ah oo loogu talagalay dhoobo-sameeyayaasha, ag sawir xirmooyin cone ah oo la gubay."
   },
   "notices": {

@@ -1,6 +1,6 @@
 ---
 title: Masat argjilore, qelqëzimi dhe përshtatshmëria e glazurës
-lead: Si tkurrja e argjilës, thithja e ujit, inversi i kuarcit dhe kimia e argjilave të errëta përcaktojnë nëse një filxhan kullon, nëse një kapak përshtatet apo nëse një glazurë kriset ose copëzohet.
+lead: Si tkurrja e argjilës, thithja e ujit, inversi i kuarcit dhe kimia e argjilave të errëta përcaktojnë nëse një filxhan kullon, nëse një kapak përshtatet apo nëse një glazurë kriset ose shkëputet në luspa.
 ---
 
 ## Pse argjila dhe glazura janë një sistem i vetëm {#one-system}
@@ -60,8 +60,8 @@ Mund të kryeni si testin e shpejtë me zierje me 2 peshime ashtu edhe llogaritj
 **Përshtatshmëria e glazurës** përshkruan sforcimin mekanik ndërmjet shtresës së ftohur të glazurës dhe masës argjilore:
 
 - **Rrjeta e krisjeve / crazing (glazura në tërheqje):** Glazura u tkurr _më shumë_ se argjila gjatë ftohjes dhe e tërhoqi veten në një rrjet krisjesh. Krisjet e menjëhershme ndodhin në furrë; **krisjet e vonuara** mund të shfaqen javë ose muaj më vonë — sidomos në masa poroze që zgjerohen ngadalë ndërsa thithin lagështi nga ajri ose larja e enëve.
-- **Copëzimi / shivering (glazura në shtypje):** Argjila u tkurr _më shumë_ se glazura gjatë ftohjes, duke e detyruar glazurën të ngrihet dhe të shkëputet nga buzët e mprehta, dorezat dhe skajet. Copëzimi është rrezik serioz për sigurinë ushqimore sepse copëza qelqi të mprehta mund të bien në ushqim.
-- **Shtypja (përshtatshmëri e shëndetshme):** Një shtypje e lehtë mbi glazurën e forcon enën dhe parandalon krisjet pa kaluar në copëzim.
+- **Shkëputja në luspa / shivering (glazura në shtypje):** Argjila u tkurr _më shumë_ se glazura gjatë ftohjes, duke e detyruar glazurën të ngrihet dhe të shkëputet nga buzët e mprehta, dorezat dhe skajet. Shkëputja në luspa është rrezik serioz për sigurinë ushqimore sepse copëza qelqi të mprehta mund të bien në ushqim.
+- **Shtypja (përshtatshmëri e shëndetshme):** Një shtypje e lehtë mbi glazurën e forcon enën dhe parandalon krisjet pa kaluar në shkëputje në luspa.
 
 ### Pse nuk mund thjesht ta zbrisni COE e glazurës nga WAK e argjilës
 
@@ -75,7 +75,7 @@ Fletët teknike të argjilave në Evropë dhe pjesë të Azisë shpesh publikojn
 
 1. **Testi i goditjes termike ujë i valuar në ujë me akull (BWIW):** Zhyteni një copë prove të glazuruar në ujë që zien për 5–10 minuta, pastaj hidheni menjëherë në ujë me akull. Përsëriteni për disa cikle dhe fërkoni bojë shkrimi ose çaj të fortë mbi sipërfaqe për të nxjerrë në pah krisjet e holla.
 2. **Testi ujë me akull në ujë të valuar (IWCT) / autoklavë:** Ndërroni cikle të ftohta dhe të nxehta (ose presion avulli) për të zbuluar më herët krisjet e vonuara.
-3. **Krahasimi empirik në argjilën tuaj:** Pasi të keni testuar 3–4 glazura në një masë argjilore të caktuar në konin tuaj, Glazecalc krahason zgjerimin e llogaritur të çdo glazure të re me rezultatet tuaja **të suksesshme**, **me rrjetë krisjesh** dhe **të copëzuara** në të njëjtën argjilë — ndërsa shënon qartë glazurat mat, me shumë bor dhe me litium ku COE e llogaritur është më pak parashikuese.
+3. **Krahasimi empirik në argjilën tuaj:** Pasi të keni testuar 3–4 glazura në një masë argjilore të caktuar në konin tuaj, Glazecalc krahason zgjerimin e llogaritur të çdo glazure të re me rezultatet tuaja **të suksesshme**, **me rrjetë krisjesh** dhe **me shkëputje në luspa** në të njëjtën argjilë — ndërsa shënon qartë glazurat mat, me shumë bor dhe me litium ku COE e llogaritur është më pak parashikuese.
 
 ## Argjilat e errëta me hekur dhe mangan {#dark-clays}
 

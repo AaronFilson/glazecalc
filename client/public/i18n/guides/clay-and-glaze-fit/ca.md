@@ -19,11 +19,11 @@ L’argila es contrau dues vegades: primer quan l’aigua marxa d’entre les pa
 
 Fixeu-vos en el parany habitual: sumar un 12 % a un objectiu de 10 cm dona 11,2 cm, que després d’una contracció del 12 % cou fins a **9,86 cm**—massa petit. Dividir per `1 - 0,12 = 0,88` dona **11,36 cm**, que cou fins a l’objectiu real de **10,00 cm**.
 
-Per a **pots amb tapa i teteres**, mesureu el diàmetre interior de la galeria i afegiu-hi una petita folgança cuita (habitualment 2–3 mm) perquè l’esmalt no enganxi la tapa ni la faci travar. Feu servir la [Calculadora de contracció d’argila i mida de tapes](/shrinkage) per calcular dimensions de torneig en humit, o mesureu la vostra pròpia argila amb una barra de prova de 100 mm a la [Calculadora de vitrificació i absorció](/vitrification).
+Per a **pots amb tapa i teteres**, mesureu el diàmetre interior de la galeria i afegiu-hi una petita folgança cuita (habitualment 2–3 mm) perquè l’esmalt no enganxi la tapa ni la faci travar. Feu servir la [Calculadora de contracció d’argila i mida de tapes](/shrinkage) per calcular dimensions de tornejat en humit, o mesureu la vostra pròpia argila amb una barra de prova de 100 mm a la [Calculadora de vitrificació i absorció](/vitrification).
 
 ### Mesurar la vostra pròpia barra de contracció (SHAB)
 
-La xifra de contracció total d’un fabricant assumeix un contingut d’aigua, un mètode de conformat i un con concrets. El torneig estira les partícules d’argila en la direcció del torn; les peces extrudides o colades es poden contraure de manera diferent en alçada respecte a l’amplada. Per mesurar la contracció real del vostre taller:
+La xifra de contracció total d’un fabricant assumeix un contingut d’aigua, un mètode de conformat i un con concrets. El tornejat estira les partícules d’argila en la direcció del torn; les peces extrudides o colades es poden contraure de manera diferent en alçada respecte a l’amplada. Per mesurar la contracció real del vostre taller:
 
 1. Estireu una barra uniforme i marqueu-hi dues osques nítides separades exactament **100 mm** mentre és en duresa de cuir o plàstica.
 2. Mesureu entre les marques un cop completament seca (`drying shrinkage = (wet - dry) / wet * 100`).

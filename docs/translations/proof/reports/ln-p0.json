@@ -1,7 +1,7 @@
 {
   "language": "ln",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-03",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:account:settings.lead.off.label#4",
@@ -156,6 +156,28 @@
       "translated": "{provider} elongolamaki na compte Glazecalc {account}, mpe ekoki lisusu kosalelama te mpo na kokɔta na yango.\n\nSoki ezalaki yo, eloko mosusu ya kosala ezali te. Soki te, moto mosusu akoki kozala kokɔta na compte na yo: zongisa mot de passe na yo ya sika mbala mɔkɔ na {forgot}\n\n-- \nGlazecalc, {app}\n",
       "proposedFix": "{provider} elongolamaki na compte Glazecalc {account}, mpe ekoki lisusu kosalelama te mpo na kokɔta na yango.\n\nSoki ezalaki yo, eloko mosusu ya kosala ezali te. Soki te, moto mosusu akoki kozala na kati ya compte na yo: zongisa mot de passe na yo ya sika mbala mɔkɔ na {forgot}\n\n-- \nGlazecalc, {app}\n",
       "rationale": "\"akoki kozala kokɔta\" reads as \"may be signing in\" rather than stative \"may be signed in\"; security instruction to reset password immediately remains intact."
+    },
+    {
+      "id": "i18n-json:records:the-standard-kaolin-of-carl-ja-4uwzzt#379",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "The standard ''Kaolin'' of Carl Jäger, a large German pottery supplier in the Westerwald. Carl Jäger describes it as very white-firing, for glazes and bodies, raising scratch hardness, chemical resistance and glaze viscosity. Glazy entries show it is also sold in Belgium (Argilières Hins), and Silica Nordic in Denmark sells a kaolin with the same figures.",
+      "backTranslation": "Standard [French/English loanword: standard] “Kaolin” of Carl Jäger, major German [French: Allemagne] pottery-work seller/supplier in Westerwald. Carl Jäger describes/explains it as firing/burning very white, for glazes/enamels [French: émaux] and clay pastes/bodies [French: pâtes], increasing strength to resist scratches [French: rayures], chemical resistance [in French: résistance chimique] and glaze/enamel viscosity [French: viscosité ya émail]. Glazy writings/records show that it is also sold in Belgium [French: Belgique] (Argilières Hins), and Silica Nordic in Denmark [French: Danemark] sells kaolin with the same values/numbers/prices (lit. \"together with one numbers/values/prices\" [mituya mɔkɔ]).",
+      "translated": "“Kaolin” ya standard ya Carl Jäger, motɛki monene ya mosala ya mbɛki ya Allemagne na Westerwald. Carl Jäger elimbolaka yango lokola etumbamaka mpɛmbɛ mpenza, mpo na ba-émaux mpe ba-pâtes ya mabele ya lima, ematisaka makasi ya kotɛlɛmɛla ba-rayures, résistance chimique mpe viscosité ya émail. Makomi ya Glazy elakisaka ete etɛkamaka mpe na Belgique (Argilières Hins), mpe Silica Nordic na Danemark etɛkaka kaolin elongo na mituya mɔkɔ.",
+      "proposedFix": "“Kaolin” ya standard ya Carl Jäger, motɛki monene ya biloko ya mosala ya mbɛki ya Allemagne na Westerwald. Carl Jäger elimbolaka yango lokola etumbamaka mpɛmbɛ mpenza, mpo na ba-émaux mpe ba-pâtes ya mabele ya lima, ematisaka makasi ya kotɛlɛmɛla ba-rayures, résistance chimique mpe viscosité ya émail. Makomi ya Glazy elakisaka ete etɛkamaka mpe na Belgique (Argilières Hins), mpe Silica Nordic na Danemark etɛkaka kaolin oyo ezali na mituya ya ndenge mɔkɔ.",
+      "rationale": "'elongo na mituya mɔkɔ' literally means 'together with one/certain figures' rather than 'with the same figures' ('oyo ezali na mituya ya ndenge mɔkɔ'). Also 'motɛki monene ya mosala ya mbɛki' reads as 'seller of pottery work' rather than a pottery materials supplier ('motɛki monene ya biloko ya mosala ya mbɛki')."
+    },
+    {
+      "id": "i18n-json:records:raw-virginia-kyanite-concentrate-92-98-1btk0qv#441",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "Raw Virginia kyanite concentrate (92–98% Al2O3·SiO2 with 2–8% quartz). Its bladed crystals interlock to boost green strength and irreversibly expand on converting to mullite around 1200–1450 °C, offsetting body shrinkage and improving thermal-shock resistance in sculpture, raku, flameware and kiln-wash recipes.",
+      "backTranslation": "Raw/uncooked [pl. mibeso, variant of mibesu] Virginia kyanite concentrate [French: Concentré] (92–98% Al2O3·SiO2 with 2–8% quartz). Its knife-like/blade-like crystals [French: cristaux] interlock/bind together to strengthen raw/green strength (lit. \"strength of raw [pl. mibeso]\") and swell/expand permanently when becoming mullite around 1200–1450 °C, reducing clay shrinkage [French: retrait] and improving strength to resist thermal shock [French: choc thermique] in sculpture (lit. \"artworks/carvings of statues\"), raku, fire-pots/flameware (lit. \"cooking pots of fire\") and shelf/tray coating recipes [French: ba-recettes ya enduit ya plateau] (kiln wash [in English]).",
+      "translated": "Concentré ya kyanite ya mibeso ya Virginia (92–98% Al2O3·SiO2 elongo na 2–8% quartz). Ba-cristaux na yango lokola mbeli ekangamaka mpo na kolendisa makasi ya mibeso mpe evimbaka libela ntango ekómaka mullite pene na 1200–1450 °C, kokitisaka retrait ya mabele ya lima mpe kobongisaka makasi ya kotɛlɛmɛla choc thermique na mayemi ya bikeko, raku, banzungu ya mɔtɔ mpe ba-recettes ya enduit ya plateau (kiln wash).",
+      "proposedFix": "Concentré ya kyanite ya mibeso ya Virginia (92–98% Al2O3·SiO2 elongo na 2–8% quartz). Ba-cristaux na yango lokola mbeli ekangamaka mpo na kolendisa makasi ya mabele ya mibeso mpe evimbaka libela ntango ekómaka mullite pene na 1200–1450 °C, na kokitisa retrait ya mabele ya lima mpe kobongisa makasi ya kotɛlɛmɛla choc thermique na mayemi ya bikeko, raku, banzungu ya mɔtɔ mpe ba-recettes ya enduit ya plateau (kiln wash).",
+      "rationale": "'kokitisaka' and 'kobongisaka' are ungrammatical Lingala hybrids combining the infinitive prefix 'ko-' with the finite habitual suffix '-aka'; use 'na kokitisa ... mpe kobongisa'. Also clarify bare 'makasi ya mibeso' ('strength of raw') as 'makasi ya mabele ya mibeso' for 'green strength'."
     }
   ]
 }

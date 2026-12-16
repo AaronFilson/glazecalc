@@ -32,7 +32,7 @@ Tsarin glaze yana lissafa kaya, kamar feldspar, whiting da kaolin. A cikin kiln,
 
 ### Shafi da busarwa
 
-**Slip** (yumɓu mai ruwa) yumɓu ne da ke yawo a cikin ruwa, don zubawa (casting), haɗawa ko ado. **Engobe** shafi ne mai kama da slip, sau da yawa mai launi, da ƙarin kayan da ba yumɓu ba. **Underglaze** slip ne mai launi ko adon oxide, yawanci an rufe shi da glaze mai haske.
+**Slip** (yumɓu mai ruwa) yumɓu ne da ke yawo a cikin ruwa, don zubawa (casting), haɗawa ko ado. **Engobe** shafi ne mai kama da slip, sau da yawa mai launi, da ƙarin kayan da ba yumɓu ba. **Underglaze** slip ne mai launi ko adon oxide, yawanci an rufe shi da glaze marar launi mai nuna ciki (clear glaze).
 
 Kayan da ba a gasa ba **greenware** ne (majiyoyi ba su yarda ba ko kalmar ta ƙunshi duk kayan da ba a gasa ba ko busassu kawai). Yayin da yake bushewa yana zama **leather-hard**, mai tauri amma ɗan jiƙaƙƙe, matakin gyarawa da saka hannu; sannan **bone dry**, babu ruwa mai 'yanci da ya rage, mai rauni sosai kuma a shirye don gasa.
 
@@ -204,18 +204,18 @@ Label: Masu launi na yau da kullum
 
 Yawan cobalt da chrome ana jayayya a kai da gaske. Glazy ta ce cobalt 0.1% ya isa don shuɗi; Glendale Community College tana ba da ½–2% ko ½–3% dangane da yanayin kiln; Birdie Boone, a cikin Pottery Making Illustrated, ta ce 3% ko ƙasa. Don chrome, Boone ta ce ƙasa da 0.5% kuma Glendale 2–3%. Hanya mai aminci ita ce farawa da kaɗan da yin **line blend**: jerin test tile da ke ƙara sinadari ɗaya daga kaɗan zuwa mai yawa.
 
-Glaze na tushe yana canza launi. Tushe mai sheƙi, mai haske yana ba da launi mafi haske; tushen satin da marar sheƙi, yawanci masu yawan alumina, suna dusashe shi. Magnesium yana tura cobalt zuwa shunayya, zinc yana juya chrome ya zama ruwan ƙasa, kuma chrome tare da tin yana ba da ruwan hoda.
+Glaze na tushe yana canza launi. Tushe mai sheƙi, mai nuna ciki (transparent) yana ba da launi mafi haske; tushen satin da marar sheƙi, yawanci masu yawan alumina, suna dusashe shi. Magnesium yana tura cobalt zuwa shunayya, zinc yana juya chrome ya zama ruwan ƙasa, kuma chrome tare da tin yana ba da ruwan hoda.
 
 ### Opacifier
 
-**Opacifier** yana sa glaze **ya hana haske ratsawa**, yana ɓoye yumɓu; glaze **mai haske** (clear) yana barin sa ya bayyana.
+**Opacifier** yana sa glaze **ya hana haske ratsawa**, yana ɓoye yumɓu; glaze **mai nuna ciki** (transparent) yana barin sa ya bayyana.
 
 Table: Opacifier
 
 | Opacifier                           | Yawa na yau da kullum           | Bayanai                                                                                                                                                                          |
 | ----------------------------------- | ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Zircon (Zircopax, Superpax, Ultrox) | 10–15% don hana haske gaba ɗaya | Zaɓi mai rahusa; alamomin zirconium silicate ne da aka niƙa zuwa girma daban-daban, kuma nau'ikan masu laushi sun fi ƙarfi                                                       |
-| Tin oxide                           | Kusan 5–7% (ƙiyasinmu)          | Mai tsada; ya fi rauni a babban zafi, kuma Digitalfire ta ba da rahoton cewa 4% bai hana haske ba a cikin glaze mai haske na cone 10 na reduction                                |
+| Tin oxide                           | Kusan 5–7% (ƙiyasinmu)          | Mai tsada; ya fi rauni a babban zafi, kuma Digitalfire ta ba da rahoton cewa 4% bai hana haske ba a cikin glaze marar launi mai nuna ciki (clear) na cone 10 na reduction        |
 | Titanium dioxide                    | Kusan 5% (ƙiyasinmu)            | Hana haske mai laushi kamar siliki, mai barin ɗan haske; kusan 5% na iya bambanta saman, kuma fiye da haka sosai sau da yawa yana ba da saman marar sheƙi mai ƙwayoyi (crystals) |
 
 ## Dacewar glaze da lahani {#fit-and-defects}
@@ -260,7 +260,7 @@ Label: Lahanin glaze na yau da kullum
 
 Dokokin US, EU, UK da Australia suna iyakance darma da cadmium da guntun da aka gasa ke fitarwa, ba abin da glaze ke ɗauke da shi ba. "Babu darma" yana cire haɗari ɗaya; ba ma'aunin lafiyar abinci ba ne. Wasu oxide ma suna zubar: Glazy tana gargaɗin cewa glaze masu barium mai yawa "na iya zubar ƙarfe kuma gabaɗaya ba lafiya ga abinci ba ne", Digitalfire ta ce copper "na iya sa glaze ya zubar ƙarfe; ku gwada shi", kuma Glazy ba ta ƙara ba da shawarar glaze na darma don kayan amfani.
 
-**Liner glaze** glaze ne mai ƙarfi, yawanci mai haske ko fari, don saman da ke taɓa abinci. A ra'ayinmu, wanda babu mai launi, barium, darma ko lithium, da ke narkewa gaba ɗaya, ba ya samun crazing kuma yana ɗorewa da kyau, shi ne zaɓi mai ƙarancin haɗari. Ƙarancin haɗari ba tabbaci ba ne.
+**Liner glaze** glaze ne mai ƙarfi, yawanci marar launi mai nuna ciki (clear) ko fari, don saman da ke taɓa abinci. A ra'ayinmu, wanda babu mai launi, barium, darma ko lithium, da ke narkewa gaba ɗaya, ba ya samun crazing kuma yana ɗorewa da kyau, shi ne zaɓi mai ƙarancin haɗari. Ƙarancin haɗari ba tabbaci ba ne.
 
 **Formula na iyaka** (Digitalfire ta fi son **formula da ake nema**) suna ba da zangon UMF na yau da kullum ga glaze masu ƙarfi a wani cone: abin da Digitalfire ke nema na cone 6 yana sanya alumina a 0.285–0.64 da silica a 2.4–4.7. Suna jagorantar ku zuwa kimiyya mai kyau amma ba sa tabbatar da komai; Digitalfire tana guje wa kalmar "iyaka" saboda tana nuna cewa glaze da ke cikin zangon "suna da aminci ta wata hanya". Kayan aikin Glazecalc na canza tsari suna faɗi lokacin da sabon ya wuce iyakar da aka ba da shawara, kamar boron mai yawa a cone 6, da abin da glaze mai yiwuwa zai yi.
 
@@ -411,7 +411,7 @@ Line blend
 : Gwaje-gwaje da ke ƙara sinadari ɗaya tsakanin yawa biyu. Triaxial blend yana bambanta uku a kan grid.
 
 Liner glaze
-: Glaze mai ƙarfi, yawanci mai haske ko fari, don saman da ke taɓa abinci.
+: Glaze mai ƙarfi, yawanci marar launi mai nuna ciki (clear) ko fari, don saman da ke taɓa abinci.
 
 LOI (raguwar nauyi a wuta)
 : Nauyin da ke ɓacewa yayin gasa a matsayin ruwa, carbon dioxide, abubuwa masu rai ko sulfur.
@@ -462,7 +462,7 @@ Thixotropy
 : Gudana idan an juya, daskarewa zuwa jelly mai laushi idan yana tsaye.
 
 Underglaze
-: Slip mai launi ko adon oxide, yawanci ƙarƙashin glaze mai haske.
+: Slip mai launi ko adon oxide, yawanci ƙarƙashin glaze marar launi mai nuna ciki (clear).
 
 Unity molecular formula (UMF, tsarin Seger)
 : Oxide na glaze a matsayin ƙirgar molecule, an daidaita don flux su kai 1.

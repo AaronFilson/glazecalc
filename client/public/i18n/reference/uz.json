@@ -110,7 +110,7 @@
     "bandMidTitle": "Oʻrta haroratli pishirish (konuslar {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
     "bandMidSummary": "Elektr xumdonlar uchun toshsimon keramika va chinni. {cone} konusi uchun Hesselberth & Roy chegaralari: {limits}. <epk>EPK kaolin</epk> ni <making>sirni qanday tayyorlash kerak</making> bilan birlashtiring.",
     "bandHighTitle": "Yuqori haroratli pishirish (konuslar {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
-    "bandHighSummary": "Tiklanish muhitidagi toshsimon keramika va chinni. {cone} konusi uchun Hesselberth & Roy chegaralari: {limits}. <oribe>Oribe</oribe>, <shino>Shino</shino> va <silica>kremnezem</silica> ni oʻrganing.",
+    "bandHighSummary": "Qaytarilish muhitidagi toshsimon keramika va chinni. {cone} konusi uchun Hesselberth & Roy chegaralari: {limits}. <oribe>Oribe</oribe>, <shino>Shino</shino> va <silica>kremniy dioksidi</silica> ni oʻrganing.",
     "bandAction": "{cone} konusi retseptini ochish",
     "bandRecipeTitle": "{cone} konusi siri",
     "exploreMore": "<materials>Barcha standart materiallar</materials>, <famous>mashhur sirlar</famous> va <basics>sirlash asoslari</basics> ni oʻrganing.",

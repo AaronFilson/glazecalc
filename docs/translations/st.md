@@ -253,7 +253,7 @@ Formulas (`SiO₂`, `Al₂O₃`, `B₂O₃`, `PbO`, `R₂O`, `RO`), cone numbers
 | --------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
 | shrinkage; water absorption             | ho honyela; ho monya metsi                                         | As the clay file and the clay guide. Summary line: "ho honyela 12%", "ho monya metsi 1%".  |
 | fired at cone                           | e tjhesitswe ho cone                                               | Data-sheet heading, as recipeFit's "Ho cone".                                              |
-| water of plasticity                     | metsi a bonolo (plasticity)                                        | As the clay file's materialSheet.                                                          |
+| water of plasticity                     | metsi a ho bopeha (plasticity)                                     | As the clay file's materialSheet.                                                          |
 | particle size                           | boholo ba dikarolwana                                              | _dikarolwana_ (particles) as the clay guide. **Native check**.                             |
 | finer than 1 µm                         | e nyenyane ho feta 1 µm                                            | Data-sheet heading.                                                                        |
 | dry strength                            | matla a ommeng                                                     | As the records. **Native check**.                                                          |
@@ -265,10 +265,10 @@ Formulas (`SiO₂`, `Al₂O₃`, `B₂O₃`, `PbO`, `R₂O`, `RO`), cone numbers
 | paper clay                              | paper clay                                                         | English kept.                                                                              |
 | throwing                                | ho bopa ka lebili                                                  | As the clay guide.                                                                         |
 | handbuilding                            | ho bopa ka matsoho                                                 | **Native check**.                                                                          |
-| slip casting                            | ho tshela slip ka moolodi                                          | As the clay guide's _tshetsweng ka moolodi_. **Native check**.                             |
-| pressing                                | ho hatella ka moolodi                                              | Forming method. **Native check**.                                                          |
+| slip casting                            | ho tshela slip foromong                                            | As the clay guide's _tshetsweng foromong_. **Native check**.                               |
+| pressing                                | ho hatella ka foromo                                               | Forming method. **Native check**.                                                          |
 | jiggering, jollying                     | jiggering, jollying                                                | English kept.                                                                              |
-| extruding                               | ho ntsha ka motjhini                                               | As the clay guide's _ntshitsweng ka motjhini_ and the records. **Native check**.           |
+| extruding                               | ho bopa ka extruder (extruding)                                    | As the clay guide's _bopilweng ka extruder_ and the records. **Native check**.             |
 | casting slip                            | casting slip                                                       | As the clay file, the chemistry file and the records.                                      |
 | terra sigillata                         | terra sigillata                                                    | English kept.                                                                              |
 | fire clay                               | fire clay                                                          | English kept, as the records.                                                              |

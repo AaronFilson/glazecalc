@@ -1,7 +1,7 @@
 {
   "language": "wo",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-03",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:guides:food.category.rimBand#93",
@@ -123,39 +123,6 @@
       "translated": "Silis bu kiristaal bu mëna dugg ci xëtër yi, bolle tuuti kiristobalit; jëfandikool masku noyyi bu jekk.",
       "proposedFix": "Silis bu kiristaal bu mëna dugg ci xëtër yi, boole tuuti kiristobalit; jëfandikool masku noyyi bu jekk.",
       "rationale": "Spelling typo 'bolle' instead of standard Wolof 'boole' ('including')."
-    },
-    {
-      "id": "i18n-json:records:the-plain-kaolin-that-bodmer-ton-hgczzf#377",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "The plain ''Kaolin'' that Bodmer Ton, a large Swiss pottery supplier, sells alongside its English china clay. It is coarser and less plastic than Cornish china clay (only 19% finer than 2 microns) and has more silica and potash (2.9% K2O), so it adds a little flux. Used to bring alumina and silica into glazes and for white engobes.",
-      "backTranslation": "The white [lit. weex = white, not plain] “Kaolin” that Bodmer Ton, a major supplier in Switzerland, sells alongside its English kaolin. It is coarser and less plastic than Cornwall kaolin (only 19% is finer than 2 microns) and has more silica and potash (2.9% K2O), so it adds a little flux. Used to supply alumina and silica in glazes and for white engobes.",
-      "translated": "“Kaolin” bu weex bi Bodmer Ton, ab jaaykat bu mag ci Suwis, di jaay ci wetu kewu Àngalteeram. Dafa gëna rëy te yees mëna dëpp kewu Cornwall (19% rekk moo gëna sew 2 mikoroŋ) te am na silis ak potas bu ëpp (2,9% K2O), kon dafay yokk tuuti flux. Jëfandikoowu na ngir indi alimin ak silis ci emay yi ak ngir engob yu weex.",
-      "proposedFix": "“Kaolin” bu ñu xam bi Bodmer Ton, ab jaaykat bu mag ci Suwis, di jaay ci wetu kewu Àngalteeram. Dafa gëna rëy te yees mëna dëpp kewu Cornwall (19% rekk moo gëna sew 2 mikoroŋ) te am na silis ak potas bu ëpp (2,9% K2O), kon dafay yokk tuuti flux. Jëfandikoowu na ngir indi alimin ak silis ci emay yi ak ngir engob yu weex.",
-      "rationale": "Translates 'plain \"Kaolin\"' as '“Kaolin” bu weex bi' ('white \"Kaolin\"'); non-safety product descriptor."
-    },
-    {
-      "id": "i18n-json:records:lead-free-calcium-borosilicate-frit-ferro-1c8l6rb#420",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "grammar",
-      "english": "Lead-free calcium borosilicate frit, Ferro Australia''s version of US Frit 3124 but with less alumina. It is a common base for earthenware glazes, including clear glazes over underglaze, at 1040-1100°C (Walker; expansion 74 x10^-7). Australian and NZ suppliers now sell US Ferro 3124 as its replacement; 3124 has more alumina, so a recipe written for 4124 may need a little less kaolin.",
-      "backTranslation": "Lead-free calcium borosilicate frit, Ferro Australia's version of US Frit 3124 but with less alumina. It is a standard base for earthenware glazes, including clear glazes over underglaze, at 1040–1100°C (Walker; expansion 74 x10^-7). Australian and NZ suppliers now sell US Ferro 3124 as its substitute; 3124 has more alumina, so a recipe written for 4124 may need slightly less kaolin.",
-      "translated": "Frit bu borosilikat bu kalsiyòm bu amul plon, sumbu Ferro Australia bu US Frit 3124 waaye ak alimin bu yees. Ab baas bu ñu xam la ngir emayi ban bu tàngoor bu suufe, bolle emay yu leer ci kow suuf-emay, ci 1040–1100°C (Walker; yaatuwaay 74 x10^-7). Jaaykati Ostrali ak NZ yi dañuy jaay léegi US Ferro 3124 ni wuutuam; 3124 dafa am alimin bu ëpp, kon ab rëset bu ñu bind ngir 4124 mën na soxla kew bu yees tuuti.",
-      "proposedFix": "Frit bu borosilikat bu kalsiyòm bu amul plon, sumbu Ferro Australia bu US Frit 3124 waaye ak alimin bu yees. Ab baas bu ñu xam la ngir emayi ban bu tàngoor bu suufe, boole emay yu leer ci kow suuf-emay, ci 1040–1100°C (Walker; yaatuwaay 74 x10^-7). Jaaykati Ostrali ak NZ yi dañuy jaay léegi US Ferro 3124 ni wuutuam; 3124 dafa am alimin bu ëpp, kon ab rëset bu ñu bind ngir 4124 mën na soxla kew bu yees tuuti.",
-      "rationale": "Spelling typo 'bolle' instead of standard Wolof 'boole' ('including')."
-    },
-    {
-      "id": "i18n-json:records:bentonite-sold-by-carl-ja-ger-lwhw4v#491",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "grammar",
-      "english": "Bentonite sold by Carl Jäger (Germany) and Bodmer Ton (Switzerland), and with the same analysis by Silica Nordic (Denmark): a swelling montmorillonite clay used at 0.5-2% (up to 3%) to keep glazes in suspension and to harden the raw glaze coat. It is much richer in lime (6% CaO) and lower in silica than American sodium bentonite (Volclay), so use this record when a European recipe calls for ''Bentonit''.",
-      "backTranslation": "Bentonite sold by Carl Jäger (Germany) and Bodmer Ton (Switzerland), and [typo: 'ak ak'] with the same analysis by Silica Nordic (Denmark): a swelling montmorillonite clay used at 0.5–2% (up to 3%) to suspend glazes in water and to harden the raw glaze coat. It is much higher in calcium (6% CaO) and lower in silica than American sodium bentonite (Volclay), so use this record whenever a European recipe calls for “Bentonit”.",
-      "translated": "Bentonit bi Carl Jäger (Almaañ) ak Bodmer Ton (Suwis) di jaay, ak ak benn xooltu bi Silica Nordic (Danemark): ab ban bu moŋmoriyolonit buy fiiwi bi ñuy jëfandikoo ci 0,5–2% (ba 3%) ngir téye emay yi ci ndox mi ak ngir dëgërël kussu emay bu bees bi. Dafa bare kalsiyòm bu bari (6% CaO) te suufe silis ci bentonitu sodiyòm bu Amerig (Volclay), kon jëfandikool karmat bii saa yu rësetu Orob laajee “Bentonit”.",
-      "proposedFix": "Bentonit bi Carl Jäger (Almaañ) ak Bodmer Ton (Suwis) di jaay, te ak benn xooltu bi Silica Nordic (Danemark): ab ban bu moŋmoriyolonit buy fiiwi bi ñuy jëfandikoo ci 0,5–2% (ba 3%) ngir téye emay yi ci ndox mi ak ngir dëgërël kussu emay bu bees bi. Dafa bare kalsiyòm bu bari (6% CaO) te suufe silis ci bentonitu sodiyòm bu Amerig (Volclay), kon jëfandikool karmat bii saa yu rësetu Orob laajee “Bentonit”.",
-      "rationale": "Duplicated conjunction 'ak ak' ('and with') can be smoothed to 'te ak'."
     },
     {
       "id": "i18n-json:safety:emergency-medical-services-of-the-ministry-ijslf2#743",

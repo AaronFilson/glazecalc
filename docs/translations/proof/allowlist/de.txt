@@ -139,8 +139,8 @@ Feldspats
 Feuerwehr
 Filsons
 Fire
-Fluorsid
 Fluorit
+Fluorsid
 Flussmittels
 flux
 food
@@ -363,6 +363,7 @@ Sake
 São
 Sauerstoff
 Schälchen
+Schamotte
 Schaulöcher
 Schaulöchern
 Scherbens

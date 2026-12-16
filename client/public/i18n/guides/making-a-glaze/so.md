@@ -43,7 +43,7 @@ Label: Walxo lagu bilaabo
 
 | Walaxda                                        | Waxa la iibsado                                                                             |
 | ---------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| Silica (sidoo kale loo yaqaan flint; eeg hoos) | 325 mesh, darajada ka jilicsan ee Glazy uga door bido glaze-yada                            |
+| Silica (sidoo kale loo yaqaan flint; eeg hoos) | 325 mesh, darajada qurubyada yaryar ee Glazy uga door bido glaze-yada                       |
 | Kaolin (china clay UK-da)                      | EPK Maraykanka; Grolleg ama china clay kale UK-da; NZ kaolin New Zealand                    |
 | Potash feldspar                                | Midkasta oo hadda la helo meesha aad ku nooshahay, sida Mahavir Maraykanka                  |
 | Nepheline syenite                              | Midkasta; Glazy wuxuu xusayaa awoodiisa dhalaalinta ee xooggan, inta badan low iyo mid-fire |

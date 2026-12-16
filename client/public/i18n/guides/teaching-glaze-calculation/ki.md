@@ -19,7 +19,7 @@ Label: Iikaro ithathatũ
 | 3       | Gũthoma unity formula, kabandi ka silica–alumina | Karatathi ka mũbango, kabandi ka Stull |
 | 4       | Kuuma mũbango-inĩ nginya unity formula           | Ũrĩa unity formula ĩrutagwo wĩra       |
 | 5       | Kuuma unity formula-inĩ nginya mũbango           | Honia muoroto                          |
-| 6       | Mwĩrĩ wa rĩũmba na mathĩna ma glaze              | Mĩhaka, Ringithania                    |
+| 6       | Rĩũmba rĩa nyũngũ na mathĩna ma glaze            | Mĩhaka, Ringithania                    |
 
 ### Ũrĩa gĩhũthagĩrwo
 
@@ -318,20 +318,20 @@ Label: Karatathi ka wĩra 5
 - Nĩkĩ indo ici inya itangĩhota kũheana 0.2 K₂O na 0.1 Na₂O biũ?
 - Nĩ kĩĩ ũngĩongera indo-inĩ nĩguo ũrehe magnesia?
 
-## Gĩikaro gĩa 6: Mwĩrĩ wa rĩũmba na mathĩna ma glaze {#body-and-defects}
+## Gĩikaro gĩa 6: Rĩũmba rĩa nyũngũ na mathĩna ma glaze {#body-and-defects}
 
 > [!WARNING]
 > Glaze ĩcinĩtwo no ĩrekererie cuma irio-inĩ na indo-inĩ cia kũnyua, na no yoneke ĩrĩ nginyanĩru rĩrĩa ĩreka ũguo. Glaze irĩ na barium nyingĩ kana irĩ na kopa, na glaze o yothe ĩrĩ na lead, no iguucie thumu. O kĩgerio kĩa labu gĩa kũguucia thumu kĩa nyũngũ ĩcinĩtwo tu nĩkĩo kĩonanagia kĩrĩa ĩrekereria; gũtirĩ ũtari ũngĩhota. Thoma [Ũgitĩri wa irio](/guides/glazing-basics#food-safety) na [Indo iria ibataraga ũmenyereri mũnene makĩria](/guides/safe-mixing#materials).
 
 ### Mĩoroto
 
-- Gũthima kũnyiha kwa mwĩrĩ na kũnyua maĩ.
+- Gũthima kũnyiha kwa rĩũmba na kũnyua maĩ.
 - Gweta mathĩna ma o mũthenya, itũmi ciao cia o mũthenya na kĩhonia kĩa mbere.
 - Kũmenya nĩ mathĩna marĩkũ matumaga nyũngũ itigakorwo na ũgitĩri.
 
 ### Kũhaarĩria
 
-- Mĩtĩ ya kũgeria ya mwĩrĩ waku wa rĩũmba, ĩkĩrĩtwo rũũri 100 mm ngũrani rĩrĩa ĩrĩ njĩgĩ, ĩcinĩtwo na ĩtacinĩtwo.
+- Mĩtĩ ya kũgeria ya rĩũmba rĩaku rĩa nyũngũ, ĩkĩrĩtwo rũũri 100 mm ngũrani rĩrĩa ĩrĩ njĩgĩ, ĩcinĩtwo na ĩtacinĩtwo.
 - Tũmatũrũ tũrĩ na mathĩna, angĩkorwo nĩ ũrĩ natuo: crazing, crawling, pinholes, gũtherera.
 
 ### Ngerekano ĩrutĩtwo wĩra
@@ -344,8 +344,8 @@ Label: Mahĩtia
 
 | Thĩna               | Gĩtũmi kĩa o mũthenya                                       | Kĩhonia kĩa mbere gĩa kũgeria                                 |
 | ------------------- | ----------------------------------------------------------- | ------------------------------------------------------------- |
-| Crazing             | Glaze ĩnyihaga makĩria gũkĩra mwĩrĩ                         | K₂O na Na₂O nini; calcium, magnesia kana boron nyingĩ makĩria |
-| Shivering           | Glaze ĩnyihaga nini mũno gũkĩra mwĩrĩ                       | K₂O na Na₂O nyingĩ makĩria                                    |
+| Crazing             | Glaze ĩnyihaga makĩria gũkĩra rĩũmba                        | K₂O na Na₂O nini; calcium, magnesia kana boron nyingĩ makĩria |
+| Shivering           | Glaze ĩnyihaga nini mũno gũkĩra rĩũmba                      | K₂O na Na₂O nyingĩ makĩria                                    |
 | Gũtherera (running) | Alumina nini mũno, kana nditũ mũno                          | Alumina nyingĩ makĩria; rũbũra rũceke makĩria                 |
 | Crawling            | Bisque ĩrĩ na rũkũngũ, kana rũbũra rũritũ rũrĩa rwatũrĩkire | Theria bisque; rũbũra rũceke makĩria                          |
 | Pinholes            | Mũbũbũ wa gasi ũrĩa ũtahonire igũrũ                         | Hold igũrũ wa gũcina; rũbũra rũceke makĩria                   |
@@ -371,7 +371,7 @@ Label: Karatathi ka wĩra 6
 
 ### Kũrora
 
-- Nĩ thĩna ũrĩkũ uumaga glaze-inĩ ĩrĩa ĩnyihaga makĩria gũkĩra mwĩrĩ wayo, na kĩhonia kĩa mbere nĩ kĩrĩkũ?
+- Nĩ thĩna ũrĩkũ uumaga glaze-inĩ ĩrĩa ĩnyihaga makĩria gũkĩra rĩũmba rĩayo, na kĩhonia kĩa mbere nĩ kĩrĩkũ?
 - Nĩkĩ indo irĩ na shivering itagĩrĩirwo kũhũthĩrwo kũrĩ irio o rĩ?
 - Hihi ũtari no ũkwĩre atĩ glaze nĩ ya ũgitĩri wa irio? Nĩ kĩĩ kĩngĩhota?
 

@@ -1,7 +1,7 @@
 {
   "language": "mt",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-03",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:account:settings.lead.warning#9",
@@ -70,17 +70,6 @@
       "rationale": "Attaching 'mill-' directly before '{count}' violates mt.md §1 (lines 204–205, 342–345) and breaks sun-letter assimilation for numerals like 2, 3, 6, 7, 8, 9 (compare A0145 'mis-6'). Use bare 'minn {count}'."
     },
     {
-      "id": "i18n-json:recipe:lead.why.lowExpansion#157",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "low-expansion frits are craze cures, used at about 5 to 10%",
-      "backTranslation": "low-expansion frits are a remedy for barley (Maltese \"xegħir\"), and are used at about 5 to 10%",
-      "translated": "il-fritti b’espansjoni baxxa huma rimedju għax-xegħir, u jintużaw f’madwar 5 sa 10%",
-      "proposedFix": "il-fritti b’espansjoni baxxa huma rimedju għall-qsim fin, u jintużaw f’madwar 5 sa 10%",
-      "rationale": "Uses mt.md §2.5 IATE term 'xegħir' for crazing (consistent across 47 repo-wide entries), which blind Stage A read as 'barley' (xgħir); flagged for native Maltese potter review."
-    },
-    {
       "id": "i18n-json:recipe:checks.boronLowFireEffects#169",
       "surface": "i18n-json",
       "severity": "minor",
@@ -92,138 +81,6 @@
       "rationale": "Spelling error: 'jifflaħ' (copied from a typo in mt.md §2.1 line 486) must be spelled 'jiflaħ' with a single 'f' (3sg masc imperfect of 'felaħ')."
     },
     {
-      "id": "i18n-json:recipe:checks.boronMidFireProbably#173",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "Glazes like this will probably run, go milky or streaky, and may craze or wear less well.",
-      "backTranslation": "Glazes like this will probably run down, turn milky or streaky, and can produce barley (Maltese \"xegħir\") or withstand use less.",
-      "translated": "Glejżijiet bħal dan x’aktarx jinżlu, isiru ħalibin jew bi strixxi, u jistgħu jagħmlu x-xegħir jew jifilħu inqas għall-użu.",
-      "proposedFix": "Glejżijiet bħal dan x’aktarx jinżlu, isiru ħalibin jew bi strixxi, u jistgħu jagħmlu qsim fin jew jifilħu inqas għall-użu.",
-      "rationale": "Uses mt.md §2.5 IATE term 'xegħir' for crazing (consistent across 47 repo-wide entries), which blind Stage A read as 'barley' (xgħir); flagged for native Maltese potter review."
-    },
-    {
-      "id": "i18n-json:recipe:checks.boronMidFireTends#174",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "Glazes like this tend to run, go milky or streaky, and may craze or wear less well.",
-      "backTranslation": "Glazes like this tend to run down, turn milky or streaky, and can produce barley (Maltese \"xegħir\") or withstand use less.",
-      "translated": "Glejżijiet bħal dan għandhom tendenza jinżlu, isiru ħalibin jew bi strixxi, u jistgħu jagħmlu x-xegħir jew jifilħu inqas għall-użu.",
-      "proposedFix": "Glejżijiet bħal dan għandhom tendenza jinżlu, isiru ħalibin jew bi strixxi, u jistgħu jagħmlu qsim fin jew jifilħu inqas għall-użu.",
-      "rationale": "Uses mt.md §2.5 IATE term 'xegħir' for crazing (consistent across 47 repo-wide entries), which blind Stage A read as 'barley' (xgħir); flagged for native Maltese potter review."
-    },
-    {
-      "id": "i18n-json:recipe:checks.alkaliProbably#190",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "But it will probably craze, sometimes weeks later, and has a softer surface that can leach: fine for decorative pieces, not for food surfaces.",
-      "backTranslation": "But it will probably develop barley (Maltese \"xegħir\"), sometimes weeks later, and has a softer surface that can release metals: good for decorative pieces, not for surfaces that touch food.",
-      "translated": "Imma x’aktarx se jagħmel ix-xegħir, xi drabi ġimgħat wara, u għandu wiċċ irtab li jista’ jirrilaxxa metalli: tajjeb għal biċċiet dekorattivi, mhux għal uċuħ li jmissu l-ikel.",
-      "proposedFix": "Imma x’aktarx se jagħmel qsim fin, xi drabi ġimgħat wara, u għandu wiċċ irtab li jista’ jirrilaxxa metalli: tajjeb għal biċċiet dekorattivi, mhux għal uċuħ li jmissu l-ikel.",
-      "rationale": "Uses mt.md §2.5 IATE term 'xegħir' for crazing (consistent across 47 repo-wide entries), which blind Stage A read as 'barley' (xgħir); flagged for native Maltese potter review."
-    },
-    {
-      "id": "i18n-json:recipe:checks.alkaliTends#191",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "But it tends to craze, sometimes weeks later, and has a softer surface that can leach: fine for decorative pieces, not for food surfaces.",
-      "backTranslation": "But it tends to develop barley (Maltese \"xegħir\"), sometimes weeks later, and has a softer surface that can release metals: good for decorative pieces, not for surfaces that touch food.",
-      "translated": "Imma għandu tendenza jagħmel ix-xegħir, xi drabi ġimgħat wara, u għandu wiċċ irtab li jista’ jirrilaxxa metalli: tajjeb għal biċċiet dekorattivi, mhux għal uċuħ li jmissu l-ikel.",
-      "proposedFix": "Imma għandu tendenza jagħmel qsim fin, xi drabi ġimgħat wara, u għandu wiċċ irtab li jista’ jirrilaxxa metalli: tajjeb għal biċċiet dekorattivi, mhux għal uċuħ li jmissu l-ikel.",
-      "rationale": "Uses mt.md §2.5 IATE term 'xegħir' for crazing (consistent across 47 repo-wide entries), which blind Stage A read as 'barley' (xgħir); flagged for native Maltese potter review."
-    },
-    {
-      "id": "i18n-json:recipe:checks.alkaliFix#192",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "Trading some for calcium, magnesium, boron or lithium reduces crazing.",
-      "backTranslation": "If you replace part of them with calcium, magnesium, boron, or lithium, barley (Maltese \"xegħir\") decreases.",
-      "translated": "Jekk tibdel parti minnhom b’kalċju, manjeżju, boron jew litju, jonqos ix-xegħir.",
-      "proposedFix": "Jekk tibdel parti minnhom b’kalċju, manjeżju, boron jew litju, jonqos il-qsim fin.",
-      "rationale": "Uses mt.md §2.5 IATE term 'xegħir' for crazing (consistent across 47 repo-wide entries), which blind Stage A read as 'barley' (xgħir); flagged for native Maltese potter review."
-    },
-    {
-      "id": "i18n-json:recipe:checks.magnesiaNote#196",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "It mutes chrome-tin pinks, though it does help against crazing.",
-      "backTranslation": "It mutes chrome-tin pink, although it helps against barley (Maltese \"xegħir\").",
-      "translated": "Itaffi r-roża tal-kromju bil-landa, għalkemm jgħin kontra x-xegħir.",
-      "proposedFix": "Itaffi r-roża tal-kromju bil-landa, għalkemm jgħin kontra l-qsim fin.",
-      "rationale": "Uses mt.md §2.5 IATE term 'xegħir' for crazing (consistent across 47 repo-wide entries), which blind Stage A read as 'barley' (xgħir); flagged for native Maltese potter review."
-    },
-    {
-      "id": "i18n-json:recipe:checks.lowExpansionFrit#220",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "Low-expansion frits are craze cures, used at about 5-10%. As the main frit the glaze may not melt fully at cone 06-02 and can look dull; where it does melt, it may shiver, throwing sharp flakes off rims.",
-      "backTranslation": "Low-expansion frits are a remedy for barley (Maltese \"xegħir\"), and are used at about 5–10%. As the main frit, the glaze may not melt completely at cones 06–02 and may look dull; where it melts, it can peel/shiver, throwing off sharp flakes from edges.",
-      "translated": "Il-fritti b’espansjoni baxxa huma rimedju għax-xegħir, u jintużaw f’madwar 5–10%. Bħala l-fritta ewlenija, il-glejż jista’ ma jdubx għal kollox fil-koni 06–02 u jista’ jidher bla leqa; fejn idub, jista’ jitqaxxar, u jitfa’ qxur jaqtgħu mix-xfar.",
-      "proposedFix": "Il-fritti b’espansjoni baxxa huma rimedju għall-qsim fin, u jintużaw f’madwar 5–10%. Bħala l-fritta ewlenija, il-glejż jista’ ma jdubx għal kollox fil-koni 06–02 u jista’ jidher bla leqa; fejn idub, jista’ jitqaxxar, u jitfa’ qxur jaqtgħu mix-xfar.",
-      "rationale": "Uses mt.md §2.5 IATE term 'xegħir' for crazing (consistent across 47 repo-wide entries), which blind Stage A read as 'barley' (xgħir); flagged for native Maltese potter review."
-    },
-    {
-      "id": "i18n-json:recipe:checks.alkaliFrit#221",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "A high-alkaline frit as the main flux gives bright colour but a soft, fluid glaze that crazes on almost any clay: good for crackle and raku, not for food surfaces.",
-      "backTranslation": "A high-alkali frit as the main flux gives vivid color but a soft, fluid glaze that produces barley (Maltese \"xegħir\") on almost every clay: good for decorative barley (Maltese \"xegħir\") and for raku, not for surfaces that touch food.",
-      "translated": "Fritta b’ħafna alkali bħala l-fluss ewlieni tagħti kulur ħaj imma glejż artab u likwidu li jagħmel ix-xegħir fuq kważi kull tafal: tajjeb għax-xegħir dekorattiv u għar-raku, mhux għal uċuħ li jmissu l-ikel.",
-      "proposedFix": "Fritta b’ħafna alkali bħala l-fluss ewlieni tagħti kulur ħaj imma glejż artab u likwidu li jagħmel qsim fin fuq kważi kull tafal: tajjeb għall-qsim fin dekorattiv u għar-raku, mhux għal uċuħ li jmissu l-ikel.",
-      "rationale": "Uses mt.md §2.5 IATE term 'xegħir' for crazing (consistent across 47 repo-wide entries), which blind Stage A read as 'barley' (xgħir); flagged for native Maltese potter review."
-    },
-    {
-      "id": "i18n-json:recipe:checks.expansionRisesProbably#223",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "If the old glaze only just fitted your clay, this one will probably craze, sometimes weeks later.",
-      "backTranslation": "If the old glaze barely fit your clay, this will probably produce barley (Maltese \"xegħir\"), sometimes weeks later.",
-      "translated": "Jekk il-glejż il-qadim bilkemm qabel mat-tafal tiegħek, dan x’aktarx se jagħmel ix-xegħir, xi drabi ġimgħat wara.",
-      "proposedFix": "Jekk il-glejż il-qadim bilkemm qabel mat-tafal tiegħek, dan x’aktarx se jagħmel qsim fin, xi drabi ġimgħat wara.",
-      "rationale": "Uses mt.md §2.5 IATE term 'xegħir' for crazing (consistent across 47 repo-wide entries), which blind Stage A read as 'barley' (xgħir); flagged for native Maltese potter review."
-    },
-    {
-      "id": "i18n-json:recipe:checks.expansionRisesMay#224",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "If the old glaze only just fitted your clay, this one may craze, sometimes weeks later.",
-      "backTranslation": "If the old glaze barely fit your clay, this can produce barley (Maltese \"xegħir\"), sometimes weeks later.",
-      "translated": "Jekk il-glejż il-qadim bilkemm qabel mat-tafal tiegħek, dan jista’ jagħmel ix-xegħir, xi drabi ġimgħat wara.",
-      "proposedFix": "Jekk il-glejż il-qadim bilkemm qabel mat-tafal tiegħek, dan jista’ jagħmel qsim fin, xi drabi ġimgħat wara.",
-      "rationale": "Uses mt.md §2.5 IATE term 'xegħir' for crazing (consistent across 47 repo-wide entries), which blind Stage A read as 'barley' (xgħir); flagged for native Maltese potter review."
-    },
-    {
-      "id": "i18n-json:recipe:checks.expansionRisesFix#225",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "Crazing weakens pots and is not advised on food surfaces. Swapping some soda and potash for lower-expansion fluxes (boron, lithium, magnesium or calcium) lowers the thermal expansion; adding silica is sometimes suggested, but sources disagree.",
-      "backTranslation": "Barley (Maltese \"xegħir\") weakens pieces and is not recommended on surfaces that touch food. If you replace some sodium and potassium with lower-expansion fluxes (boron, lithium, magnesium, or calcium), thermal expansion decreases; sometimes adding silica is suggested, but sources disagree.",
-      "translated": "Ix-xegħir idgħajjef il-biċċiet u mhuwiex rakkomandat fuq uċuħ li jmissu l-ikel. Jekk tibdel xi sodju u potassju b’flussi b’espansjoni aktar baxxa (boron, litju, manjeżju jew kalċju), l-espansjoni termali tonqos; xi drabi jissuġġerixxu żieda ta’ silika, imma s-sorsi ma jaqblux.",
-      "proposedFix": "Il-qsim fin idgħajjef il-biċċiet u mhuwiex rakkomandat fuq uċuħ li jmissu l-ikel. Jekk tibdel xi sodju u potassju b’flussi b’espansjoni aktar baxxa (boron, litju, manjeżju jew kalċju), l-espansjoni termali tonqos; xi drabi jissuġġerixxu żieda ta’ silika, imma s-sorsi ma jaqblux.",
-      "rationale": "Uses mt.md §2.5 IATE term 'xegħir' for crazing (consistent across 47 repo-wide entries), which blind Stage A read as 'barley' (xgħir); flagged for native Maltese potter review."
-    },
-    {
-      "id": "i18n-json:recipe:checks.expansionFalls#226",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "Its calculated expansion falls from {was} to {now}. A little lower usually resists crazing better.",
-      "backTranslation": "Its calculated expansion drops from {was} to {now}. A little lower normally resists barley (Maltese \"xegħir\") better.",
-      "translated": "L-espansjoni kkalkulata tiegħu tinżel minn {was} għal {now}. Ftit aktar baxxa normalment tirreżisti x-xegħir aħjar.",
-      "proposedFix": "L-espansjoni kkalkulata tiegħu tinżel minn {was} għal {now}. Ftit aktar baxxa normalment tirreżisti l-qsim fin aħjar.",
-      "rationale": "Uses mt.md §2.5 IATE term 'xegħir' for crazing (consistent across 47 repo-wide entries), which blind Stage A read as 'barley' (xgħir); flagged for native Maltese potter review."
-    },
-    {
       "id": "i18n-json:recipe:limits.notes.hesselberth-roy#236",
       "surface": "i18n-json",
       "severity": "minor",
@@ -233,17 +90,6 @@
       "translated": "Il-limiti rakkomandati minn John Hesselberth u Ron Roy għal glejżijiet stabbli fuq stoneware u porċellana għall-użu, fil-kon 6 u l-kon 10. Jibqgħu mal-lista qasira ta’ materjali, għalhekk is-sett m’għandu l-ebda firxa għall-barju jew il-litju, u lanqas għaż-żingu fil-kon 10.",
       "proposedFix": "Il-limiti rakkomandati minn John Hesselberth u Ron Roy għal glejżijiet stabbli fuq stoneware u porċellana għall-użu ta’ kuljum, fil-kon 6 u l-kon 10. Jibqgħu ma’ lista qasira ta’ materjali, għalhekk is-sett m’għandu l-ebda firxa għall-barju jew il-litju, u lanqas għaż-żingu fil-kon 10.",
       "rationale": "mt.md §2.3 (line 555) renders 'functional' as 'għall-użu ta’ kuljum' (not bare 'għall-użu'), and 'mal-lista qasira' turns indefinite 'a short list' into 'the short list' ('ma’ lista qasira')."
-    },
-    {
-      "id": "i18n-json:recipe:limits.guidance#263",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "These are guidelines, not a pass or a fail: a glaze outside them can be fine, and one inside them can still craze, leach or fail. Test it.",
-      "backTranslation": "These are guidelines, not ‘pass’ or ‘fail’: a glaze outside them can be fine, and one inside them can still produce barley (Maltese \"xegħir\"), release metals, or fail. Test it.",
-      "translated": "Dawn huma linji gwida, mhux ‘għadda’ jew ‘falla’: glejż barra minnhom jista’ jkun tajjeb, u wieħed fi ħdanhom xorta jista’ jagħmel ix-xegħir, jirrilaxxa metalli jew ifalli. Ittestjah.",
-      "proposedFix": "Dawn huma linji gwida, mhux ‘għadda’ jew ‘falla’: glejż barra minnhom jista’ jkun tajjeb, u wieħed fi ħdanhom xorta jista’ jagħmel qsim fin, jirrilaxxa metalli jew ifalli. Ittestjah.",
-      "rationale": "Uses mt.md §2.5 IATE term 'xegħir' for crazing (consistent across 47 repo-wide entries), which blind Stage A read as 'barley' (xgħir); flagged for native Maltese potter review."
     },
     {
       "id": "i18n-json:regions:this-is-an-exposure-standard-employers-1oxc19v#506",
@@ -345,28 +191,6 @@
       "rationale": "'taċ-Centre' mistakenly assimilates French 'C' (/s/) to Maltese sun letter 'ċ' (/tʃ/). Foreign institution names take bare 'ta’' without an article (compare A0561 'ta’ Police Secours', A0567 'ta’ Protection Civile')."
     },
     {
-      "id": "i18n-json:records:a-low-expansion-sodium-borosilicate-frit-15jo8vd#391",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "A low-expansion sodium borosilicate frit: high in silica and boron, with little alkali. Low-expansion frits like this one are added to glazes to lower their thermal expansion and cure crazing. On its own it melts only at high temperature (half-sphere point 1270 °C). Expansion is 48 x 10^-7/K. Sold by Hans Wolbring and keramikbedarf-online.de.",
-      "backTranslation": "Low-expansion sodium borosilicate frit: high in silica and boron, and low in alkali. Low-expansion frits like this are added to glazes to lower their thermal expansion and remove barley [lit. xegħir]. Alone it melts only at high temperature (hemisphere point at 1270 °C). The expansion is 48 x 10^-7/K. Sold by Hans Wolbring and keramikbedarf-online.de.",
-      "translated": "Fritta tal-borosilikat tas-sodju b’espansjoni baxxa: b’ħafna silika u boron, u ftit alkali. Fritti b’espansjoni baxxa bħal din jiżdiedu mal-glejżijiet biex ibaxxu l-espansjoni termali tagħhom u jneħħu x-xegħir. Waħedha ddub biss f’temperatura għolja (punt tan-nofs sfera f’1270 °C). L-espansjoni hija 48 x 10^-7/K. Tinbiegħ minn Hans Wolbring u keramikbedarf-online.de.",
-      "proposedFix": "Fritta tal-borosilikat tas-sodju b’espansjoni baxxa: b’ħafna silika u boron, u ftit alkali. Fritti b’espansjoni baxxa bħal din jiżdiedu mal-glejżijiet biex ibaxxu l-espansjoni termali tagħhom u jneħħu l-qsim fin. Waħedha ddub biss f’temperatura għolja (punt tan-nofs sfera f’1270 °C). L-espansjoni hija 48 x 10^-7/K. Tinbiegħ minn Hans Wolbring u keramikbedarf-online.de.",
-      "rationale": "Uses mt.md §2.5 IATE term 'xegħir' for crazing (consistent across 47 repo-wide entries), which blind Stage A read as 'barley' (xgħir); flagged for native Maltese potter review."
-    },
-    {
-      "id": "i18n-json:records:lead-free-high-soda-high-expansion-4gjtqv#418",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "Lead-free, high-soda, high-expansion frit with a little boron. It was Ferro Australia''s counterpart of US Frit 3110 and is named in many Australian recipes for copper turquoise, manganese purple and crackle glazes (Walker gives 980-1080°C, expansion 96 x10^-7). Walker Ceramics now supplies imported US Ferro 3110 in its place, and some shops still sell under the 4110 name, so check which frit you have.",
-      "backTranslation": "Lead-free frit, high-sodium and high-expansion, low in boron. It was Ferro Australia's equivalent to American Frit 3110, and is mentioned in many Australian recipes for copper turquoise, manganese purple, and decorative barley [lit. xegħir] glazes (Walker gives 980–1080 °C, expansion 96 x10^-7). Walker Ceramics now supplies Ferro 3110 imported from the United States instead, and some shops still sell under the name 4110, so check which frit you have.",
-      "translated": "Fritta mingħajr ċomb, b’ħafna sodju u espansjoni għolja, b’ftit boron. Kienet l-ekwivalenti ta’ Ferro Australia għal Frit 3110 Amerikana, u tissemma f’ħafna riċetti Awstraljani għal glejżijiet turkważ tar-ram, vjola tal-manganiż u bix-xegħir dekorattiv (Walker tagħti 980–1080 °C, espansjoni 96 x10^-7). Walker Ceramics issa tforni minflokha Ferro 3110 importata mill-Istati Uniti, u xi ħwienet għadhom ibigħu taħt l-isem 4110, għalhekk iċċekkja liema fritta għandek.",
-      "proposedFix": "Fritta mingħajr ċomb, b’ħafna sodju u espansjoni għolja, b’ftit boron. Kienet l-ekwivalenti ta’ Ferro Australia għal Frit 3110 Amerikana, u tissemma f’ħafna riċetti Awstraljani għal glejżijiet turkważ tar-ram, vjola tal-manganiż u b’qsim fin dekorattiv (Walker tagħti 980–1080 °C, espansjoni 96 x10^-7). Walker Ceramics issa tforni minflokha Ferro 3110 importata mill-Istati Uniti, u xi ħwienet għadhom ibigħu taħt l-isem 4110, għalhekk iċċekkja liema fritta għandek.",
-      "rationale": "Uses mt.md §2.5 IATE term 'xegħir' for crazing (consistent across 47 repo-wide entries), which blind Stage A read as 'barley' (xgħir); flagged for native Maltese potter review."
-    },
-    {
       "id": "i18n-json:records:lead-frit-about-65-lead-oxide-1r8qgke#426",
       "surface": "i18n-json",
       "severity": "minor",
@@ -376,17 +200,6 @@
       "translated": "FRITTA TAĊ-ĊOMB: madwar 65% ossidu taċ-ċomb, marbut fil-ħġieġ. Il-komposti taċ-ċomb huma tossiċi jekk jinbelgħu jew jinxtammu, jistgħu jagħmlu ħsara lill-fertilità u lit-tarbija li għadha ma twelditx, u jagħmlu ħsara lill-organi b’espożizzjoni ripetuta. Evita kull trab, ilbes respiratur P2/P3, aħsel wara l-użu, u żommha ’l bogħod mill-postijiet tal-ikel u mit-tfal. Il-glejżijiet magħmula biha jridu jkunu fformulati u moħmija sew, u r-rilaxx taċ-ċomb mill-oġġetti għall-użu ta’ kuljum għandu jiġi ttestjat minn laboratorju.",
       "proposedFix": "FRITTA TAĊ-ĊOMB: madwar 65% ossidu taċ-ċomb, marbut fil-ħġieġ. Il-komposti taċ-ċomb huma tossiċi jekk jinbelgħu jew jinġibdu man-nifs, jistgħu jagħmlu ħsara lill-fertilità u lit-tarbija li għadha ma twelditx, u jagħmlu ħsara lill-organi b’espożizzjoni ripetuta. Evita kull trab, ilbes respiratur P2/P3, aħsel wara l-użu, u żommha ’l bogħod mill-postijiet tal-ikel u mit-tfal. Il-glejżijiet magħmulin biha jridu jkunu fformulati u moħmija sew, u r-rilaxx taċ-ċomb mill-oġġetti għall-użu ta’ kuljum għandu jiġi ttestjat minn laboratorju.",
       "rationale": "In plain safety prose (not quoting a formal CLP H-code), \"jinxtammu\" reads literally as \"if smelled\", which is misleading for odorless lead dust; \"jinġibdu man-nifs\" (\"if inhaled\", as in B0086/B0088) is unambiguous. Also fixes plural participle agreement \"magħmulin\"."
-    },
-    {
-      "id": "i18n-json:records:a-leadless-very-low-expansion-calcium-zqnqgr#429",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "A leadless, very low-expansion calcium-barium borosilicate frit (expansion 40 x 10^-7/K), high in silica and boron. Frits this low in expansion are added in small amounts to lower a glaze''s expansion and cure crazing. On its own it is stiff (softening 910 °C, half-sphere point 1280 °C). Sold by Hans Wolbring (Höhr-Grenzhausen, Germany).",
-      "backTranslation": "Lead-free calcium barium borosilicate frit, with very low expansion (expansion 40 x 10^-7/K), high in silica and boron. Frits with such low expansion are added in small amounts to lower the expansion of a glaze and remove barley [lit. xegħir]. Alone it melts hard (softening at 910 °C, hemisphere point at 1280 °C). Sold by Hans Wolbring (Höhr-Grenzhausen, Germany).",
-      "translated": "Fritta tal-borosilikat tal-kalċju u tal-barju mingħajr ċomb, b’espansjoni baxxa ħafna (espansjoni 40 x 10^-7/K), b’ħafna silika u boron. Fritti b’espansjoni daqshekk baxxa jiżdiedu f’ammonti żgħar biex ibaxxu l-espansjoni ta’ glejż u jneħħu x-xegħir. Waħedha ddub iebsa (trattib f’910 °C, punt tan-nofs sfera f’1280 °C). Tinbiegħ minn Hans Wolbring (Höhr-Grenzhausen, il-Ġermanja).",
-      "proposedFix": "Fritta tal-borosilikat tal-kalċju u tal-barju mingħajr ċomb, b’espansjoni baxxa ħafna (espansjoni 40 x 10^-7/K), b’ħafna silika u boron. Fritti b’espansjoni daqshekk baxxa jiżdiedu f’ammonti żgħar biex ibaxxu l-espansjoni ta’ glejż u jneħħu l-qsim fin. Waħedha ddub iebsa (trattib f’910 °C, punt tan-nofs sfera f’1280 °C). Tinbiegħ minn Hans Wolbring (Höhr-Grenzhausen, il-Ġermanja).",
-      "rationale": "Uses mt.md §2.5 IATE term 'xegħir' for crazing (consistent across 47 repo-wide entries), which blind Stage A read as 'barley' (xgħir); flagged for native Maltese potter review."
     },
     {
       "id": "i18n-json:records:quartz-rich-sedimentary-kaolinitic-white-clay-wanlhz#447",

@@ -1,7 +1,7 @@
 {
   "language": "so",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-03",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:account:settings.lead.turnOn#10",
@@ -167,17 +167,6 @@
       "translated": "Taariikhi: dhoobo-sameeyayaashu waxay samaysan jireen kooda iyagoo gubaya caws bariis, lamana iibiyo walax caadi ah ahaan. Kani waa hal muunad, oo ah caws bariis Colombia ah oo lagu gubay foorno bannaanka ah kadibna lagu kululeeyey 800 °C muddo 2 saacadood ah, aan la dhaqin. Dambaska cawsku wuxuu ku kala duwan yahay cawska, ciidda iyo gubidda: isla daraasaddaas, gubid kulul ayaa siisay silica badan iyo potash yar, dambaska caws bariiska ee Digitalfire wuxuu leeyahay 77.26% SiO₂ laakiin keliya 3.29% K₂O. Chlorine-kiisa 0.59% iyo sulfur-kiisa 1.74% halkan waxaa lagu tiriyaa wax gubidda ku lumay.",
       "proposedFix": "Taariikhi: dhoobo-sameeyayaashu waxay samaysan jireen kooda iyagoo gubaya caws bariis, lamana iibiyo walax caadi ah ahaan. Kani waa hal muunad, oo ah caws bariis Colombia ah oo lagu gubay foorno bannaanka ah kadibna lagu kululeeyey 800 °C muddo 2 saacadood ah, aan la dhaqin. Dambaska cawsku wuxuu ku kala duwan yahay cawska, ciidda iyo gubidda: isla daraasaddaas, gubid ka kulul ayaa siisay silica ka badan iyo potash ka yar, dambaska caws bariiska ee Digitalfire wuxuu leeyahay 77.26% SiO₂ laakiin keliya 3.29% K₂O. Chlorine-kiisa 0.59% iyo sulfur-kiisa 1.74% halkan waxaa lagu tiriyaa wax gubidda ku lumay.",
       "rationale": "Drops the comparative marker 'ka' on all three comparatives in 'hotter burning gave more silica and less potash' ('gubid kulul ... silica badan iyo potash yar' reads as 'hot burning gave much silica and little potash')."
-    },
-    {
-      "id": "i18n-json:records:raw-virginia-kyanite-concentrate-92-98-1btk0qv#441",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "Raw Virginia kyanite concentrate (92–98% Al2O3·SiO2 with 2–8% quartz). Its bladed crystals interlock to boost green strength and irreversibly expand on converting to mullite around 1200–1450 °C, offsetting body shrinkage and improving thermal-shock resistance in sculpture, raku, flameware and kiln-wash recipes.",
-      "backTranslation": "Raw Virginia kyanite concentrate (92–98% Al2O3·SiO2 with 2–8% quartz). Its broad crystals interlock to increase wet/green strength [lit. wet strength] and permanently expand when converting to mullite near 1200–1450 °C, offsetting clay shrinkage and improving thermal-shock resistance in sculpture, raku, fire-resistant vessels/flameware and kiln wash.",
-      "translated": "Virginia kyanite concentrate cayriin ah (92–98% Al2O3·SiO2 oo leh 2–8% quartz). Kiristaalladeeda ballaaran way isku xirmaan si ay u kordhiyaan xoogga qoyan waxayna si joogto ah u ballaartaan marka ay u beddelmaan mullite meel u dhow 1200–1450 °C, iyagoo dheellitiraya yaraanshaha dhoobada una wanaajinaya adkaysiga shoogga kulaylka ee farshaxanka, raku, weelasha dabka u adkaysta iyo kiln wash.",
-      "proposedFix": "Virginia kyanite concentrate cayriin ah (92–98% Al2O3·SiO2 oo leh 2–8% quartz). Kiristaalladeeda mindi-u-eg (bladed) way isku xirmaan si ay u kordhiyaan xoogga dhoobada aan la gubin (green strength) waxayna si aan dib u noqonayn u ballaartaan marka ay u beddelmaan mullite meel u dhow 1200–1450 °C, iyagoo dheellitiraya yaraanshaha dhoobada una wanaajinaya adkaysiga shoogga kulaylka ee farshaxanka, raku, weelasha dabka u adkaysta iyo kiln wash.",
-      "rationale": "'xoogga qoyan' ('wet strength') misrenders ceramics 'green strength' (strength of dry unfired greenware), and 'ballaaran' ('broad') misrenders 'bladed' crystals."
     },
     {
       "id": "i18n-json:records:warning-pq-corp-sds-01-2013-1oa3ykg#497",

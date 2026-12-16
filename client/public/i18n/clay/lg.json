@@ -25,7 +25,7 @@
   "fields": {
     "name": "Erinnya",
     "kind": "Ekika",
-    "manufacturer": "Omukola",
+    "manufacturer": "Omukozi",
     "aliases": "Era kiyitibwa",
     "bodyClass": "Ekibinja ky’ebbumba",
     "forming": "Engeri y’okubumba",
@@ -93,7 +93,7 @@
     "wollastonite": "Wollastonite",
     "grog": "Grog oba molochite",
     "refractory": "Kyanite, pyrophyllite oba ekigumira omuliro omungi",
-    "deflocculant": "Ekirongosa amazzi (deflocculant)",
+    "deflocculant": "Ekisaasaanya ekitabule (deflocculant)",
     "flocculant": "Ekikwasa ekitabule (flocculant)",
     "other": "Ebirala"
   },
@@ -150,7 +150,7 @@
   "directory": {
     "crumb": "Amabumba ag’omutindo",
     "title": "Olukalala lw’amabumba ag’omutindo",
-    "lead": "Empapula z’ebipimo by’abakola ezikakasiddwa ku mabumba g’amagoba n’ag’okujulizaako, mu lulimi buli bbumba lwe litundibwamu.",
+    "lead": "Empapula z’ebipimo by’abakozi ezikakasiddwa ku mabumba g’amagoba n’ag’okujulizaako, mu lulimi buli bbumba lwe litundibwamu.",
     "findHeading": "Zuula ebbumba ly’ekibumbe",
     "nativeNote": "Amannya n’ebiwandiiko by’amabumba g’amagoba biragibwa mu lulimi gye gatundibwa osobole okugakwataganya butereevu n’ensawo ne koodi z’abatunzi (okuvvuunula kwa browser kukola ku buli lupapula lw’ebbumba).",
     "notListedHeading": "Teriri ku lukalala? Ggattako ebbumba ly’omu kkolero oba eriddiddwa okutabulwa mu butikitiki 10",
@@ -191,7 +191,7 @@
     "allClaysLink": "Amabumba gonna ag’omutindo",
     "sourceHeading": "Ensibuko n’okulabula",
     "accessed": "kyakeberebwa {date}",
-    "disclaimer": "Emiwendo gy’abakola egifulumiziddwa miwendo gya kugezesa egya bulijjo era gyawukana okuva ku kitabule okutuuka ku kitabule n’ekyoto ku kyoto. Kola bulijjo ebigezo byo eby’okufunyira n’okuyingiza amazzi nga tonnakozesa ku bibumbe by’emmere. Glazecalc terina nkolagana na mukola wa bbumba yenna."
+    "disclaimer": "Emiwendo gy’abakozi egifulumiziddwa miwendo gya kugezesa egya bulijjo era gyawukana okuva ku kitabule okutuuka ku kitabule n’ekyoto ku kyoto. Kola bulijjo ebigezo byo eby’okufunyira n’okuyingiza amazzi nga tonnakozesa ku bibumbe by’emmere. Glazecalc terina nkolagana na mukozi wa bbumba yenna."
   },
   "compare": {
     "title": "Geraageranya ebbumba ebbisi n’ebikozesebwa mu bibumbe",
@@ -346,7 +346,7 @@
     "sgTarget": "SG ey’ekigendererwa",
     "addSlipStep": "Ggattako omutendera gwa deflocculation / slip",
     "stepDate": "Ennaku z’omwezi",
-    "stepDefloc": "Ekirongosa amazzi (deflocculant)",
+    "stepDefloc": "Ekisaasaanya ekitabule (deflocculant)",
     "stepWater": "Amazzi agagattiddwako",
     "stepSg": "SG epimiddwa",
     "shareHeading": "Akagatta k’okugaba akasomesa bwokisi bwokka",
@@ -405,7 +405,7 @@
     "needTwoClays": "Tereka waakiri amabumba oba slips bbiri ezirina enkola z’ebikozesebwa okuzimba okutabula kw’olunyiriri, biaxial oba triaxial.",
     "openClays": "Genda ku mabumba gange",
     "chooseClay": "Londa ebbumba oba slip",
-    "chemistryHeading": "Obukemiko bw’ebbumba ku buli kakate",
+    "chemistryHeading": "Obukemiko bw’ebbumba ku buli tayiro",
     "plasticCol": "Egonvu (Plastic)"
   },
   "import": {

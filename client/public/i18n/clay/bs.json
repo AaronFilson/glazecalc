@@ -213,7 +213,7 @@
   },
   "shrinkage": {
     "title": "Kalkulator skupljanja gline i dimenzija poklopca",
-    "lead": "Izračunajte vlažne dimenzije za oblikovanje na kolu iz željenih pečenih mjera, pečene dimenzije iz vlažnih mjerenja i zazore za poklopce – bez računa.",
+    "lead": "Izračunajte vlažne dimenzije za oblikovanje na kolu iz željenih pečenih mjera, pečene dimenzije iz vlažnih mjerenja i zazore za ležište i poklopac – bez korisničkog računa.",
     "rateHeading": "Stopa ukupnog skupljanja",
     "rateLabel": "Ukupno skupljanje (%)",
     "unitLabel": "Jedinice",

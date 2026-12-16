@@ -281,11 +281,11 @@ FDA nin wasipi llut'ana prueba kitkunaqa lluqsiq titita rikuchinmanmi, ichaqa ya
 
 ### SG (gravedad específica)
 
-Unuwan chaqrusqa esmalte ñut'uqa **slurry**-m. Paypa **SG**-n (**gravedad específica**) kaqlla hunt'ay unuwan tupachisqa llasayninmi, unutaq 1.0 SG-yuq: aswan hanaq kaptin, baldepi aswan achka ñut'u. Glazy 1.4–1.5-ta "aswan achka esmaltekunapaq allin qallarina" nin. Tupunaykipaq, chiqanta 100 mL slurryta llasachiy (Glazy jeringata yuyaychan) 100-wantaq rakiy: 145 g SG 1.45-ta nin. Hidrómetrokunaqa q'apasqa esmaltekunapi manam iñinapaqchu, unutaq wapsiyan, chayrayku manaraq esmaltespa yapamanta qhaway.
+Unuwan chaqrusqa esmalte ñut'uqa **slurry**-m. Paypa **SG**-n (**gravedad específica**) kaqlla hunt'ay unuwan tupachisqa llasayninmi, unutaq 1.0 SG-yuq: aswan hanaq kaptin, baldepi aswan achka ñut'u. Glazy 1.4–1.5-ta "aswan achka esmaltekunapaq allin qallarina" nin. Tupunaykipaq, chiqanta 100 mL slurryta llasachiy (Glazy jeringata yuyaychan) 100-wantaq rakiy: 145 g SG 1.45-ta nin. Hidrómetrokunaqa sankhuyasqa esmaltekunapi manam iñinapaqchu, unutaq wapsiyan, chayrayku manaraq esmaltespa yapamanta qhaway.
 
-Maskasqakunaqa qillqamanta qillqamanmi hukniraq. Digitalfire challpuna esmaltekunata 1.40–1.50-pi, qhatup brocha esmaltenkunatataq 1.25–1.55-pi churan, Potclaystaq brochapaq 1.71–1.81-ta, phuspuypaqtaq 1.71-ta qun. Yuyaychayniyku: esmalte pisita q'apasqa kaptin yaqa 1.45-pi challpuy, brocha esmaltepaqtaq etiquetata qatiy, ima llamk'asqantataq qillqay.
+Maskasqakunaqa qillqamanta qillqamanmi hukniraq. Digitalfire challpuna esmaltekunata 1.40–1.50-pi, qhatup brocha esmaltenkunatataq 1.25–1.55-pi churan, Potclaystaq brochapaq 1.71–1.81-ta, pulverizaypaqtaq 1.71-ta qun. Yuyaychayniyku: esmalte pisita sankhuyasqa kaptin yaqa 1.45-pi challpuy, brocha esmaltepaqtaq etiquetata qatiy, ima llamk'asqantataq qillqay.
 
-**Floculante** (Epsom kachi, vinagre utaq cloruro de calcio) slurryta pisita q'apachin, **thixotropic**-ta ruraspa: qaywisqa kaptin purin, sayasqa kaptintaq q'apakun, "kaqlla, mana sut'uq esmalte p'istunapaq". **Defloculante** (silicato de sodio utaq Darvan) llamp'uyachin. [Imaynatataq esmalteta ruranki](/guides/making-a-glaze) chaqruyta allichaytapas willan.
+**Floculante** (Epsom kachi, vinagre utaq cloruro de calcio) slurryta pisita sankhuyachin, **thixotropic**-ta ruraspa: qaywisqa kaptin purin, sayasqa kaptintaq tikayakun, "kaqlla, mana sut'uq esmalte p'istunapaq". **Defloculante** (silicato de sodio utaq Darvan) aswan puriqta ruran. [Imaynatataq esmalteta ruranki](/guides/making-a-glaze) chaqruyta allichaytapas willan.
 
 ### Esmalteta llut'ay
 
@@ -294,10 +294,10 @@ Maskasqakunaqa qillqamanta qillqamanmi hukniraq. Digitalfire challpuna esmalteku
 - **Challpuy** "sapa kuti kaqlla rakhuyuq llut'anatam qun" (Robin Hopper). Challpuy pachaqa rakhuta akllan: Digitalfire nin qhatup challpuna esmaltenkunaqa 5 segundos challpunapaq yaqa 1.4-pi, 1 segundo challpunapaqtaq 1.5-pi rurasqa.
 - **Hich'ana** esmalteqa "challpunapaq llamk'achisqamanta pisita aswan llamp'u" kanan; hich'aykuna tupanakusqanpi, llut'ana iskay kutiyan purinmantaq.
 - **Brocha** esmaltekunaqa **CMC gum** hina gomayuqmi, esmalte purinanpaq k'askananpaqpas yanapan, chaymanta ruphakun. Aswan achkaqa achka llut'anakunatam munanku, sapa kuti iskay utaq kimsa; etiquetata qatiy.
-- **Phuspuy** ancha aswan llamp'u esmaltetam llamk'achin, "achka llañu llut'anakunapi, pisi pisimanta rakhuta wiñachispa" llut'asqa.
+- **Pulverizay** ancha aswan llamp'u esmaltetam llamk'achin, "achka llañu llut'anakunapi, pisi pisimanta rakhuta wiñachispa" llut'asqa.
 
 > [!WARNING]
-> Wayra hurquqniyuq spray boothllapi phuspuy, allin tupaq respiradorta churakuspa. Qhaway [Mana manchakuspa chaqruy, wayra puriynin](/guides/safe-mixing).
+> Wayra hurquq pulverizay cabinallapi pulverizay, allin tupaq respiradorta churakuspa. Qhaway [Mana manchakuspa chaqruy, wayra puriynin](/guides/safe-mixing).
 
 Ancha rakhu llut'anaqa crawlingta, punkiyta utaq puriyta ruranman. Qhatuqkunap yaqa kamachiyninkunaqa tarjeta de crédito rakhumanta Estados Unidospa dime rakhunkama, yuyaykuyniykupi yaqa 1 mm ch'aki esmalte; wakin rakhukunapi probetakunam iñinapaq qhaway. Chakipi **wax resist** (cera) esmalteta qarqun, manka tablaman mana k'askananpaq, **kiln wash**-taq, sapa kuti caolínmanta sílicemanta rurasqa ruphayta aguantaq llut'ana, tablakunata sut'ukunamanta amachan.
 
@@ -363,7 +363,7 @@ Feldespato
 : Alúminawan sílicewan álcali fundenteta quq mineral: potasa, soda utaq nefelina sienita.
 
 Floculante, defloculantepas
-: Slurryta q'apachiq (Epsom kachi, vinagre) utaq llamp'uyachiq (silicato de sodio, Darvan) yapanakuna.
+: Slurryta sankhuyachiq (Epsom kachi, vinagre) utaq aswan puriqta ruraq (silicato de sodio, Darvan) yapanakuna.
 
 Fundente (flux)
 : Sílicep chulluy ruphayninta urayachiq óxido.
@@ -459,7 +459,7 @@ Gres (stoneware)
 : Vidrio hina utaq yaqa chayhina tukuq chawpimanta hatun ruphaykama mitu (yaqa cono 5–10).
 
 Thixotropy
-: Qaywisqa kaptin puriy, sayasqa kaptin llamp'u gelman q'apakuy.
+: Qaywisqa kaptin puriy, sayasqa kaptin llamp'u gelman tikayakuy.
 
 Underglaze
 : Llimp'iyuq barbotina utaq óxido sumaqchay, sapa kuti ch'uya esmaltep urayninpi.

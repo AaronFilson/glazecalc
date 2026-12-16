@@ -193,7 +193,7 @@ Iji anya lelee glaze ịmikpu, AMACO na-amikpu ya sekọnd 5 ma na-achọ mkpuch
 
 ### Mmiri maka SG a na-achọ: atụmatụ anyị
 
-Tebụl dị n'okpuru bụ ngụkọ nke anyị, ọ bụghị nke isi mmalite. Ọ na-eche na mkpụrụ ntụ ahụ nwere density 2.6 g maka cm³, nke bụ echiche, ọ bụghị ntụtụ. Ụrọ, ihe na-agbaze na mmiri na ịkpụkọ niile na-agbanwe ezigbo glaze, ya mere jiri ya malite, emesịa tụọ. Dịka nlele, ọ na-ebu amụma {{SG 1.44}} maka ịdị arọ ntụ na mmiri hà nhata, dị nso na {{SG 1.46}} Digitalfire tụrụ. Ọ na-egosikwa na 70 ruo 80 mL maka 100 g na-eme ka ị malite n'elu {{SG 1.50}}, dị ọkpụrụkpụ karịa ihe ị chọrọ.
+Tebụl dị n'okpuru bụ ngụkọ nke anyị, ọ bụghị nke isi mmalite. Ọ na-eche na mkpụrụ ntụ ahụ nwere density 2.6 g maka cm³, nke bụ echiche, ọ bụghị ihe e tụrụ atụ. Ụrọ, ihe na-agbaze na mmiri na ịkpụkọ niile na-agbanwe ezigbo glaze, ya mere jiri ya malite, emesịa tụọ. Dịka nlele, ọ na-ebu amụma {{SG 1.44}} maka ịdị arọ ntụ na mmiri hà nhata, dị nso na {{SG 1.46}} Digitalfire tụrụ. Ọ na-egosikwa na 70 ruo 80 mL maka 100 g na-eme ka ị malite n'elu {{SG 1.50}}, dị ọkpụrụkpụ karịa ihe ị chọrọ.
 
 Table: Mmiri maka SG a na-achọ (atụmatụ anyị)
 Label: Mmiri maka SG a na-achọ

@@ -250,11 +250,11 @@ Rows marked **show English** take `<en>...</en>` in tagged UI messages (only whe
 | specific gravity (SG) **show English**                     | obuzito ku bw’amazzi (specific gravity, SG)                                         | Keep `SG`. **Native check**.              |
 | degrees Baumé (°Bé), pint weight                           | degrees Baumé (°Bé), obuzito bwa pint (pint weight)                                 | Keep `°Bé`. **Native check**.             |
 | thixotropy **show English**                                | thixotropy                                                                          | No source, **Native check**.              |
-| flocculant **show English**, deflocculant **show English** | ekikwasa ekitabule (flocculant), ekirongosa amazzi (deflocculant)                   | No source, **Native check**.              |
+| flocculant **show English**, deflocculant **show English** | ekikwasa ekitabule (flocculant), ekisaasaanya ekitabule (deflocculant)              | No source, **Native check**.              |
 | Epsom salts, CMC gum                                       | Epsom salts, CMC gum                                                                | Material names kept.                      |
 | hard-panning                                               | okukwata wansi mu ndobo (hard-panning)                                              | No source, **Native check**.              |
 | dipping, pouring, brushing, spraying                       | okunnyika, okufuka, okusiiga ne bbulasi, okufuuyira                                 | No source, **Native check**.              |
-| wax resist **show English**, test tile **show English**    | wax resist, akakate k’okugezesa (test tile)                                         | No source, **Native check**.              |
+| wax resist **show English**, test tile **show English**    | wax resist, tayiro y’okugezesa (test tile)                                          | No source, **Native check**.              |
 | line blend **show English**, triaxial blend                | okutabula okw’olunyiriri (line blend), okutabula okw’ensonda ssatu (triaxial blend) | No source, **Native check**.              |
 
 ### 2.7 Health and safety

@@ -31,7 +31,7 @@
   "molecular-weight-low": "Il-piż molekulari tal-materjal {material} ({molecularWeight}) huwa inqas milli jiżnu l-ossidi moħmija tiegħu ({firedWeight}), għalhekk ma jagħtix LOI: iċċekkja l-formula u l-piż molekulari.",
   "body-expansion-quartz": "L-espansjoni ({expansion} × 10⁻⁶/°C) tgħodd kull ossidu bħala ħġieġ. Tafal iżomm parti mis-silika tiegħu bħala kwarz, u jista’ jikber fih il-kristobalit, li jespandu ħafna aktar, għalhekk l-espansjoni reali tiegħu hija ogħla: qabbel it-tafal biha, imma ttestja kif il-glejż jaqbel mat-tafal.",
   "body-unclassified-materials": "Materjali mhux ikklassifikati ({materials}) jingħaddu bħala mhux plastiċi sakemm tingħatalhom klassi ta’ materjal.",
-  "body-porcelain-low-silica": "Porċellani b’inqas minn madwar {min}% silika miżjuda ({silica}%) għandhom tendenza jagħmlu x-xegħir fil-glejżijiet; ittestja kif il-glejż jaqbel mat-tafal.",
+  "body-porcelain-low-silica": "Porċellani b’inqas minn madwar {min}% silika miżjuda ({silica}%) għandhom tendenza jagħmlu xquq fini fil-glejżijiet; ittestja kif il-glejż jaqbel mat-tafal.",
   "body-drying-shrinkage-high": "It-tiċkin waqt it-tnixxif ({shrinkage}%) huwa ogħla minn {max}%, fejn jikber ir-riskju ta’ xquq u tgħawwiġ.",
   "body-casting-plastic-range": "Is-sehem ta’ tafal plastiku ({plastic}%) huwa barra mill-medda tas-soltu ta’ {low}–{high}% għal slip għall-forom.",
   "body-casting-bentonite-high": "Il-plastifikant li jintefaħ ({plasticizer}%) jaqbeż {max}%, u dan jista’ jagħmel slip għall-forom tissotropiku u bil-mod biex jiskula."

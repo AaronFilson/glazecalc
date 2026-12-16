@@ -65,7 +65,7 @@
     "casting": "Kumimina slip",
     "pressing": "Kubonyeza",
     "jiggering": "Jiggering au jollying",
-    "extruding": "Kukamua",
+    "extruding": "Kusukuma kupitia kizio (extruding)",
     "sculpture": "Uchongaji"
   },
   "kinds": {
@@ -94,7 +94,7 @@
     "grog": "Grog au molochite",
     "refractory": "Kyanite, pyrophyllite au malighafi ya kuhimili joto kali",
     "deflocculant": "Kimiminisha (deflocculant)",
-    "flocculant": "Kiganisha (flocculant)",
+    "flocculant": "Kigandisha (flocculant)",
     "other": "Nyingine"
   },
   "fitTests": {

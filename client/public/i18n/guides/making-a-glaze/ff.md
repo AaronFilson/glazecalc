@@ -85,7 +85,7 @@ Mooftu comci ɗii ina njoori, e nder kaake udditirɗe kuufre keddotooɗe uddaaɗ
 
 Émail e nder siwo ina jokki waylaade. Geɗe looreteeɗe seeɗa (nepheline syenite, karbonaat litiyom, Gerstley Borate, colemanite, karbonaat strontiyom, e frit e kuuɓal) ina mbayla no ɗe ilirta e sahaa, kadi ina mbaawi mawninde kiriistaluuji tokoosi, haa teeŋti e suudu wulndu. Gerstley Borate ina taƴina mbulku, « hay e keewal tokoosal ». Ndiyam boɗeejam-ñakkam dow émail jooɗiiɗo ko njamndi looreedi: riiwtu ɗum, lomtina ɗum e ndiyam laaɓɗam. Tesko kadi:
 
-- **Hard-panning** (tekkugol les): émail jillaaɗo haa tekkiri mo soklaani geɗe ɓeydaaɗe ina heewi jooɗaade les haa yoora tiiɗa. Lootde ɗum seeɗa e taƴinde ɗum ina wallita (ƴeew Teddeendi keeriindi).
+- **Hard-panning** (tekkugol les): émail jillaaɗo haa tekkiri mo soklaani geɗe ɓeydaaɗe ina heewi jooɗaade les haa yoora tiiɗa. Selbinde ɗum seeɗa e taƴinde ɗum ina wallita (ƴeew Teddeendi keeriindi).
 - **Uurooji**, ummoriiɗi e kulle tokoose ñaamooje gommuuji hono CMC. Émail uuroowo ina waawi haa jooni huutoreede so ina moyyina e pottital.
 - **Buubugol jaango**: reenu siwooje e maggol. Yoornito siwo buubɗo e nguleeki suudu, kadi ƴeewto mo e pecci.
 
@@ -165,7 +165,7 @@ Label: Sieve mesh
 
 ## Teddeendi keeriindi (specific gravity) {#specific-gravity}
 
-**Teddeendi keeriindi** (SG) ina haalane no foti comci woni e mbulku maa. Ko teddeendi mbaadi émail feccaa e teddeendi ndiyam potndi mbaadi. Ndiyam ko 1,00, kadi émail e {{SG 1.45}} ina teddi 145 g e kala 100 mL. Jillude haa SG ɓetaaɗo ko no keɓirtaa tekkugol gootol, e cuurel gootel, sahaa fof. Ngal alaa uniteeji, ko ɗum waɗi ko gootum e garaamuuji walla ounceeji.
+**Teddeendi keeriindi** (SG) ina haalane no foti conndi woni e mbulku maa. Ko teddeendi mbaadi émail feccaa e teddeendi ndiyam potndi mbaadi. Ndiyam ko 1,00, kadi émail e {{SG 1.45}} ina teddi 145 g e kala 100 mL. Jillude haa SG ɓetaaɗo ko no keɓirtaa tekkugol gootol, e cuurel gootel, sahaa fof. Ngal alaa uniteeji, ko ɗum waɗi ko gootum e garaamuuji walla ounceeji.
 
 ### Ɓetto ɗum e beetde 100 mL
 
@@ -185,52 +185,52 @@ Label: Specific gravity targets
 
 | Kuutoragol            | Digitalfire e Glazy                                                                                                                                     | Potclays (UK)                                 | Puɗɗorde hisnde                                             |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------- | ----------------------------------------------------------- |
-| Suuwugol (dipping)    | {{SG 1.40}} (ngam suuwugol leƴƴanɗe 5) haa {{SG 1.50}} (ngam suuwugol leƴƴannde 1); émailuuji jillaaɗi to galle taƴaaɗi ɓuri moƴƴude e {{SG 1.43–1.45}} | Laaɓɗo {{SG 1.46–1.48}}; nooneejo {{SG 1.61}} | {{SG 1.45}}; loot haa {{SG 1.43}} taƴaa ɗum so ina toɓa     |
-| Boroosugol (brushing) | {{SG 1.25}} (laaɓɗo ɓuttuɗo) haa {{SG 1.55}} (detaay niɓɓo)                                                                                             | {{SG 1.71–1.81}}                              | Rew e geɗel ngel; huutoro gommu CMC walla medium boroosugol |
-| Piisugol (spraying)   | Alaa limoore; Hopper, binndoowo Ceramic Arts Network, ina wiya ɓuri ɓuttude no feewi, e défloculant (geɗel ɓeydangel ilnude mbulku)                     | {{SG 1.71}}                                   | Alaa limoore hoolnaande; piis tan e nder kabin piisugol     |
+| Suuwugol (dipping)    | {{SG 1.40}} (ngam suuwugol leƴƴanɗe 5) haa {{SG 1.50}} (ngam suuwugol leƴƴannde 1); émailuuji jillaaɗi to galle taƴaaɗi ɓuri moƴƴude e {{SG 1.43–1.45}} | Laaɓɗo {{SG 1.46–1.48}}; nooneejo {{SG 1.61}} | {{SG 1.45}}; selbin haa {{SG 1.43}} taƴaa ɗum so ina toɓa   |
+| Boroosugol (brushing) | {{SG 1.25}} (laaɓɗo celbuɗo) haa {{SG 1.55}} (detaay niɓɓo)                                                                                             | {{SG 1.71–1.81}}                              | Rew e geɗel ngel; huutoro gommu CMC walla medium boroosugol |
+| Piisugol (spraying)   | Alaa limoore; Hopper, binndoowo Ceramic Arts Network, ina wiya ɓuri selbude no feewi, e défloculant (geɗel ɓeydangel ilnude mbulku)                     | {{SG 1.71}}                                   | Alaa limoore hoolnaande; piis tan e nder kabin piisugol     |
 
 Ngam ƴeewtaade émail suuwugol e yitere, AMACO ina suuwa leƴƴanɗe 5, ina ndaara cuurel potngel tekkugol e dime Amerik. Digitalfire ina wula kareeji suuwaaɗi leƴƴanɗe 5 ngam ƴeewtaade.
 
 ### Ndiyam ngam SG paandaaɗo: hiisa amen
 
-Taabal les ngal ko hiisa amen tan, wonaa ko tuugnorde. Ngal ina miijo wonde pecce comci ɗii ina njogii teddeendi 2,6 g e kala cm³, ko ɗum miijo tan, wonaa ɓeto. Loope, geɗe looreteeɗe e taƴugol fof ina mbayla émail goonga, ko ɗum waɗi huutoro ɗum ngam fuɗɗaade, rewi heen ɓetto. Ngam ƴeewtaade, ngal ina anndina {{SG 1.44}} ngam teddeendi comci e ndiyam potɗi, ina ɓadtindii e ko Digitalfire ɓeti {{SG 1.46}}. Ngal ina holla kadi wonde 70 haa 80 mL e kala 100 g ina fuɗɗoroo ma dow {{SG 1.50}}, ɓuri tekkude e ko coklu-ɗaa.
+Taabal les ngal ko hiisa amen tan, wonaa ko tuugnorde. Ngal ina miijo wonde pecce conndi ndii ina njogii teddeendi 2,6 g e kala cm³, ko ɗum miijo tan, wonaa ɓeto. Loope, geɗe looreteeɗe e taƴugol fof ina mbayla émail goonga, ko ɗum waɗi huutoro ɗum ngam fuɗɗaade, rewi heen ɓetto. Ngam ƴeewtaade, ngal ina anndina {{SG 1.44}} ngam teddeendi conndi e ndiyam potɗi, ina ɓadtindii e ko Digitalfire ɓeti {{SG 1.46}}. Ngal ina holla kadi wonde 70 haa 80 mL e kala 100 g ina fuɗɗoroo ma dow {{SG 1.50}}, ɓuri tekkude e ko coklu-ɗaa.
 
 Table: Ndiyam ngam teddeendi keeriindi paandaaɗo (hiisa amen)
 Label: Water for a target specific gravity
 
-| Faandaare   | E kala 100 g comci | E kala kilogaraam |      E kala pound |
-| ----------- | -----------------: | ----------------: | ----------------: |
-| {{SG 1.40}} |       fotde 115 mL |     fotde 1150 mL | fotde 18 US fl oz |
-| {{SG 1.45}} |        fotde 98 mL |      fotde 980 mL | fotde 15 US fl oz |
-| {{SG 1.50}} |        fotde 85 mL |      fotde 850 mL | fotde 13 US fl oz |
-| {{SG 1.60}} |        fotde 64 mL |      fotde 640 mL | fotde 10 US fl oz |
+| Faandaare   | E kala 100 g conndi | E kala kilogaraam |      E kala pound |
+| ----------- | ------------------: | ----------------: | ----------------: |
+| {{SG 1.40}} |        fotde 115 mL |     fotde 1150 mL | fotde 18 US fl oz |
+| {{SG 1.45}} |         fotde 98 mL |      fotde 980 mL | fotde 15 US fl oz |
+| {{SG 1.50}} |         fotde 85 mL |      fotde 850 mL | fotde 13 US fl oz |
+| {{SG 1.60}} |         fotde 64 mL |      fotde 640 mL | fotde 10 US fl oz |
 
 ### Yiytu SG yoorɗo émail maa tawa aɗa jilla
 
-2,6 dow oo ko miijo tan. Limoore émail maa e hoore mum, teddeendi comci mum yoorɗi, ina waawi hiisaade e limooje tati ɗe mbaaw-ɗaa ƴettude tuma nde jillataa. E maggel, aɗa waawi hiisade e SG no foti comci woni e kala siwo oo émail caggal ɗuum, e ndiyam ngam jillugol garoowol. Hiisa amen, wonaa tuugnorde:
+2,6 dow oo ko miijo tan. Limoore émail maa e hoore mum, teddeendi conndi mum yoorndi, ina waawi hiisaade e limooje tati ɗe mbaaw-ɗaa ƴettude tuma nde jillataa. E maggel, aɗa waawi hiisade e SG no foti conndi woni e kala siwo oo émail caggal ɗuum, e ndiyam ngam jillugol garoowol. Hiisa amen, wonaa tuugnorde:
 
-1. Winndu teddeendi comci yoorɗi e nder jillugol ngol: kuuɓal recette oo.
+1. Winndu teddeendi conndi yoorndi e nder jillugol ngol: kuuɓal recette oo.
 2. Beetu siwo meehowo oo ko adii nde puɗɗoto-ɗaa, walla winndu teddeendi mum e dow mum.
-3. Jillu, tammto, adda émail oo e SG mum no woowri. Ñukku kala huunde e nder tammtirgal ngal, layɓitin ɗum e nder siwo oo, ngam hoto comci heddoo yaasi.
+3. Jillu, tammto, adda émail oo e SG mum no woowri. Ñukku kala huunde e nder tammtirgal ngal, layɓitin ɗum e nder siwo oo, ngam hoto conndi heddoo yaasi.
 4. Beetu siwo keewɗo oo, ittu teddeendi siwo oo. Ɗuum ko teddeendi mbulku oo.
 5. Ɓetto SG oo.
 
 Rewi heen:
 
-- **Ndiyam** = teddeendi mbulku − teddeendi comci.
+- **Ndiyam** = teddeendi mbulku − teddeendi conndi.
 - **Mbaadi mbulku** e mL = teddeendi mbulku e garaamuuji ÷ SG.
-- **Mbaadi comci** = mbaadi mbulku − ndiyam (1 g ndiyam ko 1 mL).
-- **SG yoorɗo** = teddeendi comci ÷ mbaadi comci.
+- **Mbaadi conndi** = mbaadi mbulku − ndiyam (1 g ndiyam ko 1 mL).
+- **SG yoorɗo** = teddeendi conndi ÷ mbaadi conndi.
 
-Yeru: 1000 g comci ina waɗa 1980 g mbulku e {{SG 1.45}}. Ndiyam ɗam ko 980 g, mbulku nguu ko 1980 ÷ 1,45 = fotde 1366 mL, comci ɗii ina njogii 1366 − 980 = 386 mL, e SG yoorɗo oo ko 1000 ÷ 386 = fotde 2,59.
+Yeru: 1000 g conndi ina waɗa 1980 g mbulku e {{SG 1.45}}. Ndiyam ɗam ko 980 g, mbulku nguu ko 1980 ÷ 1,45 = fotde 1366 mL, conndi ndii ina jogii 1366 − 980 = 386 mL, e SG yoorɗo oo ko 1000 ÷ 386 = fotde 2,59.
 
-Beetu mbulku nguu fof e joofnirde, wonaa ndiyam ɗam tuma nde loorataa, ngam hoto ndiyam moññiiɗam walla ciiɗɗam jonteede. Juumre tokoose ina mawna ɗoo: ɓetugol SG juumngol e 0,01 ina dimmbina jaabawol ngol e fotde 2 haa 4%, ɓuri heewde e émail ɓuttuɗo. Huutoro jillugol 1 kg walla ko ɓuri ɗuum, ɓetirgal laaɓngal, e laawol kop 500 g dow ngam SG. Ko ɓuri heewde e geɗe koowaaɗe ina ngoni hakkunde fotde 2,5 e 2,9, ko ɗum waɗi limoore woɗɗunde ɗuum no feewi, e nder émail mo alaa sirkon walla plomb keewɗo, ina waawi wonde juumre ɓetugol. Winndu limoore ndee e recette oo.
+Beetu mbulku nguu fof e joofnirde, wonaa ndiyam ɗam tuma nde loorataa, ngam hoto ndiyam moññiiɗam walla ciiɗɗam jonteede. Juumre tokoose ina mawna ɗoo: ɓetugol SG juumngol e 0,01 ina dimmbina jaabawol ngol e fotde 2 haa 4%, ɓuri heewde e émail ɓurɗo selbude. Huutoro jillugol 1 kg walla ko ɓuri ɗuum, ɓetirgal laaɓngal, e laawol kop 500 g dow ngam SG. Ko ɓuri heewde e geɗe koowaaɗe ina ngoni hakkunde fotde 2,5 e 2,9, ko ɗum waɗi limoore woɗɗunde ɗuum no feewi, e nder émail mo alaa sirkon walla plomb keewɗo, ina waawi wonde juumre ɓetugol. Winndu limoore ndee e recette oo.
 
 ### Lamɗam Epsom, gommu CMC e bentonit
 
-**Lamɗam Epsom** ({{en: Epsom salts}}) ina waɗa émail taƴa seeɗa so ina darii e ilaade kadi so ina jillee. Ɗuum ina wiyee **floculation** (taƴinde), kadi émail jahroowo nii ko **thixotropic**: ina waɗoo no fotti, ina famɗi toɓɓude e ina famɗi jooɗaade les. Digitalfire ina wasiyoo fuɗɗaade e fotde 2 g e kala gallon nde SG fotti (fotde 0,5 g e kala liitar, waylude amen) e moyyinde keewal ngal e kala jillugol, sabu hay recette fotaani haɓɓude doos oo. Min ngasiyoo loorde ɗum e ndiyam ngulɗam seeɗa ko adii. E nder yeru Digitalfire, émail e {{SG 1.45}} ina toɓatnoo, ko ɗum waɗi ndiyam ustaani ɗum haa {{SG 1.43}}, lamɗam Epsom taƴini ɗum haa warti kreem, kadi ngal waɗii no fotti. Ƴeewndo yaawngo: jillu, daro, ndaara. Émail taƴaaɗo ina yaha fotde leƴƴanɗe 2 walla 3, rewi heen dara, ruttitoo seeɗa.
+**Lamɗam Epsom** ({{en: Epsom salts}}) ina waɗa émail taƴa seeɗa so ina darii e ilaade kadi so ina jillee. Ɗuum ina wiyee **floculation** (taƴinde), kadi émail jahroowo nii ko **thixotropic**: ina waɗoo no fotti, ina famɗi toɓɓude e ina famɗi jooɗaade les. Digitalfire ina wasiyoo fuɗɗaade e fotde 2 g e kala gallon nde SG fotti (fotde 0,5 g e kala liitar, waylude amen) e moyyinde keewal ngal e kala jillugol, sabu hay recette fotaani haɓɓude doos oo. Min ngasiyoo ɓoosnude ɗum e ndiyam ngulɗam seeɗa ko adii. E nder yeru Digitalfire, émail e {{SG 1.45}} ina toɓatnoo, ko ɗum waɗi ndiyam ustii ɗum haa {{SG 1.43}}, lamɗam Epsom taƴini ɗum haa warti kreem, kadi ngal waɗii no fotti. Ƴeewndo yaawngo: jillu, daro, ndaara. Émail taƴaaɗo ina yaha fotde leƴƴanɗe 2 walla 3, rewi heen dara, ruttitoo seeɗa.
 
-**Gommu CMC** (karboksimetiil selluloos) ina waɗa mbulku ɓura ɗakkude e leelde yoornde, kadi ina woppa cuurel ɓurngel tiiɗde jaggoowel e pottital. Ngal ɓuri teeŋtude e émailuuji boroosugol e émailuuji jogiiɗi frit keewɗo. Yeru Digitalfire ina jilla 3,75 g e nder 1000 g mbulku, kadi ina foti naatneede e blender. Émail jogiiɗo CMC taƴataa e lamɗam Epsom, kadi sabu kulle tokoose ina ñaama gommu oo, ina waawi waylaade e nder siwo e fuɗɗaade uurde.
+**Gommu CMC** (karboksimetiil selluloos) ina waɗa mbulku ɓura ɗakkude e leelde yoornde, kadi ina woppa cuurel ɓurngel tiiɗde jaggoowel e loonde. Ngal ɓuri teeŋtude e émailuuji boroosugol e émailuuji jogiiɗi frit keewɗo. Yeru Digitalfire ina jilla 3,75 g e nder 1000 g mbulku, kadi ina foti naatneede e blender. Émail jogiiɗo CMC taƴataa e lamɗam Epsom, kadi sabu kulle tokoose ina ñaama gommu oo, ina waawi waylaade e nder siwo e fuɗɗaade uurde.
 
 **Bentonit**, loope laaɓɗe no feewi, ina wallita jaggude pecce goɗɗe ɗee e nder ndiyam. Émailuuji suuwugol ina keewi hoolaade 15 haa 25% loope keccuɗe ngam ɗuum. Ngam recette ŋakkiiɗo loope, fotde 1 haa 3% bentonit ina wallita; Digitalfire ina wiya émail jogiiɗo ko ɓuri 15% loope fotaani soklude bentonit ko ɓuri 1% e teddeendi émail yoorɗo oo.
 
@@ -246,7 +246,7 @@ Derek Au ina ɓeyda e daawe tati: ƴeewndo 50 walla 100 g, ƴeewndo 1 haa 2 kg s
 
 - 6 haa 10 **kareewal ƴeewndo** (pecce tokoose ngam ƴeewndaade émail) baɗaaɗe e loope ɗe kuutorto-ɗaa tigi, tawa ina teskaa so ɗe ngulaama bisque walla ɗe njoorii haa laaɓi
 - waylo gooto e sahaa gooto
-- suuwgol gootol e suuwgol ɗiɗi, ngam yiyde émail oo ina ɓutti e ina tekki
+- suuwgol gootol e suuwgol ɗiɗi, ngam yiyde émail oo ina seewi e ina tekki
 - kala kareewal e nder gulol four gootol
 - maande e dow kala kareewal ko adii gulol, e tampon, feere walla kireyoŋ les-émail. Kareeji gulɗi ina nanndi, kadi maande waɗaande ko adii gulol ina wuura e four oo, ngam mbaawaa anndude sahaa fof hol recette woni kala kareewal.
 

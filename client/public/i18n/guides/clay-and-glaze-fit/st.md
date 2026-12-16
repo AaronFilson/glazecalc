@@ -23,7 +23,7 @@ Bakeng sa **dipitsa tse nang le dikwahelo le dipitsa tsa tee**, lekanya bophara 
 
 ### Ho lekanya bara ya hao ya ho honyela (SHAB)
 
-Palo ya moetsi ya ho honyela kaofela e nahana ka bongata bo itseng ba metsi, mokgwa wa ho bopa le cone. Ho bopa ka lebili ho otlolla dikarolwana tsa letsopa ka lehlakoreng la lebili; dipitsa tse ntshitsweng ka motjhini kapa tse tshetsweng ka moolodi di ka honyela ka tsela e fapaneng bophahamong le bophareng. Ho lekanya ho honyela ha studio sa hao:
+Palo ya moetsi ya ho honyela kaofela e nahana ka bongata bo itseng ba metsi, mokgwa wa ho bopa le cone. Ho bopa ka lebili ho otlolla dikarolwana tsa letsopa ka lehlakoreng la lebili; dipitsa tse bopilweng ka extruder (extruded) kapa tse tshetsweng foromong di ka honyela ka tsela e fapaneng bophahamong le bophareng. Ho lekanya ho honyela ha studio sa hao:
 
 1. Pitikisa bara e lekanang mme o tshwaye matshwao a mabedi a hlakileng a arohaneng ka **100 mm** hantle ha e tiile hanyenyane (leather-hard) kapa e le metsi.
 2. Lekanya pakeng tsa matshwao hang ha e omile ka ho feletseng (`drying shrinkage = (wet - dry) / wet * 100`).
@@ -36,12 +36,12 @@ Palo ya moetsi ya ho honyela kaofela e nahana ka bongata bo itseng ba metsi, mok
 Table: Dikgahla tse tlwaelehileng tsa ho monya metsi ka sehlopha sa letsopa
 Label: Ho monya metsi ho tlwaelehileng ka sehlopha sa letsopa
 
-| Sehlopha sa letsopa  | Ho monya metsi ho tlwaelehileng | Seo se se bolelang bakeng sa dipitsa tsa dijo le dino                       |
-| -------------------- | ------------------------------: | --------------------------------------------------------------------------- |
-| Porcelain            |                          0–0.5% | E fetohile vitrified ka botlalo, e teteane, e bontsha lesedi ha e le tshese |
-| Stoneware            |                        0.5–2.5% | E fetohile vitrified; ka tlase ho ~2% ke tekanyo ya dikopi                  |
-| Earthenware e tshweu |                           8–15% | E na le masoba; e itshetlehile ka glaze e se nang crazing                   |
-| Terra cotta          |                           6–15% | E na le masoba; dipitsa tsa dimela le tsa motjheso o tlase                  |
+| Sehlopha sa letsopa  | Ho monya metsi ho tlwaelehileng | Seo se se bolelang bakeng sa dipitsa tsa dijo le dino                                     |
+| -------------------- | ------------------------------: | ----------------------------------------------------------------------------------------- |
+| Porcelain            |                          0–0.5% | E fetohile vitrified ka botlalo, e teteane, e bontsha lesedi ha e le tshese               |
+| Stoneware            |                        0.5–2.5% | E fetohile vitrified; ka tlase ho ~2% ke tekanyo ya dikopi                                |
+| Earthenware e tshweu |                           8–15% | E na le masoba; e itshetlehile ka ho feletseng ho glaze e sa senyehang, e se nang crazing |
+| Terra cotta          |                           6–15% | E na le masoba; dipitsa tsa dimela le tsa motjheso o tlase                                |
 
 ### Leraba la letsopa la Cone 5–10
 

@@ -31,7 +31,7 @@ Limoore retrait kuuɓal baɗoowo ina tuugnii e keewal ndiyam, mbaadi golle e cô
 
 ## Vitrification, absorption e koppuuji ilooji {#vitrification}
 
-**Vitrification** ko fotde no wer hebbinirta guli pamari pâte loopal e hoore golle nguleeki. Ɓetirde gollorde ɓurnde hoyde ngam vitrification ko **absorption ndiyam** — ɓeydagol teddeendi e teemedere so barre loopal wulaaɗo mo alaa émail muttinaama e ndiyam wulɗam (laawol ASTM C373) walla muttinaama caggal feewgol.
+**Vitrification** ko fotde no wer hebbinirta guli pamari pâte loopal e hoore golle nguleeki. Ɓetirde gollorde ɓurnde hoyde ngam vitrification ko **absorption ndiyam** — ɓeydagol teddeendi e teemedere so barre loopal wulaaɗo mo alaa émail wulnaama e ndiyam wulɗam (eau bouillante, laawol ASTM C373) walla muttinaama caggal feewgol.
 
 Table: Keeri absorption ndiyam heewɗi e feccere pâte
 Label: Absorption ndiyam heewnde e feccere loopal
@@ -40,7 +40,7 @@ Label: Absorption ndiyam heewnde e feccere loopal
 | ---------------- | ------------------------: | ------------------------------------------------------- |
 | Porcelaine       |                    0–0,5% | Vitrifié haa timmi, tiiɗɗo, translucide so sewi         |
 | Grès (stoneware) |                  0,5–2,5% | Vitrifié; les ~2% ko standard ngam koppuuji ñalnde kala |
-| Faïence daneejo  |                     8–15% | Poreux; fawii ko e émail timmuɗo mo alaa tressaillage   |
+| Faïence daneere  |                     8–15% | Poreux; fawii ko e émail timmuɗo mo alaa tressaillage   |
 | Terre cuite      |                     6–15% | Poreux; looɗe piindi e potti nguleeki famɗundi          |
 
 ### Tuufnde loope “cône 5–10”
@@ -50,7 +50,7 @@ Pâtes grès yeeyeteeɗe keewɗe ina njeeyee hono **“cône 5–10”** walla *
 Ko adii nde koolotooɗaa e kala loopal ngam looɗe ñaamdu walla njaram e cône maa, waɗ **ƴeewndo ndiyam wulɗam teddeendeeji 2** e barre walla fegguru wulaandu nde alaa émail:
 
 1. Pees huunde wulaande yoornde ndee (`teddeendiWulaandi`).
-2. Muttin nde e ndiyam wulɗam (eau bouillante) waktuuji 2 (walla waktu 1 ndeen woppaa nde feewa e ndiyam jamma fof), momtu ndiyam dow e bagi ɓuuɓɗo, ndeen peesaa kadi (`teddeendiMuttinaandi`).
+2. Muttin nde e ndiyam wulɗam (eau bouillante) waktuuji 2 (walla waktu 1 ndeen woppaa nde feewa e ndiyam jamma fof), momtu ndiyam dow e bagi leppuɗo, ndeen peesaa kadi (`teddeendiMuttinaandi`).
 3. Hiiso `absorption % = ((teddeendiMuttinaandi - teddeendiWulaandi) / teddeendiWulaandi) * 100`.
 
 Aɗa waawi waɗde ƴeewndo ndiyam wulɗam yaawngo teddeendeeji 2 e hiisa timmuɗo porosité apparente e densité apparente ASTM C373 e [Kuutorɗo hiisa vitrification e absorption](/vitrification), kadi yerondir limooje bayyinaaɗe pâtes yeeyeteeɗe e [Doggol loope standard](/clays).
@@ -69,12 +69,12 @@ Fiches loope to Orop e pecce Aasi ina keewi bayyinde **WAK** (coefficient dilata
 
 - Formules COE oxydes (Appen, English & Turner) ko ɓadiiɗe baɗaaɗe ngam wer laaɓɗo koyɗo tan, wonaa émaux mats cristallins, émaux jogiiɗi bore keewɗo walla lithium keewɗo.
 - Pâtes loopal ina njogii **quartz** cristalline libre, waɗoowo **inversion du quartz alpha-haa-beta** yaawnde e 573 °C (1063 °F), kam e inversion cristobalite hedde 220 °C so silice wayliima tuma wulde. Ngal ɓiɗtugol yaawngol yiyotaako no laaɓiri e limoore WAK 20–400 °C.
-- Yaawre wulde, tekkeendi émail e ɓoosgol hakkunde pâte e émail fof ina mbayla doole tigi ɗee.
+- Yaawre wulde, tekkeendi émail e dissolution hakkunde pâte e émail fof ina mbayla doole tigi ɗee.
 
 ### Laabi koolniiɗi ngam ƴeewtaade fotondiral émail
 
-1. **Ƴeewndo choc thermique Ndiyam wulɗam haa Ndiyam glaas (BWIW):** Muttin tuile ƴeewndo jogiinde émail e ndiyam wulɗam (eau bouillante) hojomaaji 5–10, ndeen muttinaa nde e oon sahaa e ndiyam glaas. Rewtin laabi keewɗi ndeen moomtaa daa walla ataya tiiɗɗo dow mayre ngam hollirde diidi pamari.
-2. **Ƴeewndo Ndiyam glaas haa Ndiyam ɓuuɓɗam (IWCT) / autoclave:** Waylondir feewol e nguleeki (walla cuurki tiiɗki) ngam yiytude tressaillage leelɗo ko yaawi.
+1. **Ƴeewndo choc thermique Ndiyam wulɗam haa Ndiyam glaas (BWIW):** Muttin tuile ƴeewndo jogiinde émail e ndiyam wulɗam (eau bouillante) hojomaaji 5–10, ndeen muttinaa nde e oon sahaa e ndiyam glaas. Rewtin laabi keewɗi ndeen moomtaa daa walla ataya tiiɗɗo dow mayre ngam hollirde diidi pamari tressaillage.
+2. **Ƴeewndo Ndiyam glaas haa Ndiyam wulɗam (eau bouillante) (IWCT) / autoclave:** Waylondir feewol e nguleeki (walla cuurki tiiɗki) ngam yiytude tressaillage leelɗo ko yaawi.
 3. **Tuugnorde ƴeewndo e loopal maa:** Nde ƴeewtiɗaa émaux 3–4 e pâte loopal keeriiɗo e cône maa, Glazecalc ina yerondira dilatation hiisaande kala émail keso e ƴeewndorɗe maa **moƴƴuɗe**, **tressaillage** e **écaillage** e ngal loopal gootal — tawa ina maanda laaɓtuɗo émaux mats, bore keewɗo e lithium ɗo COE hiisaaɗo ɓuri famɗude koolagol.
 
 ## Loope ɓaleeje jogiiɗe njandi e manganèse {#dark-clays}

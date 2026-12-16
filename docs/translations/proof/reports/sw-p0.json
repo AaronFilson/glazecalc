@@ -1,7 +1,7 @@
 {
   "language": "sw",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-03",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:account:confirm.lead#13",
@@ -213,28 +213,6 @@
       "rationale": "Noun-class concord mismatch: class 3 subject 'Mbadala' (taking 'wenye' in sentence 1) shifts to class 9 'haina' at the end instead of class 3 'hauna'."
     },
     {
-      "id": "i18n-json:records:a-fine-plastic-kentucky-ball-clay-1l3mfwi#329",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "A fine, plastic Kentucky ball clay, the usual US ''ball clay'' in glaze and body recipes. In glazes it adds alumina and silica and helps keep the slurry suspended; it fires off-white to buff because of its iron and titanium.",
-      "backTranslation": "Fine, plastic Kentucky ball clay, the standard US “ball clay” in glaze and clay/soil recipes. In glazes it adds alumina and silica and helps the slurry stay suspended; it burns dirty-white (off-white) to pale brown because of its iron and titanium.",
-      "translated": "Ball clay laini, inayofinyangika, ya Kentucky, “ball clay” ya kawaida ya Marekani katika mapishi ya glaze na ya udongo. Katika glaze huongeza alumina na silika na husaidia tope kubaki likining’inia; huungua nyeupe-chafu hadi rangi ya kahawia hafifu kwa sababu ya chuma na titaniamu yake.",
-      "proposedFix": "Ball clay laini, inayofinyangika, ya Kentucky, “ball clay” ya kawaida ya Marekani katika mapishi ya glaze na ya mchanganyiko wa udongo. Katika glaze huongeza alumina na silika na husaidia tope kubaki likining’inia; inapochomwa huwa nyeupe-chafu hadi rangi ya kahawia hafifu kwa sababu ya chuma na titaniamu yake.",
-      "rationale": "'huungua' literally means 'burns/scorches' rather than ceramic firing ('inapochomwa'); 'ya udongo' is clearer as 'ya mchanganyiko wa udongo' for 'body' per sw.md."
-    },
-    {
-      "id": "i18n-json:records:a-plastic-cream-burning-southern-ohio-d7zx0x#330",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "A plastic, cream-burning southern Ohio stoneware clay, air-floated to 200 mesh. Mostly a body clay; in glazes it supplies alumina and silica with some iron and titanium.",
-      "backTranslation": "Plastic, cream-burning southern Ohio stoneware clay/soil, air-sifted to 200 mesh. Mainly a body clay; in glazes it provides alumina and silica along with some iron and titanium.",
-      "translated": "Udongo wa stoneware wa kusini mwa Ohio, unaofinyangika na unaoungua rangi ya krimu, uliochujwa kwa hewa hadi mesh 200. Hasa ni udongo wa mwili; katika glaze hutoa alumina na silika pamoja na chuma na titaniamu kiasi.",
-      "proposedFix": "Udongo wa stoneware wa kusini mwa Ohio, unaofinyangika na unaotoa rangi ya krimu unapochomwa, uliochujwa kwa hewa hadi mesh 200. Hasa ni udongo wa mchanganyiko wa vyombo; katika glaze hutoa alumina na silika pamoja na chuma na titaniamu kiasi.",
-      "rationale": "'udongo wa mwili' is a literal calque of 'body clay' ('mwili' = human/physical body; sw.md uses 'mchanganyiko wa udongo' for clay body), and 'unaoungua' literally reads 'burns/scorches'."
-    },
-    {
       "id": "i18n-json:records:contains-about-1-5-fluorine-which-q7b1ho#334",
       "surface": "i18n-json",
       "severity": "minor",
@@ -301,17 +279,6 @@
       "rationale": "'usiile' literally means 'do not eat it' ('-la') rather than 'do not ingest/swallow' ('usiimeze')."
     },
     {
-      "id": "i18n-json:records:high-silica-devon-ball-clay-with-all38y#343",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "High-silica Devon ball clay with good plasticity, medium strength and low iron; fires ivory buff. A common ball clay in UK glazes and slips.",
-      "backTranslation": "High-silica, very plastic, medium-strength, low-iron Devon ball clay; burns pale ivory/horn color. Standard ball clay in UK glazes and slips.",
-      "translated": "Ball clay ya Devon yenye silika nyingi, inayofinyangika vizuri, yenye nguvu ya wastani na chuma kidogo; huungua rangi ya pembe hafifu. Ball clay ya kawaida katika glaze na slip za Uingereza.",
-      "proposedFix": "Ball clay ya Devon yenye silika nyingi, inayofinyangika vizuri, yenye nguvu ya wastani na chuma kidogo; inapochomwa huwa rangi ya pembe hafifu. Ball clay ya kawaida katika glaze na slip za Uingereza.",
-      "rationale": "'huungua' literally means 'burns/scorches' rather than ceramic firing ('inapochomwa')."
-    },
-    {
       "id": "i18n-json:records:lead-frit-toxic-if-the-dust-1fnhzt2#357",
       "surface": "i18n-json",
       "severity": "minor",
@@ -334,17 +301,6 @@
       "rationale": "'kwa msingi' is a literal calque for 'by default' ('moja kwa moja' is clearer), and 'zenye kuyeyuka kidogo' without a gloss is ambiguous with 'slightly melting'."
     },
     {
-      "id": "i18n-json:records:the-standard-kaolin-of-carl-ja-4uwzzt#379",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "The standard ''Kaolin'' of Carl Jäger, a large German pottery supplier in the Westerwald. Carl Jäger describes it as very white-firing, for glazes and bodies, raising scratch hardness, chemical resistance and glaze viscosity. Glazy entries show it is also sold in Belgium (Argilières Hins), and Silica Nordic in Denmark sells a kaolin with the same figures.",
-      "backTranslation": "The standard “Kaolin” of Carl Jäger, a major German pottery supplier in the Westerwald. Carl Jäger describes it as burning very white, for glazes and clay bodies, increasing scratch hardness, chemical resistance, and glaze heaviness (viscosity). Glazy records show it is also sold in Belgium (Argilières Hins), and Silica Nordic in Denmark sells a kaolin with the same figures.",
-      "translated": "“Kaolin” ya kawaida ya Carl Jäger, msambazaji mkubwa wa ufinyanzi wa Ujerumani katika Westerwald. Carl Jäger inaieleza kuwa huungua nyeupe sana, kwa glaze na miili ya udongo, ikiongeza ugumu dhidi ya mikwaruzo, ustahimilivu wa kemikali na uzito (viscosity) wa glaze. Rekodi za Glazy zinaonyesha inauzwa pia Ubelgiji (Argilières Hins), na Silica Nordic nchini Denmark huuza kaolini yenye takwimu zilezile.",
-      "proposedFix": "“Kaolin” ya kawaida ya Carl Jäger, msambazaji mkubwa wa ufinyanzi wa Ujerumani katika Westerwald. Carl Jäger inaieleza kuwa inapochomwa huwa nyeupe sana, kwa glaze na mchanganyiko wa udongo, ikiongeza ugumu dhidi ya mikwaruzo, ustahimilivu wa kemikali na mnato (viscosity) wa glaze. Rekodi za Glazy zinaonyesha inauzwa pia Ubelgiji (Argilières Hins), na Silica Nordic nchini Denmark huuza kaolini yenye takwimu zilezile.",
-      "rationale": "'huungua' ('burns') for firing, 'miili ya udongo' (calque of 'bodies'; sw.md uses 'mchanganyiko wa udongo'), and 'uzito' ('weight') for 'viscosity' ('mnato' is the Swahili technical term)."
-    },
-    {
       "id": "i18n-json:records:ceradel-s-safety-sheet-dec-2024-ei419a#381",
       "surface": "i18n-json",
       "severity": "minor",
@@ -365,17 +321,6 @@
       "translated": "Kaolini ya “kitaifa” ya Hispania ambayo maduka ya ufinyanzi ya Hispania (Prodesco, Marphil mjini Madrid) huuza kwa glaze, engobe na miili ya joto la juu, tofauti na kaolini ya Kiingereza inayoagizwa. Ina silika zaidi kidogo na potashi kidogo kuliko kaolini ya Cornwall au ya Brittany.",
       "proposedFix": "Kaolini ya “kitaifa” ya Hispania ambayo maduka ya ufinyanzi ya Hispania (Prodesco, Marphil mjini Madrid) huuza kwa glaze, engobe na mchanganyiko wa udongo wa joto la juu, tofauti na kaolini ya Kiingereza inayoagizwa. Ina silika zaidi kidogo na potashi kidogo kuliko kaolini ya Cornwall au ya Brittany.",
       "rationale": "'miili ya joto la juu' without 'udongo' literally reads as 'high-temperature bodies'; sw.md specifies 'mchanganyiko wa udongo' for clay bodies."
-    },
-    {
-      "id": "i18n-json:records:a-light-firing-kaolinitic-westerwald-clay-145wnzk#384",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "A light-firing, kaolinitic Westerwald clay (46% kaolinite, 18% mica, 25% quartz) from one of the main German clay miners, sold as milled clay powder. Its analysis and fineness are close to an English ball clay such as TWVA (about 28% alumina, 11.6% LOI), so it can stand in for one in glazes and engobes.",
-      "backTranslation": "Light-burning, kaolinitic Westerwald clay/soil (46% kaolinite, 18% mica, 25% quartz) from one of Germany's major clay miners, sold as ground clay powder. Its analysis and fineness are close to an English ball clay like TWVA (about 28% alumina, 11.6% LOI), so it can replace it in glazes and engobes.",
-      "translated": "Udongo wa Westerwald unaoungua rangi hafifu, wenye kaolinite (46% kaolinite, 18% mika, 25% kwatzi) kutoka kwa mmoja wa wachimbaji wakuu wa udongo wa Ujerumani, unaouzwa kama unga wa udongo uliosagwa. Uchambuzi wake na ulaini wake vinakaribiana na ball clay ya Kiingereza kama TWVA (takriban 28% alumina, 11.6% LOI), kwa hiyo unaweza kuchukua nafasi yake katika glaze na engobe.",
-      "proposedFix": "Udongo wa Westerwald unaotoa rangi hafifu unapochomwa, wenye kaolinite (46% kaolinite, 18% mika, 25% kwatzi) kutoka kwa mmoja wa wachimbaji wakuu wa udongo wa Ujerumani, unaouzwa kama unga wa udongo uliosagwa. Uchambuzi wake na ulaini wake vinakaribiana na ball clay ya Kiingereza kama TWVA (takriban 28% alumina, 11.6% LOI), kwa hiyo unaweza kuchukua nafasi yake katika glaze na engobe.",
-      "rationale": "'unaoungua' literally means 'burns/scorches' rather than ceramic firing ('unapochomwa')."
     },
     {
       "id": "i18n-json:records:a-low-expansion-sodium-borosilicate-frit-15jo8vd#391",

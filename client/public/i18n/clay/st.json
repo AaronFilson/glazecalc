@@ -41,7 +41,7 @@
     "totalShrinkage": "Ho honyela kaofela",
     "absorption": "Ho monya metsi",
     "firedAtCone": "E tjhesitswe ho cone",
-    "waterOfPlasticity": "Metsi a bonolo (plasticity)",
+    "waterOfPlasticity": "Metsi a ho bopeha (plasticity)",
     "finer1um": "E nyenyane ho feta 1 µm",
     "finer2um": "E nyenyane ho feta 2 µm",
     "mesh": "Boholo ba dikarolwana",
@@ -62,10 +62,10 @@
   "forming": {
     "throwing": "Ho bopa ka lebili",
     "handbuilding": "Ho bopa ka matsoho",
-    "casting": "Ho tshela slip ka moolodi",
-    "pressing": "Ho hatella ka moolodi",
+    "casting": "Ho tshela slip foromong",
+    "pressing": "Ho hatella ka foromo",
     "jiggering": "Jiggering kapa jollying",
-    "extruding": "Ho ntsha ka motjhini",
+    "extruding": "Ho bopa ka extruder (extruding)",
     "sculpture": "Ho bopa ditshwantsho"
   },
   "kinds": {
@@ -124,7 +124,7 @@
     "firingShrinkage": "Ho honyela ha e tjheswa (%)",
     "totalShrinkage": "Ho honyela kaofela (%)",
     "absorption": "Ho monya metsi (%)",
-    "waterOfPlasticity": "Metsi a bonolo (plasticity) (%)",
+    "waterOfPlasticity": "Metsi a ho bopeha (plasticity) (%)",
     "density": "Dry specific gravity"
   },
   "picker": {

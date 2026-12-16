@@ -36,24 +36,24 @@ Maka **ite nwere okpu na teapot**, tụọ dayameta ime ebe okpu na-anọ ma tin
 Table: Oke mmịnye mmiri a na-ahụkarị site na klaasị ụrọ
 Label: Mmịnye mmiri a na-ahụkarị site na klaasị ụrọ
 
-| Klaasị ụrọ       | Mmịnye mmiri a na-ahụkarị | Ihe ọ pụtara maka ite e ji eme ihe                                    |
-| ---------------- | ------------------------: | --------------------------------------------------------------------- |
-| Porcelain        |                    0–0.5% | Vitrification zuru ezu, siri ike, na-ekwe ka ìhè gafee mgbe ọ dị mkpa |
-| Stoneware        |                  0.5–2.5% | Ezuola vitrification; n'okpuru ~2% bụ ọkọlọtọ maka iko kwa ụbọchị     |
-| Earthenware ọcha |                     8–15% | Nwere oghere; dabere kpamkpam na glaze zuru oke enweghị crazing       |
-| Terra cotta      |                     6–15% | Nwere oghere; ite osisi na ite ọkụ dị ala                             |
+| Klaasị ụrọ       | Mmịnye mmiri a na-ahụkarị | Ihe ọ pụtara maka ite e ji eme ihe                                        |
+| ---------------- | ------------------------: | ------------------------------------------------------------------------- |
+| Porcelain        |                    0–0.5% | Vitrification zuru ezu, siri ike, na-ekwe ka ìhè gafee mgbe ọ dị gịrịgịrị |
+| Stoneware        |                  0.5–2.5% | Ezuola vitrification; n'okpuru ~2% bụ ọkọlọtọ maka iko kwa ụbọchị         |
+| Earthenware ọcha |                     8–15% | Nwere oghere; dabere kpamkpam na glaze zuru oke enweghị crazing           |
+| Terra cotta      |                     6–15% | Nwere oghere; ite osisi na ite ọkụ dị ala                                 |
 
 ### Ọnyà ụrọ Cone 5–10
 
 A na-ere ọtụtụ ụrọ stoneware azụmahịa dịka **"Cone 5–10"** ma ọ bụ **"ọkụ etiti ruo elu"**, mana ha na-ebipụta mmịnye mmiri naanị na Cone 10 (dịka ọmụmaatụ, 1.0% na Cone 10). Mgbe a gbara ya ọkụ ruo Cone 6, otu ụrọ ahụ nwere ike ịnọ na **4–6% mmịnye mmiri**. Iko e ji ụrọ ezughị vitrification mee nwere ike **ịgba mmiri** site n'ụkwụ ya enweghị glaze, metọọ igwe ịsa efere, too ebu n'ime obere crazing, ma ọ bụ gbawaa site na thermal shock na microwave.
 
-Tupu ị tụkwasị ụrọ ọ bụla obi maka ite nri ma ọ bụ ihe ọṅụṅụ na cone gị, mee **nnwale ịsị ọkụ 2-weight** n'ogwe ma ọ bụ mgbanaka a gbara ọkụ enweghị glaze:
+Tupu ị tụkwasị ụrọ ọ bụla obi maka ite nri ma ọ bụ ihe ọṅụṅụ na cone gị, mee **nnwale isi ọkụ arọ 2** n'ogwe ma ọ bụ mgbanaka a gbara ọkụ enweghị glaze:
 
 1. Tụọ ịdị arọ nke iberibe akọrọ a gbara ọkụ (`firedWeight`).
 2. Tinye ya na mmiri na-esi ọkụ awa 2 (ma ọ bụ sie awa 1 ma hapụ ka ọ jụọ oyi na mmiri ahụ abalị niile), jiri akwa mmiri hichaa mmiri n'elu ya, wee tụọ ya ọzọ (`soakedWeight`).
 3. Gbakọọ `absorption % = ((soakedWeight - firedWeight) / firedWeight) * 100`.
 
-Ị nwere ike ime ma nnwale ịsị ọkụ 2-weight dị ngwa ma mgbakọ apparent porosity na bulk density ASTM C373 zuru ezu na [Ihe Ngụkọ Vitrification na Mmịnye Mmiri](/vitrification), ma tụlee ọnụọgụ e bipụtara n'ofe ụrọ azụmahịa na [Ndepụta Ụrọ Ọkọlọtọ](/clays).
+Ị nwere ike ime ma nnwale isi ọkụ arọ 2 dị ngwa ma mgbakọ apparent porosity na bulk density ASTM C373 zuru ezu na [Ihe Ngụkọ Vitrification na Mmịnye Mmiri](/vitrification), ma tụlee ọnụọgụ e bipụtara n'ofe ụrọ azụmahịa na [Ndepụta Ụrọ Ọkọlọtọ](/clays).
 
 ## Nkwekọ glaze, mgbanwe quartz, na mgbasa ọkụ {#glaze-fit}
 
@@ -90,7 +90,7 @@ Mpempe data ụrọ na Yurop na akụkụ Asia na-ebipụtakarị **WAK** (coeff
 Ị chọghị usoro batch ihe eji arụ ọrụ iji jiri ngwaọrụ ụrọ nke Glazecalc:
 
 - Chọgharịa data teknụzụ e bipụtara na [Ndepụta Ụrọ Ọkọlọtọ](/clays) ma ọ bụ tụlee mineral ụrọ n'akụkụ ibe ha na [Tụlee Ihe Eji Arụ Ọrụ](/materials/compare).
-- Malite site n'ụrọ azụmahịa ọkọlọtọ ma ọ bụ tinye ụrọ ụlọ ọrụ/reclaim nke gị site n'aha naanị, dekọọ ogwe nnwale SHAB na nnwale ịsị ọkụ, ma jikọọ glaze a nwalere ozugbo n'ụrọ a gbara ha ọkụ na ya.
+- Malite site n'ụrọ azụmahịa ọkọlọtọ ma ọ bụ tinye ụrọ ụlọ ọrụ/reclaim nke gị site n'aha naanị, dekọọ ogwe nnwale SHAB na nnwale isi ọkụ, ma jikọọ glaze a nwalere ozugbo n'ụrọ a gbara ha ọkụ na ya.
 - Ọ bụrụ na ị na-emepụta ụrọ nke gị, casting slip, ma ọ bụ engobe site n'ihe eji arụ ọrụ, meghee nhọrọ usoro na njikwa mmiri slip iji gbakọọ kemistri oxide, nhazi plastic/non-plastic, na ebumnuche specific gravity.
 
 ## Isi mmalite {#sources}

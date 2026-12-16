@@ -6,7 +6,7 @@ lead: No wulirtee four kuuraa jogiiɗo kiln sitter walla buutoŋaaji juuɗe: su�
 ## Kooneeji: ko ɗi mbetata {#cones}
 
 > [!NOTE]
-> Rew e deftere four maa e hoore mum ko adii. Ngal ballitowel ina moofta ko waɗooɓe kooneeji e fouruuji njaltinta e dow fouruuji kuuraa koowaaɗi; ngal lomtotaako tinndinooje modèle maa, kadi so ɗiɗi ɗii ceertii, ko deftere four oo woni laamɗo.
+> Rew e deftere four maa e hoore mum ko adii. Ngal ballitowel ina moofta ko waɗooɓe kooneeji e fouruuji njaltinta e dow fouruuji kuuraa koyɗi; ngal lomtotaako tinndinooje modèle maa, kadi so ɗiɗi ɗii ceertii, ko deftere four oo woni laamɗo.
 
 **Koon pirometrik** ({{en: pyrometric cone}}) ko piramid tokooso, ceewɗo waɗaaɗo e comci seramik tuugnorteeɗi. So heɓii nguleeki potki, ina ɗiggina tuuroo e mbaadi ruttotoodi. Aɗa waɗa kooneeji e nder four oo sara kaake ɗee, njanngaa no ɗi tuurorii.
 
@@ -47,16 +47,16 @@ Ko ɗum waɗi dartagol wonaa meeho hay sahaa: so a ɓeydii gootol, ɗaminoo koon
 
 ### Sifaaji kooneeji
 
-Orton ina waɗa sifaaji nay. Ɗiɗi ina ndarii e etaajer ngam hollude ko kaake ɗee keɓi; ɗiɗi ko ngam kiln sitter.
+Orton ina waɗa sifaaji nay. Ɗiɗi ina ndarii e plateau four ngam hollude ko kaake ɗee keɓi; ɗiɗi ko ngam kiln sitter.
 
 Table: Sifaaji kooneeji nay ɗe Orton
 Label: Kinds of cone
 
 | Sifaa                 | Huutortee ngam       | No darirta                                                                                     |
 | --------------------- | -------------------- | ---------------------------------------------------------------------------------------------- |
-| Darotooɗo e hoore mum | Koon seede e etaajer | Tuugnorde mahaaɗe ina fawa tooweeki, 1¾ in (44 mm), e tiggol 8°; alaa sokla jogorɗo            |
-| Mawɗo (large)         | Koon seede e etaajer | Waɗaaɗo e palak walla tappol loope tawa 2 in (51 mm) tigi ina yiyoo, tiggiiɗo 8° gila e darnde |
-| Tokooso (junior)      | Kiln sitter          | Ina lelii e dow ballitooje sitter oo; 15/16 in (24 mm) ina yiyoo so daraama e etaajer          |
+| Darotooɗo e hoore mum | Koon seede e plateau | Tuugnorde mahaaɗe ina fawa tooweeki, 1¾ in (44 mm), e tiggol 8°; alaa sokla jogorɗo            |
+| Mawɗo (large)         | Koon seede e plateau | Waɗaaɗo e palak walla tappol loope tawa 2 in (51 mm) tigi ina yiyoo, tiggiiɗo 8° gila e darnde |
+| Tokooso (junior)      | Kiln sitter          | Ina lelii e dow ballitooje sitter oo; 15/16 in (24 mm) ina yiyoo so daraama e plateau          |
 | Baaru (bar)           | Kiln sitter          | Comci gooti e kooneeji tokoosi, e mbaadi baaru fottundu                                        |
 
 Tooweeki ina teeŋti: ceergal ¼ in (6 mm) e tooweeki koon mawɗo « ina waawi addude ko ɓuri feccere koon ceergal e tuuraade ». Kooneeji mbonataa, kadi naywataa, mooftugol e nokku ɓuuɓɗo meeɗataa ɗi.
@@ -68,7 +68,7 @@ Taabal ngal ina hokka koon 6 darotooɗo e hoore mum e {{2232 °F; 1222 °C}}, ko
 :::orton
 
 > [!NOTE]
-> Wul e koon, woto wul e waktu walla e kaadan. Teel kompiiter four e limoore koon, woppu koon seede e etaajer tabitina kala gulol.
+> Wul e koon, woto wul e waktu walla e kaadan. Teel programmateur four e limoore koon, woppu koon seede e plateau tabitina kala gulol.
 
 :::
 
@@ -117,7 +117,7 @@ Diidol ina maantina limoore nde Orton hokkaani: taabal mum alaa hay wootere e nd
 
 Orton ina waɗa kooneeji haa 42 ngam golle nguleeki toowki no feewi, kono ina yaltina nguleekiiji haa koon 14 tan; ngam kooneeji ɓurɗi wulde taabe mum « ina keɓee (so naamnaama) ». Taabal Orton ɓooyngal, no waɗooɓe fouruuji muulirta ɗum, ina hokka koon mawɗo 15 e {{2608 °F; 1431 °C}} e {{270 °F/h; 150 °C/h}}, min tawaani hay limoore yaltinaande ngam koon 16 walla ko ɓuri ɗum. Caggal koon 14, waɗ kooneeji seede, rew e mum en, kadi ƴeewto so four maa ina fotndi e ngool nguleeki.
 
-Kooneeji mawɗi ina njanngina e nder deregeeji seeɗa e ɗee limooje: koon mawɗo 6 e {{108 °F/h; 60 °C/h}} ko {{2228 °F; 1220 °C}}. Kooneeji tokoosi, sifaa kuutorteeɗo e kiln sitter, ina limaa tan e {{540 °F/h; 300 °C/h}}, ko ɗum waɗi taabal ngal ina hokka koon tokooso 6 e {{2291 °F; 1255 °C}}. Wonaa ɗum nguleeki ki sitter udditirta four oo. Golle koon sitter oo ko fottude e koon etaajer oo, kadi ko koon etaajer oo jogii konngol cakkitiingol.
+Kooneeji mawɗi ina njanngina e nder deregeeji seeɗa e ɗee limooje: koon mawɗo 6 e {{108 °F/h; 60 °C/h}} ko {{2228 °F; 1220 °C}}. Kooneeji tokoosi, sifaa kuutorteeɗo e kiln sitter, ina limaa tan e {{540 °F/h; 300 °C/h}}, ko ɗum waɗi taabal ngal ina hokka koon tokooso 6 e {{2291 °F; 1255 °C}}. Wonaa ɗum nguleeki ki sitter ñifirta four oo. Golle koon sitter oo ko fottude e koon plateau oo, kadi ko koon plateau oo jogii konngol cakkitiingol.
 
 Reentinooji ɗiɗi. Deftere tokoosere Orton e 2019 ina hokka koon 06 e yaawre yaawnde e {{1875 °F; 1024 °C}}, kono taabal ngal e FAQ Orton fof ina ndokka {{1855 °F; 1013 °C}}, kuutoraaɗo ɗoo. Kadi taabal kooneeji mawɗi to caggal deftere kiln sitter Dawson ina jogii juume kopy (koon 5 ɓuri wulde e koon 6), ko ɗum waɗi woto huutoro ngal.
 
@@ -125,13 +125,13 @@ Reentinooji ɗiɗi. Deftere tokoosere Orton e 2019 ina hokka koon 06 e yaawre ya
 
 ## Wulde e nguleeki {#by-temperature}
 
-Four jogiiɗo **kompiiter four** ({{en: controller}}) ina wula haa nguleeki ki teel-ɗaa, janngaaɗi e sondu sara mahol ngol. Yeeyooɓe to UK, Orop, Ostarali e Nuwel Selannde ina keewi hokkude nguleeki gulol wonaa koon.
+Four jogiiɗo **programmateur four** ({{en: controller}}) ina wula haa nguleeki ki teel-ɗaa, janngaaɗi e sondu sara mahol ngol. Yeeyooɓe to UK, Orop, Ostarali e Nuwel Selannde ina keewi hokkude nguleeki gulol wonaa koon.
 
 Nguleeki tan haalataa no foti kaake ɗee nguli. Émailuuji, hono kooneeji, ina njaaboo e **golle nguleeki**: ɓural gootal ina hokka njeñtudi ɓurngundi wulde caggal ɓeydagol leelngol walla dartagol, e buubngundi caggal ɓeydagol yaawngol. Taabal Orton ina holla mawnugol mum: koon 6 ina tuuroo e {{2165 °F; 1185 °C}} so ina yaha e {{27 °F/h; 15 °C/h}} e e {{2269 °F; 1243 °C}} so ina yaha e {{270 °F/h; 150 °C/h}}. Ko ɗum waɗi nguleeki gulol ina firti ngool nguleeki yettaaɗo e yaawre toɗɗaande, e kala dartagol ngol waɗoowo oo hokki.
 
 So recette hokkii koon wonaa ɗuum, yiytu ɗum e taabal dow ngal, e kolonne yaawre nde four maa ɓeydata e joofnirde gulol ngol. Dartagol ina ɓeyda golle nguleeki kadi: ƴeew Dartagol ina ɓeyda golle nguleeki, dow.
 
-Sondu oo ina jannga henndu sara mahol ngol, wonaa kaake ɗee. So gulol yalti ina ɓuri wulde walla buubde e ko foti, deftere kompiiter maa ina faamnina **offset** mum, moƴƴinoowo janngugol ngol.
+Sondu oo ina jannga henndu sara mahol ngol, wonaa kaake ɗee. So gulol yalti ina ɓuri wulde walla buubde e ko foti, deftere programmateur maa ina faamnina **offset** mum, moƴƴinoowo janngugol ngol.
 
 :::
 
@@ -139,7 +139,7 @@ Sondu oo ina jannga henndu sara mahol ngol, wonaa kaake ɗee. So gulol yalti ina
 
 ## Teelde koon pak {#cone-pack}
 
-**Koon seede** ({{en: witness cone}}) ko koon waɗaaɗo e etaajer sara kaake ɗee, to heɓata nguleeki gootol. Orton ina laaɓti e golle mum: « Ɓetugol goonga tan e golle nguleeki ummotoo ko e koon Mawɗo walla Darotooɗo e hoore mum waɗaaɗo e etaajer sara kaake ɗee. » Kiln sitter ina jooɗii sara mahol ngol, kadi sondu kompiiter walla pirometer ina jannga nguleeki sara mahol ngol; koon seede ina jannga to pottiti ɗii ngoni.
+**Koon seede** ({{en: witness cone}}) ko koon waɗaaɗo e plateau sara kaake ɗee, to heɓata nguleeki gootol. Orton ina laaɓti e golle mum: « Ɓetugol goonga tan e golle nguleeki ummotoo ko e koon Mawɗo walla Darotooɗo e hoore mum waɗaaɗo e plateau sara kaake ɗee. » Kiln sitter ina jooɗii sara mahol ngol, kadi sondu programmateur walla pirometer ina jannga nguleeki sara mahol ngol; koon seede ina jannga to pottiti ɗii ngoni.
 
 **Koon pak** ko kooneeji seede tati teelaaɗi e wootere, ceertundi limoore wootere:
 
@@ -162,8 +162,8 @@ Kooneeji mawɗi ina cokli **palak** (jogorɗo hebinooɗo) walla **tappol** loope
 
 1. Waɗ pak oo « luggiɗɗo e nder four, kono... yiyotooɗo e wurdere ndaarde » (Orton), sara hakkunde load oo e woɗɗude henndu naatndu (L&L). Woto won e wurdere ndaarde ndee tigi: kooneeji ɗii ina poti nande nguleeki ki kaake ɗee nantata.
 2. Ko adii nde udataa kuufre oo, ndaar e wurdere ndaarde ndee, ƴeewto so aɗa waawi yiyde kooneeji tati ɗii fof.
-3. E four jogiiɗo sitter, jogoro etaajer pak oo ko famɗi fof 1 in (25 mm) dow walla les tuubiyel sitter oo, ngam etaajer tuuriingo waawa faddude sitter oo.
-4. Ngam guli maa gadani, waɗ pak e etaajeruuji dow, hakkunde e les. Ƴeewndo fotndugol L&L ina yaha ko ɓuri ɗuum: pakke ɗiɗi kooneeji 07, 06 e 05 e kala etaajer, gooto e sera e gooto e hakkunde.
+3. E four jogiiɗo sitter, jogoro plateau pak oo ko famɗi fof 1 in (25 mm) dow walla les tuubiyel sitter oo, ngam plateau tuuriiɗo waawa faddude sitter oo.
+4. Ngam guli maa gadani, waɗ pak e plateaux dow, hakkunde e les. Ƴeewndo fotndugol L&L ina yaha ko ɓuri ɗuum: pakke ɗiɗi kooneeji 07, 06 e 05 e kala plateau, gooto e sera e gooto e hakkunde.
 
 Ɗaminoo ceergal: Orton ina wiya « Ko heewi, a yiyat ko famɗi fof ceergal koon gooto gila dow haa les e nder four », kadi nokkuuji tiiɗɗi loowde ina ngula ina buubi. Pakke ɗe a waawaa yiyde tuma gulol ina ndokka kadi binndol caggal ɗuum.
 
@@ -173,37 +173,37 @@ Kooneeji mawɗi ina cokli **palak** (jogorɗo hebinooɗo) walla **tappol** loope
 
 ## Kiln sitter {#kiln-sitter}
 
-**Kiln sitter** ko switch mekanik, e yaasi fouruuji koowaaɗi e kiiɗɗi heewɗi, udditoowo four oo so koon tokooso tuuriima. Ɓurɗo anndeede ko Dawson Kiln-Sitter. Ina hoyna wulde, kono ko balloowel hoyneeki, wonaa kaɓirgal kisal.
+**Kiln sitter** ko switch mekanik, e yaasi fouruuji koyɗi e kiiɗɗi heewɗi, ñifoowo four oo so koon tokooso tuuriima. Ɓurɗo anndeede ko Dawson Kiln-Sitter. Ina hoyna wulde, kono ko balloowel hoyneeki, wonaa kaɓirgal kisal.
 
 ### No gollortoo
 
-Tuubiyel porcelaine ina naata e nder four. E joofnirde mum, koon tokooso walla baaru ina lelii e dow ballitooje njamndi ɗiɗi, les **sawru nantoowo** ({{en: sensing rod}}) yirlotoondu hono balansoore. Yaasi four oo, joofnirde sawru ndee woɗɗunde ina jogii teddeendi e kuufoyel. Nde koon oo ɗigginii tuurii haa fotde 90°, sawru nduu ina jippoo haa heewa ngam woppude teddeendi ndii, teddeendi ndii ina yana, kadi kuuraa fayde e elemaaji ɗii ina taƴee.
+Tuubiyel porcelaine ina naata e nder four. E joofnirde mum, koon tokooso walla baaru ina lelii e dow ballitooje njamndi ɗiɗi, les **sawru nantoowo** ({{en: sensing rod}}) yirlotoondu hono balansoore. Yaasi four oo, joofnirde sawru ndee woɗɗunde ina jogii teddeendi e kuufoyel. Nde koon oo ɗigginii tuurii haa fotde 90°, sawru nduu ina jippoo haa heewa ngam woppude teddeendi ndii, teddeendi ndii ina yana, kadi kuuraa fayde e résistances four ɗii ina taƴee.
 
-Kooneeji tokoosi e baaruuji « ina ndokka safrooɓe nguleeki potndi ». Orton ina teskoo wonde puɗɗotooɓe heewɓe ina cuɓoo baaruuji, sabu mbaadi mum en potndi ina hoyna waɗde ɗi no gootum sahaa fof. Koon tokooso ina ceewa, ko ɗum waɗi to jooɗii ina teeŋti: so geɗel mum cewngel woni les sawru nduu four oo ina udditoo ina buubi, so geɗel mum tekkungel ina wuli, mbaydi « haa 1/2 koon ».
+Kooneeji tokoosi e baaruuji « ina ndokka golle nguleeki (traitement thermique) potɗe ». Orton ina teskoo wonde puɗɗotooɓe heewɓe ina cuɓoo baaruuji, sabu mbaadi mum en potndi ina hoyna waɗde ɗi no gootum sahaa fof. Koon tokooso ina ceewa, ko ɗum waɗi to jooɗii ina teeŋti: so geɗel mum cewngel woni les sawru nduu four oo ina ñifa ina ɓuuɓi, so geɗel mum tekkungel ina wuli, mbaydi « haa 1/2 koon ».
 
 ### Hol koon naatata e sitter oo
 
-Tuugnorɗe ina luurdi. Dawson, baɗnooɗo sitter oo, ina wiya huutoro limoore wootere e koon gulol e etaajer oo, kadi yah e limoore wootere ɓurnde wulde tan so koon etaajer oo heddiima tuuraaki. L&L ina wiya huutoro limoore wootere ɓurnde wulde e kooneeji etaajer ɗii, sabu sitter oo ina jooɗii sara mahol ngol e elemaaji ɗii, ina heɓa nguleeki ɓurki heewde, ina heewi udditde ko yaawi. Orton ina taƴa tuugnorde ndee: « Koon etaajer oo ko ñaawoowo cakkitiiɗo e golle gulol ngol, wonaa koon walla baaru Kiln-Sitter oo. »
+Tuugnorɗe ina luurdi. Dawson, baɗnooɗo sitter oo, ina wiya huutoro limoore wootere e koon gulol e plateau oo, kadi yah e limoore wootere ɓurnde wulde tan so koon plateau oo heddiima tuuraaki. L&L ina wiya huutoro limoore wootere ɓurnde wulde e kooneeji plateau ɗii, sabu sitter oo ina jooɗii sara mahol ngol e résistances ɗii, ina heɓa nguleeki ɓurki heewde, ina heewi ñifde ko yaawi. Orton ina taƴa tuugnorde ndee: « Koon plateau oo ko ñaawoowo cakkitiiɗo e golle gulol ngol, wonaa koon walla baaru Kiln-Sitter oo. »
 
 > [!NOTE]
-> Puɗɗorde amen: waɗ koon tokooso limoore wootere e faandaare maa e sitter oo, e koon pak e etaajer oo. So koon gulol etaajer oo tuuraaki haa heewi nde four oo udditii, yah koon gooto ɓurɗo wulde e sitter oo laawol garoowol, walla waɗ geɗel mum tekkungel les sawru nduu. So tuuriima haa ɓurtii, waɗ ko luurdi ɗuum.
+> Puɗɗorde amen: waɗ koon tokooso limoore wootere e faandaare maa e sitter oo, e koon pak e plateau oo. So koon gulol plateau oo tuuraaki haa heewi nde four oo ñifii, yah koon gooto ɓurɗo wulde e sitter oo laawol garoowol, walla waɗ geɗel mum tekkungel les sawru nduu. So tuuriima haa ɓurtii, waɗ ko luurdi ɗuum.
 
 ### Teelde ɗum, e ƴeewndooji ko adii kala gulol
 
 Laawol Dawson, ngol huutortee kadi e ƴeewndo ko adii kala gulol:
 
-1. Uddit kala buutoŋaaji. Ƴeewto so sawru nantoowo nduu ina diwa no weebi, jooɗii e hakkunde tuubiyel ngel, kadi tuuraaki walla ñaañaaka. So ina leeli, Dawson ina wiya lomtina tuubiyel ngel e moɓɓondiral mum.
-2. Boroosu cuurel ɓuttuɗo e **kiln wash** gulol toowngol (cuurel kaɗoowel geɗel ɓolwuɗo ɗakkude) e ballitooje koon ɗee e sawru nduu to ngol memata koon oo. Woto waɗ wash e koon oo walla tuubiyel porcelaine ngel hay sahaa.
-3. Loow etaajeruuji e kaake ko famɗi fof 1 in (25 mm) dow walla les tuubiyel ngel, ngam hoto hay huunde memde, yande e dow walla faddude ngel.
-4. Ɓam teddeendi ndii, ɓooy kuufoyel ngel les e dow jaɓɓorgo, lel koon oo walla baaru oo e dow ballitooje ɗee tawa ina fawii e paltol njamndi ngol, no deftere sitter maa hollirta, e mbaadi gootiri sahaa fof. Ƴeewto ɗum kadi ko adii nde udataa kuufre oo: « KOON WALLA BAARU WAƊAAƊO NO FOTAANI INAA WAAWI ADDANDE GULOL ƁURTUNGOL. »
-5. Teel saawirgal keerol ngal ({{en: limit timer}}), ñukku paltol ngol haa udditoo. Jogoro four oo ina fotti e nokku les teddeendi ndii ina laaɓi, ngam teddeendi ndii waawa yande.
+1. Ñif kala buutoŋaaji. Ƴeewto so sawru nantoowo nduu ina diwa no weebi, jooɗii e hakkunde tuubiyel ngel, kadi tuuraaki walla ñaañaaka. So ina leeli, Dawson ina wiya lomtina tuubiyel ngel e moɓɓondiral mum.
+2. Boroosu cuurel cewngel e **kiln wash** gulol toowngol (cuurel kaɗoowel geɗel ɓolwuɗo ɗakkude) e ballitooje koon ɗee e sawru nduu to ngol memata koon oo. Woto waɗ kiln wash e koon oo walla tuubiyel porcelaine ngel hay sahaa.
+3. Loow plateaux e kaake ko famɗi fof 1 pouce (25 mm) dow walla les tuubiyel ngel, ngam hoto hay huunde memde, yande e dow walla faddude ngel.
+4. Ɓam teddeendi ndii, ñiiɓin kuufoyel ngel les e dow jaɓɓorgo, lel koon oo walla baaru oo e dow ballitooje ɗee tawa ina fawii e paltol njamndi ngol, no deftere sitter maa hollirta, e mbaadi gootiri sahaa fof. Ƴeewto ɗum kadi ko adii nde udataa kuufre oo: « KOON WALLA BAARU WAƊAAƊO NO FOTAANI INA WAAWI ADDANDE GULOL ƁURTUNGOL. »
+5. Teel saawirgal keerol ngal ({{en: limit timer}}), ñukku paltol ngol haa sokkaa. Jogoro four oo ina fotti e nokku les teddeendi ndii ina laaɓi, ngam teddeendi ndii waawa yande.
 
 ### Saawirgal keerol (limit timer)
 
-Sitteruuji heewɗi, haa e modellaaji LT Dawson, ina njogii **saawirgal keerol**: montor udditoowo four oo caggal sahaa toɗɗaaɗo, e mbaadi ballal « so KILN-SITTER oo woppii gollude ». Ngal foti sahaa fof teeleede ko ɓuri juutde e ko gulol ngol ɗaminaa ƴettude. Tuugnorɗe ina paawa keeri ceertuɗi:
+Sitteruuji heewɗi, haa e modellaaji LT Dawson, ina njogii **saawirgal keerol**: montor ñifoowo four oo caggal sahaa toɗɗaaɗo, e mbaadi ballal « so KILN-SITTER oo woppii gollude ». Ngal foti sahaa fof teeleede ko ɓuri juutde e ko gulol ngol ɗaminaa ƴettude. Tuugnorɗe ina paawa keeri ceertuɗi:
 
 Table: No foti juutde saawirgal keerol ngal foti teeleede
-Label: Limit timer settings
+Label: Teelgol saawirgal keerol
 
 | Tuugnorde | Teelgol                                                                                                                          |
 | --------- | -------------------------------------------------------------------------------------------------------------------------------- |
@@ -214,26 +214,26 @@ Label: Limit timer settings
 > [!NOTE]
 > Puɗɗorde amen: yaajngol laawol gadanol ngol (e nder waktuuji 20 kaadan oo), rewi heen ½ haa waktu 1 ɓurɗo juutde e sahaa mo winndu-ɗaa. Saawirgal ngal ina haalane kadi no gulol juutiri: teelaaɗo e 7 joofnooɗo e 1 ina firti waktuuji 6.
 
-### So udditiima ko yaawi walla ko leeli
+### So ñifii ko yaawi walla ko leeli
 
-Caggal kala gulol, janngu koon sitter oo sara kooneeji etaajer ɗii.
+Caggal kala gulol, janngu koon sitter oo sara kooneeji plateau ɗii.
 
 Table: Janngude sitter oo caggal gulol
-Label: Kiln sitter problems
+Label: Caɗeele kiln sitter
 
 | Ko njiyataa                                         | Sabaabu baawɗo wonde                                                                                    | Ko waɗetee                                                       |
 | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
-| Sitter diwi, koon gulol etaajer tuuraaki haa heewi  | Sitter oo ɓuri wulde etaajer oo (ina jooɗii sara mahol ngol)                                            | Koon gooto ɓurɗo wulde e sitter, walla geɗel tekkungel les sawru |
+| Sitter diwi, koon gulol plateau tuuraaki haa heewi  | Sitter oo ɓuri wulde plateau oo (ina jooɗii sara mahol ngol)                                            | Koon gooto ɓurɗo wulde e sitter, walla geɗel tekkungel les sawru |
 | Koon sitter tuuriima ko ɓuri 90° no feewi           | Four oo ɓeydii ko yaawi no feewi sara joofnirde                                                         | Ustu teelgol buutoŋaaji, ngam ɓeydagol ngol leela (Dawson)       |
 | Koon sitter tuuraaki, walla ɓolwi haa laatoo buulol | Sitter oo e hoore mum: moƴƴinaaka no moƴƴi, sawru tuuriindu walla ñaañndu, walla huunde faddii tuubiyel | Ƴeewto moƴƴinaa sitter oo e deftere mum ko adii gulol garoowol   |
 | Yaawi walla leeli sahaa fof                         | Yalti e fotndugol, walla sawru ɓooyndu                                                                  | Ƴeewto e jauge gulol; dimmbin palak jaɓɓorgo oo                  |
 
-Ngam ƴeewtaade fotndugol ngol, Dawson ina huutoroo **jauge gulol** jogiingo sawru nduu to koon tuuriiɗo haa timmi woppatnoo ɗum; ina foti wonde « 1/16th-inch clearance » (fotde 1,6 mm) to kuufoyel ngel. Ƴeewto ɗum kala guli 30. Sariya Ceramics Monthly: so four oo udditiima ko yaawi, ɓam palak jaɓɓorgo oo dow seeɗa; so leeli, jippin ɗum les seeɗa. Kala ko sitter waɗi, « Hoolo sahaa fof kooneeji seede mawɗi wonaa kooneeji sitter tokoosi. »
+Ngam ƴeewtaade fotndugol ngol, Dawson ina huutoroo **jauge gulol** jogiingo sawru nduu to koon tuuriiɗo haa timmi woppatnoo ɗum; ina foti wonde « weeyo 1/16 pouce » (fotde 1,6 mm) to kuufoyel ngel. Ƴeewto ɗum kala guli 30. Sariya Ceramics Monthly: so four oo ñifii ko yaawi, ɓam palak jaɓɓorgo oo dow seeɗa; so leeli, jippin ɗum les seeɗa. Kala ko sitter waɗi, « Hoolo sahaa fof kooneeji seede mawɗi wonaa kooneeji sitter tokoosi. »
 
 > [!WARNING]
-> **Kiln sitter wonaa kaɓirgal kisal.** Deftere Dawson ina wiya « fotaani golloraade hono kaɓirgal udditoowal hisnungal kadi four maa FOTAANI woppeede tawa reenaaka caggal sahaa gulol ɗaminaaɗo ». Huunde hoynde hono pottital keccal yanngal e dow tuubiyel ngel « ina waawi addande gulol ɓurtungol ». Won toon ngam ƴeewtaade four oo nde foti timmude, kadi woto wul ɗum hay sahaa dow walla sara hay huunde sumooje, hono leydi leggal walla tapi.
+> **Kiln sitter wonaa kaɓirgal kisal.** Deftere Dawson ina wiya « fotaani golloraade hono kaɓirgal ñifoowal hisnungal kadi four maa FOTAANI woppeede tawa reenaaka caggal sahaa gulol ɗaminaaɗo ». Huunde hoynde hono kaake keccuɗe yanɗe e dow tuubiyel ngel « ina waawi addande gulol ɓurtungol ». Won toon ngam ƴeewtaade four oo nde foti timmude, kadi woto wul ɗum hay sahaa dow walla sara hay huunde sumooje, hono leydi leggal walla tapi.
 
-Sitter oo mahaa ko ngam guli « haa e koon 8 ina jeyaa heen ». Waawaa jogaade nguleeki walla buubnude seeɗa-seeɗa e hoore mum. E gollorgol e binndol, kono, aɗa waawi « laataade kompiiter oo », no Digitalfire wiyrata: ndaar kooneeji ɗii, mbayraa buutoŋaaji ɗii e juuɗe.
+Sitter oo mahaa ko ngam guli « haa e koon 8 ina jeyaa heen ». Waawaa jogaade nguleeki walla ɓuuɓnude seeɗa-seeɗa e hoore mum. E gollorgol e binndol, kono, aɗa waawi « laataade programmateur oo », no Digitalfire wiyrata: ndaar kooneeji ɗii, mbayraa buutoŋaaji ɗii e juuɗe.
 
 :::
 
@@ -255,7 +255,7 @@ E four juuɗe, wurdere ndaarde ndee ko maande maa sahaa goonga wootere tan, ko �
 
 ### Caggal gulol
 
-Orton ina jannga tuuraade ndee hono yeeso montor. Koon mo tuuraaki ina hollita dow, e 12 waktuuji montor; koon memɗo etaajer oo woni ko e 6 waktuuji montor. Toɓɓere joofnirde ndee ko tuuraade 90°, hoore ndee fotti e tuugnorde ndee: toɓɓere nde nguleekiiji taabal ngal mbetaa heen, kadi Orton ina lima koon kala hakkunde 5 e 6 waktuuji montor ko gulaaɗo no moƴƴi. Hakkunde 4 waktuuji montor e memde etaajer ceergal ngal ina famɗi, « ko heewi ko deregeeji 1 walla 2 ».
+Orton ina jannga tuuraade ndee hono yeeso montor. Koon mo tuuraaki ina hollita dow, e 12 waktuuji montor; koon memɗo plateau oo woni ko e 6 waktuuji montor. Toɓɓere joofnirde ndee ko tuuraade 90°, hoore ndee fotti e tuugnorde ndee: toɓɓere nde nguleekiiji taabal ngal mbetaa heen, kadi Orton ina lima koon kala hakkunde 5 e 6 waktuuji montor ko gulaaɗo no moƴƴi. Hakkunde 4 waktuuji montor e memde plateau ceergal ngal ina famɗi, « ko heewi ko deregeeji 1 walla 2 ».
 
 Table: Janngude koon pak caggal gulol (yeru: kooneeji 5, 6 e 7 ngam émail koon 6)
 Label: Reading a cone pack
@@ -275,13 +275,13 @@ Label: Reading a cone pack
 Table: Ko wayletenoo laawol garoowol
 Label: Adjusting the next firing
 
-| Ko kooneeji ɗii mbiyi                   | Kiln sitter                                                                                                          | Kompiiter four                                                                                                                   |
+| Ko kooneeji ɗii mbiyi                   | Kiln sitter                                                                                                          | Programmateur four                                                                                                               |
 | --------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
 | Wulaani haa heewi                       | Koon gooto ɓurɗo wulde e sitter, walla geɗel tekkungel les sawru                                                     | Huutoro cone offset ngam wulde ɓurde wulde seeɗa, walla ɓeydu dartagol daɓɓol (fotde hojom 20 ina foti e {{18 °F; 10 °C}} ɓural) |
 | Ɓurtii wulde                            | Koon gooto ɓurɗo buubde, walla geɗel cewngel les sawru; so koon sitter tuuriima ko ɓuri 90°, ustu teelgol buutoŋaaji | Huutoro cone offset ngam wulde ɓurde buubde seeɗa, walla daɓɓitin walla ittu dartagol ngol                                       |
 | Dow e les ina ceerti ko ɓuri koon gooto | Waylu doggol buutoŋaaji (ƴeew Fouruuji juuɗe e detaay)                                                               | Loow nokku ɓurɗo buubde oo no hoyri; rew e deftere maa                                                                           |
 
-**Cone offset** ko teelgol kompiiter four dimmbinoowol nguleeki mum ngam koon dow walla les ngam fottude e ko kooneeji maa seede kollata. Moftu kala pak gulɗo, winndu no heen gooto fof tuurorii (ƴeew Caggal gulol, les).
+**Cone offset** ko teelgol programmateur four dimmbinoowol nguleeki mum ngam koon dow walla les ngam fottude e ko kooneeji maa seede kollata. Moftu kala pak gulɗo, winndu no heen gooto fof tuurorii (ƴeew Caggal gulol, les).
 
 :::
 
@@ -382,7 +382,7 @@ Kooneeji darotooɗi e hoore mum en Orton ina coorooytee to Japon e innde 立つ�
 
 ## Gulol bisque {#bisque}
 
-**Gulol bisque** (biscuit to UK) ko gulol gadanol, ɓurngol lesɗude wayloowol loope yoorɗe haa laatoo kaake tiiɗɗe, jogiiɗe wurdere ko heblii ngam émailler. Ko heewi wulirtee ko koon 06–04, {{1828–1945 °F; 998–1063 °C}} e taabal Orton; mahooɓe loope UK ina keewi wulde haa fotde {{1000 °C; 1832 °F}}, sara koon 06. Bisque oo foti heddaade ina jogii wurdere, « ko heewi ko ko ɓuri 15% » (Digitalfire), ngam ɓuuɓta ndiyam ummoraade e émail oo. Bisque ɓuttuɗo no feewi ina ƴetta émail haa tekka no feewi, mo feccata rewi heen **crawling** (ruttotoo haa laatoo duuɗe, woppa loope meehɗe). Bisque mo wulaani haa heewi ina « jokki ustude tuma gulol émail », ko ɗum bonnata fottugol émail oo. Loowgol ina yaafa: pecce ina mbaawi memondirde, kuufre ina mbaawi wuleede e pottiti mum en, e boluuji ina njaha daande e daande wonaa naatondirde.
+**Gulol bisque** (biscuit to UK) ko gulol gadanol, ɓurngol lesɗude wayloowol loope yoorɗe haa laatoo kaake tiiɗɗe, jogiiɗe wurdere ko heblii ngam émailler. Ko heewi wulirtee ko koon 06–04, {{1828–1945 °F; 998–1063 °C}} e taabal Orton; mahooɓe loope UK ina keewi wulde haa fotde {{1000 °C; 1832 °F}}, sara koon 06. Bisque oo foti heddaade ina jogii wurdere, « ko heewi ko ko ɓuri 15% » (Digitalfire), ngam ɓuuɓta ndiyam ummoraade e émail oo. Bisque neewɗo no feewi ina ƴetta émail haa tekka no feewi, mo feccata rewi heen **crawling** (ruttotoo haa laatoo duuɗe, woppa loope meehɗe). Bisque mo wulaani haa heewi ina « jokki ustude tuma gulol émail », ko ɗum bonnata fottugol émail oo. Loowgol ina yaafa: pecce ina mbaawi memondirde, kuufre ina mbaawi wuleede e pottiti mum en, e boluuji ina njaha daande e daande wonaa naatondirde.
 
 ### Ko waɗi feccere adannde ndee ina yaha seeɗa-seeɗa
 
@@ -421,9 +421,9 @@ Table: Nguleekiiji candling
 
 **Ƴeewndo darorgal**: jogor darorgal e nguleeki suudu to wurdere vent walla to ɗaɓɓo les kuufre udditaaɗo seeɗa. So ina cuuɗa e cuurki, ndiyam ina yalta haa jooni; fadi, rewi heen ƴeewto kadi.
 
-### Taskaramuuji kompiiter
+### Taskaramuuji programmateur
 
-**Kompiiter four** ko kuutorgal elektoronik wulooɓe four oo rewrude e **taskaram** ({{en: schedule}}): doggol **taƴe** (segments), heen gootel fof ko yaawre ɓeydagol (**ramp**), nguleeki paandaaɗo e dartagol suɓaangol. Les ɗoo ko teelɗe ɗiɗi ummoriiɗe e kompiiteruuji DynaTrol L&L e Bartlett, e taskaram yaltinaaɗo e Digitalfire. « Peak » ko nguleeki kompiiter oo e hoore mum ngam koon mo cuɓi-ɗaa: ngam koon 04 ko {{1926 °F; 1052 °C}}, e ngam koon 06, {{1819 °F; 993 °C}}.
+**Programmateur four** ko kuutorgal elektoronik wulooɓe four oo rewrude e **taskaram** ({{en: schedule}}): doggol **taƴe** (segments), heen gootel fof ko yaawre ɓeydagol (**ramp**), nguleeki paandaaɗo e dartagol suɓaangol. Les ɗoo ko teelɗe ɗiɗi ummoriiɗe e programmateurs DynaTrol L&L e Bartlett, e taskaram yaltinaaɗo e Digitalfire. « Peak » ko nguleeki programmateur oo e hoore mum ngam koon mo cuɓi-ɗaa: ngam koon 04 ko {{1926 °F; 1052 °C}}, e ngam koon 06, {{1819 °F; 993 °C}}.
 
 Table: Teelɗe bisque L&L e Bartlett
 Label: Bisque presets
@@ -448,11 +448,11 @@ Label: Digitalfire BQ1000
 | 2      | {{306 °F/h; 170 °C/h}} |  {{1733 °F; 945 °C}} | Alaa                                         |
 | 3      |  {{108 °F/h; 60 °C/h}} | {{1832 °F; 1000 °C}} | Hojom 15                                     |
 
-BQ1000 ina ƴetta fotde waktuuji 7 e hojom 44. Winnduɗo oo tawi haa {{500 °F/h; 278 °C/h}} ina moƴƴi ngam kaake ɓuttuɗe, yoorɗe, ina leelina daawal cakkitiingal ngal ngam fotndude nguleeki e nder load oo.
+BQ1000 ina ƴetta fotde waktuuji 7 e hojom 44. Winnduɗo oo tawi haa {{500 °F/h; 278 °C/h}} ina moƴƴi ngam kaake ceewɗe, yoorɗe, ina leelina daawal cakkitiingal ngal ngam fotndude nguleeki e nder load oo.
 
-### Kooneeji kompiiter e taabal Orton
+### Kooneeji programmateur e taabal Orton
 
-Kompiiteruuji L&L e Bartlett ina kuutoroo {{1926 °F; 1052 °C}} ngam koon 04 e {{1819 °F; 993 °C}} ngam koon 06, les seeɗa e Orton {{1945 °F; 1063 °C}} e {{1828 °F; 998 °C}}; ɗi kawrata ko e koon 6 e koon 10. Kooneeji seede ina taƴa ceergal ngal: so ɗi luurdi e kompiiter oo, moƴƴin ɗum e cone offset oo.
+Programmateurs L&L e Bartlett ina kuutoroo {{1926 °F; 1052 °C}} ngam koon 04 e {{1819 °F; 993 °C}} ngam koon 06, les seeɗa e Orton {{1945 °F; 1063 °C}} e {{1828 °F; 998 °C}}; ɗi kawrata ko e koon 6 e koon 10. Kooneeji seede ina taƴa ceergal ngal: so ɗi luurdi e programmateur oo, moƴƴin ɗum e cone offset oo.
 
 ### E four juuɗe
 
@@ -466,9 +466,9 @@ Gulol émail ina ɓolwa émail oo haa laatoo weero e bisque oo. Ko ɓuri heewde 
 
 - Kaake émailaaɗe potaani memondirde walla memde mahol ngol: woppu fotde ½ in (13 mm).
 - Jogoro émail oo yaasi koyngal ngal (**dry-footing**), walla waɗ kaake gulol les e dow **stilts**, darnooje tokoose jogiiɗe toɓɓe. Grès e porcelaine potaani daraade e stilts, naatotooɗi heen e ngool nguleeki; huutoro kiln wash gulol toowngol walla njaareendi silis wonaa ɗuum.
-- Woppu ko famɗi fof 1 in (25 mm) hakkunde seraaji etaajeruuji ɗii e mahol ngol walla sitter oo.
+- Woppu ko famɗi fof 1 in (25 mm) hakkunde seraaji plateaux ɗii e mahol ngol walla sitter oo.
 
-### Taskaramuuji kompiiter
+### Taskaramuuji programmateur
 
 Table: Teelɗe émail L&L e Bartlett
 Label: Glaze presets
@@ -489,7 +489,7 @@ Label: Preset targets
 | 04   |  {{1676 °F; 913 °C}} | {{1926 °F; 1052 °C}} |
 | 6    | {{1982 °F; 1083 °C}} | {{2232 °F; 1222 °C}} |
 
-Slow Glaze ko tuugnorde ɓurnde hisnude, sabu jeertinaango L&L e gulol yaawngol. So a ɓeydii dartagol ko ɓuri hojom 5–10 e ɓural toowngal ngal, L&L ina wiya ustu faandaare ndee walla cone offset oo ngam fotndude, kadi ina teskoo wonde « Dartagol e nguleekiiji toowɗi ina yaawna ɓooygol elemaaji e thermocouple. »
+Slow Glaze ko tuugnorde ɓurnde hisnude, sabu jeertinaango L&L e gulol yaawngol. So a ɓeydii dartagol ko ɓuri hojom 5–10 e ɓural toowngal ngal, L&L ina wiya ustu faandaare ndee walla cone offset oo ngam fotndude, kadi ina teskoo wonde « Dartagol e nguleekiiji toowɗi ina yaawna ɓooygol résistances e thermocouple. »
 
 ### Koon 6: jippinde-e-jogaade (drop-and-hold)
 
@@ -509,7 +509,7 @@ PLC6DS ina ƴetta fotde waktuuji 9 e hojom 36. Ngam émailuuji ɓurɗi ilde, Dig
 
 ### Buubugol leelngol (slow cooling)
 
-**Buubugol leelngol** ina firti kompiiter oo ina buubna four oo e yaawre teelaande wonaa woppude mo yana e hoore mum. C6DHSC Digitalfire ko PLC6DS rewi heen buubugol e {{150 °F/h; 83 °C/h}} gila {{2100 °F; 1148 °C}} haa {{1400 °F; 760 °C}}, rewi heen uddoo. Ina « moƴƴina jalbugol e moƴƴere dowri », ina wallita buleeji rutile, kono buubugol leelngol « ina waawi ɓeydude ñaamngol » (émail ñaamngal gooto yoorii no feewi) kadi ina waawi daɓɓitinde nguurndam relais four oo. L&L ina nelda porogaraam buubugol leelngol ngam koon 6 kadi:
+**Buubugol leelngol** ina firti programmateur oo ina buubna four oo e yaawre teelaande wonaa woppude mo yana e hoore mum. C6DHSC Digitalfire ko PLC6DS rewi heen buubugol e {{150 °F/h; 83 °C/h}} gila {{2100 °F; 1148 °C}} haa {{1400 °F; 760 °C}}, rewi heen uddoo. Ina « moƴƴina jalbugol e moƴƴere dowri », ina wallita buleeji rutile, kono buubugol leelngol « ina waawi ɓeydude ñaamngol » (émail ñaamngal gooto yoorii no feewi) kadi ina waawi daɓɓitinde nguurndam relais four oo. L&L ina nelda porogaraam buubugol leelngol ngam koon 6 kadi:
 
 Table: L&L « User 6 »: buubugol leelngol ngam émailuuji koon 6
 Label: L and L slow cool
@@ -520,7 +520,7 @@ Label: L and L slow cool
 | 2      |         Yaawre timmunde les | {{1900 °F; 1038 °C}} |
 | 3      | Les e {{150 °F/h; 83 °C/h}} |  {{1500 °F; 816 °C}} |
 
-Kompiiteruuji Skutt ina ndokka kadi preheat e suɓngo buubugol daawal gootal.
+Programmateurs Skutt ina ndokka kadi preheat e suɓngo buubugol daawal gootal.
 
 ### E four juuɗe
 
@@ -530,7 +530,7 @@ Four juuɗe waawaa rewde ɗee taskaramuuji tigi, kono peeje ɗee ko goote: leel�
 
 ### No buutoŋaaji ɗii gollortoo
 
-Fouruuji kiiɗɗi (L&L ina wiya ko ɓuri heewde ko baɗaaɗi ko adii 1975) ina njogii buutoŋaaji darɗe nay: Off, Low, Medium e High, tawa alaa ko woni hakkunde mum en. Fouruuji garooji ina kuutoroo **buutoŋaaji ɗi ngalaa keerol** ({{en: infinite switches}}), maantaaɗi Off, rewi heen 1 haa 11, rewi heen High e fouruuji L&L. Infinite switch neldtaa doole famɗuɗe. Ina huɓɓa ina ñifa elemaaji ɗii haa timmi e yirlooɓe ruttotooɗo: e Low, L&L ina wiya, ina « waawi wonde e huɓɓude fotde leƴƴanɗe 7, e ñifde leƴƴanɗe 23 e yirlooɓe leƴƴanɗe 30 ». No teelgol ngol toowri, ko noon ɗe ɓuri juutde huɓɓude, e High ɗe ngoni ko e huɓɓude sahaa fof. Limooje ɗee ngonaa teemedere tigi, ko ɗum waɗi janngu four maa e hoore mum e kooneeji e binndi.
+Fouruuji kiiɗɗi (L&L ina wiya ko ɓuri heewde ko baɗaaɗi ko adii 1975) ina njogii buutoŋaaji darɗe nay: Off, Low, Medium e High, tawa alaa ko woni hakkunde mum en. Fouruuji garooji ina kuutoroo **buutoŋaaji ɗi ngalaa keerol** ({{en: infinite switches}}), maantaaɗi Off, rewi heen 1 haa 11, rewi heen High e fouruuji L&L. Infinite switch neldtaa doole famɗuɗe. Ina huɓɓa ina ñifa résistances ɗii haa timmi e yirlooɓe ruttotooɗo: e Low, L&L ina wiya, ina « waawi wonde e huɓɓude fotde leƴƴanɗe 7, e ñifde leƴƴanɗe 23 e yirlooɓe leƴƴanɗe 30 ». No teelgol ngol toowri, ko noon ɗe ɓuri juutde huɓɓude, e High ɗe ngoni ko e huɓɓude sahaa fof. Limooje ɗee ngonaa teemedere tigi, ko ɗum waɗi janngu four maa e hoore mum e kooneeji e binndi.
 
 ### Laawol kuuɓtidinngol L&L
 
@@ -541,7 +541,7 @@ Label: L and L procedure
 
 | Daawal                                     | Ko waɗetee                                                                                                                                                                                                                                                                       |
 | ------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Teelgol                                    | Koon sitter limoore wootere ɓurɗo wulde e kooneeji etaajer ɗii (wasiya L&L; ƴeew Kiln sitter). Tuug kuufre oo « fotde 4 walla 5 in » (10–13 cm), ittu tappirɗe wurdere ndaarde ɗee fof. Teel saawirgal ngal toowngal no feewi laawol gadanol ngol, teskaa no gulol ngol juutiri. |
+| Teelgol                                    | Koon sitter limoore wootere ɓurɗo wulde e kooneeji plateau ɗii (wasiya L&L; ƴeew Kiln sitter). Tuug kuufre oo « fotde 4 walla 5 in » (10–13 cm), ittu tappirɗe wurdere ndaarde ɗee fof. Teel saawirgal ngal toowngal no feewi laawol gadanol ngol, teskaa no gulol ngol juutiri. |
 | Low                                        | Buutoŋaaji fof e Low (1): waktuuji 3 so loope ɗee njoorii, waktuuji 8 haa 20 walla ko ɓuri so wayi no ɓuuɓi                                                                                                                                                                      |
 | Medium                                     | Uddu kuufre oo. Buutoŋaaji ɗiɗi dow e 5, buutoŋ les e 6.                                                                                                                                                                                                                         |
 | Boɗeejam gadano                            | Nde njiy-ɗaa jalbugol fof, uddit wurduuji ndaarde ɗiɗi les ɗii. Woppu ngel dow ngel ina udditii gulol ngol fof.                                                                                                                                                                  |
@@ -564,7 +564,7 @@ Label: Bracker's manual schedules
 | Medium  | Tappirɗe nder, kuufre uddaaɗo; buutoŋaaji fof Medium, waktuuji 3–4                     | Tappirɗe nder, kuufre uddaaɗo; buutoŋaaji fof Medium, waktuuji 3–4 |
 | High    | Fotde waktuuji 2–3, haa sitter oo uddita                                               | Fotde waktuuji 3; hojom 15–30 ɓuri heewde e kala koon ɓurɗo wulde  |
 
-Bracker's haalataa hol koon etaajer mo koon mum sitter bisque fottata, ko ɗum waɗi ƴeewto e koon pak maa e hoore mum. E vent les (downdraft vent), daawe ɗee ko goote, kono vent oo ina doga rewrude e gulol ngol e buubugol ngol, kadi kuufre oo ina heddoo uddaaɗo. Bracker's ina wasiyoo kadi ciryugol: artir buutoŋaaji ɗii gooto-gooto, fotde hojom 30 hakkunde mum en.
+Bracker's haalataa hol koon plateau mo koon mum sitter bisque fottata, ko ɗum waɗi ƴeewto e koon pak maa e hoore mum. E vent les (downdraft vent), daawe ɗee ko goote, kono vent oo ina doga rewrude e gulol ngol e buubugol ngol, kadi kuufre oo ina heddoo uddaaɗo. Bracker's ina wasiyoo kadi ciryugol: artir buutoŋaaji ɗii gooto-gooto, fotde hojom 30 hakkunde mum en.
 
 ### Nde udataa kuufre oo e tappirɗe wurduuji ndaarde
 
@@ -597,10 +597,10 @@ Label: Starting point for a manual kiln
 | Preheat                              | Buutoŋ les Low jamma so kaake ɗee ina mbaawi ɓuuɓde, walla buutoŋaaji fof Low waktuuji 2–3 so njoorii haa ƴiye; kuufre tuugaaɗo, tappirɗe yaasi | Alaa                                              |
 | Low                                  | Waktuuji 2–3                                                                                                                                    | Fotde waktuuji 2; kuufre tuugaaɗo, tappirɗe yaasi |
 | Medium (fotde 5–6 e infinite switch) | Waktuuji 2–3; uddu kuufre oo nde darorgal ngal heddii ina laaɓi                                                                                 | Waktuuji 2–3, kuufre uddaaɗo                      |
-| High                                 | Haa sitter oo diwa; uddit fof so wonaa wurdere ndaarde dow ndee e boɗeejam niɓɓo                                                                | Haa sitter oo diwa                                |
+| High                                 | Haa sitter oo diwa; uddu fof so wonaa wurdere ndaarde dow ndee e boɗeejam niɓɓo                                                                 | Haa sitter oo diwa                                |
 | Kuuɓal ɗaminaangal                   | Waktuuji 8–12                                                                                                                                   | Waktuuji 8–12                                     |
 
-So sitter oo diwii ko adii nde kooneeji etaajer ɗii njippotoo, yah koon gooto ɓurɗo wulde e sitter oo laawol garoowol, no L&L wasiyortoo.
+So sitter oo diwii ko adii nde kooneeji plateau ɗii njippotoo, yah koon gooto ɓurɗo wulde e sitter oo laawol garoowol, no L&L wasiyortoo.
 
 ### Huutoraade pirometer
 
@@ -612,7 +612,7 @@ So sitter oo diwii ko adii nde kooneeji etaajer ɗii njippotoo, yah koon gooto �
 
 E fuɗɗoode gulol, loope e émail ina njaltina cuurki ndiyam e cuurɗi, haa e monoksid karbon, kadi émailuuji ina mbaawi yaltinde cuurɗi tooke caggal ɗuum e gulol ngol kadi. L&L ina wiya yaltinde ɗi « ina haani no feewi ». Mo alaa yuɓɓo vent, ɗuum ina firti kuufre oo ina tuugaa e wurduuji ndaarde ɗii ina udditaa e daawe gadane ɗee, no e laabi dow ɗii; leelinde gulol ngol e oon sahaa ina wallita karbon oo sumde haa laaɓa kadi. E four mo alaa vent, Dawson, baɗnooɗo sitter oo, ina wiya kadi woppu wurdere ndaarde dow ndee ina udditii gulol ngol fof: yaltinde henndu nduu « ina usta bonnugol geɗe njamndi four oo e ina ɓeyda nguurndam moɓɓondiral tuubiyel ngel ». **Vent les** (downdraft vent — vent jogiiɗo motor waɗaaɗo e four oo) ina wayla ɗuum. Ina waɗa yaltinde henndu nduu, ko ɗum waɗi Orton ina wiya kuufre oo e wurduuji ndaarde ɗii ina keddoo uddaaɗi gulol ngol fof so wonaa ngam ƴeewtaade kooneeji ɗii, kadi L&L ina wiya woppu vent oo ina huɓɓi, uddaa wurduuji ndaarde ɗii.
 
-Ngam yaltinde henndu suudu nduu, e ngam alarmuuji monoksid karbon, ƴeew [Jillude e hisnaade e henndu moƴƴu](/guides/safe-mixing) e [Hoto tooke ɓesngu maa](/guides/home-safety).
+Ngam yaltinde henndu suudu nduu, e ngam alarmuuji monoksid karbon, ƴeew [Jillude e hisnaade e henndu moƴƴu](/guides/safe-mixing) e [Woto tooknu ɓesngu maa](/guides/home-safety).
 
 ### Tuma nde four oo wulata
 
@@ -625,19 +625,19 @@ Ngam yaltinde henndu suudu nduu, e ngam alarmuuji monoksid karbon, ƴeew [Jillud
 
 ## Buubnude e itdude {#cooling}
 
-Buubugol ko feccere e gulol ngol. L&L e Orton ina ngasiyoo: « Woppu four oo buuba e tagoore tawa kuufre oo ina uddaa », e « Woto naatnu henndu buubndu e four gulɗo hay sahaa ». Udditde ko yaawi « ina waawi addude pecci », kadi silis gonɗo e kaake ɗee ina usta e kisa tuma nde buubata rewrude e {{1063 °F; 573 °C}}. Mo alaa kompiiter, jogoro four oo ina uddaa « haa nguleeki kii jippoo les boɗeejam gulɗam (900°F / 482°C) », kadi ko famɗi fof waktuuji 8. Woto doolnu buubugol four mo ina jalba haa jooni hay sahaa. Pecci jogiiɗi seraaji ceewɗi e kaake gulɗe ko maande buubde ko yaawi no feewi.
+Buubugol ko feccere e gulol ngol. L&L e Orton ina ngasiyoo: « Woppu four oo buuba e tagoore tawa kuufre oo ina uddaa », e « Woto naatnu henndu buubndu e four gulɗo hay sahaa ». Udditde ko yaawi « ina waawi addude pecci », kadi silis gonɗo e kaake ɗee ina usta e kisa tuma nde buubata rewrude e {{1063 °F; 573 °C}}. Mo alaa programmateur, jogoro four oo ina uddaa « haa nguleeki kii jippoo les boɗeejam gulɗam (900°F / 482°C) », kadi ko famɗi fof waktuuji 8. Woto doolnu buubugol four mo ina jalba haa jooni hay sahaa. Pecci jogiiɗi seraaji ceewɗi e kaake gulɗe ko maande buubde ko yaawi no feewi.
 
 ### Nde uddittaa e itdaa
 
 Table: Nde uddittaa four oo: tuugnorɗe ina ceerti
 Label: Opening and unloading
 
-| Tuugnorde                               | Wasiya                                                                     |
-| --------------------------------------- | -------------------------------------------------------------------------- |
-| L&L, fouruuji juuɗe                     | « Fadi haa buuba haa timmi ko adii nde uddittaa mo. »                      |
-| Deftere kompiiter Skutt (no tuugnirtee) | Daɗ e itdude dow {{125 °F; 52 °C}}                                         |
-| Waɗooɓe goɗɗi (no habrirtee)            | Haa {{250 °F; 121 °C}}, tawa looɗe émail ina udditee ɓurɗe buubde e bisque |
-| Glazy                                   | Woto uddit haa les fotde {{392 °F; 200 °C}}                                |
+| Tuugnorde                                   | Wasiya                                                                     |
+| ------------------------------------------- | -------------------------------------------------------------------------- |
+| L&L, fouruuji juuɗe                         | « Fadi haa buuba haa timmi ko adii nde uddittaa mo. »                      |
+| Deftere programmateur Skutt (no tuugnirtee) | Daɗ e itdude dow {{125 °F; 52 °C}}                                         |
+| Waɗooɓe goɗɗi (no habrirtee)                | Haa {{250 °F; 121 °C}}, tawa looɗe émail ina udditee ɓurɗe buubde e bisque |
+| Glazy                                       | Woto uddit haa les fotde {{392 °F; 200 °C}}                                |
 
 > [!NOTE]
 > Wasiya amen: uddit kuufre oo tan les fotde {{200 °F; 93 °C}}, itdu les fotde {{125 °F; 52 °C}}, walla nde mbaaw-ɗaa jaggude kaake ɗee no weebi e juuɗe meehɗe. Looɗe émail, tekkunɗe e weerooje, ina cokli muñal ɓurngal bisque. Mo alaa pirometer, fadi haa four oo buubi haa timmi.
@@ -648,7 +648,7 @@ Janngu kooneeji seede ɗii ko yaawi nde uddit-ɗaa four oo, ko adii nde hay huun
 
 ### Winndu ɗum
 
-Winndu kala gulol: ñalngu nguu, four oo, load oo, taskaram oo walla waktuuji buutoŋaaji ɗii, janngugol saawirgal ngal, e no kala koon seede e koon sitter tuurorii, etaajer e etaajer. Moftu kooneeji gulɗi ɗii kadi. Orton ina teskoo wonde « Yerondirde njeñtudi guli 6 haa 10 cakkitiiɗi ɗii ina holla waylooji seeɗa-seeɗa baɗooji e four oo, hono elemaaji gulnooji naywude. » [Binndanɗe gulol](/firing) Glazecalc ina mbaawi jogaade ɗii binndi, e kolonne ɗe cuɓoto-ɗaa hono sahaa, nguleeki, koon, ramp e hold; njeñtudi émail ina waawi yahde e [binndi](/notes) maa.
+Winndu kala gulol: ñalngu nguu, four oo, load oo, taskaram oo walla waktuuji buutoŋaaji ɗii, janngugol saawirgal ngal, e no kala koon seede e koon sitter tuurorii, plateau e plateau. Moftu kooneeji gulɗi ɗii kadi. Orton ina teskoo wonde « Yerondirde njeñtudi guli 6 haa 10 cakkitiiɗi ɗii ina holla waylooji seeɗa-seeɗa baɗooji e four oo, hono résistances gulnooji naywude. » [Binndanɗe gulol](/firing) Glazecalc ina mbaawi jogaade ɗii binndi, e kolonne ɗe cuɓoto-ɗaa hono sahaa, nguleeki, koon, ramp e hold; njeñtudi émail ina waawi yahde e [binndi](/notes) maa.
 
 :::orton
 
@@ -661,13 +661,13 @@ Winndu kala gulol: ñalngu nguu, four oo, load oo, taskaram oo walla waktuuji bu
 
 :::
 
-### Etaajeruuji e kiln wash
+### Plateaux four e kiln wash
 
-Kiln wash ina reena etaajeruuji e toɓɓude émail e ina woppa pottiti gulɗi ɗamtoo. Waɗ ɗum e dow kala etaajer e e leydi four ngol tan, « fotde tekkugol kart postal ». Laawol ɓurngol moƴƴude L&L ko cuuɗi tati ɓuttuɗi, gulaaɗi hakkunde cuuɗi so waawii. Mahooɓe loope heewɓe ina mbaɗa kadi pecce jogiiɗe émailuuji ilooji e dow **cookie**, disk bisque nanngoowo toɓɓe. Ɗuum ko koowaaɗo, hay so min tawaani wasiya waɗoowo four e mum.
+Kiln wash ina reena plateaux e toɓɓude émail e ina woppa looɗe gulɗe ɗamtoo. Waɗ ɗum e dow kala plateau e e leydi four ngol tan, « fotde tekkugol kart postal ». Laawol ɓurngol moƴƴude L&L ko cuuɗi tati ceewɗi, gulaaɗi hakkunde cuuɗi so waawii. Mahooɓe loope heewɓe ina mbaɗa kadi pecce jogiiɗe émailuuji ilooji e dow **cookie**, disk bisque nanngoowo toɓɓe. Ɗuum ko koowaaɗo, hay so min tawaani wasiya waɗoowo four e mum.
 
-### Elemaaji
+### Résistances four
 
-Elemaaji ina ɓooya: layre oksid ina mahee, kuuraa famɗuɗo ina ilira, e guli ina leela. Dartagol juutngol e nguleeki toowki ina ɓooyna elemaaji ɗii e thermocouple oo ko yaawi. Skutt ina wasiyoo gulol ƴeewndo ngam four keso walla moƴƴinaaɗo, ngam elemaaji ɗii mbaɗa layre oksid reenoore. Rew e tinndinooje waɗoowo maa ngam ƴeewndaade e lomtaade elemaaji.
+Résistances ina ɓooya: layre oksid ina mahee, kuuraa famɗuɗo ina ilira, e guli ina leela. Dartagol juutngol e nguleeki toowki ina ɓooyna résistances ɗii e thermocouple oo ko yaawi. Skutt ina wasiyoo gulol ƴeewndo ngam four keso walla moƴƴinaaɗo, ngam résistances ɗii mbaɗa layre oksid reenoore. Rew e tinndinooje waɗoowo maa ngam ƴeewndaade e lomtaade résistances.
 
 ## Goorɗi e baaruuji {#rings}
 

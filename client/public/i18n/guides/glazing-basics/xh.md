@@ -100,13 +100,13 @@ Inani elinye elinceda kakhulu ngu-**silica to alumina ratio**: i-silica ihlulwe 
 Table: Esicebisa ngakho i-silica to alumina ratio (Glazy)
 Label: I-silica to alumina ratio
 
-|        Ratio | Ukufunda kweGlazy                                        |
-| -----------: | -------------------------------------------------------- |
-| Malunga ne-9 | Icebisa i-melt ecwebileyo, xa kukho ubushushu obwaneleyo |
-|          5–7 | Iqhelekile kwii-stoneware glazes ezininzi ezizinzileyo   |
-|          3–5 | Ingaba yi-matte okanye i-underfired                      |
+|        Ratio | Ukufunda kweGlazy                                         |
+| -----------: | --------------------------------------------------------- |
+| Malunga ne-9 | Icebisa i-melt ekhazimlayo, xa kukho ubushushu obwaneleyo |
+|          5–7 | Iqhelekile kwii-stoneware glazes ezininzi ezizinzileyo    |
+|          3–5 | Ingaba yi-matte okanye i-underfired                       |
 
-I-Glazy ayichazi ukuba ezi nani zezecone ipi. Zifundeni njengesikhokelo esingacacanga seeglaze ze-stoneware, malunga ne-cone 6–10. I-Digitalfire ithi i-ratio engaphezulu kwe-8 ihlala ibonakala ikhanya, kodwa i-glaze enebhoron ingaba ncwebe kwi-8 okanye ngaphantsi, kwaye i-glaze ye-low fire ingaba ncwebe nakwi-6. I-ratio ye-5–7 ayichazi ngokwayo nokuba ikhanya okanye i-matte: ii-flux, i-boron kunye ne-cone zonke ziguqula umgca. I-Glazy inika ibhalansi yeflux eqhelekileyo kwii-glaze ezizinzileyo ye-0.2 R₂O kunye ne-0.8 RO, ukuya kwi-0.3 R₂O kunye ne-0.7 RO. I-alkali eninzi yenza i-melt ibe lula ukuhamba kwaye iphakamise ukwandiswa kwayo, ngoko nobungozi bokuqhekeka (crazing).
+I-Glazy ayichazi ukuba ezi nani zezecone ipi. Zifunde njengesikhokelo esiqikelelwayo seeglaze ze-stoneware, malunga ne-cone 6–10. I-Digitalfire ithi i-ratio engaphezulu kwe-8 ihlala ikhazimla, kodwa i-glaze enebhoron ingakhazimla kwi-8 okanye ngaphantsi, kwaye i-glaze ye-low fire ingakhazimla nakwi-6. I-ratio ye-5–7 ayichazi ngokwayo nokuba ikhazimla okanye i-matte: ii-flux, i-boron kunye ne-cone zonke ziguqula umgca. I-Glazy inika ibhalansi yeflux eqhelekileyo kwii-glaze ezizinzileyo ye-0.2 R₂O kunye ne-0.8 RO, ukuya kwi-0.3 R₂O kunye ne-0.7 RO. I-alkali eninzi yenza i-melt ibe lula ukuhamba kwaye iphakamise ukwandiswa kwayo, ngoko nobungozi bokuqhekeka (crazing).
 
 ### Loss on ignition
 
@@ -348,7 +348,7 @@ Crawling
 : I-glaze ibuyela emva ibe ziingqukuva ekutshisweni, ishiye udongo olungenanto.
 
 Crazing
-: Imiqhekeko emincinci kwi-glaze eshwabana ngaphezu komzimba wayo; i-crackle xa ifunwa.
+: Imiqhekeko emincinci kwi-glaze eshwabana ngaphezu kodongo lwayo; i-crackle xa ifunwa.
 
 Devitrification
 : Iikristali ezikhula ziphuma kwiglasi kwangethuba xa kupholisa, apho zingafunwayo.

@@ -20,15 +20,15 @@ Resett dafay lim matéryel yu ñu xamewul (raw materials), niki feldspar, kalsiy
 
 ## Ban, taqal yi ak ñaari lakk yi {#clay-and-firings}
 
-### Yarami ban
+### Pàtti ban
 
-**Yaramu ban**{{en: clay body}} mooy ban bi ñu defaree ndaa li. Am na ñetti xeet yu mag.
+**Pàttu ban**{{en: clay body}} mooy ban bi ñu defaree ndaa li. Am na ñetti xeet yu mag.
 
-- **Ban bu tàngoor bu suufe (earthenware)**{{en: earthenware}}: yaramu ban bu tàngoor bu suufe, ci lu tollook cone 06–02, buy am ay bënn yu sew ci cone yu suufe te gëna fatt su ñu ko lakkee bu gëna tàng. Ci lu bari dafay xonq walla mboq, dafay soxla ab emay ngir téye ndox.
-- **Grè (stoneware)**{{en: stoneware}}: yaramu ban bu tàngoor bu digg-doole ba bu kawe, ci lu tollook cone 5–10, buy soppiku weer walla mu jege ko.
-- **Porselen**: yaramu ban bu weex bu bare kew, buy jaaru leer ci lu bari. Porselen bu bari ci tàngoor bu kawe la ñu koy lakk, waaye am na porselen yu cone 6 tamit.
+- **Ban bu tàngoor bu suufe (earthenware)**{{en: earthenware}}: pàttu ban bu tàngoor bu suufe, ci lu tollook cone 06–02, buy am ay bënn yu sew ci cone yu suufe te gëna fatt su ñu ko lakkee bu gëna tàng. Ci lu bari dafay xonq walla mboq, dafay soxla ab emay ngir téye ndox.
+- **Grè (stoneware)**{{en: stoneware}}: pàttu ban bu tàngoor bu digg-doole ba bu kawe, ci lu tollook cone 5–10, buy soppiku weer walla mu jege ko.
+- **Porselen**: pàttu ban bu weex bu bare kew, buy jaaru leer ci lu bari. Porselen bu bari ci tàngoor bu kawe la ñu koy lakk, waaye am na porselen yu cone 6 tamit.
 
-**Weeruwu (vitreous)**{{en: vitreous}} dafay tekki ne mel ni weer te du jaar ndox; **soppiku weer (vitrification)**{{en: vitrification}} mooy yaramu ban bi di dem ba mel noonu ci lakk gi. Liggéeykati ban yu UK dañuy xàjjale ci tàngoor ci seen biir: grè dafay lakk ci kow {{2192 °F; 1200 °C}}, ban bu tàngoor bu suufe ci suuf. Tàngoor bu digg-doole, cone 5–6, dafay tàbbi ci wetu rëdd boobu.
+**Weeruwu (vitreous)**{{en: vitreous}} dafay tekki ne mel ni weer te du jaar ndox; **soppiku weer (vitrification)**{{en: vitrification}} mooy pàttu ban bi di dem ba mel noonu ci lakk gi. Liggéeykati ban yu UK dañuy xàjjale ci tàngoor ci seen biir: grè dafay lakk ci kow {{2192 °F; 1200 °C}}, ban bu tàngoor bu suufe ci suuf. Tàngoor bu digg-doole, cone 5–6, dafay tàbbi ci wetu rëdd boobu.
 
 ### Taqal yi ak wowal gi
 
@@ -137,7 +137,7 @@ R. T. Stull moo defar tablo bi ci ay nattu yu mu siiwal ci 1912. Daf leen lakk c
 
 Sa emay dafay wuute ci lu bari. Bor, yeneen flux ak cone yu gëna suufe yépp dañuy yëngal diwaan yi. Ci 2025 benn artikël bu Ceramics Monthly nattu na benn emay bu cone 6 bu fluxam di borat te am weñ bu bari. Tablo bi tegoon na ko ni bu xar yu sew, mat te lakkul bu mat. Ci dëgg mu seeyoon na bu mat, satin te xarul. Bindkat yi dañuy wax ne emay yi am borat duñu teggu bu baax ci tablo bi. Kon jëfandikoo diwaan yi ni ab gind, du ni ab xam-xam bu wóor.
 
-Diwaan bu **xar yu sew (crazed)** mooy fa nattu yu boppi Stull xaree woon, ci banam. Du la wax naka la sa emay di méngoo ak sa yaramu ban. Xar yu sew dafay aju ci yaatuwaay ci tàngoor bu emay ak ban yépp. Limu yaatuwaay bu Glazecalc daf lay dimbali nga mengale emay yi, te ab nattu bu dëgg mooy àtte: nattu ndoxu galas ci [Méngoo emay ak yàqu yi](/guides/glazing-basics#fit-and-defects).
+Diwaan bu **xar yu sew (crazed)** mooy fa nattu yu boppi Stull xaree woon, ci banam. Du la wax naka la sa emay di méngoo ak sa pàttu ban. Xar yu sew dafay aju ci yaatuwaay ci tàngoor bu emay ak ban yépp. Limu yaatuwaay bu Glazecalc daf lay dimbali nga mengale emay yi, te ab nattu bu dëgg mooy àtte: nattu ndoxu galas ci [Méngoo emay ak yàqu yi](/guides/glazing-basics#fit-and-defects).
 
 **Formili dig**{{en: limit formulas}} ñoo di beneen jumtukaay ngir laaj boobu: ay digi silis, alimin ak flux yi ngir emay yu dëgër ci benn cone. [Wóoraayu lekk](/guides/glazing-basics#food-safety) daf leen di leerale, ak lu tax duñu wóoral dara ci seen bopp.
 
@@ -158,7 +158,7 @@ Label: Matéryel yu emay yu bari
 | ---------------------------------------------- | ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Silis (flint, kwarts)                          | SiO₂                   | Jëfandikoo 325 mesh, ab dëbb bu sew lool, ci emay yi                                                                                                                             |
 | Kew (UK: china clay)                           | Al₂O₃, SiO₂            | Jogeekaay bu mag bu alimin; dafay dimbali emay bi bañ a tàbbi ci suuf                                                                                                            |
-| Ban bu mëna dëpp (ball clay)                   | Al₂O₃, SiO₂            | Gëna mëna dëpp kew, ak weñ bu gëna bari ak matéryel bu dund                                                                                                                      |
+| Ban bu mëna jël melokaan (ball clay)           | Al₂O₃, SiO₂            | Gëna mëna jël melokaan kew, ak weñ bu gëna bari ak matéryel bu dund                                                                                                              |
 | Potas feldspar, soda feldspar, nefelin siyenit | K₂O, Na₂O, Al₂O₃, SiO₂ | Ay flux yu ànd ak seen alimin ak silis bu bopp. Nefelin siyenit flux bu am doole la ci tàngoor bu suufe ak bu digg-doole. "Feldspar" bu resett bu màggat mëna tekki bépp ci ñoom |
 | Kalsiyòm karbonat (whiting)                    | CaO                    | Flux bu kalsiyòm bu mag; dafay génne gaas karbonik                                                                                                                               |
 | Wolastonit (wollastonite)                      | CaO, SiO₂              | Kalsiyòm te amul gaas karbonik                                                                                                                                                   |
@@ -202,7 +202,7 @@ Label: Koloran yu bari
 | Rutil          | Tollook 2–5%                         | Kuluur bu taq-taq, wuute; ñàkk melax walla mat ci kow tollook 5%                                                                       |
 | Pigman yu jaay | 2–12%                                | 2–4% ngir kuluur yu xàjju, 5–8% ngir tontu yu digg-doole, 10–12% ngir kuluur yu am doole                                               |
 
-Dayoo kobalt ak krom dañuy xëccoo dëgg-dëgg. Glazy dafay wax ne 0,1% kobalt doy na ngir bëlo; Glendale Community College dafay joxe ½–2% walla ½–3% ci ni ngelawu fuur bi mel; Birdie Boone, ci Pottery Making Illustrated, dafay wax 3% walla ci suuf. Ngir krom, Boone dafay wax ci suuf 0,5% te Glendale 2–3%. Yoon bu wóor mooy tàmbali ci suuf te def **njaxase ci rëdd**{{en: line blend}}: rëddu tuwóoy nattu buy yokk benn matéryel ci jéego dale tuuti ba bari.
+Dayoo kobalt ak krom dañuy xëccoo dëgg-dëgg. Glazy dafay wax ne 0,1% kobalt doy na ngir bëlo; Glendale Community College dafay joxe ½–2% walla ½–3% ci ni ngelawu fuur bi mel; Birdie Boone, ci Pottery Making Illustrated, dafay wax 3% walla ci suuf. Ngir krom, Boone dafay wax ci suuf 0,5% te Glendale 2–3%. Yoon bu wóor mooy tàmbali ci suuf te def **njaxase ci rëdd**{{en: line blend}}: rëddu kaaroy nattu buy yokk benn matéryel ci jéego dale tuuti ba bari.
 
 Emay bu bazaaru bi dafay soppi kuluur bi. Bazaaru bu melax te leer dafay joxe kuluur bu gëna leer; bazaaru yu satin ak yu mat, yu gëna bari alimin ci lu bari, dañu koy wàcce. Mañesiyòm dafay jàppale kobalt jëm ci violet, siŋk dafay soppi krom mboq, te krom ak etin dafay joxe roos.
 
@@ -222,16 +222,16 @@ Table: Lëndëmalkat yi
 
 Ban ak emay ñaar yépp dañuy màgg bu ñuy tàng te wàññiku bu ñuy sedd, ku nekk ci dayoom bopp: **yaatuwaay ci tàngoor**{{en: thermal expansion}}. **Méngoo emay ak ban**{{en: glaze fit}} mooy ni ñaar yi di méngoo. Méngoo bu baax dafay bàyyi emay bi ban bi di ko dëgëral tuuti; Digitalfire dafay wax ne dëgëral tuuti dafay gëna dëgëral këf bi, waaye bu ëppee lool mëna ko néewal doole te xar ko sax.
 
-### Xar yu sew ak tàkkali ci wet yi
+### Xar yu sew ak tàqali ci wet yi
 
-**Xar yu sew (crazing)**{{en: crazing}} dafay doon ab mbooloo xar yu sew. Yaatuwaay ci tàngoor bu emay bi moo gëna kawe bu yaramu ban bi, kon ci sedd gi dafay wàññiku bu gëna bari, ñu xëcc ko te mu xar, ci lu bari ndax sodiyòm ak potasiyòm (Na₂O, K₂O) bu bari. Mëna feeñ gannaaw gi tamit, ci jëfandikoo gi, gannaaw sedd bu gaaw bu bare niki dajeek ndox mu sedd. Bu ñu ko bëggee, niki ci raku, dañu koy woowee **crackle**. Digitalfire dafay wax ne "95% ci waxtu bi pexe mi mooy jagal yaatuwaay ci tàngoor bu emay bi"; seddal bu ndànk dafay yeexal rekk xar yu sew yi. Nattu bi: tàngal këf bi ba ci lu tollook {{300 °F; 149 °C}}, sóob ko ci ndoxu galas, te ras ko ak feutre ngir wone xar yi.
+**Xar yu sew (crazing)**{{en: crazing}} dafay doon ab mbooloo xar yu sew. Yaatuwaay ci tàngoor bu emay bi moo gëna kawe bu pàttu ban bi, kon ci sedd gi dafay wàññiku bu gëna bari, ñu xëcc ko te mu xar, ci lu bari ndax sodiyòm ak potasiyòm (Na₂O, K₂O) bu bari. Mëna feeñ gannaaw gi tamit, ci jëfandikoo gi, gannaaw sedd bu gaaw bu bare niki dajeek ndox mu sedd. Bu ñu ko bëggee, niki ci raku, dañu koy woowee **crackle**. Digitalfire dafay wax ne "95% ci waxtu bi pexe mi mooy jagal yaatuwaay ci tàngoor bu emay bi"; seddal bu ndànk dafay yeexal rekk xar yu sew yi. Nattu bi: tàngal këf bi ba ci lu tollook {{300 °F; 149 °C}}, sóob ko ci ndoxu galas, te ras ko ak feutre ngir wone xar yi.
 
 Source yi dañuy wuute ci faj bu njëkk bi. Glazy dafay xalaat yokk silis walla alimin; Digitalfire dafay tontu ne silis bu ñu yokk "dafay lëkkale KNaO rekk" (sodiyòm ak potasiyòm); Linda Bloomfield dafay yokk bor walla wàññi feldspar, benn matéryel ci benn yoon. Sunu digle: ci [xaymaakatu resett](/recipe), weccal tuuti sodiyòm ak potasiyòm ak flux yu yaatuwaay bu suufe (bor, litiyòm, mañesiyòm, kalsiyòm), xoolal soppiku bi ak **Mengale**, te wóoral ko ak nattu ndoxu galas.
 
-**Tàkkali ci wet yi (shivering)**{{en: shivering}} mooy safaan bi: yaatuwaay bu emay bi moo gëna suufe fuuf bu yaramu ban bi, kon dafay ëpp dëgëral ba mu tàkkali ci cat yi ak wet yi. Digitalfire dafay artu ne tàkkali yi dañuy ñaw ni raswaar te mëna ñu ko wann, te Glazy dafay woowee tàkkali ci wet yi "lu gëna am xatar sax xar yu sew ci këf yu ñuy jëfandikoo". Faj bi mooy emay bu gëna kawe yaatuwaay walla yaramu ban bu gëna suufe yaatuwaay.
+**Tàqali ci wet yi (shivering)**{{en: shivering}} mooy safaan bi: yaatuwaay bu emay bi moo gëna suufe fuuf bu pàttu ban bi, kon dafay ëpp dëgëral ba mu tàqali ci cat yi ak wet yi. Digitalfire dafay artu ne tàqali yi dañuy ñaw ni raswaar te mëna ñu ko wann, te Glazy dafay woowee tàqali ci wet yi "lu gëna am xatar sax xar yu sew ci këf yu ñuy jëfandikoo". Faj bi mooy emay bu gëna kawe yaatuwaay walla pàttu ban bu gëna suufe yaatuwaay.
 
 > [!WARNING]
-> Bul jëfandikoo këf yu am xar yu sew walla yu tàkkali ci wet yi ngir lekk walla naan. Source yi dañuy wuute ci ndax ndaa yu am xar yu sew mëna ñu raxas ba mu set (benn dafay wax masinu raxas ndaa dina doy; beneen dafay wax këf yu ñuy jëfandikoo yu am xar yu sew dañuy yàqu), kon nu ngiy jël wet bu wóor bi.
+> Bul jëfandikoo këf yu am xar yu sew walla yu tàqali ci wet yi ngir lekk walla naan. Source yi dañuy wuute ci ndax ndaa yu am xar yu sew mëna ñu raxas ba mu set (benn dafay wax masinu raxas ndaa dina doy; beneen dafay wax këf yu ñuy jëfandikoo yu am xar yu sew dañuy yàqu), kon nu ngiy jël wet bu wóor bi.
 
 ### Melax ak mat
 
@@ -239,7 +239,7 @@ Kow bu **melax (gloss)**{{en: gloss}} dafay joxe xoolu te liss, **satin**{{en: s
 
 ### Yàqu yu bari yi
 
-Soppi benn mbir ci benn yoon, te téye sa tuwóoy nattu.
+Soppi benn mbir ci benn yoon, te téye sa kaaroy nattu.
 
 Table: Yàqu emay yu bari, seen sabab yi gëna am ak faj yu njëkk yi
 Label: Yàqu emay yu bari
@@ -277,11 +277,11 @@ FDA dafay wax ne kit yu nattu ci kër mënañu wone plon buy génn, waaye xam-xa
 > [!WARNING]
 > "Wóor ngir lekk" dafay tekki ne emay bii, ci ban bii, ñu lakk ko ba cone bii ci fuur bii te teg ko nii, dafay génne lu gëna néew dig yi ci yoon. Glazecalc mëna la dimbali nga tabax emay bu dëgër, te **Wuutu plon** mëna tabaxaat resett bu màggat bu am plon te amul plon, waaye benn jumtukaayu xayma mënu la seedeelaat ab ndaa. Nattu bu këf bu lakk bi rekk moo ko mën.
 
-## Diisaay bu xam ak teg gi {#application}
+## Dànsite (SG) ak teg gi {#application}
 
-### Diisaay bu xam (SG)
+### Dànsite (SG)
 
-Poodar emay bu ñu jaxase ak ndox mooy **njaxase (slurry)**{{en: slurry}}. **Diisaay bu xam** (**SG**){{en: specific gravity}} mooy diisaayam mengalee ak benn dayoo ndox, bi am SG bu 1,0: bu gënee kawe, poodar bi ci biir so bi dafay gëna bari. Glazy dafay woowee 1,4–1,5 "tàmbali bu baax ngir emay yu bari". Ngir natt ko, pësël 100 mL bu njaxase bu mat (Glazy dafay xalaat sereng) te séddale ci 100: 145 g dafay tekki SG 1,45. Idrometar yi wóoruñu ci emay yi gél, te ndox dafay naaw, kon xoolaat ko laata ngay emay.
+Poodar emay bu ñu jaxase ak ndox mooy **njaxase (slurry)**{{en: slurry}}. **Dànsite** (**SG**){{en: specific gravity}} mooy diisaayam mengalee ak benn dayoo ndox, bi am SG bu 1,0: bu gënee kawe, poodar bi ci biir so bi dafay gëna bari. Glazy dafay woowee 1,4–1,5 "tàmbali bu baax ngir emay yu bari". Ngir natt ko, pësël 100 mL bu njaxase bu mat (Glazy dafay xalaat sereng) te séddale ci 100: 145 g dafay tekki SG 1,45. Idrometar yi wóoruñu ci emay yi gél, te ndox dafay naaw, kon xoolaat ko laata ngay emay.
 
 Jëmm yi dañuy wuute ci source bu nekk. Digitalfire dafay teg emay yi sòob ci 1,40–1,50 ak emay yi jaay yu pënsoo ci 1,25–1,55, waaye Potclays dafay joxe 1,71–1,81 ngir pënsoo ak 1,71 ngir weññe ci pistole. Sunu digle: sòob ci lu tollook 1,45 ak emay bi gél tuuti, topp etiket bi ngir emay bu pënsoo, te bind li liggéey.
 
@@ -299,13 +299,13 @@ Setal pënd ak diw ci biskwi bi njëkk ak epoñ bu tooy tuuti ci bérébu raxas 
 > [!WARNING]
 > Weññe ci pistole rekk ci biir ab béréb bu am génnekaayu ngelaw (spray booth), te sol mas bi mëna aar bu baax. Xoolal [Jaxase bu wóor ak génnekaayu ngelaw](/guides/safe-mixing).
 
-Taq bu rëy lool mëna dajale, bule walla daw. Àtte yi jaaykat yi dañuy daw dale rëyaayu kart bu kredi ba ci benn pièce US bu dime, ci sunu natt tollook 1 mm bu emay bu wow; tuwóoy nattu ci ay rëyaay yu wuute ñoo di xooltu bu wóor bi. **Siir bu aar emay**{{en: wax resist}} ci tànk bi dafay dàq emay bi, ngir ndaa li bañ a taq ci etaseer bi, te **kiln wash**{{en: kiln wash}}, taq bu mëna dékku tàngoor bu ñu defaree kew ak silis ci lu bari, dafay aar etaseer yi ci tuuru yi.
+Taq bu rëy lool mëna dajale, bule walla daw. Àtte yi jaaykat yi dañuy daw dale rëyaayu kart bu kredi ba ci benn pièce US bu dime, ci sunu natt tollook 1 mm bu emay bu wow; kaaroy nattu ci ay rëyaay yu wuute ñoo di xooltu bu wóor bi. **Siir bu aar emay**{{en: wax resist}} ci tànk bi dafay dàq emay bi, ngir ndaa li bañ a taq ci etaseer bi, te **kiln wash**{{en: kiln wash}}, taq bu mëna dékku tàngoor bu ñu defaree kew ak silis ci lu bari, dafay aar etaseer yi ci tuuru yi.
 
 ## Oksidasiyoŋ ak reduksiyoŋ {#atmosphere}
 
 Gaas yi nekk ci fuur bi, **ngelawam (atmosphere)**, dañuy soppi ni emay yi di génnee. **Oksidasiyoŋ**{{en: oxidation}} dafay tekki oksijen bu bari. "Fuur yi kuraŋ dañuy ànd ak lakk bu oksidasiyoŋ," la Digitalfire wax, te emay yi oksidasiyoŋ dañuy gëna leer ci lu bari yi reduksiyoŋ, rawatina ci tàngoor yu suufe yi. Ci oksidasiyoŋ, xànjar dafay joxe wert ak turkwaas, te weñ mboq, beej ak xonq. Fuur bu kuraŋ bu amul génnekaayu ngelaw bu baax bu fees ak këf yuy génne gaas mëna daw ci anam bu netar bu ñu bëggul; génnekaayu ngelaw bu taq ci fuur bi ci boppam dafay dimbali.
 
-**Reduksiyoŋ**{{en: reduction}} dafay wàññi oksijen bi ci sañ-sañ, ci lu bari ci fuuru gaas, matt walla fuur bu jëmm. Xànjar dafay soppiku xonq, te weñ dafay nekk flux bu gëna am doole te joxe **seladoŋ** (bëlo-wert ba gëri-wert, ci lu tollook ½–2% weñ) ak **tenmoku** (temmoku: mboq-ñuul, tollook 5–10% weñ). Glazy dafay wax ne seladoŋ ak xonq yu xànjar "dañuy aju ci reduksiyoŋ". Ban bi dafay soppiku tamit: ci benn mengale bu Digitalfire, yaramu grè lakk na gëri ci reduksiyoŋ te mboq-mboq ci oksidasiyoŋ. Silisiyòm karbir ci biir ab emay mëna def ay béréb yu tuuti yu reduksiyoŋ sax ci fuuru kuraŋ. Ngir reduksiyoŋ dale cone 010 ba cone 3, Orton dafay digal ay cone am yu ñàkk weñ.
+**Reduksiyoŋ**{{en: reduction}} dafay wàññi oksijen bi ci sañ-sañ, ci lu bari ci fuuru gaas, matt walla fuur bu jëmm. Xànjar dafay soppiku xonq, te weñ dafay nekk flux bu gëna am doole te joxe **seladoŋ** (bëlo-wert ba gëri-wert, ci lu tollook ½–2% weñ) ak **tenmoku** (temmoku: mboq-ñuul, tollook 5–10% weñ). Glazy dafay wax ne seladoŋ ak xonq yu xànjar "dañuy aju ci reduksiyoŋ". Ban bi dafay soppiku tamit: ci benn mengale bu Digitalfire, pàttu grè lakk na gëri ci reduksiyoŋ te mboq-mboq ci oksidasiyoŋ. Silisiyòm karbir ci biir ab emay mëna def ay béréb yu tuuti yu reduksiyoŋ sax ci fuuru kuraŋ. Ngir reduksiyoŋ dale cone 010 ba cone 3, Orton dafay digal ay cone am yu ñàkk weñ.
 
 > [!NOTE]
 > Xaaral ne resett bu ñu bind ngir fuuru reduksiyoŋ bu gaas dina génne ci anam bu wuute ci fuuru kuraŋ: seladoŋ walla xonq bu xànjar buy aju ci reduksiyoŋ du mel benn ci oksidasiyoŋ. Xoolal ban ngelaw la ñu defaree resett bi, te bind sa bos, ak cone bi, ci xibaari resett bi ci Glazecalc.
@@ -320,8 +320,8 @@ Yokk (Additive)
 Alimin (Al₂O₃)
 : Dëgërlukatu seey bu mag bi: dafay taxawal daw gi te yokk dëgëraay. Joge ci ban yi ak feldspar yi.
 
-Ban bu mëna dëpp (Ball clay)
-: Ban bu mëna dëpp bu am weñ bu gëna bari ak matéryel bu dund kew.
+Ban bu mëna jël melokaan (Ball clay)
+: Ban bu mëna jël melokaan bu am weñ bu gëna bari ak matéryel bu dund kew.
 
 Resett bu pës (Batch recipe)
 : Matéryel yu ñu xamewul yu ab emay ci diisaay, ci lu bari di mat 100.
@@ -348,7 +348,7 @@ Dajale (Crawling)
 : Emay buy xëccu boppam di ay per ci lakk gi, di bàyyi ban bu feeñ.
 
 Xar yu sew (Crazing)
-: Ay xar yu sew ci emay buy wàññiku bu gëna bari yaramam; crackle bu ñu ko bëggee.
+: Ay xar yu sew ci emay buy wàññiku bu gëna bari pàttu ban bi; crackle bu ñu ko bëggee.
 
 Devitrifikasiyoŋ (Devitrification)
 : Ay kristal yuy màgg ci biir weer bi ci njàlbéenu sedd gi, fu ñu leen bëggul.
@@ -357,7 +357,7 @@ Xar ci sedd ak tàngoor (Dunting)
 : Ay xar ci ndaa li ci pàsse sedd walla tàng, ci lu bari ci soppiku kwarts, {{1063 °F; 573 °C}}.
 
 Ban bu tàngoor bu suufe (Earthenware)
-: Yaramu ban bu tàngoor bu suufe (ci lu tollook cone 06–02), buy am ay bënn yu sew ci cone yu suufe te gëna fatt bu ñu ko lakkee bu gëna tàng.
+: Pàttu ban bu tàngoor bu suufe (ci lu tollook cone 06–02), buy am ay bënn yu sew ci cone yu suufe te gëna fatt bu ñu ko lakkee bu gëna tàng.
 
 Feldspar
 : Mineroo buy joxe alkali flux ak alimin ak silis: potas, soda walla nefelin siyenit.
@@ -384,7 +384,7 @@ Lakk emay (Glaze firing, UK: glost firing)
 : Lakk giy seeyal emay bi.
 
 Méngoo emay ak ban (Glaze fit)
-: Ni yaatuwaay emay ak yaramu ban di méngoo; méngoo bu baax dafay bàyyi emay bi dëgëral tuuti.
+: Ni yaatuwaay emay ak pàttu ban di méngoo; méngoo bu baax dafay bàyyi emay bi dëgëral tuuti.
 
 Melax, satin ak mat (Gloss, satin and matte)
 : Joxe xoolu te liss; leer bu wàññiku; ñàkk leer.
@@ -432,13 +432,13 @@ Bënn yu sew ak bule (Pinholing and blistering)
 : Ay bënn yu tuuti, walla ay kàmbu yu am cat yu ñaw, fu gaas génnee ci seey bi.
 
 Porselen (Porcelain)
-: Yaramu ban bu weex, bu bare kew, bu tàngoor bu kawe, buy jaaru leer ci lu bari.
+: Pàttu ban bu weex, bu bare kew, bu tàngoor bu kawe, buy jaaru leer ci lu bari.
 
 R₂O ak RO
 : Flux yu alkali yi (Na₂O, K₂O, Li₂O) ak flux yu alkalin-suuf yi (CaO, MgO, BaO, SrO, ak ZnO).
 
-Tàkkali ci wet yi (Shivering)
-: Emay buy tàkkali ci cat yi ndax ëpp na dëgëral; xatar ci këf yi ñuy jëfandikoo.
+Tàqali ci wet yi (Shivering)
+: Emay buy tàqali ci cat yi ndax ëpp na dëgëral; xatar ci këf yi ñuy jëfandikoo.
 
 Silis (SiO₂)
 : Soskatu weer bi; dañu koy woowee flint walla kwarts tamit.
@@ -449,14 +449,14 @@ Dayoob silis ci alimin (Silica to alumina ratio)
 Slip ak aŋgob (Slip and engobe)
 : Ban ci ndox; aŋgob dafay doon taq bu mel ni slip bu am matéryel yu dul ban yu gëna bari.
 
-Diisaay bu xam (Specific gravity, SG)
+Dànsite (Specific gravity, SG)
 : Diisaayu njaxase mengalee ak benn dayoo ndox.
 
 Dëgërlukatu seey (Stabilizer)
 : Oksid, ci lu bari alimin, buy dëgëral seey bi te yokk yàggaay.
 
 Grè (Stoneware)
-: Yaramu ban bu tàngoor bu digg-doole ba bu kawe (ci lu tollook cone 5–10) buy soppiku weer walla mu jege ko.
+: Pàttu ban bu tàngoor bu digg-doole ba bu kawe (ci lu tollook cone 5–10) buy soppiku weer walla mu jege ko.
 
 Tiksotropi (Thixotropy)
 : Daw bu ñu ko yëngalee, taxaw ni gél bu nooy bu noppee.
@@ -468,7 +468,7 @@ Formil molekiléer bu benn (UMF, formil Seger)
 : Oksid yu ab emay ni limi molekul, xajale ngir flux yi mat 1.
 
 Soppiku weer (Vitrification)
-: Yaramu ban buy soppiku mel ni weer te du jaar ndox ci lakk gi.
+: Pàttu ban buy soppiku mel ni weer te du jaar ndox ci lakk gi.
 
 Siir bu aar emay (Wax resist)
 : Siir bu ñu pënsoo fa emay bi warul dem, tànk bi ci lu bari.

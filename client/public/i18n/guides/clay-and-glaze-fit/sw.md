@@ -23,7 +23,7 @@ Kwa **mitungi yenye mifuniko na birika za chai**, pima kipenyo cha ndani cha uki
 
 ### Kupima pau yako mwenyewe ya kusinyaa (SHAB)
 
-Namba ya jumla ya kusinyaa ya mtengenezaji inadhania kiwango maalum cha maji, mbinu ya uundaji na koni. Kufinyanga kwenye gurudumu hunyoosha chembechembe za udongo kufuata mwelekeo wa gurudumu; vyombo vilivyokamuliwa au kumiminwa vinaweza kusinyaa tofauti kwa urefu dhidi ya upana. Ili kupima kusinyaa halisi kwa udongo wako wa karakana:
+Namba ya jumla ya kusinyaa ya mtengenezaji inadhania kiwango maalum cha maji, mbinu ya uundaji na koni. Kufinyanga kwenye gurudumu hunyoosha chembechembe za udongo kufuata mwelekeo wa gurudumu; vyombo vilivyosukumwa kupitia kizio (extruded) au kumiminwa vinaweza kusinyaa tofauti kwa urefu dhidi ya upana. Ili kupima kusinyaa halisi kwa udongo wako wa karakana:
 
 1. Suka pau iliyo sawa na uchapie alama mbili zilizo wazi kwa umbali kamili wa **100 mm** udongo ukiwa na ugumu wa ngozi au mbichi.
 2. Pima kati ya alama hizo ukishakauka kabisa (`drying shrinkage = (wet - dry) / wet * 100`).

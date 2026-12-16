@@ -1,6 +1,18 @@
 {
   "language": "km",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-03",
-  "findings": []
+  "auditedAt": "2026-12-16",
+  "findings": [
+    {
+      "id": "i18n-json:records:dry-milled-very-plastic-secondary-clay-7kfsau#409",
+      "surface": "i18n-json",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "Dry-milled, very plastic secondary clay from Claypro''s own pit at Axedale, Victoria; the Australian ball clay sold to potters as CA1 (Northcote) and CA2 (Walker, Blackwattle). Used for plasticity in bodies and for suspension, silica and alumina in glazes.",
+      "backTranslation": "Dry-milled, highly plastic secondary (lit. second) clay from Claypro's own pit in Axedale, State of Victoria; an Australian ball clay sold to potters as CA1 (Northcote) and CA2 (Walker, Blackwattle). Used for plasticity in clay bodies and for suspension, silica, and alumina in glazes.",
+      "translated": "ដីឥដ្ឋទីពីរកិនស្ងួត ទន់ស្មូនខ្លាំង ពីរណ្តៅផ្ទាល់ខ្លួនរបស់ Claypro នៅ Axedale រដ្ឋ Victoria; ដីឥដ្ឋបាល់ក្លេអូស្ត្រាលីដែលលក់ដល់ជាងស្មូនជា CA1 (Northcote) និង CA2 (Walker, Blackwattle)។ ប្រើសម្រាប់ភាពទន់ស្មូនក្នុងសាច់ដី និងសម្រាប់ការអណ្តែតសព្វ ស៊ីលីកា និងអាលុយមីណាក្នុងស្រទាប់រលោង។",
+      "proposedFix": "ដីឥដ្ឋបន្ទាប់បន្សំកិនស្ងួត ទន់ស្មូនខ្លាំង ពីរណ្តៅផ្ទាល់ខ្លួនរបស់ Claypro នៅ Axedale រដ្ឋ Victoria; ដីឥដ្ឋបាល់ក្លេអូស្ត្រាលីដែលលក់ដល់ជាងស្មូនជា CA1 (Northcote) និង CA2 (Walker, Blackwattle)។ ប្រើសម្រាប់ភាពទន់ស្មូនក្នុងសាច់ដី និងសម្រាប់ការអណ្តែតសព្វ ស៊ីលីកា និងអាលុយមីណាក្នុងស្រទាប់រលោង។",
+      "rationale": "'ដីឥដ្ឋទីពីរ' literally means ordinal 'second clay' (#2) rather than geological 'secondary clay' ('ដីឥដ្ឋបន្ទាប់បន្សំ')."
+    }
+  ]
 }

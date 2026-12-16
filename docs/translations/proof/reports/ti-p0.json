@@ -1,7 +1,7 @@
 {
   "language": "ti",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-03",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:guides:poison.caption#17",
@@ -200,6 +200,17 @@
       "translated": "ኣብቲ ናይ Glazecalc ሕሳብ {account} ዘሎ «{name}» ዝተባህለ ናይ መእተዊ ቶከን ብ{date} ምስራሕ ደው የብል።\n\nገና ትጥቀምሉ እንተኾይንኩም፣ ቅድሚ ሽዑ ኣብ {page} ሓድሽ ቶከን ስርሑ እሞ ኣብ ክንዲ እቲ ናይ ቀደም ንሓጋዚኹም ወይ ስክሪፕትኩም ሃብዎ። ደጊም ዘይትጥቀምሉ እንተኾይንኩም፣ ዝግበር ዋላ ሓንቲ የለን።\n\n-- \nGlazecalc, {app}\n",
       "proposedFix": "ኣብቲ ናይ Glazecalc ሕሳብ {account} ዘሎ «{name}» ዝተባህለ ናይ መእተዊ ቶከን ብ {date} ምስራሕ ደው የብል።\n\nገና ትጥቀሙሉ እንተኾይንኩም፣ ቅድሚ ሽዑ ኣብ {page} ሓድሽ ቶከን ስርሑ እሞ ኣብ ክንዲ እቲ ናይ ቀደም ንሓጋዚኹም ወይ ስክሪፕትኩም ሃብዎ። ደጊም ዘይትጥቀሙሉ እንተኾይንኩም፣ ዝግበር ዋላ ሓንቲ የለን።\n\n-- \nGlazecalc, {app}\n",
       "rationale": "2pl imperfective before object suffix '-ሉ' normally retains '-ኡ-' ('ትጥቀሙሉ' / 'ዘይትጥቀሙሉ'); accompanying 'እንተኾይንኩም' keeps 2pl register clear."
+    },
+    {
+      "id": "guide:home-safety:most-dangerous#830",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "## What is most dangerous to swallow {#most-dangerous}\n\nGlaze materials can harm a family in two different ways:\n\n- The **acute** danger (harm from one dose, within hours) is swallowing a **soluble** material, one that dissolves in water or stomach acid. Locked storage and the numbers above deal with it.\n- The **chronic** danger (harm from many small doses) is dust, mainly silica and lead, which causes no symptoms at first and travels home on clothes. Clean habits deal with it.\n\nMost of a glaze is silica, kaolin and feldspar, which barely dissolve. We treat them as a long-term breathing hazard rather than a swallowing emergency. The soluble materials below are the ones to lock away first.\n\nTable: Soluble glaze materials: what they do if swallowed\nLabel: Soluble materials\n\n| Material       …",
+      "backTranslation": "## What is most dangerous to swallow {#most-dangerous}\n\nGlaze raw materials can harm a family in two different ways:\n\n- The **severe/intense** {{en: acute}} danger (harm that comes within hours from a single dose) is swallowing something that **dissolves / is soluble** {{en: soluble}} in water or stomach acid. Locked/closed storage and the numbers above control this.\n- The **long-lasting** {{en: chronic}} danger (harm that comes from many small doses) is dust that does not show symptoms at first and travels home on clothes, mostly silica and lead (lead [in English], Pb). Clean habits/practices control this.\n\nMost of a glaze is nearly insoluble silica, kaolin, and feldspar. We count them as a long-term breathing/inhalation hazard more than an urgent swallowing hazard. The soluble raw materi…",
+      "translated": "## ንምውሓጥ ብዝያዳ ሓደገኛ ዝኾነ {#most-dangerous}\n\nጥረ ነገራት ግለይዝ ንስድራቤት ብኽልተ ዝተፈላለዩ መንገድታት ክጎድኡ ይኽእሉ እዮም፥\n\n- እቲ **ብርቱዕ** {{en: acute}} ሓደጋ (ካብ ሓደ መጠን ኣብ ውሽጢ ሰዓታት ዝመጽእ ጉድኣት) ኣብ ማይ ወይ ኣሲድ ከብዲ **ዝሓቅቕ** {{en: soluble}} ነገር ምውሓጥ እዩ። ዝተዓጽወ መኽዘንን ኣብ ላዕሊ ዘለዉ ቁጽርታትን ነዚ ይቆጻጸርዎ።\n- እቲ **ነዊሕ ዝጸንሕ** {{en: chronic}} ሓደጋ (ካብ ብዙሓት ንኣሽቱ መጠናት ዝመጽእ ጉድኣት) ኣብ መጀመርታ ምልክት ዘየርእን ብኽዳውንቲ ናብ ገዛ ዝጓዓዝን ዶሮና እዩ፣ ብዝበዝሕ ሲሊካን ዓረርን (lead, Pb)። ጽሩያት ልምድታት ነዚ ይቆጻጸርዎ።\n\nመብዛሕትኡ ክፋል ግለይዝ ዳርጋ ዘይሓቅቕ ሲሊካ፣ ካኦሊንን ፌልድስፓርን እዩ። ካብ ህጹጽ ሓደጋ ምውሓጥ ንላዕሊ ከም ነዊሕ እዋን ዝጸንሕ ሓደጋ ምስትንፋስ ንቆጽሮም። ኣብ ታሕቲ ዘለዉ ዝሓቕቑ ጥረ ነገራት መጀመርታ ክዕጸዉ ዘለዎም እዮም።\n\nTable: ዝሓቕቑ ጥረ ነገራት ግለይዝ፥ እንተ ተዋሒጦም እንታይ ይገብሩ\nLabel: ዝሓቕቑ ጥረ ነገራት\n\n| ጥረ ነገር             | እንታይ ይገብር                                                                                                                              …",
+      "proposedFix": "ባልዲ ዝተሓወሰ ግለይዝ ነቶም ዝመጸሎም ከረጺታት ተመሳሳሊ ነገራት እዩ ዝሕዝ፣ ብጥሉሉ ጥራይ። -> ባልዲ ዝተሓወሰ ግለይዝ ከምቶም ካብኦም ዝመጸ ከረጺታት ተመሳሳሊ ጥረ ነገራት እዩ ዝሕዝ፣ ብጥሉሉ ጥራይ።",
+      "rationale": "In the sentence for 'A bucket of mixed glaze holds the same materials as the bags it came from, only wet', 'ነቶም ዝመጸሎም ከረጺታት' uses the dative/benefactive prefix 'ን-' and applicative suffix '-ሎም' ('for the bags it came to/for') instead of comparative 'ከም' + ablative 'ካብኦም' ('as the bags from which it came'). Meaning remains clear in context, so severity is minor."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "language": "hy",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-03",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:recipe:limits.bands.top#243",
@@ -68,6 +68,17 @@
       "translated": "Ինչ-որ մեկը մուտքագրել է Glazecalc հաշվի ({account}) ճիշտ գաղտնաբառը, բայց չի ավարտել մուտքի երկրորդ փուլը։ Ձեր երկրորդ փուլը թույլ չի տվել նրան մուտք գործել։\n\nԵթե դա դուք էիք, այլևս ոչինչ անել պետք չէ։ Եթե ոչ, ինչ-որ մեկը գիտի ձեր գաղտնաբառը․ անմիջապես փոխեք այն։ Կարող եք վերականգնել այն այստեղ՝ {forgot}\n\nՆույնականացման հավելվածից 10 սխալ կոդ մուտքագրելուց հետո կոդերը մերժվում են մեկ ժամով․ ևս 10 սխալից հետո՝ մեկ օրով․ իսկ հետո՝ ամեն անգամ մեկ շաբաթով։ Մուտքի բանալին (passkey) կամ վերականգնման կոդը շարունակում են գործել, մինչ կոդերը մերժվում են։ Էլփոստով գաղտնաբառը վերականգնելը փակում է այդ անձի մուտքը․ նրա սկսած ցանկացած մուտք ավարտվում է, նրա իմացած գաղտնաբառը դադարում է գործել, և կոդերը կրկին գործում են։\n\n-- \nGlazecalc, {app}\n",
       "proposedFix": "Ինչ-որ մեկը մուտքագրել է Glazecalc հաշվի ({account}) ճիշտ գաղտնաբառը, բայց չի ավարտել մուտքի երկրորդ փուլը։ Ձեր երկրորդ փուլը թույլ չի տվել նրան մուտք գործել։\n\nԵթե դա դուք էիք, այլևս ոչինչ անել պետք չէ։ Եթե ոչ, ինչ-որ մեկը գիտի ձեր գաղտնաբառը․ անմիջապես փոխեք այն։ Կարող եք վերականգնել այն այստեղ՝ {forgot}\n\nՆույնականացման հավելվածից 10 սխալ կոդ մուտքագրելուց հետո կոդերը մերժվում են մեկ ժամով․ ևս 10 սխալից հետո՝ մեկ օրով․ իսկ հետո՝ ամեն անգամ մեկ շաբաթով։ Մուտքի բանալին (passkey) կամ վերականգնման կոդը շարունակում են գործել, մինչ կոդերը մերժվում են։ Էլփոստով գաղտնաբառը վերականգնելը փակում է այդ անձի մուտքը․ նրա սկսած ցանկացած մուտք դադարեցվում է, նրա իմացած գաղտնաբառը դադարում է գործել, և կոդերը կրկին գործում են։\n\n-- \nGlazecalc, {app}\n",
       "rationale": "'նրա սկսած ցանկացած մուտք ավարտվում է' reuses 'ավարտել' ('finish/complete', used earlier in the same email for 'finish the second step of signing in'); 'դադարեցվում է' ('is terminated') removes any ambiguity."
+    },
+    {
+      "id": "guide:safe-mixing:kiln#844",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "## Venting the kiln {#kiln}\n\n### What a firing gives off\n\nEvery firing releases fumes, even with plain clay. Water and carbon dioxide come off, with \"a little carbon monoxide\" from burning organic matter, and Dave Finkelnburg, writing in Ceramics Monthly, calls the potential for carbon monoxide \"the most immediate hazard\". **Carbon monoxide** (CO) is a gas that starves the body of oxygen, causing fatigue, headache and dizziness. Sulfur in ball and stoneware clays gives bisque firings their rotten-egg smell, and sulfur fumes burn the eyes, nose and lungs.\n\nGlaze materials add more. Some metal oxides form fumes, \"notably copper, zinc, manganese\", which can cause **metal fume fever**, an illness with chills and fever. Lead is \"especially hazardous\", the University of Utah says, because it \"va…",
+      "backTranslation": "## Kiln ventilation {#kiln}\n\n### What firing emits\n\nEvery firing emits fumes/vapors and gases, even with plain/ordinary clay. Water and carbon dioxide come out together with \"a small amount of carbon monoxide\" resulting from the burning of organic materials, and Dave Finkelnburg, writing in Ceramics Monthly [in English], calls the likelihood/possibility of carbon monoxide forming \"the most immediate danger.\" **Carbon monoxide** (CO) is a gas that deprives the body of oxygen, causing fatigue, headache, and dizziness. Sulfur present in plastic{{en: ball clay}} and stoneware{{en: stoneware}} clays gives bisque firings{{en: bisque}} a rotten egg smell, and sulfurous gases burn the eyes, nose, and lungs.\n\nGlaze{{en: glaze}} materials add even more. Some metal oxides produce fumes/vapors, \"espec…",
+      "translated": "## Վառարանի օդափոխությունը {#kiln}\n\n### Ինչ է արտազատում թրծումը\n\nՅուրաքանչյուր թրծում արտազատում է գոլորշիներ և գազեր, նույնիսկ սովորական կավի դեպքում։ Դուրս են գալիս ջուր և ածխաթթու գազ՝ օրգանական նյութերի այրումից առաջացող «փոքր քանակությամբ շմոլ գազի» հետ միասին, և Դեյվ Ֆինկելնբուրգը՝ գրելով Ceramics Monthly-ում, շմոլ գազի առաջացման հավանականությունը անվանում է «ամենաանմիջական վտանգը»։ **Շմոլ գազը** (CO) գազ է, որը մարմնին զրկում է թթվածնից՝ առաջացնելով հոգնածություն, գլխացավ և գլխապտույտ։ Պլաստիկ{{en: ball clay}} և քարախեցի{{en: stoneware}} կավերում առկա ծծումբը բիսկվիթային թրծումներին{{en: bisque}} տալիս է նեխած ձվի հոտ, իսկ ծծմբային գազերը այրում են աչքերը, քիթն ու թոքերը։\n\nՋնարակի{{en: glaze}} նյութերն ավելացնում են էլ ավելին։ Որոշ մետաղական օքսիդներ գոլորշիներ են առաջացնում, «հատկ…",
+      "proposedFix": "որը մարմնին զրկում է թթվածնից -> որը մարմինը զրկում է թթվածնից",
+      "rationale": "In Eastern Armenian, the inanimate direct object of զրկել ('deprive') takes the accusative մարմինը, not the dative մարմնին."
     }
   ]
 }

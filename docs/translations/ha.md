@@ -107,19 +107,19 @@ The home-safety title keeps the owner's blunt form (here the singular _ka_ is th
 
 ### 2.1 Glaze and its chemistry
 
-| English                       | ha                                                                    | Notes                                                                        |
-| ----------------------------- | --------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| glaze **show English**        | glaze; shafa glaze (verb)                                             | Loan. **Native check**                                                       |
-| unity molecular formula (UMF) | UMF                                                                   | Loan.                                                                        |
-| loss on ignition (LOI)        | LOI (raguwar nauyi a wuta)                                            | **Native check**                                                             |
-| oxide                         | oxide (ogsaid)                                                        | Loan. **Native check**                                                       |
-| mole                          | mole                                                                  | Loan.                                                                        |
-| thermal expansion             | faɗaɗawa saboda zafi                                                  | **Native check**                                                             |
-| gloss, satin, matte           | mai sheƙi, satin, marar sheƙi                                         | **Native check**                                                             |
-| flux                          | flux (mai narkarwa)                                                   | **Native check**                                                             |
-| opaque, opacifier             | mai hana haske ratsawa (opaque); masu hana haske ratsawa (opacifiers) | Stops light passing; never "dark" (_duhu_). **Native check**                 |
-| soluble, dissolve             | mai narkewa a ruwa; narke a ruwa                                      | Always "a ruwa" (in water) or "a acid": bare _narke_ is melting in the kiln. |
-| clear glaze                   | glaze mai haske (clear)                                               | Transparent (light passes), never white (_fari_). **Native check**           |
+| English                       | ha                                                                    | Notes                                                                                                                    |
+| ----------------------------- | --------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| glaze **show English**        | glaze; shafa glaze (verb)                                             | Loan. **Native check**                                                                                                   |
+| unity molecular formula (UMF) | UMF                                                                   | Loan.                                                                                                                    |
+| loss on ignition (LOI)        | LOI (raguwar nauyi a wuta)                                            | **Native check**                                                                                                         |
+| oxide                         | oxide (ogsaid)                                                        | Loan. **Native check**                                                                                                   |
+| mole                          | mole                                                                  | Loan.                                                                                                                    |
+| thermal expansion             | faɗaɗawa saboda zafi                                                  | **Native check**                                                                                                         |
+| gloss, satin, matte           | mai sheƙi, satin, marar sheƙi                                         | **Native check**                                                                                                         |
+| flux                          | flux (mai narkarwa)                                                   | **Native check**                                                                                                         |
+| opaque, opacifier             | mai hana haske ratsawa (opaque); masu hana haske ratsawa (opacifiers) | Stops light passing; never "dark" (_duhu_). **Native check**                                                             |
+| soluble, dissolve             | mai narkewa a ruwa; narke a ruwa                                      | Always "a ruwa" (in water) or "a acid": bare _narke_ is melting in the kiln.                                             |
+| clear glaze                   | glaze marar launi mai nuna ciki (clear)                               | Transparent/colorless (shows clay or underglaze beneath); never bright (_mai haske_) or white (_fari_). **Native check** |
 
 ### 2.2 Materials and oxides
 
@@ -256,7 +256,7 @@ Orton, Seger, HEPA, FFP2/FFP3, N95, GHS codes (H350)**; Glazecalc.
 | particle size                         | girman ƙwaya                                 | As the root `meta.materialsCompare`. **Native check**                                                                                                                              |
 | finer than 1 µm                       | ƙwayoyi ƙasa da 1 µm                         | Particles below. **Native check**                                                                                                                                                  |
 | dry strength                          | ƙarfi idan ya bushe                          | **Native check**                                                                                                                                                                   |
-| density of the solids                 | yawan daskararru                             | _yawa_ as the root; _daskararru_ as the records' "solids". **Native check**                                                                                                        |
+| density of the solids                 | density na daskararru                        | Loan _density_ (never bare _yawa_, which reads as amount/content); _daskararru_ as the records' "solids". **Native check**                                                         |
 | fired at cone                         | cone da aka gasa                             | Data-sheet heading. **Native check**                                                                                                                                               |
 | standard (clay)                       | na yau da kullum                             | As _Yumɓu na yau da kullum_.                                                                                                                                                       |
 | clay body                             | nauʼin yumɓu                                 | As the clay file (`newClayHeading`, `import.saveAsClay`).                                                                                                                          |

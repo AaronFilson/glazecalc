@@ -204,7 +204,7 @@
     "description": "Glaze kɛcogo sɛbɛn ani k’a unity fɔrimili (UMF), silica/alumina suma ani flux bɛnkan ye. Fu ani bolokɛnɛma, kɛcogow, minɛnw ani jɛnili ye.",
     "guides": "Ɲɛminɛsɛbɛn gansanw dagadila kuraw ye: glaze ye mun ye, a bɛ dilan ka ɲagami cogo di lafiya la, i ka denbaya lakana, ani kiln fɔlɔ jɛni.",
     "glazingBasics": "Glaze dilannen bɛ fɛn min na, kiln b’a kɛ verre ye cogo di, ani conew, fritiw, unity fɔrimiliw ani filiw kɔrɔ. Ɲɛminɛsɛbɛn dagadila kuraw ye.",
-    "makingAGlaze": "Glaze sanni, a marali, a pɛsɛli, a ɲagamili, a tɛliya sɛgɛsɛgɛli, a kɔrɔbɔli i yɛrɛ bɔgɔ kan ani sɛbɛn mara walasa i ka se k’a dilan kokura.",
+    "makingAGlaze": "Glaze sanni, a marali, a pɛsɛli, a ɲagamili, a specific gravity sɛgɛsɛgɛli, a kɔrɔbɔli i yɛrɛ bɔgɔ kan ani sɛbɛn mara walasa i ka se k’a dilan kokura.",
     "safeMixing": "Glaze buguri bali i fɔgɔfɔgɔ la ani kiln sisa i ka so kɔnɔ: taabolo lafiyalenw, ninakilimasikiw, saniyali, fiɲɛdilali ani minɛn faratimanw.",
     "homeSafety": "Mun bɛ kɛ ni den walima bagan ye glaze baarakɛminɛn kunun, ani baarakɛminɛnw, buguri, kiln ani bolobaara minɛnw mara cogo di lafiya la i ka denbaya kɛrɛ fɛ.",
     "firing": "Kiln kuranma jɛni cogo di: conew sugandi, u sigi k’u kalan, ani jɛnili labɛn bɔlenw tugu bisque ni glaze jɛniliw ye, ni cone kariti ye.",
@@ -225,8 +225,8 @@
     "clays": "Jago bɔgɔ sɛbɛw ni slipw ka bɔ diɲɛ fan bɛɛ: dɔgɔyali, ji minni, jɛnili danw, funteni bonya-dɔgɔya ani TDS kunnafoniw.",
     "clayInfo": "{name}: TDS dɔgɔyali, ji minni, jɛnili dan ani bɔgɔ sɛbɛ kɔrɔsiliw Glazecalc ka bɔgɔ marayɔrɔ gansan kɔnɔ.",
     "shrinkage": "Bɔgɔ dɔgɔyali jatebɔlan fu dagadilaw ye: bɔgɔ-kɛnɛ suma yɛlɛma jɛnilen na, daga-dilan suma ani datugulan yɔrɔ jatebɔ.",
-    "vitrification": "Bɔgɔ vitrification ni minɛn ji-bɔlaw sɛgɛsɛgɛ: ji minni wuli la, SHAB dɔgɔyali, ASTM C373 wo-hakɛ, tɛliya ani casting slip SG.",
-    "materialsCompare": "Bɔgɔ ni baarakɛminɛn kɛnɛw suma ɲɔgɔn kɛrɛ fɛ: dɔgɔyali, ji minni, nɔgɔya, kisɛ bonya, tɛliya, oxidew ani LOI.",
+    "vitrification": "Bɔgɔ vitrification ni minɛn ji-bɔlaw sɛgɛsɛgɛ: ji minni wuli la, SHAB dɔgɔyali, ASTM C373 wo-hakɛ, densité bɛɛ lajɛlen ani casting slip SG.",
+    "materialsCompare": "Bɔgɔ ni baarakɛminɛn kɛnɛw suma ɲɔgɔn kɛrɛ fɛ: dɔgɔyali, ji minni, nɔgɔya, kisɛ bonya, densité, oxidew ani LOI.",
     "clayAndGlazeFit": "Ɲɛminɛsɛbɛn gansan bɔgɔ dɔgɔyali, vitrification, minɛn ji-bɔlaw, BWIW ni IWCT kɔrɔbɔliw ani bɔgɔ fin nɛgɛmaw jɛnili kan.",
     "imageAlt": "Glazecalc taamasiɲɛ n’a tɔgɔbolon, glaze simi fu dagadilaw ye, cone pack jɛnilenw foto kɛrɛ fɛ."
   },
@@ -394,7 +394,7 @@
   "chemistryForm": {
     "name": "{noun, select, additive {Tɔgɔ di fɛn faralen ma.} other {Tɔgɔ di baarakɛminɛn ma.}}",
     "loi": "LOI sɛbɛn i n’a fɔ kɛmɛsarada ka ta 0 fo ka dɔgɔya 100 ye, i n’a fɔ {example}.",
-    "molecularWeight": "Mole girinya sɛbɛn i n’a fɔ jate, i n’a fɔ {example}.",
+    "molecularWeight": "Molecular girinya sɛbɛn i n’a fɔ jate, i n’a fɔ {example}.",
     "addOxide": "Oxide kelen fara a kan a dɔgɔyalenba la: a sugandi, o kɔ Oxide fara lisiti kan.",
     "chooseOxide": "Oxide dɔ sugandi, o kɔ Oxide fara lisiti kan.",
     "amount": "Hakɛ dɔ sɛbɛn, i n’a fɔ {example}.",

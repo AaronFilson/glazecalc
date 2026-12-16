@@ -91,7 +91,7 @@ Na používanie nástrojov pre hliny v aplikácii Glazecalc nepotrebujete recept
 
 - Prezerajte zverejnené technické údaje v [Katalógu štandardných hlín](/clays) alebo porovnajte surové ílové minerály vedľa seba v časti [Porovnať suroviny](/materials/compare).
 - Začnite zo štandardnej komerčnej hmoty alebo pridajte vlastnú dielenskú/recyklovanú hlinu len podľa názvu, zapisujte skúšobné tyčinky SHAB a skúšky varom a priraďte testované glazúry priamo k hmote, na ktorej boli vypálené.
-- Ak si miešate vlastné keramické hmoty, liace hmoty alebo engoby zo surovín, rozbaľte voliteľné nastavenia receptu a vody šlikru na výpočet oxidovej chémie, pomeru plastických/neplastických zložiek a cieľovej relatívnej hustoty.
+- Ak si miešate vlastné keramické hmoty, liace hmoty alebo engoby zo surovín, rozbaľte voliteľné nastavenia receptu a vody šlikeru na výpočet oxidovej chémie, pomeru plastických/neplastických zložiek a cieľovej relatívnej hustoty.
 
 ## Zdroje {#sources}
 

@@ -51,11 +51,11 @@
     "withUnit": "{label} ({unit})"
   },
   "bodyClasses": {
-    "terraCotta": "Terre cuite walla faïence boɗeejo",
-    "whiteEarthenware": "Faïence daneejo",
+    "terraCotta": "Terre cuite walla faïence boɗeere",
+    "whiteEarthenware": "Faïence daneere",
     "stoneware": "Grès",
     "porcelain": "Porcelaine",
-    "flameware": "Kaɓirɗe yiite",
+    "flameware": "Pâte à feu (flameware)",
     "sculptureOrRaku": "Sculpture walla raku",
     "paperClay": "Loopal kaayit"
   },
@@ -95,14 +95,14 @@
     "refractory": "Kyanite, pyrophyllite walla réfractaire goɗɗo",
     "deflocculant": "Défloculant",
     "flocculant": "Floculant",
-    "other": "Goɗɗo"
+    "other": "Goɗɗum"
   },
   "fitTests": {
     "iwct": "Gila 300 °F haa ndiyam glaas (IWCT)",
     "bwiw": "Gila ndiyam wulɗam (eau bouillante) haa ndiyam glaas (BWIW)",
     "pressure": "Cocotte-minute walla autoclave",
     "gbbt": "Ƴeewndo flexion émail e pâte (GBBT)",
-    "other": "Ƴeewndo goɗɗo"
+    "other": "Ƴeewndo goɗngo"
   },
   "fitResults": {
     "passed": "Moƴƴii",
@@ -169,7 +169,7 @@
     "sheetHeading": "Dokke techniques bayyinaaɗe",
     "classAbsorptionWindow": "Absorption heewnde e ndee feccere",
     "classShrinkageWindow": "Retrait heewɗo e ndee feccere",
-    "missingCone6": "Ndee pâte ina limtaa ngam keeri jaajɗi hakkunde haa mawndi, kono fiche mum bayyinaani absorption ndiyam e cône 5/6. Waɗ ƴeewndo ɓuuɓol teddeendeeji 2 ko adii nde kuutortooɗaa nde ngam looɗe njaram e cône 6.",
+    "missingCone6": "Ndee pâte ina limtaa ngam keeri jaajɗi hakkunde haa mawndi, kono fiche mum bayyinaani absorption ndiyam e cône 5/6. Waɗ ƴeewndo ndiyam wulɗam teddeendeeji 2 ko adii nde kuutortooɗaa nde ngam looɗe njaram e cône 6.",
     "boilCheckLink": "Uddit kuutorɗo hiisa ƴeewndo ndiyam wulɗam",
     "highIronWarning": "Pâte ɓaleere jogiinde njandi walla manganèse: wul biscuit maa seeɗa seeɗa e henndu four moƴƴu ngam haɗde guli pamari walla ɓuuto, kadi ƴeewto émaux e ndee pâte e hoore mum.",
     "readFitGuide": "Janngu deftere loopal e fotondiral émail",
@@ -186,7 +186,7 @@
     "expectedFired": "Ɓetirde wulaande tijjaande: {value} cm.",
     "fullShrinkageCalc": "Uddit kuutorɗo hiisa retrait e kuben timmuɗo",
     "trackHeading": "Rew ngal loopal e kaye maa atelie",
-    "trackLead": "Ñemmbintin sifaaji bayyinaaɗi ngal loopal ngam winndude barres SHAB maa, ƴeewndorɗe ndiyam wulɗam e émaux ƴeewtaaɗi.",
+    "trackLead": "Ñemmbintin sifaaji bayyinaaɗi ngal loopal ngam winndude barres retrait SHAB maa, ƴeewndorɗe ndiyam wulɗam e émaux ƴeewtaaɗi.",
     "trackCta": "Rew ƴeewndorɗe am e émaux e ngal loopal",
     "allClaysLink": "Loope standard fof",
     "sourceHeading": "Iwdi e reentinaango",
@@ -247,7 +247,7 @@
     "title": "Kuutorɗo hiisa vitrification, absorption ndiyam e barre ƴeewndo SHAB",
     "lead": "Ƴeewto so pâte loopal wulaande ina vitrifié ngam looɗe njaram e ƴeewndo ndiyam wulɗam teddeendeeji 2, hiisa timmuɗo barre ASTM C373 e SG barbotine de coulage.",
     "boilHeading": "Ƴeewndo ndiyam wulɗam yaawngo teddeendeeji 2",
-    "boilHelp": "Pees huunde wulaande yoornde nde alaa émail, muttin nde e ndiyam wulɗam waktuuji 2 (walla waktu 1 ndeen feewnaa e ndiyam), momtu ndiyam dow e bagi ɓuuɓɗo, ndeen peesaa kadi.",
+    "boilHelp": "Pees huunde wulaande yoornde nde alaa émail, muttin nde e ndiyam wulɗam (eau bouillante) waktuuji 2 (walla waktu 1 ndeen woppaa nde feewa e ndiyam), momtu ndiyam dow e bagi leppuɗo, ndeen peesaa kadi.",
     "dryWeight": "Teddeendi yoorndi wulaandi (g)",
     "boiledWeight": "Teddeendi caggal ndiyam wulɗam / muttinol (g)",
     "soakedWeight": "Teddeendi muttinaandi (g)",
@@ -297,7 +297,7 @@
     "mixClayA": "Loopal A",
     "mixClayB": "Loopal B",
     "mixPercentA": "Feccere Loopal A: {pct}%",
-    "reclaimEstimateNote": "Hiisaaji ɗii ko fuɗɗorde tan — waɗ sahaa kala barre retrait e ƴeewndo ndiyam wulɗam e jille recyclé atelie.",
+    "reclaimEstimateNote": "Hiisaaji ɓadiiɗi ɗii ko fuɗɗorde tan — waɗ sahaa kala barre retrait e ƴeewndo ndiyam wulɗam e jille recyclé atelie.",
     "useReclaimMix": "Fuɗɗo loopal kesal gila e ndee jillugol",
     "openBlends": "Jille en ligne / triaxiales",
     "openImport": "Ñemmbintin resoo loopal / barbotine",
@@ -381,7 +381,7 @@
     "removeFit": "Ittu binndol fotondiral loopal",
     "emptyHint": "Jokkondir loopal yeeyeteengal walla atelie ngam winndude ƴeewndorɗe tressaillage/écaillage e yiyde reentinaaji looɗe ñaamdu.",
     "warnHighAbsorption": "Reentinaango nokku ñaamdu: absorption ngal loopal ({abs}%) ina ɓuri 3%, ko noon looɗe ñaamdu ina mbaawi ilde walla waɗde tressaillage.",
-    "warnMissingCone6": "Reentinaango nokku ñaamdu: ngal loopal keeri jaajɗi bayyinaani absorption e cône 5/6 — waɗ ƴeewndo ɓuuɓol ko adii huutoraade ɗum ngam looɗe ñaamdu.",
+    "warnMissingCone6": "Reentinaango nokku ñaamdu: ngal loopal keeri jaajɗi bayyinaani absorption e cône 5/6 — waɗ ƴeewndo ndiyam wulɗam ko adii huutoraade ɗum ngam looɗe ñaamdu.",
     "warnFoodCrazed": "Reentinaango nokku ñaamdu: oo émail waɗii tressaillage e ngal loopal. Looɗe ñaamdu jogiiɗe tressaillage ina mbaawi mooftude ɓuuɓol e leefde e waktu.",
     "warnHighIron": "Loopal ɓalewal njandi/manganèse: wul biscuit maa seeɗa seeɗa e henndu moƴƴu kadi ƴeewto guli pamari, ɓuuto walla waylo noone.",
     "benchmark": {

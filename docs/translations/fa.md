@@ -172,50 +172,50 @@ A kiln's or controller's own manual is **دفترچه راهنمای کوره** 
 
 ### 2.2 Materials and oxides
 
-| English                                           | Persian                                               | Notes                                     |
-| ------------------------------------------------- | ----------------------------------------------------- | ----------------------------------------- |
-| silica (SiO₂)                                     | سیلیس (SiO₂)                                          | **show English**. Standard Iranian usage. |
-| alumina (Al₂O₃)                                   | آلومینا (Al₂O₃)                                       | Standard Iranian usage.                   |
-| boron (B₂O₃)                                      | بور (اکسید بوریک، B₂O₃)                               |                                           |
-| potash (K₂O)                                      | پتاس (اکسید پتاسیم، K₂O)                              | **show English**.                         |
-| soda (Na₂O)                                       | سودا (اکسید سدیم، Na₂O)                               | **show English**.                         |
-| lithium (Li₂O)                                    | لیتیم (Li₂O)                                          |                                           |
-| calcium, lime (CaO)                               | کلسیم؛ اکسید کلسیم (CaO)                              | Avoid «آهک» alone for CaO.                |
-| magnesium, magnesia (MgO)                         | منیزیم؛ منیزیا (MgO)                                  |                                           |
-| barium (BaO), barium carbonate                    | باریم (BaO)؛ کربنات باریم                             |                                           |
-| strontium (SrO)                                   | استرانسیم (SrO)                                       |                                           |
-| zinc (ZnO), zinc oxide                            | روی (ZnO)؛ اکسید روی                                  |                                           |
-| lead (PbO)                                        | سرب (PbO)                                             | Keep PbO.                                 |
-| iron (red iron oxide, black iron oxide)           | آهن (اکسید آهن قرمز، اکسید آهن سیاه)                  |                                           |
-| titanium, titania (TiO₂)                          | تیتانیم؛ تیتانیا (TiO₂)                               |                                           |
-| raw materials (materials)                         | مواد اولیه (مواد)                                     |                                           |
-| feldspar (spar)                                   | فلدسپار                                               | **show English**. Standard Iranian usage. |
-| potash feldspar, soda feldspar                    | فلدسپار پتاسیک؛ فلدسپار سدیک                          |                                           |
-| nepheline syenite                                 | نفلین سینیت                                           | **show English**.                         |
-| Cornish stone (Cornwall stone, china stone)       | سنگ کورنیش (Cornish stone)                            |                                           |
-| kaolin (UK: china clay)                           | کائولن (خاک چینی)                                     | **show English**. Standard Iranian usage. |
-| calcined                                          | کلسینه‌شده                                            |                                           |
-| ball clay                                         | بال کلی (رس توپی)                                     | **show English**.                         |
-| bentonite                                         | بنتونیت                                               |                                           |
-| slip clay                                         | رس دوغابی گدازنده (slip clay)                         |                                           |
-| whiting                                           | کربنات کلسیم (وایتینگ)                                | **show English**. Not آهک.                |
-| dolomite, talc                                    | دولومیت؛ تالک                                         |                                           |
-| wollastonite                                      | ولاستونیت                                             |                                           |
-| flint                                             | سنگ چخماق (فلینت)                                     | **show English**.                         |
-| quartz (free quartz, free silica)                 | کوارتز (کوارتز آزاد، سیلیس آزاد)                      |                                           |
-| frit                                              | فریت                                                  | **show English**. Standard Iranian usage. |
-| raw borates (borax, colemanite, ulexite)          | بورات‌های خام (بوراکس، کلمنیت، اولکسیت)               |                                           |
-| soda ash, bone ash, wood ash                      | خاکستر سودا (کربنات سدیم)؛ خاکستر استخوان؛ خاکستر چوب |                                           |
-| colorant                                          | رنگ‌زا                                                | **show English**.                         |
-| stain                                             | پیگمنت لعاب (استین)                                   | **show English**.                         |
-| cobalt, copper, chrome, manganese, nickel         | کبالت؛ مس؛ کروم؛ منگنز؛ نیکل                          |                                           |
-| rutile                                            | روتیل                                                 |                                           |
-| opacifier                                         | کدرکننده                                              |                                           |
-| zircon                                            | زیرکن                                                 |                                           |
-| suspender                                         | معلق‌کننده                                            |                                           |
-| refractory                                        | نسوز                                                  |                                           |
-| softening point, half-sphere point (fusion, flow) | نقطه نرم‌شدگی؛ نقطه نیم‌کره (ذوب، جریان)              |                                           |
-| substitute (stand-in, replacement)                | جایگزین                                               |                                           |
+| English                                           | Persian                                               | Notes                                           |
+| ------------------------------------------------- | ----------------------------------------------------- | ----------------------------------------------- |
+| silica (SiO₂)                                     | سیلیس (SiO₂)                                          | **show English**. Standard Iranian usage.       |
+| alumina (Al₂O₃)                                   | آلومینا (Al₂O₃)                                       | Standard Iranian usage.                         |
+| boron (B₂O₃)                                      | بور (اکسید بوریک، B₂O₃)                               |                                                 |
+| potash (K₂O)                                      | پتاس (اکسید پتاسیم، K₂O)                              | **show English**.                               |
+| soda (Na₂O)                                       | سودا (اکسید سدیم، Na₂O)                               | **show English**.                               |
+| lithium (Li₂O)                                    | لیتیم (Li₂O)                                          |                                                 |
+| calcium, lime (CaO)                               | کلسیم؛ اکسید کلسیم (CaO)                              | Avoid «آهک» alone for CaO.                      |
+| magnesium, magnesia (MgO)                         | منیزیم؛ منیزیا (MgO)                                  |                                                 |
+| barium (BaO), barium carbonate                    | باریم (BaO)؛ کربنات باریم                             |                                                 |
+| strontium (SrO)                                   | استرانسیم (SrO)                                       |                                                 |
+| zinc (ZnO), zinc oxide                            | روی (ZnO)؛ اکسید روی                                  |                                                 |
+| lead (PbO)                                        | سرب (PbO)                                             | Keep PbO.                                       |
+| iron (red iron oxide, black iron oxide)           | آهن (اکسید آهن قرمز، اکسید آهن سیاه)                  |                                                 |
+| titanium, titania (TiO₂)                          | تیتانیم؛ تیتانیا (TiO₂)                               |                                                 |
+| raw materials (materials)                         | مواد اولیه (مواد)                                     |                                                 |
+| feldspar (spar)                                   | فلدسپار                                               | **show English**. Standard Iranian usage.       |
+| potash feldspar, soda feldspar                    | فلدسپار پتاسیک؛ فلدسپار سدیک                          |                                                 |
+| nepheline syenite                                 | نفلین سینیت                                           | **show English**.                               |
+| Cornish stone (Cornwall stone, china stone)       | سنگ کورنیش (Cornish stone)                            |                                                 |
+| kaolin (UK: china clay)                           | کائولن (خاک چینی)                                     | **show English**. Standard Iranian usage.       |
+| calcined                                          | کلسینه‌شده                                            |                                                 |
+| ball clay                                         | بال کلی (رس شکل‌پذیر)                                 | **show English**. Not «رس توپی» (false friend). |
+| bentonite                                         | بنتونیت                                               |                                                 |
+| slip clay                                         | رس دوغابی گدازنده (slip clay)                         |                                                 |
+| whiting                                           | کربنات کلسیم (وایتینگ)                                | **show English**. Not آهک.                      |
+| dolomite, talc                                    | دولومیت؛ تالک                                         |                                                 |
+| wollastonite                                      | ولاستونیت                                             |                                                 |
+| flint                                             | سنگ چخماق (فلینت)                                     | **show English**.                               |
+| quartz (free quartz, free silica)                 | کوارتز (کوارتز آزاد، سیلیس آزاد)                      |                                                 |
+| frit                                              | فریت                                                  | **show English**. Standard Iranian usage.       |
+| raw borates (borax, colemanite, ulexite)          | بورات‌های خام (بوراکس، کلمنیت، اولکسیت)               |                                                 |
+| soda ash, bone ash, wood ash                      | خاکستر سودا (کربنات سدیم)؛ خاکستر استخوان؛ خاکستر چوب |                                                 |
+| colorant                                          | رنگ‌زا                                                | **show English**.                               |
+| stain                                             | پیگمنت لعاب (استین)                                   | **show English**.                               |
+| cobalt, copper, chrome, manganese, nickel         | کبالت؛ مس؛ کروم؛ منگنز؛ نیکل                          |                                                 |
+| rutile                                            | روتیل                                                 |                                                 |
+| opacifier                                         | کدرکننده                                              |                                                 |
+| zircon                                            | زیرکن                                                 |                                                 |
+| suspender                                         | معلق‌کننده                                            |                                                 |
+| refractory                                        | نسوز                                                  |                                                 |
+| softening point, half-sphere point (fusion, flow) | نقطه نرم‌شدگی؛ نقطه نیم‌کره (ذوب، جریان)              |                                                 |
+| substitute (stand-in, replacement)                | جایگزین                                               |                                                 |
 
 ### 2.3 Clay, ware and firing stages
 

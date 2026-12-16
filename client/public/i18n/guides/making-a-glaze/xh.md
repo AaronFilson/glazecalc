@@ -186,14 +186,14 @@ Label: Specific gravity targets
 | Ukusetyenziswa | I-Digitalfire kunye ne-Glazy                                                                                                                                               | I-Potclays (UK)                                 | Isiqalo esikhuselekileyo                                         |
 | -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- | ---------------------------------------------------------------- |
 | Ukucwilisa     | {{SG 1.40}} (ngokucwilisa okuyi-5 seconds) ukuya kwi-{{SG 1.50}} (ngokucwilisa okuyi-1 second); iiglaze ezenziwe ekhaya nezi-gelled zisebenza kakuhle kwi-{{SG 1.43–1.45}} | Ucacile {{SG 1.46–1.48}}; enemibala {{SG 1.61}} | {{SG 1.45}}; yenza ibe {{SG 1.43}} kwaye uyi-gel ukuba iyatsitsa |
-| Ukubrasha      | {{SG 1.25}} (icacile ecaleni) ukuya kwi-{{SG 1.55}} (iinkcukacha ezimnyama)                                                                                                | {{SG 1.71–1.81}}                                | Landela imveliso; sebenzisa i-CMC gum okanye umxube wokubrasha   |
-| Ukufafaza      | Akukho nani; u-Hopper, ebhala kwi-Ceramic Arts Network, uthi kufuneka ibe ncinci kakhulu, nge-deflocculant (into eyongezwayo eyenza i-slurry ibaleke)                      | {{SG 1.71}}                                     | Akukho nani lithembekileyo; fafaza kuphela kwi-spray booth       |
+| Ukubrasha      | {{SG 1.25}} (i-clear engajiyanga) ukuya kwi-{{SG 1.55}} (iinkcukacha ezimnyama)                                                                                            | {{SG 1.71–1.81}}                                | Landela imveliso; sebenzisa i-CMC gum okanye umxube wokubrasha   |
+| Ukufafaza      | Akukho nani; u-Hopper, ebhala kwi-Ceramic Arts Network, uthi kufuneka ibe lula kakhulu, ingajiyi, nge-deflocculant (into eyongezwayo eyenza i-slurry ibaleke)              | {{SG 1.71}}                                     | Akukho nani lithembekileyo; fafaza kuphela kwi-spray booth       |
 
 Ukuhlola i-glaze yokucwilisa ngeliso, i-AMACO icwilisa imizuzwana emi-5 kwaye ijonge ukugquma okumalunga nesenti yase-US. I-Digitalfire ithumela iitile ezicwilisiweyo imizuzwana emi-5 ukuze ihlole.
 
 ### Amanzi kwi-SG ejoliswe kuyo: ucinga wethu
 
-Ithebhile engezantsi ngokubala kwethu, hayi okwamthombo. Icinga ukuba iipartikhili zempuphu zine-density ye-2.6 g nge-cm³, yinto ecingwayo, hayi into elinganisiweyo. Ubumba, izinto ezinyibilikayo kunye nokugquma zonke zitshintsha i-glaze yenyani, ngoko sebenzisa oku ukuqala, uze ulinganise. Njengokujonga, ibonisa i-{{SG 1.44}} kwiinxalenye ezilinganayo zempuphu namanzi, ikufuphi nokulinganisa kwe-Digitalfire ye-{{SG 1.46}}. Ibonisa nokuba i-70 ukuya kwi-80 mL nge-100 g iqala ingaphezulu kwe-{{SG 1.50}}, ijiyile ngaphezulu kunoko ufuna.
+Ithebhile engezantsi ngokubala kwethu, hayi okwamthombo. Icinga ukuba iipartikhili zempuphu zine-density ye-2.6 g nge-cm³, yinto ecingwayo, hayi into elinganisiweyo. Udongo, izinto ezinyibilikayo kunye nokugquma zonke zitshintsha i-glaze yenyani, ngoko sebenzisa oku ukuqala, uze ulinganise. Njengokujonga, ibonisa i-{{SG 1.44}} kwiinxalenye ezilinganayo zempuphu namanzi, ikufuphi nokulinganisa kwe-Digitalfire ye-{{SG 1.46}}. Ibonisa nokuba i-70 ukuya kwi-80 mL nge-100 g iqala ingaphezulu kwe-{{SG 1.50}}, ijiyile ngaphezulu kunoko ufuna.
 
 Table: Amanzi kwi-specific gravity ejoliswe kuyo (ucinga wethu)
 Label: Water for a target specific gravity
@@ -224,7 +224,7 @@ Emva koko:
 
 Umzekelo: i-1000 g yempuphu yenza i-1980 g ye-slurry kwi-{{SG 1.45}}. Amanzi ngu-980 g, i-slurry ngu-1980 ÷ 1.45 = malunga ne-1366 mL, impuphu ithatha 1366 − 980 = 386 mL, kwaye i-dry SG ngu-1000 ÷ 386 = malunga ne-2.59.
 
-Lilinganise yonke i-slurry ekupheleni, hayi amanzi njengoko uwathulula, ukuze amanzi aphumayo okanye aphuma ngokutyhalela angabalwa. Iimpazamo ezincinci ziyakhula apha: i-SG efundwe kakubi nge-0.01 itshintsha impendulo nge-2 ukuya kwi-4%, ngakumbi kwiglaze ecaleni. Sebenzisa i-batch ye-1 kg okanye ngaphezulu, i-scale echanekileyo, kunye nendlela yekomityi ye-500 g engasentla ye-SG. Ezinye zezinto eziqhelekileyo zisuka malunga ne-2.5 ukuya kwi-2.9, ngoko into ekude kakhulu kulo, kwiglaze engenazircon okanye lead, mhlawumbi ibonisa impazamo yokulinganisa. Bhala inani kwiresiphi.
+Lilinganise yonke i-slurry ekupheleni, hayi amanzi njengoko uwathulula, ukuze amanzi aphumayo okanye aphuma ngokutyhalela angabalwa. Iimpazamo ezincinci ziyakhula apha: i-SG efundwe kakubi nge-0.01 itshintsha impendulo nge-2 ukuya kwi-4%, ngakumbi kwi-glaze engajiyanga. Sebenzisa i-batch ye-1 kg okanye ngaphezulu, i-scale echanekileyo, kunye nendlela yekomityi ye-500 g engasentla ye-SG. Ezinye zezinto eziqhelekileyo zisuka malunga ne-2.5 ukuya kwi-2.9, ngoko into ekude kakhulu kulo, kwiglaze engenazircon okanye lead, mhlawumbi ibonisa impazamo yokulinganisa. Bhala inani kwiresiphi.
 
 ### I-Epsom salts, i-CMC gum kunye ne-bentonite
 

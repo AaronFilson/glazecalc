@@ -171,7 +171,7 @@ Ukraine implements EU Directive 84/500/EEC via **Наказ МОЗ Україн�
 | Cornish stone (Cornwall stone, china stone)       | корнуольський камінь                                             | No source. Native check.                                            |
 | kaolin (UK: china clay)                           | каолін                                                           | **show English**. Ceramist, ClayLab («каолін»).                     |
 | calcined                                          | кальцинований (прожарений)                                       | No source. Native check.                                            |
-| ball clay                                         | кулькова глина (ball clay)                                       | **show English**. No Ukrainian bag source read. Native check.       |
+| ball clay                                         | пластична глина (ball clay)                                      | **show English**. No Ukrainian bag source read. Native check.       |
 | bentonite                                         | бентоніт                                                         | Standard mineral name.                                              |
 | slip clay                                         | шлікерна глина (природно-плавка глина)                           | No source. Native check.                                            |
 | whiting                                           | крейда (карбонат кальцію)                                        | **show English**. Not вапно (lime). Native check.                   |

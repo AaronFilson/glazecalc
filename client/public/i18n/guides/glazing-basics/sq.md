@@ -323,7 +323,7 @@ Argjilë plastike (ball clay)
 Alumina (Al₂O₃)
 : Stabilizuesi kryesor: ndalon rrjedhjen dhe shton fortësinë. Nga argjilat dhe feldspatet.
 
-Angobë dhe argjilë e lëngshme (slip)
+Argjilë e lëngshme (slip) dhe angobë
 : Argjilë në ujë; angoba është një veshje e ngjashme me argjilën e lëngshme, me më shumë material jo-argjilor.
 
 Bentonit

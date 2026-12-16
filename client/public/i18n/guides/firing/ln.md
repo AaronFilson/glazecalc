@@ -19,11 +19,11 @@ Ba nimero ya ba cônes etambolaka uta na 022, ya malili koleka, tii na 42. Zéro
 Table: Bandelo ya botumbi ya momeseno, mpo na ba cônes ya kotɛlɛma yango moko na {{108 °F/h; 60 °C/h}}
 Label: Bandelo ya botumbi
 
-| Ndelo             | Ba cônes |                        Molunge | Bosaleli ya momeseno                    |
-| ----------------- | -------- | -----------------------------: | --------------------------------------- |
-| Molunge ya nse    | 06–04    |  {{1828–1945 °F; 998–1063 °C}} | Ba émail ya faïence; biscuit            |
-| Molunge ya kati   | 5–6      | {{2167–2232 °F; 1186–1222 °C}} | Grès mpe porcelaine ya four ya kura     |
-| Molunge ya likolo | 9–10     | {{2300–2345 °F; 1260–1285 °C}} | Mingi mingi grès mpe porcelaine ya gaze |
+| Ndelo             | Ba cônes |                        Molunge | Bosaleli ya momeseno                   |
+| ----------------- | -------- | -----------------------------: | -------------------------------------- |
+| Molunge ya nse    | 06–04    |  {{1828–1945 °F; 998–1063 °C}} | Ba émail ya faïence; biscuit           |
+| Molunge ya kati   | 5–6      | {{2167–2232 °F; 1186–1222 °C}} | Grès mpe porcelaine ya four ya kura    |
+| Molunge ya likolo | 9–10     | {{2300–2345 °F; 1260–1285 °C}} | Mingi mingi grès mpe porcelaine ya gaz |
 
 Batɛkisi na UK, Mpoto, Australie mpe Nouvelle-Zélande mbala mingi bapesaka molunge na °C koleka cône: luka cône ya pene koleka na etanda awa na nse mpe ndimisa yango na cône témoin. Ba cônes ya Seger mpe ya Staffordshire, milɔngɔ ya kala ya Mpoto, esengeli te kokanisama ete ekaboli ba nimero ya Orton, yango wana mokanda oyo esalelaka ba cônes ya Orton.
 
@@ -173,7 +173,7 @@ Zela bokeseni: Orton elobi «Na momeseno, okomona ata bokeseni ya cône moko uta
 
 ## Kiln sitter {#kiln-sitter}
 
-**Kiln sitter** ({{en: kiln sitter}}) ezali interrupteur mécanique, na libanda ya ba four mingi ya pɛtɛɛ mpe ya kala, oyo ekangaka four ntango cône moke egumbami. Oyo eyebani koleka ezali Dawson Kiln-Sitter. Ekomisaka kotumba pɛtɛɛ, kasi ezali esaleli ya bokɛmi, ezali aparɛyi ya bokɛngi te.
+**Kiln sitter** ({{en: kiln sitter}}) ezali interrupteur mécanique, na libanda ya ba four mingi ya pɛtɛɛ mpe ya kala, oyo ekangaka four ntango cône moke egumbami. Oyo eyebani koleka ezali Dawson Kiln-Sitter. Ekomisaka kotumba pɛtɛɛ, kasi ezali esaleli ya kopɛtɛlisa mosala, ezali aparɛyi ya bokɛngi te.
 
 ### Ndenge esalaka
 
@@ -193,7 +193,7 @@ Mikanda eyokani te. Dawson, oyo asalaki sitter, elobi kosalela nimero kaka moko 
 Nzela ya Dawson, oyo esalaka mpe lokola kotala liboso ya botumbi moko na moko:
 
 1. Kanga ba interrupteurs nyonso. Tala ete tige ya koyoka etambolaka na bonsomi, efandi na katikati ya tube mpe egumbami te to ebebi na rouille te. Soki ezali malɛmbɛ, Dawson elobi kokitanya ensemble ya tube.
-2. Pakola na pinceau libenga ya pɛtɛɛ ya **kiln wash** ya molunge ya likolo (libenga oyo epekisaka eloko enyangwi ekangama) likolo ya bisimbeli ya cône mpe tige esika esimbaka cône. Kotia ata moke te wash likolo ya cône to likolo ya tube ya porcelaine.
+2. Pakola na pinceau couche ya pɛtɛɛ ya **kiln wash** ya molunge ya likolo (couche oyo epekisaka eloko enyangwi ekangama) likolo ya bisimbeli ya cône mpe tige esika esimbaka cône. Kotia ata moke te wash likolo ya cône to likolo ya tube ya porcelaine.
 3. Tia ba etagɛrɛ mpe biloko ata 1 pouce (25 mm) likolo to na nse ya tube, mpo eloko moko te ekoka kosimba, kokwea likolo na yango to kokanga yango.
 4. Tombola kilo, finya linzaka na nse likolo ya déclencheur, mpe lalisa cône to barre patatalu likolo ya bisimbeli liboso ya litambe ya ebende, ndenge mokanda ya sitter na yo elakisi, ndenge kaka moko mbala nyonso. Tala yango lisusu liboso ya kokanga ezipeli: «CÔNE TO BARRE OYO ETIAMI MABE EKOKI KOPESA KOTUMBA KOLEKA NDELO.»
 5. Tia minuterie ya ndelo (limit timer) mpe tindika piston na kati kino ekokangama. Batela four semba mpe esika na nse ya kilo polele, mpo kilo ekoka kokwea.
@@ -360,7 +360,7 @@ Label: Etanda ya SK
 | SK 19   |   {{2768 °F; 1520 °C}} |
 | SK 20   |   {{2786 °F; 1530 °C}} |
 
-Motuya moko na moko ezali ya kombo (JIS): molunge oyo norme epesaka mpo na cône, ndenge ebimisami na etanda ya Yuko Trading. Etanda ebimisaka mbangu ya kopesa mɔtɔ te. Norme epesaka molunge ya référence. Na mbangu ya mosali mbɛki ya pene na 100 °C/h, institut municipal ya Kyoto emekaki ba cônes na yango moko ya Kyoto kogumbama 47–79 °C malili koleka motuya ya JIS mpo na nimero kaka moko; tozwaki bamezire ya ndenge wana te mpo na ba cônes SK na JIS. Tia cône témoin mpe kokanisa.
+Motuya moko na moko ezali ya kombo (JIS): molunge oyo norme epesaka mpo na cône, ndenge ebimisami na etanda ya Yuko Trading. Etanda ebimisaka mbangu ya kopesa mɔtɔ te. Norme epesaka molunge ya référence. Na mbangu ya mosali mbɛki ya pene na 100 °C/h, institut municipal ya Kyoto emekaki ba cônes na yango moko ya Kyoto kogumbama 47–79 °C malili koleka motuya ya JIS mpo na nimero kaka moko; tozwaki bamezire ya ndenge wana te mpo na ba cônes SK na JIS. Tia cône témoin mpe kokanisá.
 
 ### Ba cônes ya Kyoto
 
@@ -386,7 +386,7 @@ Botumbi ya **biscuit** ({{en: bisque}}) (biscuit na UK) ezali botumbi ya liboso,
 
 ### Mpo na nini eteni ya ebandeli ekendaka malɛmbɛ
 
-Mai etandamaka koleka mbala nkoto ntango ekomaka mvɛpɛ (steam), yango wana biloko ya pɔtɔpɔtɔ esengeli kokaukisama malɛmbɛ. L&L mpe Orton epesi toli ete «Bokɛngi ya sikisiki esengeli kozwama na nse ya 1500°F (815°C) mpo na kopesa nzoto mɔtɔ ndenge moko», mpe ete carbone esengeli kozikisama liboso ya pene na {{1200 °F; 650 °C}}. Likolo ya {{1500 °F; 816 °C}} four ekoki komata noki koleka.
+Mai etandamaka koleka mbala nkoto ntango ekomaka mvɛpɛ (steam), yango wana biloko ya pɔtɔpɔtɔ esengeli kokaukisama malɛmbɛ. L&L mpe Orton epesi toli ete «Bokɛngi ya sikisiki esengeli kozwama na nse ya 1500°F (815°C) mpo na kopesa pâte mɔtɔ ndenge moko», mpe ete carbone esengeli kozikisama liboso ya pene na {{1200 °F; 650 °C}}. Likolo ya {{1500 °F; 816 °C}} four ekoki komata noki koleka.
 
 Table: Nini esalemaka ntango biscuit ezali kozwa mɔtɔ
 Label: Nini esalemaka na kati ya biscuit
@@ -493,7 +493,7 @@ Slow Glaze ezali ebandeli ya bokɛngi koleka, na kotalela likebisi ya L&L mpo na
 
 ### Cône 6: drop-and-hold (kokita mpe kokanga)
 
-Ba émail ya molunge ya kati ebimaka ntango mosusu na **madusu mike (pinholes)** (madusu ya mike mike na likolo) to mabulu minene, etikalaka na gaze oyo ebulukaki libanda ya oyo enyangwi. Programme ya **drop-and-hold** ({{en: drop-and-hold}}) etumbaka tii na nsɔngɛ, epɔlaka noki pene na {{100 °F; 56 °C}} mpe ekangaka kuna. Na maloba ya Digitalfire, «Kokita 100°F mpe kokanga epesaka oyo enyangwi viscosité ekoki mpo na kopasola mabulu ya mopepe ntango ezali kaka kotika yango ebika.»
+Ba émail ya molunge ya kati ebimaka ntango mosusu na **madusu mike (pinholes)** (madusu ya mike mike na likolo) to mabulu minene, etikalaka na gaz oyo ebulukaki libanda ya oyo enyangwi. Programme ya **drop-and-hold** ({{en: drop-and-hold}}) etumbaka tii na nsɔngɛ, epɔlaka noki pene na {{100 °F; 56 °C}} mpe ekangaka kuna. Na maloba ya Digitalfire, «Kokita 100°F mpe kokanga epesaka oyo enyangwi viscosité ekoki mpo na kopasola mabulu ya mopepe ntango ezali kaka kotika yango ebika.»
 
 Table: Digitalfire PLC6DS, drop-and-hold ya cône 6
 Label: Digitalfire PLC6DS
@@ -663,11 +663,11 @@ Koma botumbi moko na moko: dati, four, motuka, programme to bangonga ya ba inter
 
 ### Ba etagɛrɛ mpe kiln wash
 
-Kiln wash ebatelaka ba etagɛrɛ liboso ya émail etangi mpe etikaka bambɛki etumbami etombwana. Tia yango likolo ya etagɛrɛ moko na moko mpe likolo ya nse ya four kaka, «pene na bozito ya carte postale». Momeseno eleki malamu ya L&L ezali mabenga misato ya pɛtɛɛ, etumbami kati na mabenga soki ekoki. Basali mbɛki mingi batyaka mpe biteni na ba émail etambolaka likolo ya **cookie**, disque ya biscuit oyo ekangaka matanga. Oyo ezali momeseno ya bato nyonso, atako tozwaki toli ya mosali ya four moko te mpo na yango.
+Kiln wash ebatelaka ba etagɛrɛ liboso ya émail etangi mpe etikaka bambɛki etumbami etombwana. Tia yango likolo ya etagɛrɛ moko na moko mpe likolo ya nse ya four kaka, «pene na bozito ya carte postale». Momeseno eleki malamu ya L&L ezali ba-couches misato ya pɛtɛɛ, etumbami kati na ba-couches soki ekoki. Basali mbɛki mingi batyaka mpe biteni na ba émail etambolaka likolo ya **cookie**, disque ya biscuit oyo ekangaka matanga. Oyo ezali momeseno ya bato nyonso, atako tozwaki toli ya mosali ya four moko te mpo na yango.
 
 ### Ba éléments
 
-Ba éléments elalaka: libenga ya oxyde etongamaka, kura moke elekaka, mpe batumbi ekómaka malɛmbɛ. Ba paliers milai na molunge ya likolo elalisaka ba éléments mpe thermocouple noki koleka. Skutt epesi toli ya botumbi ya komeka mpo na four ya sika to oyo ebongisami, mpo ba éléments esala libenga ya oxyde ya kobatela. Landa malako ya mosali na yo mpo na komeka mpe kokitanya ba éléments.
+Ba éléments elalaka: couche ya oxyde etongamaka, kura moke elekaka, mpe batumbi ekómaka malɛmbɛ. Ba paliers milai na molunge ya likolo elalisaka ba éléments mpe thermocouple noki koleka. Skutt epesi toli ya botumbi ya komeka mpo na four ya sika to oyo ebongisami, mpo ba éléments esala couche ya oxyde ya kobatela. Landa malako ya mosali na yo mpo na komeka mpe kokitanya ba éléments.
 
 ## Ba anneaux mpe ba barres {#rings}
 

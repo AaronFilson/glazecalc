@@ -1,7 +1,7 @@
 {
   "language": "es",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-04",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "guide:home-safety:if-something-is-swallowed#817",

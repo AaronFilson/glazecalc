@@ -81,7 +81,7 @@ Yevropa va Osiyoning ayrim qismlarida loy texnik pasportlari koʻpincha **WAK** 
 
 Toʻq jigarrang, dogʻli va qora loy massalari oʻz rangini yuqori darajadagi **temir oksidi (Fe₂O₃)**, **donador ilmenit** yoki **marganets dioksidi (MnO₂)** dan oladi. Ular juda chiroyli koʻrinadi, ammo pishirish va sirlashda qoʻshimcha ehtiyotkorlik talab qiladi:
 
-- **Gaz ajralishi va igna teshikchalar:** Uglerod, oltingugurt va temir/marganetsning tiklanishi pishirish oxirida gaz chiqaradi. Sirlashdan oldin organik moddalar toʻliq yonib ketishi uchun biskvit pishirishni 700–950 °C oraligʻida sekin va yaxshi xumdon shamollatishi bilan (kuzatuv tuynuklari ochiq yoki pastki tortma ishlayotgan holda) oʻtkazing.
+- **Gaz ajralishi va igna teshikchalar:** Uglerod, oltingugurt va temir/marganetsning qaytarilishi pishirish oxirida gaz chiqaradi. Sirlashdan oldin organik moddalar toʻliq yonib ketishi uchun biskvit pishirishni 700–950 °C oraligʻida sekin va yaxshi xumdon shamollatishi bilan (kuzatuv tuynuklari ochiq yoki pastki tortma ishlayotgan holda) oʻtkazing.
 - **Pufaklanish va ortiqcha pishish:** Yuqori temirli loylarning shishalanish oraligʻi torroq boʻladi. Atigi yarim konus issiqroq pishirish — yoki eng yuqori haroratda haddan tashqari uzoq ushlab turish — yumshagan massa ichida gaz pufakchalarini qamab, yuzada doimiy qabariqlar (**pufaklanish**) keltirib chiqarishi mumkin.
 - **Sir rangining oʻzgarishi va pufaklar:** Temir va marganets loy-sir chegara qatlami orqali och sirlarga oʻtib, shaffof sirlarni iliq qahrabo yoki jigarrang tusga boʻyaydi, ba’zan esa oq qalay/tsirkon sirlarini dogʻli yoki pufakli qilib qoʻyadi. Xumdonni toʻliq yuklashdan oldin doimo sirlarni bevosita toʻq loyingizda sinab koʻring.
 

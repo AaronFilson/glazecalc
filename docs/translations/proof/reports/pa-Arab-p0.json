@@ -1,7 +1,7 @@
 {
   "language": "pa-Arab",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-03",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:recipe:limits.bands.top#243",
@@ -48,17 +48,6 @@
       "rationale": "Typo 'چونڑ' -> 'چونڈ' (as in safe-mixing#829). Also minor issues in home-safety: #816 (Urdu 'اگر' -> 'جے'), #818 ('گرد ہے' -> 'گرد اے'), #819 (typo 'شروع کرین' -> 'شروع کریں'), #820 ('ول لے جان والی گرد' -> 'نال لے جان والی گرد')."
     },
     {
-      "id": "guide:safe-mixing:habits#828",
-      "surface": "guide",
-      "severity": "minor",
-      "category": "grammar",
-      "english": "HSE's advice for potteries starts with avoiding powder and works down from there.",
-      "backTranslation": "HSE's weapon ('silāḥ' typo for 'ṣalāḥ' = advice) for potteries starts with avoiding powder...",
-      "translated": "HSE دی پاٹری لئی سلاح پاؤڈر توں بچن توں شروع ہوندی اے تے اتھوں ہیٹھاں جاندی اے۔",
-      "proposedFix": "HSE دی پاٹری لئی صلاح پاؤڈر توں بچن توں شروع ہوندی اے تے اتھوں ہیٹھاں جاندی اے۔",
-      "rationale": "Homophone typo 'سلاح' ('weapon') instead of 'صلاح' ('advice'). Also minor issues in safe-mixing: #832 (missing space 'بنداے' -> 'بندا اے'), #834 (extraneous 'ورگے' in 'شیڈ ورگے مختلف نیں'), #835 ('ایہ گائیڈ' -> 'ایہ رہنما' per pa-Arab.md Pitfalls)."
-    },
-    {
       "id": "i18n-json:records:not-classified-as-hazardous-under-ghs-docghs#498",
       "surface": "i18n-json",
       "severity": "minor",
@@ -68,6 +57,28 @@
       "translated": "GHS دے تحت خطرناک قرار نہیں دتا گیا؛ خشک پاؤڈر ہوا وچ آتش گیر گرد بݨا سکدا اے۔",
       "proposedFix": "GHS تحت خطرناک درجہ بند نہیں؛ خشک پاؤڈر ہوا وچ آتش گیر گرد بنا سکدا اے۔",
       "rationale": "Uses Saraiki letter ݨ (U+0768) in 'بݨا' instead of standard Shahmukhi 'بنا'. Other minor items in records/pa-Arab.json: #275/#276 ('Etimine USA''s' untranslated possessive), #318/#418/#424/#489 (Urdu 'ہے' -> 'اے'), #418/#421 (typo 'بہت سیاں' -> 'بہت ساریاں' & #418 'اب وی' -> 'ہجے وی'), #420 ('چاہ سکدا اے' -> 'دی لوڑ ہو سکدی اے'), #438 (Urdu 'آنکھاں' -> 'اکھاں'), #443 ('کون 13 توں تھلے' -> 'مخروط 13 توں ٹھنڈی پکائی تے'), #449/#474 (Latin 'Cone'/'cone' -> 'مخروط'), #466 (typo 'tan تو بھورے' -> 'tan توں بھورے'), #497 (signal word 'انتباہ' -> 'خبردار')."
+    },
+    {
+      "id": "guide:safe-mixing:kiln#844",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "grammar",
+      "english": "## Venting the kiln {#kiln}\n\n### What a firing gives off\n\nEvery firing releases fumes, even with plain clay. Water and carbon dioxide come off, with \"a little carbon monoxide\" from burning organic matter, and Dave Finkelnburg, writing in Ceramics Monthly, calls the potential for carbon monoxide \"the most immediate hazard\". **Carbon monoxide** (CO) is a gas that starves the body of oxygen, causing fatigue, headache and dizziness. Sulfur in ball and stoneware clays gives bisque firings their rotten-egg smell, and sulfur fumes burn the eyes, nose and lungs.\n\nGlaze materials add more. Some metal oxides form fumes, \"notably copper, zinc, manganese\", which can cause **metal fume fever**, an illness with chills and fever. Lead is \"especially hazardous\", the University of Utah says, because it \"va…",
+      "backTranslation": "## Venting [lit. taking out] kiln fumes/smoke {#kiln}\n\n### What firing releases\n\nEvery firing releases fumes/smoke, even with plain clay. Water and carbon dioxide come out, along with \"a little carbon monoxide\" from burning organic matter, and Dave Finkelnburg [in English], writing in Ceramics Monthly [in English], calls the potential hazard of carbon monoxide \"the most immediate danger\". **Carbon monoxide** (CO) is a gas that deprives the body of oxygen, causing fatigue, headache, and dizziness. Sulfur in ball clay and stoneware clays gives bisque firings a rotten-egg smell, and sulfur fumes/smoke burn/irritate the eyes, nose, and lungs.\n\nGlaze materials add even more. Some metal oxides produce fumes/smoke, \"especially copper, zinc, manganese\", which can cause **metal fume fever** (an ill…",
+      "translated": "## بھٹی دا دھواں باہر کڈنا {#kiln}\n\n### پکائی کیہ چھڈدی اے\n\nہر پکائی دھواں چھڈدی اے، سادہ مٹی نال وی۔ پانی تے کاربن ڈائی آکسائیڈ نکلدے نیں، نالے نامیاتی مادے دے جلن توں “تھوڑا کاربن مونو آکسائیڈ”، تے Ceramics Monthly وچ لکھدے Dave Finkelnburg کاربن مونو آکسائیڈ دے ممکنہ خطرے نوں “سب توں فوری خطرہ” آکھدے نیں۔ **کاربن مونو آکسائیڈ** (CO) اک گیس اے جو جسم نوں آکسیجن توں محروم کردی اے، تھکاوٹ، سر درد تے چکر پیدا کردی اے۔ بال کلے تے سٹون ویئر مٹیاں وچ گندھک بسکٹ پکائیاں نوں سڑے ہوئے انڈے دی بو دیندی اے، تے گندھک دا دھواں اکھاں، ناک تے پھیپھڑیاں نوں جلاندا اے۔\n\nگلیز دے مٹیریل ہور وی جوڑدے نیں۔ کجھ دھاتی آکسائیڈ دھواں بناندے نیں، “خاص کر تانبا، زنک، مینگنیز”، جو **دھاتی بخارات دا بخار** (کپکپی تے بخار والی بیماری) پیدا کر سکدے نیں۔ University of Utah آکھدی اے کہ سیسہ “خاص طور تے خطرناک” اے، کیونک…",
+      "proposedFix": "جتھوں بچیاں تے پالتو جانوراں توں بند کیتا جا سکے -> جسنوں بچیاں تے پالتو جانوراں توں بند کیتا جا سکے",
+      "rationale": "'جتھوں' means 'from where' rather than object relative pronoun 'جسنوں' ('which [you can close off from children and pets]')."
+    },
+    {
+      "id": "guide:safe-mixing:gloves-and-eyes#846",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "terminology",
+      "english": "## Gloves, skin and eyes {#gloves-and-eyes}\n\n### Skin\n\n- **Wear gloves** for wet or dry glaze; Utah says they \"must be worn\". HSE names nitrile for spraying. No source compared glove materials, so we suggest nitrile for all glaze work.\n- **Barrier creams are not gloves.** HSE: \"'Barrier creams' are not 'liquid gloves'\".\n- Silica dust and wet work both cause **contact dermatitis** (red, sore, cracked skin), and cracked skin lets materials in. Wash with warm water and mild soap, and use an after-work cream.\n- **Cover cuts.** Barium compounds, for example, are not thought to pass through intact skin, but can through broken skin.\n\n### Eyes\n\n- Wear safety glasses when grinding glazed pieces. We also suggest them when tipping powders.\n- **Looking into a hot kiln.** Kilns give off **infrared** ra…",
+      "backTranslation": "## Gloves, skin, and eyes {#gloves-and-eyes}\n\n### Skin\n\n- **Wear gloves for wet or dry glaze**; Utah [in English] says they \"must be worn\". HSE [in English] specifies nitrile for spraying. No source has compared glove materials, so our advice is that nitrile should be used for all glaze work.\n- **Barrier/protective creams are not gloves.** HSE [in English]: \"'Barrier/protective creams' are not 'liquid gloves'\".\n- Both silica dust and wet work cause **skin inflammation** (contact dermatitis [in English]: red, sore, cracked skin), and cracked skin lets material get inside. Wash with hot/warm water [lit. 'garm pānī', usually 'hot water'] and mild soap, and use an after-work cream.\n- **Cover wounds/cuts.** For example, barium compounds are thought not to pass through unbroken/uninjured skin, b…",
+      "translated": "## دستانے، چمڑی تے اکھاں {#gloves-and-eyes}\n\n### چمڑی\n\n- **گیلی یا خشک گلیز لئی دستانے پہنیں**؛ Utah آکھدا اے کہ ایہ “ضرور پہنے جان”۔ HSE سپرے لئی نائٹرائل دسدا اے۔ کسے ذریعے نے دستانیاں دے مٹیریل دا موازنہ نہیں کیتا، اس لئی ساڈا مشورہ اے کہ گلیز دے سارے کم لئی نائٹرائل ورتیا جائے۔\n- **حفاظتی کریماں دستانے نہیں ہوندیاں۔** HSE: “‘حفاظتی کریماں’ ‘مائع دستانے’ نہیں ہوندیاں”۔\n- سلیکا دی گرد تے گیلا کم دونوں **جلد دی سوزش** (contact dermatitis: سرخ، دکھدی، پھٹی ہوئی چمڑی) پیدا کردے نیں، تے پھٹی ہوئی چمڑی مٹیریل نوں اندر آن دیندی اے۔ گرم پانی تے ہلکے صابن نال دھوئیں، تے کم مگروں دی کریم ورتی جائے۔\n- **زخم ڈھکیں۔** مثلاً بیریئم مرکبات بے زخم چمڑی راہیں نہیں لنگھدے سمجھے جاندے، پر ٹٹی ہوئی چمڑی راہیں لنگھ سکدے نیں۔\n\n### اکھاں\n\n- گلیز ہوئی چیز پیسدے ویلے حفاظتی عینکاں پہنیں۔ پاؤڈر کڈدے ویلے وی ساڈا…",
+      "proposedFix": "گرم پانی تے ہلکے صابن نال دھوئیں -> نیم گرم پانی تے ہلکے صابن نال دھوئیں",
+      "rationale": "'گرم پانی' reads as 'hot water', whereas 'warm water' for washing dermatitis-prone skin is more accurately 'نیم گرم پانی'."
     }
   ]
 }

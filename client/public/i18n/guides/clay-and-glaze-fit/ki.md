@@ -1,6 +1,6 @@
 ---
 title: Marĩũmba ma nyũngũ, vitrification na kũringana kwa glaze
-lead: Ũrĩa kũnyiiha kwa rĩũmba, kũnyua maaĩ, kũgarũrũka kwa quartz na chemistry ya rĩũmba irũ ituaga kana gĩkombe nĩgĩgũtũũra maaĩ, gĩkunĩko nĩgĩkũringana, kana glaze nĩĩkũgĩa na mĩatũka (crazing) kana gũtemũka (shivering).
+lead: Ũrĩa kũnyiiha kwa rĩũmba, kũnyua maaĩ, kũgarũrũka kwa quartz na chemistry ya rĩũmba irũ ituaga kana gĩkombe nĩgĩkũhĩtũkia maaĩ, gĩkunĩko nĩgĩkũringana, kana glaze nĩĩkũgĩa na mĩatũka (crazing) kana gũtemũka (shivering).
 ---
 
 ## Kĩrĩa gĩtũmaga rĩũmba na glaze ikorwo irĩ mũtaratara ũmwe {#one-system}
@@ -12,24 +12,24 @@ Nyũngũ ĩrĩkĩte ti glaze ĩikarĩte o ũguo igũrũ rĩa itũfari. Hĩndĩ y
 
 ## Kũnyiiha, kũũma na ũnene wa ikunĩko {#shrinkage-and-sizing}
 
-Rĩũmba rĩnyiihaga maita merĩ: rĩa mbere rĩrĩa maaĩ maroima gatagatĩ ka tũcunjĩ (**kũnyiiha gũkĩũma**), na rĩngĩ rĩrĩa flux ciinũha ikagucĩrĩria tũcunjĩ hamwe thĩinĩ wa kiln (**kũnyiiha gũgĩcinwo**). **Kũnyiiha guothe** nĩ ũgarũrũku wa ĩmwe kwa ĩmwe wa pasenti kuuma rĩũgũ nginya rĩcinu:
+Rĩũmba rĩnyiihaga maita merĩ: rĩa mbere rĩrĩa maaĩ maroima gatagatĩ ka tũcunjĩ (**kũnyiiha gũkĩũma**), na rĩngĩ rĩrĩa flux ciinũha ikagucĩrĩria tũcunjĩ hamwe thĩinĩ wa kiln (**kũnyiiha gũgĩcinwo**). **Kũnyiiha guothe** nĩ ũgarũrũku wa ĩmwe kwa ĩmwe wa pasenti kuuma rĩigũ nginya rĩcinu:
 
-- **Ũnene mũũgũ kuuma ũnene-inĩ mũcinu ũrĩa ũrenda:** `wet = fired / (1 - totalShrinkage / 100)`
-- **Ũnene mũcinu kuuma ũnene-inĩ mũũgũ ũrĩa ũthimĩtwo:** `fired = wet * (1 - totalShrinkage / 100)`
+- **Ũnene mũigũ kuuma ũnene-inĩ mũcinu ũrĩa ũrenda:** `wet = fired / (1 - totalShrinkage / 100)`
+- **Ũnene mũcinu kuuma ũnene-inĩ mũigũ ũrĩa ũthimĩtwo:** `fired = wet * (1 - totalShrinkage / 100)`
 
 Menyerera mũtego wa kawaida: kuongerera 12% harĩ mũoroto wa 10 cm kũheanaga 11.2 cm, ũndũ ũrĩa thutha wa kũnyiiha kwa 12% ũcinagwo ũgatuĩka **9.86 cm**—nini mũno. Kũgayania na `1 - 0.12 = 0.88` kũheanaga **11.36 cm**, ĩrĩa ĩcinagwo ĩgakinya mũoroto wa ma wa **10.00 cm**.
 
-Harĩ **nyũngũ irĩ na ikunĩko na mbĩrĩka cia cai**, thima wariĩ wa thĩinĩ wa mũromo na wongerere mwanya mũnini thutha wa gũcina (kaingĩ 2–3 mm) nĩguo glaze ndĩkanyitithanie gĩkunĩko kana ĩgĩtũme gĩkwame. Hũthĩra [Kĩbatarĩkia gĩa Kũnyiiha kwa Rĩũmba na Ũnene wa Ikunĩko](/shrinkage) gũtara ũnene wa kũũmba mũũgũ, kana ũthime rĩũmba rĩaku na kĩgeria kĩa 100 mm thĩinĩ wa [Kĩbatarĩkia kĩa Vitrification na Kũnyua Maaĩ](/vitrification).
+Harĩ **nyũngũ irĩ na ikunĩko na mbĩrĩka cia cai**, thima wariĩ wa thĩinĩ wa mũromo na wongerere mwanya mũnini thutha wa gũcina (kaingĩ 2–3 mm) nĩguo glaze ndĩkanyitithanie gĩkunĩko kana ĩgĩtũme gĩkwame. Hũthĩra [Kĩbatarĩkia gĩa Kũnyiiha kwa Rĩũmba na Ũnene wa Ikunĩko](/shrinkage) gũtara ũnene wa kũũmba mũigũ, kana ũthime rĩũmba rĩaku na kĩgeria kĩa 100 mm thĩinĩ wa [Kĩbatarĩkia kĩa Vitrification na Kũnyua Maaĩ](/vitrification).
 
 ### Gũthima kĩgeria gĩaku gĩa kũnyiiha (SHAB)
 
 Namba ya mũthondeki ya kũnyiiha guothe ĩĩciragia mũigana mũna wa maaĩ, njĩra ya kũũmba na cone. Kũũmba harĩ gĩtĩ gĩa kũthiũrũrũka kũgucagia tũcunjĩ twa rĩũmba na mwena wa gĩtĩ; nyũngũ cia gũtindĩkĩrio na extruder kana cia gũitwo mũũmbĩre-inĩ no inyiihie ngũrani ũraihu-inĩ na wariĩ-inĩ. Nĩguo ũthime kũnyiiha gwa karakana gaku:
 
-1. Thondeka kĩgeria kĩiganaine na ũhũre marũũri merĩ matheru maraihanĩrĩirie **100 mm** biũ rĩrĩa kĩũmĩte hanini (leather-hard) kana kĩũgũ.
+1. Thondeka kĩgeria kĩiganaine na ũhũre marũũri merĩ matheru maraihanĩrĩirie **100 mm** biũ rĩrĩa kĩũmĩte hanini (leather-hard) kana kĩigũ.
 2. Thima gatagatĩ ka marũũri macio rĩrĩa kĩomĩte biũ (`drying shrinkage = (wet - dry) / wet * 100`).
 3. Thima rĩngĩ thutha wa gũcina (`total shrinkage = (wet - fired) / wet * 100`).
 
-## Vitrification, kũnyua maaĩ na ikombe iratũũra maaĩ {#vitrification}
+## Vitrification, kũnyua maaĩ na ikombe ihĩtũkagia maaĩ {#vitrification}
 
 **Vitrification** nĩ gĩthimi kĩrĩa gĩcicio kĩiyũragia marima ma rĩũmba harĩ wĩra wa ũrugarĩ wa igũrũ mũno. Gĩthimi kĩhũthũ makĩria gĩa kũhũthĩra kĩa vitrification nĩ **kũnyua maaĩ (water absorption)**—kuongerereka kwa pasenti ya ũritũ rĩrĩa kĩgeria kĩa rĩũmba gĩcinĩtwo gĩtarĩ na glaze gĩatherũkio maaĩ-inĩ (njĩra ya ASTM C373) kana gĩarikio thutha wa kũhora.
 
@@ -38,14 +38,14 @@ Label: Kũnyua maaĩ kwa kawaida kũringana na gĩkundi kĩa rĩũmba
 
 | Gĩkundi kĩa rĩũmba | Kũnyua maaĩ kwa kawaida | Gĩtũmi harĩ indo cia irio na cia kũnyua                          |
 | ------------------ | ----------------------: | ---------------------------------------------------------------- |
-| Porcelain          |                  0–0.5% | Nĩ vitrified biũ, nditũ, ĩhĩtũkagia ũtheri rĩrĩa ĩrĩ nini        |
+| Porcelain          |                  0–0.5% | Nĩ vitrified biũ, nditũ, ĩhĩtũkagia ũtheri rĩrĩa ĩrĩ nceke       |
 | Stoneware          |                0.5–2.5% | Nĩ vitrified; rungu rwa ~2% nĩ gĩthimi kĩa ikombe cia o mũthenya |
 | Earthenware njerũ  |                   8–15% | Ĩrĩ na marima; ĩĩhokaga biũ glaze ĩtarĩ na mĩatũka (crazing)     |
 | Terra cotta        |                   6–15% | Ĩrĩ na marima; nyũngũ cia mĩmera na indo cia mwaki mũnini        |
 
 ### Mũtego wa rĩũmba rĩa Cone 5–10
 
-Marĩũmba maingĩ ma biacara ma stoneware mendagio ta **“Cone 5–10”** kana **“mwaki wa gatagatĩ nginya mũnene”**, no maandĩkaga kũnyua maaĩ harĩ cone 10 tu (kwa ngerekano, 1.0% harĩ cone 10). Rĩacinwo nginya cone 6, rĩũmba o rĩu no rĩikare harĩ **4–6% kũnyua maaĩ**. Gĩkombe gĩthondeketwo na rĩũmba rĩtarĩ vitrified kũigana no **gĩtũũre maaĩ** kũgerera gĩtina gĩakĩo gĩtarĩ na glaze, gĩthũkie macini cia gũthambia indo, gĩkũrie mũũmũ thĩinĩ wa mĩatũka mĩnini, kana gĩatũke nĩ ũgarũrũku wa ũrugarĩ thĩinĩ wa microwave.
+Marĩũmba maingĩ ma biacara ma stoneware mendagio ta **“Cone 5–10”** kana **“mwaki wa gatagatĩ nginya mũnene”**, no maandĩkaga kũnyua maaĩ harĩ cone 10 tu (kwa ngerekano, 1.0% harĩ cone 10). Rĩacinwo nginya cone 6, rĩũmba o rĩu no rĩikare harĩ **4–6% kũnyua maaĩ**. Gĩkombe gĩthondeketwo na rĩũmba rĩtarĩ vitrified kũigana no **kĩhĩtũkie maaĩ** kũgerera gĩtina gĩakĩo gĩtarĩ na glaze, gĩthũkie macini cia gũthambia indo, gĩkũrie mũũmũ thĩinĩ wa mĩatũka mĩnini, kana gĩatũke nĩ ũgarũrũku wa ũrugarĩ thĩinĩ wa microwave.
 
 Mbere ya kwĩhoka rĩũmba o rĩothe harĩ indo cia irio kana cia kũnyua harĩ cone yaku, ĩka **kĩgeria gĩa gũtherũkia kĩa ũritũ 2** harĩ kĩgeria kana gĩcũhĩ gĩcinĩtwo gĩtarĩ na glaze:
 
@@ -55,27 +55,27 @@ Mbere ya kwĩhoka rĩũmba o rĩothe harĩ indo cia irio kana cia kũnyua harĩ 
 
 No wĩke cierĩ kĩgeria kĩa narua gĩa gũtherũkia kĩa ũritũ 2 na mathabu makinyanĩru ma ASTM C373 ma apparent porosity na bulk density thĩinĩ wa [Kĩbatarĩkia kĩa Vitrification na Kũnyua Maaĩ](/vitrification), na ũringithanie namba iria ciandĩkĩtwo harĩ marĩũmba ma biacara thĩinĩ wa [Mũtaratara wa Marĩũmba ma Gĩthimi](/clays).
 
-## Kũringana kwa glaze, kũgarũrũka kwa quartz na kũgambũka kwa ũrugarĩ {#glaze-fit}
+## Kũringana kwa glaze, kũgarũrũka kwa quartz na gũtambũrũka kwa ũrugarĩ {#glaze-fit}
 
 **Kũringana kwa glaze (Glaze fit)** gũtaaragĩria hinya ũrĩa ũrĩ gatagatĩ ka gĩcunjĩ kĩa glaze kĩhorĩte na rĩũmba:
 
-- **Mĩatũka / Crazing (glaze ĩkĩgucwo):** Glaze yanyiihire _makĩria gũkĩra_ rĩũmba hĩndĩ ya kũhora na ĩkĩĩguca ĩgathondeka mĩatũka mĩnini. Mĩatũka ya o rĩmwe yonekanaga kiln-inĩ; **mĩatũka ĩrĩa ĩceragĩrwo** no yoneke ciumia kana mĩeri thutha—makĩria marĩũmba-inĩ marĩ na marima marĩa magambũkaga kahora makĩnyua ũĩgũ kuuma rĩera-inĩ kana gũthambio.
+- **Mĩatũka / Crazing (glaze ĩkĩgucwo):** Glaze yanyiihire _makĩria gũkĩra_ rĩũmba hĩndĩ ya kũhora na ĩkĩĩguca ĩgathondeka mĩatũka mĩnini. Mĩatũka ya o rĩmwe yonekanaga kiln-inĩ; **mĩatũka ĩrĩa ĩceragĩrwo** no yoneke ciumia kana mĩeri thutha—makĩria marĩũmba-inĩ marĩ na marima marĩa matambũrũkaga kahora makĩnyua ũĩgũ kuuma rĩera-inĩ kana gũthambio.
 - **Gũtemũka / Shivering (glaze ĩkĩhihinywo):** Rĩũmba rĩanyiihire _makĩria gũkĩra_ glaze hĩndĩ ya kũhora, rĩgatũma glaze ĩiname na ĩtemũke mĩthia-inĩ mĩũgĩ, mĩnyitĩro-inĩ na mĩena-inĩ. Shivering nĩ ũgwati mũnene wa ũgitĩri wa irio tondũ tũcunjĩ tũũgĩ twa gĩcicio no tũgwe irio-inĩ.
 - **Kũhihinya hanini (Compression — kũringana kwega):** Kũhihinya hanini igũrũ rĩa glaze kũheaga nyũngũ hinya na kũgirĩrĩria mĩatũka gũtakinyĩtie gũtemũka.
 
 ### Kĩrĩa gĩtũmaga ũtangĩruta COE ya glaze kuuma WAK ya rĩũmba tu
 
-Maratacĩ ma ũhoro wa marĩũmba thĩinĩ wa Rũraya na icigo imwe cia Asia kaingĩ maandĩkaga **WAK** (gĩthimi gĩa kũgambũka kwa ũrugarĩ, kaingĩ `×10⁻⁶ / °C` gatagatĩ ka 20–400 °C kana 20–500 °C), na ibatarĩkia cia glaze itaraga COE ya glaze ya kuongerera kuuma namba-inĩ cia oxide. Nĩ ũndũ wa kũgucĩrĩria kũruta namba ici igĩrĩ na kuuga glaze “nĩĩringanĩte”. **Ndũkanehoke kũruta kũu guo guoka.**
+Maratacĩ ma ũhoro wa marĩũmba thĩinĩ wa Rũraya na icigo imwe cia Asia kaingĩ maandĩkaga **WAK** (gĩthimi gĩa gũtambũrũka kwa ũrugarĩ, kaingĩ `×10⁻⁶ / °C` gatagatĩ ka 20–400 °C kana 20–500 °C), na ibatarĩkia cia glaze itaraga COE ya glaze ya kuongerera kuuma namba-inĩ cia oxide. Nĩ ũndũ wa kũgucĩrĩria kũruta namba ici igĩrĩ na kuuga glaze “nĩĩringanĩte”. **Ndũkanehoke kũruta kũu guo guoka.**
 
 - Fomula cia COE ya oxide cia kuongerera (Appen, English & Turner) nĩ ithimi cia gwĩciria ithondeketwo nĩ ũndũ wa icicio hũthũ therũ, ti glaze cia crystalline matte, iria irĩ na boron nyingĩ kana iria irĩ na lithium nyingĩ.
 - Marĩũmba marĩ na **quartz** ya kristali ĩtarĩ nyitithanĩtio, ĩrĩa ĩgĩaga na **kũgarũrũka kwa alpha nginya beta quartz (quartz inversion)** gwa ihenya na gũcokeka harĩ 573 °C (1063 °F), hamwe na kũgarũrũka kwa cristobalite hakuhĩ 220 °C angĩkorwo silica nĩĩgarũrũkaga hĩndĩ ya gũcina. Kũhihinya kũu gwa ihenya gũtionekaga wega namba-inĩ ya WAK ya 20–400 °C.
-- Ihenya rĩa gũcina, ũtũũru wa glaze na kũnũha gwa gĩcunjĩ kĩa ũnyitithanio wa rĩũmba na glaze ciothe igarũraga hinya wa ma.
+- Ihenya rĩa gũcina, ũtungu wa glaze na kũnũha gwa gĩcunjĩ kĩa ũnyitithanio wa rĩũmba na glaze ciothe igarũraga hinya wa ma.
 
 ### Njĩra cia kwĩhokeka cia kũgeria kũringana kwa glaze
 
 1. **Kĩgeria kĩa ũrugarĩ na heho kuuma Maaĩ Maratherũka nginya Maaĩ ma Barafu (BWIW):** Rikia kĩgeria kĩrĩ na glaze maaĩ-inĩ maratherũka ndagĩka 5–10, ũcoke ũgĩikie ĩmwe kwa ĩmwe maaĩ-inĩ ma barafu. Cokera maita maingĩ na ũhake wino kana cai mũritũ igũrũ nĩguo wonanie mĩatũka mĩnini.
 2. **Kĩgeria kĩa Maaĩ ma Barafu nginya Maaĩ Maratherũka (IWCT) / autoclave:** Cokeria heho na ũrugarĩ (kana hinya wa ndogo ya maaĩ) nĩguo ũnyite mĩatũka ĩrĩa ĩceragĩrwo tene.
-3. **Kũringithania mageria rĩũmba-inĩ rĩaku mwene:** Rĩrĩa wageria glaze 3–4 rĩũmba-inĩ rĩna harĩ cone yaku, Glazecalc ĩringithanagia kũgambũka gũtarĩtwo kwa glaze njerũ o yothe na ithimi ciaku iria **ciahĩtũkire**, iria **ciatũkire** na iria **ciatemũkire** rĩũmba-inĩ o rĩu—o ĩkĩonania wega glaze cia matte, iria irĩ na boron nyingĩ na cia lithium harĩa COE ĩtarĩtwo ĩtarĩ na ũkinyanĩru mũnene.
+3. **Kũringithania mageria rĩũmba-inĩ rĩaku mwene:** Rĩrĩa wageria glaze 3–4 rĩũmba-inĩ rĩna harĩ cone yaku, Glazecalc ĩringithanagia gũtambũrũka gũtarĩtwo kwa glaze njerũ o yothe na ithimi ciaku iria **ciahĩtũkire**, iria **ciatũkire** na iria **ciatemũkire** rĩũmba-inĩ o rĩu—o ĩkĩonania wega glaze cia matte, iria irĩ na boron nyingĩ na cia lithium harĩa COE ĩtarĩtwo ĩtarĩ na ũkinyanĩru mũnene.
 
 ## Marĩũmba marũ ma kĩgera (iron) na manganese {#dark-clays}
 

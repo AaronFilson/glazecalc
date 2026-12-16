@@ -16,6 +16,8 @@ Tier 2 are clean, Tier 1's 110 new suspects were triaged (108 allowlisted, 2 typ
 suites pass. Tier 3 (cross-model, run by the owner) is still to do. Step 5: the branch is pushed and its PR opened, with
 the end-to-end tests left to CI.
 
+**Tier 3 proofing (2026-12-16):** a full cross-model Tier 3 audit (blind back-translation plus semantic judging against each language's style sheet) covered all 104 non-English languages across the PR's 8,125 changed entries. Verified defects were fixed across 74 languages (356 modified files, 2,303 edited entries), including critical safety and terminology corrections (e.g. Hausa lead-free wording, Sindhi imperative and between-firings wording, Luganda wet-cleanup and respirator/enclosure wording, Wolof `< 1%` silica limits and copper/hazard terms, Xhosa kiln-sitter warning, Kikuyu frit softening and eye-safety terms, Cebuano Tagalog-false-friend `malunok` → `matulon` and kiln-firing verb, Fula lungs and kiln-sitter terms, and Shahmukhi Punjabi untranslated safety/clay terms). All 521 edited safety and safety-critical entries across 40 languages were blindly re-verified to **0 critical / 0 major**, Tier 1 PR-delta spellcheck suspects were triaged to **0**, and the P0 semantic reports (`docs/translations/proof/reports/*-p0.json`) and `docs/translations/proof/ledger.json` were updated.
+
 The rebase met #259, which links the clay pages' cone ranges to the cone chart, and #259 and #260, which added
 cone-chart messages to `reference`. The clay pages keep both: the translated labels, linked. In the 24 reference files
 where both had changed a message, this branch's wording was kept. Some of their new translations use a stoneware word
@@ -48,10 +50,7 @@ What step 4 left open, for the owner:
   languages): ak, ff, bm, lg and ki; on the same line, Luganda's "label every cup" (container), Kikuyu's "beating
   coffee" and Fula's "every item of equipment" are older. Also older and unchecked: Lingala "kofukama" (kneel) for
   expansion, the Yoruba knife word for bladed kyanite, Tigrinya ንጹር ("clear") for "pure" in about ten records.
-- **Found outside this pass:** Filipino "nireklamo" (complained about) for reclaim, in 7 clay keys and the clay
-  guide; the Czech clay guide's "donutí vzbouchnout"; the Hausa reference note's "mara gubar" for lead-free;
-  Shahmukhi Punjabi records still half English; in the English home-safety guide, "a spare bowl that will be used up"
-  is unclear.
+- **Found outside this pass:** the Czech clay guide's "donutí vzbouchnout" and the English home-safety guide's "a spare bowl that will be used up" remain open; Filipino "nireklamo" (reclaim), Hausa "mara gubar" (lead-free), and the half-English Shahmukhi Punjabi safety/clay records were fixed in the 2026-12-16 Tier 3 proofing pass.
 
 Changes from the first draft, found while building:
 

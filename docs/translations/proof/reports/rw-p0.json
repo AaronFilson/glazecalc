@@ -1,7 +1,7 @@
 {
   "language": "rw",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-03",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:account:settings.lead.keepOff#11",
@@ -882,17 +882,6 @@
       "translated": "Natural red iron oxide icukurwa i Tierga, muri Esipanye: hafi 87% Fe2O3 hamwe na silica, dolomite na mica nke, bityo ku buremere bungana ni nkeya gato kurusha synthetic red iron oxide. Ifite umutuku-orange urabagirana iyo ari raw; irimo umunyu ushonga nke.",
       "proposedFix": "Natural red iron oxide icukurwa i Tierga, muri Esipanye: hafi 87% Fe2O3 hamwe na silica, dolomite na mica runaka, bityo ku buremere bungana ifite imbaraga nke gato kurusha synthetic red iron oxide. Ifite umutuku-orange ukeye iyo ari raw; irimo imyunyu ishonga runaka.",
       "rationale": "Concord error umunyu ushonga nke (cl. 3 umunyu + cl. 9 nke), plural 'some soluble salts' -> imyunyu ishonga runaka, and 'weaker' -> ifite imbaraga nke gato."
-    },
-    {
-      "id": "i18n-json:records:white-low-iron-bentonite-sold-by-kd46hw#493",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "White, low-iron bentonite sold by Spanish pottery suppliers (Prodesco, Marphil) as a glaze suspender and plasticiser. The sheet gives it as about 80% montmorillonite and 17% opal-C/cristobalite, which explains the very high silica.",
-      "backTranslation": "White, low-iron bentonite sold by Spanish clay material suppliers (Prodesco, Marphil) to help coats stand [suspend] and soften/plasticize them. The sheet gives it as about 80% montmorillonite and 17% opal-C/cristobalite, which explains the very high silica.",
-      "translated": "Bentonite yera, ifite iron nke, igurishwa n’abatanga ibikoresho by’ibumba bo muri Esipanye (Prodesco, Marphil) nk’ifasha amakoti guhagarara no kuyoroshya. Urupapuro ruyitanga nk’ifite hafi 80% montmorillonite na 17% opal-C/cristobalite, ari byo bisobanura silica nyinshi cyane.",
-      "proposedFix": "Bentonite yera, ifite iron nke, igurishwa n’abatanga ibikoresho by’ibumba bo muri Esipanye (Prodesco, Marphil) nka suspender y’ikoti y’ibirahure na plasticiser. Urupapuro ruyitanga nk’ifite hafi 80% montmorillonite na 17% opal-C/cristobalite, ari byo bisobanura silica nyinshi cyane.",
-      "rationale": "ifasha amakoti guhagarara no kuyoroshya ('helps coats stand and soften them') misses rw.md terms suspender, ikoti y’ibirahure, and plasticiser."
     },
     {
       "id": "i18n-json:safety:24-7-in-estonian-russian-and-jeackn#584",

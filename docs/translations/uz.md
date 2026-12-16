@@ -131,50 +131,50 @@ Keep EU directive numbers exact: **84/500/EEC Kengash Direktivasiga**, **2005/31
 
 ### 2.2 Materials and oxides
 
-| English                                           | Uzbek                                                          | Notes                                                                        |
-| ------------------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| silica (SiO₂)                                     | kremnezem (kremniy dioksidi, SiO₂)                             | **show English**. Ru-bridged; not kremniy (Si) or silikon. **Native check**. |
-| alumina (Al₂O₃)                                   | glinozem (alyuminiy oksidi, Al₂O₃)                             | Ru-bridged standard ceramics term. **Native check**.                         |
-| boron (B₂O₃)                                      | bor (bor oksidi, B₂O₃)                                         | Standard chemistry.                                                          |
-| potash (K₂O)                                      | kaliy oksidi (K₂O)                                             | **show English**. Avoid plain _potash_ (K₂CO₃). **Native check**.            |
-| soda (Na₂O)                                       | natriy oksidi (Na₂O)                                           | **show English**. Avoid plain _soda_ (Na₂CO₃). **Native check**.             |
-| lithium (Li₂O)                                    | litiy oksidi (litiy, Li₂O)                                     | Standard chemistry.                                                          |
-| calcium, lime (CaO)                               | kalsiy; kalsiy oksidi (CaO)                                    | Avoid _ohak_ for CaO in UMF.                                                 |
-| magnesium, magnesia (MgO)                         | magniy; magneziya (magniy oksidi, MgO)                         | Standard chemistry.                                                          |
-| barium (BaO), barium carbonate                    | bariy (BaO); bariy karbonat                                    | Standard chemistry.                                                          |
-| strontium (SrO)                                   | stronsiy (SrO)                                                 | Standard chemistry.                                                          |
-| zinc (ZnO), zinc oxide                            | rux (ZnO); rux oksidi                                          | Standard Uzbek chemistry (**rux**).                                          |
-| lead (PbO)                                        | qoʻrgʻoshin (PbO)                                              | Standard Uzbek chemistry (**qoʻrgʻoshin**).                                  |
-| iron (red iron oxide, black iron oxide)           | temir (qizil temir oksidi, qora temir oksidi)                  | Standard Uzbek chemistry.                                                    |
-| titanium, titania (TiO₂)                          | titan; titan dioksidi (TiO₂)                                   | Standard chemistry.                                                          |
-| raw materials (materials)                         | xomashyo (materiallar)                                         | Standard Uzbek industry term.                                                |
-| feldspar (spar)                                   | dala shpati                                                    | **show English**. Standard Uzbek geology/ceramics term.                      |
-| potash feldspar, soda feldspar                    | kaliyli dala shpati; natriyli dala shpati                      | Standard mineralogy.                                                         |
-| nepheline syenite                                 | nefelin siyenit                                                | **show English**. **No source**. **Native check**.                           |
-| Cornish stone (Cornwall stone, china stone)       | Kornuoll toshi                                                 | **No source**. **Native check**.                                             |
-| kaolin (UK: china clay)                           | kaolin                                                         | **show English**. Standard Uzbek ceramics term.                              |
-| calcined                                          | kalsinatsiyalangan (kuydirilgan)                               | **No source**. **Native check**.                                             |
-| ball clay                                         | plastik gil (ball clay)                                        | **show English**. **No source**. **Native check**.                           |
-| bentonite                                         | bentonit                                                       | Standard mineral name.                                                       |
-| slip clay                                         | shliker gili (oson eriydigan tabiiy gil)                       | **No source**. **Native check**.                                             |
-| whiting                                           | boʻr (kalsiy karbonat)                                         | **show English**. Not ohak (lime).                                           |
-| dolomite, talc                                    | dolomit; talk                                                  | Standard mineral names.                                                      |
-| wollastonite                                      | vollastonit                                                    | Standard mineral name. **Native check**.                                     |
-| flint                                             | chaqmoqtosh (flint)                                            | **show English**. **No source**. Explain US ground quartz vs UK flint.       |
-| quartz (free quartz, free silica)                 | kvars (erkin kvars, erkin kremnezem)                           | Standard mineral name (**kvars**).                                           |
-| frit                                              | fritta                                                         | **show English**. Ru-bridged term. **Native check**.                         |
-| raw borates (borax, colemanite, ulexite)          | xom boratlar (bura, kolemanit, uleksit)                        | **No source**. **Native check**.                                             |
-| soda ash, bone ash, wood ash                      | kalsinatsiyalangan soda; suyak kuli; yogʻoch kuli              | Standard terms.                                                              |
-| colorant                                          | boʻyovchi modda (boʻyovchi oksid)                              | **show English**. **No source**. **Native check**.                           |
-| stain                                             | pigment (tayyor keramik pigment)                               | **show English**. **Native check**.                                          |
-| cobalt, copper, chrome, manganese, nickel         | kobalt; mis; xrom; marganets; nikel                            | Standard Uzbek element names.                                                |
-| rutile                                            | rutil                                                          | Standard mineral name.                                                       |
-| opacifier                                         | xiralashtiruvchi (opatsifikator)                               | **No source**. **Native check**.                                             |
-| zircon                                            | tsirkon (tsirkoniy silikat)                                    | Standard mineral name. **Native check**.                                     |
-| suspender                                         | suspenziya ushlab turuvchi qoʻshimcha                          | **No source**. **Native check**.                                             |
-| refractory                                        | olovbardosh                                                    | Standard Uzbek technical term.                                               |
-| softening point, half-sphere point (fusion, flow) | yumshash harorati; yarim sharcha nuqtasi (erish, oqib tushish) | **No source**. **Native check**.                                             |
-| substitute (stand-in, replacement)                | oʻrinbosar (almashtiruvchi)                                    | Standard Uzbek term.                                                         |
+| English                                           | Uzbek                                                          | Notes                                                                                      |
+| ------------------------------------------------- | -------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| silica (SiO₂)                                     | kremniy dioksidi (SiO₂; kremnezem)                             | **show English**. Standard Uzbek chemistry; not kremniy (Si) or silikon. **Native check**. |
+| alumina (Al₂O₃)                                   | glinozem (alyuminiy oksidi, Al₂O₃)                             | Ru-bridged standard ceramics term. **Native check**.                                       |
+| boron (B₂O₃)                                      | bor (bor oksidi, B₂O₃)                                         | Standard chemistry.                                                                        |
+| potash (K₂O)                                      | kaliy oksidi (K₂O)                                             | **show English**. Avoid plain _potash_ (K₂CO₃). **Native check**.                          |
+| soda (Na₂O)                                       | natriy oksidi (Na₂O)                                           | **show English**. Avoid plain _soda_ (Na₂CO₃). **Native check**.                           |
+| lithium (Li₂O)                                    | litiy oksidi (litiy, Li₂O)                                     | Standard chemistry.                                                                        |
+| calcium, lime (CaO)                               | kalsiy; kalsiy oksidi (CaO)                                    | Avoid _ohak_ for CaO in UMF.                                                               |
+| magnesium, magnesia (MgO)                         | magniy; magneziya (magniy oksidi, MgO)                         | Standard chemistry.                                                                        |
+| barium (BaO), barium carbonate                    | bariy (BaO); bariy karbonat                                    | Standard chemistry.                                                                        |
+| strontium (SrO)                                   | stronsiy (SrO)                                                 | Standard chemistry.                                                                        |
+| zinc (ZnO), zinc oxide                            | rux (ZnO); rux oksidi                                          | Standard Uzbek chemistry (**rux**).                                                        |
+| lead (PbO)                                        | qoʻrgʻoshin (PbO)                                              | Standard Uzbek chemistry (**qoʻrgʻoshin**).                                                |
+| iron (red iron oxide, black iron oxide)           | temir (qizil temir oksidi, qora temir oksidi)                  | Standard Uzbek chemistry.                                                                  |
+| titanium, titania (TiO₂)                          | titan; titan dioksidi (TiO₂)                                   | Standard chemistry.                                                                        |
+| raw materials (materials)                         | xomashyo (materiallar)                                         | Standard Uzbek industry term.                                                              |
+| feldspar (spar)                                   | dala shpati                                                    | **show English**. Standard Uzbek geology/ceramics term.                                    |
+| potash feldspar, soda feldspar                    | kaliyli dala shpati; natriyli dala shpati                      | Standard mineralogy.                                                                       |
+| nepheline syenite                                 | nefelin siyenit                                                | **show English**. **No source**. **Native check**.                                         |
+| Cornish stone (Cornwall stone, china stone)       | Kornuoll toshi                                                 | **No source**. **Native check**.                                                           |
+| kaolin (UK: china clay)                           | kaolin                                                         | **show English**. Standard Uzbek ceramics term.                                            |
+| calcined                                          | kalsinatsiyalangan (kuydirilgan)                               | **No source**. **Native check**.                                                           |
+| ball clay                                         | plastik gil (ball clay)                                        | **show English**. **No source**. **Native check**.                                         |
+| bentonite                                         | bentonit                                                       | Standard mineral name.                                                                     |
+| slip clay                                         | shliker gili (oson eriydigan tabiiy gil)                       | **No source**. **Native check**.                                                           |
+| whiting                                           | boʻr (kalsiy karbonat)                                         | **show English**. Not ohak (lime).                                                         |
+| dolomite, talc                                    | dolomit; talk                                                  | Standard mineral names.                                                                    |
+| wollastonite                                      | vollastonit                                                    | Standard mineral name. **Native check**.                                                   |
+| flint                                             | chaqmoqtosh (flint)                                            | **show English**. **No source**. Explain US ground quartz vs UK flint.                     |
+| quartz (free quartz, free silica)                 | kvars (erkin kvars, erkin kremnezem)                           | Standard mineral name (**kvars**).                                                         |
+| frit                                              | fritta                                                         | **show English**. Ru-bridged term. **Native check**.                                       |
+| raw borates (borax, colemanite, ulexite)          | xom boratlar (bura, kolemanit, uleksit)                        | **No source**. **Native check**.                                                           |
+| soda ash, bone ash, wood ash                      | kalsinatsiyalangan soda; suyak kuli; yogʻoch kuli              | Standard terms.                                                                            |
+| colorant                                          | boʻyovchi modda (boʻyovchi oksid)                              | **show English**. **No source**. **Native check**.                                         |
+| stain                                             | pigment (tayyor keramik pigment)                               | **show English**. **Native check**.                                                        |
+| cobalt, copper, chrome, manganese, nickel         | kobalt; mis; xrom; marganets; nikel                            | Standard Uzbek element names.                                                              |
+| rutile                                            | rutil                                                          | Standard mineral name.                                                                     |
+| opacifier                                         | xiralashtiruvchi (opatsifikator)                               | **No source**. **Native check**.                                                           |
+| zircon                                            | tsirkon (tsirkoniy silikat)                                    | Standard mineral name. **Native check**.                                                   |
+| suspender                                         | suspenziya ushlab turuvchi qoʻshimcha                          | **No source**. **Native check**.                                                           |
+| refractory                                        | olovbardosh                                                    | Standard Uzbek technical term.                                                             |
+| softening point, half-sphere point (fusion, flow) | yumshash harorati; yarim sharcha nuqtasi (erish, oqib tushish) | **No source**. **Native check**.                                                           |
+| substitute (stand-in, replacement)                | oʻrinbosar (almashtiruvchi)                                    | Standard Uzbek term.                                                                       |
 
 ### 2.3 Clay, ware and firing stages
 
@@ -237,7 +237,7 @@ Keep EU directive numbers exact: **84/500/EEC Kengash Direktivasiga**, **2005/31
 | red heat, dull red                                                          | qizil qizish; toʻq qizil                                                                         | **No source**. **Native check**.                    |
 | quartz inversion                                                            | kvars inversiyasi                                                                                | **show English**. **No source**. **Native check**.  |
 | oxidation                                                                   | oksidlanish muhitida pishirish (oksidlanish)                                                     | **show English**. **No source**. **Native check**.  |
-| reduction                                                                   | tiklanish muhitida pishirish (tiklanish)                                                         | **show English**. **No source**. **Native check**.  |
+| reduction                                                                   | qaytarilish muhitida pishirish (qaytarilish)                                                     | **show English**. **No source**. **Native check**.  |
 | atmosphere                                                                  | xumdon muhiti (atmosfera)                                                                        | **No source**. **Native check**.                    |
 | drop-and-hold                                                               | tushirish va ushlab turish (drop-and-hold)                                                       | **show English**. **No source**. **Native check**.  |
 | slow cooling (slow cool)                                                    | sekin sovutish                                                                                   | **No source**.                                      |
@@ -322,7 +322,7 @@ Keep EU directive numbers exact: **84/500/EEC Kengash Direktivasiga**, **2005/31
 | N95, P100, FFP2, FFP3, P2, P3                          | N95, P100, FFP2, FFP3, P2, P3                                              | Never translated.                                              |
 | half mask, powered respirator (PAPR)                   | yarim niqob; majburiy havo beruvchi respirator (PAPR)                      | **No source**. **Native check**.                               |
 | fit test                                               | yuzga zich oʻtirishini tekshirish                                          | **No source**. **Native check**.                               |
-| HEPA vacuum (dust Class M)                             | HEPA-filtrli changyutkich (M sinf changi)                                  | Keep HEPA and M. **Native check**.                             |
+| HEPA vacuum (dust Class M)                             | HEPA-filtrli changyutkich (chang boʻyicha M sinfi)                         | Keep HEPA and M. **Native check**.                             |
 | wet cleaning (wet mop, wet-wipe), dry sweeping         | nam tozalash; quruq supurish                                               | Standard safety wording.                                       |
 | local exhaust ventilation (LEV)                        | mahalliy tortma shamollatish tizimi                                        | **show English**. **No source**. **Native check**.             |
 | make-up air                                            | kiruvchi toza havo                                                         | **No source**. **Native check**.                               |

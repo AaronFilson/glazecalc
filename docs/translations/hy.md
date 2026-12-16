@@ -175,7 +175,7 @@ Armenia is not an EU member state; `AM` region data is not yet built. Where Engl
 | Cornish stone (Cornwall stone, china stone)       | կոռնուոլյան քար                                       | No source. Native check.                                             |
 | kaolin (UK: china clay)                           | կաոլին (ճենապակյա կավ)                                | **show English**. hy.wikipedia («կաոլին»), summary.                  |
 | calcined                                          | կալցինացված (շիկացված)                                | No source. Native check.                                             |
-| ball clay                                         | գնդակավոր կավ (ball clay)                             | **show English**. No source. Native check.                           |
+| ball clay                                         | պլաստիկ կավ (ball clay)                               | **show English**. No source. Native check.                           |
 | bentonite                                         | բենտոնիտ                                              | Standard mineral name.                                               |
 | slip clay                                         | ինքնահալվող կավ (շլիքերային կավ)                      | No source. Native check.                                             |
 | whiting                                           | կավիճ (կալցիումի կարբոնատ)                            | **show English**. Armenian pottery summary («կավիճ»). Not կիր.       |

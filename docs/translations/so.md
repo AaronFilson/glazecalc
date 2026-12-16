@@ -227,7 +227,7 @@ HEPA, FFP2/FFP3, N95, GHS codes**; Glazecalc.
 | shrinkage                             | yaraan (yaraanta)                               | As the clay file and the clay guide; chemistry and records too (not _isku-soo-urur_, _yaraansho_). **Native check** |
 | water absorption                      | nuugista biyaha; in the summary line _nuugista_ | As the clay file. **Native check**                                                                                  |
 | water of plasticity                   | biyaha plasticity                               | As `materialSheet.waterOfPlasticity`. **Native check**                                                              |
-| particle size                         | cabbirka qaybaha                                | As the root `meta.materialsCompare` and the records. **Native check**                                               |
+| particle size                         | cabbirka qurubyada                              | As the root `meta.materialsCompare` and the records. **Native check**                                               |
 | dry strength                          | xoogga qalalan                                  | _qalalan_ in every file (never _qallalan_; the verb stays _qallal-_). **Native check**                              |
 | density of the solids                 | cufnaanta walxaha adag                          | _cufnaan_ as the root and records; _walxo adag_ as the records' "solids". **Native check**                          |
 | finer than 1 µm                       | ka yar 1 µm                                     | Smaller than. **Native check**                                                                                      |

@@ -110,7 +110,7 @@
     "bandMidTitle": "Средно изпичане (конуси {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
     "bandMidSummary": "Каменина и порцелан за електрически пещи. Граници на Hesselberth & Roy за конус {cone}: {limits}. Съчетайте <epk>EPK Kaolin</epk> с <making>приготвянето на глазура</making>.",
     "bandHighTitle": "Високо изпичане (конуси {cones}, {minC}–{maxC} °C / {minF}–{maxF} °F)",
-    "bandHighSummary": "Каменина и порцелан за редукционно изпичане. Граници на Hesselberth & Roy за конус {cone}: {limits}. Разгледайте <oribe>Oribe</oribe>, <shino>Shino</shino> и <silica>Silica</silica>.",
+    "bandHighSummary": "Каменина и порцелан за редукционно изпичане. Граници на Hesselberth & Roy за конус {cone}: {limits}. Разгледайте <oribe>Oribe</oribe>, <shino>Shino</shino> и <silica>Кварц</silica>.",
     "bandAction": "Отвори рецепта за конус {cone}",
     "bandRecipeTitle": "Глазура за конус {cone}",
     "exploreMore": "Разгледайте <materials>всички стандартни суровини</materials>, <famous>известни глазури</famous> и <basics>основи на глазирането</basics>.",

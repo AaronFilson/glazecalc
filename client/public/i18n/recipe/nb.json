@@ -868,7 +868,7 @@
     "kindLegend": "Type blanding",
     "kinds": {
       "line": "Linje (2 oppskrifter)",
-      "biaxial": "Tokomponent (4 oppskrifter)",
+      "biaxial": "Biaksial (4 oppskrifter)",
       "triaxial": "Trekomponent (3 oppskrifter)"
     },
     "steps": {

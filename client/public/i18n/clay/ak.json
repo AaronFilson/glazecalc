@@ -114,11 +114,11 @@
     "absorption": "nsuo-twe {value}%"
   },
   "materialSheet": {
-    "heading": "Nipadua su ahodoɔ (dɔteɛ / mineral data sheet)",
+    "heading": "Physical su ahodoɔ (dɔteɛ / mineral data sheet)",
     "classLabel": "Adeɛ kuw",
     "classNone": "Wɔannkyerɛ",
     "compareLink": "Toto ho wɔ nkyɛnkyɛn",
-    "optionalSummary": "Nipadua data sheet (wo paw — ma dɔteɛ ne minerals)",
+    "optionalSummary": "Physical data sheet (wo paw — ma dɔteɛ ne minerals)",
     "cone": "Nhwɛsoɔ cone",
     "dryingShrinkage": "Nwo ntwetweɛ (%)",
     "firingShrinkage": "Ogya-hye ntwetweɛ (%)",
@@ -203,10 +203,10 @@
     "myMaterials": "Me nneɛma",
     "addSlot": "Fa adeɛ foforɔ ka ho",
     "removeSlot": "Yi adeɛ {n} firi mu",
-    "sheetHeading": "Nipadua su ahodoɔ",
+    "sheetHeading": "Physical su ahodoɔ",
     "conesDiffer": "Nneɛma yi tintim ogya-hye su ahodoɔ wɔ cones soronko so ({cones}). Toto ogya-hye ntwetweɛ ne nsuo-twe ho a saa cone nsonsonoeɛ no wɔ w’adwene mu.",
     "property": "Su",
-    "noSheetData": "Nneɛma a woapaw yi mu biara nni nipadua data sheet nɔma ɛ.",
+    "noSheetData": "Nneɛma a woapaw yi mu biara nni physical data sheet nɔma ɛ.",
     "oxidesHeading": "Oxide nhwehwɛmu (mu duru %)",
     "oxide": "Oxide",
     "noOxides": "Nneɛma a woapaw yi mu biara nni oxide nhwehwɛmu a wobɛtoto ho."

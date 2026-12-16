@@ -47,13 +47,13 @@ Label: Mitu t'aqaman hina sapsilla unu ch'unqay
 
 Achka qhatuna gres pastakunam **"Cono 5–10"** utaq **"chawpi-hatun ruphay"** nispa rantikunku, ichaqa Cono 10-llapim unu ch'unqayta willanku (ahinataq, 1.0% Cono 10-pi). Cono 6-kama ruphachisqaqa, chay kaqlla mitu pastaqa **4–6% unu ch'unqaypi** qhipanmanmi. Pisi vitrificasqa mitumanta rurasqa tazaqa mana esmaltasqa **chakinmanta unuta lluqsichinmanmi**, lavavajillasta qhillichanman, huch'uy cuarteado ukhupi q'uñurayta wiñachinman, utaq microondaspi térmica shockwan p'akikunman.
 
-Mayqin mitupipas conoykipi mikhuna utaq ukyana sañakunapaq manaraq iñispa, mana esmaltasqa ruphasqa barrapi utaq anillopi **2-weight t'impuchiy pruebata** ruray:
+Mayqin mitupipas conoykipi mikhuna utaq ukyana sañakunapaq manaraq iñispa, mana esmaltasqa ruphasqa barrapi utaq anillopi **2 llasayniyuq t'impuchiy pruebata** ruray:
 
 1. Ch'aki ruphasqa sañata pesay (`firedWeight`).
 2. 2 horata t'impuchkaq unupi ch'ullchiy (utaq 1 horata t'impuchispa tukuy tuta unupi chiriyachiy), huq'u toallawan hawanpi unuta pichay, yapamantataq pesay (`soakedWeight`).
 3. Yupay: `absorption % = ((soakedWeight - firedWeight) / firedWeight) * 100`.
 
-Utqaylla 2-weight t'impuchiy pruebatapas, llapan ASTM C373 rikukuq porosidad densidad aparente yupaytapas [Vitrificación, Unu Ch'unqay Calculadorapi](/vitrification) rurayta atinki, qhatuna pastakunapa qillqasqa yupayninkunatapas [Estándar Mitukuna Listapi](/clays) tupachiyta atinki.
+Utqaylla 2 llasayniyuq t'impuchiy pruebatapas, llapan ASTM C373 rikukuq porosidad densidad aparente yupaytapas [Vitrificación, Unu Ch'unqay Calculadorapi](/vitrification) rurayta atinki, qhatuna pastakunapa qillqasqa yupayninkunatapas [Estándar Mitukuna Listapi](/clays) tupachiyta atinki.
 
 ## Esmalte tupaqnin, cuarzo t'ikrakuy, térmica expansiónpas {#glaze-fit}
 
@@ -75,7 +75,7 @@ Europapi Asiapas wakinninpi mitu fichakunaqa achka kutim **WAK** (térmica expan
 
 1. **T'impuchkaq unumanta chullunku unuman (BWIW) térmica shock prueba:** Esmaltasqa probetata 5–10 minuto t'impuchkaq unupi ch'ullchiy, chaymantataq chiqalla chullunku unuman churay. Achka kutita yapamanta ruray, tintawan utaq sinchi téwan hawanpi qhaquy huch'uy cuarteado rikhurichinapaq.
 2. **Chullunku unumanta t'impuchkaq unuman (IWCT) / autoclave prueba:** Chiriwan q'uñiwan (utaq wapsi ñit'iywan) t'ikrachiy qhipa cuarteadota ñawpaqta tarinaykipaq.
-3. **Kikiykipa mituykipi prueba tupachiy:** Huk sapalla mitu pastapi conoykipi 3–4 esmalteta pruebasqayki qhipaman, Glazecalcqa ima musuq esmaltepa yupasqa expansiónnintapas chay kaqlla mitupi kikiykipa **allin lluqsiq**, **cuarteasqa**, **descascarillasqa** qhawarinaykikunawan tupachin—mate, achka boro, litio esmaltekunatapas sut'ita señalaspa maypichus yupasqa COE pisi willaq.
+3. **Kikiykipa mituykipi prueba tupachiy:** Huk sapalla mitu pastapi conoykipi 3–4 esmalteta pruebasqayki qhipaman, Glazecalcqa ima musuq esmaltepa yupasqa expansiónnintapas chay kaqlla mitupi kikiykipa **allin lluqsisqa**, **cuarteasqa**, **descascarillasqa** qhawarinaykikunawan tupachin—mate, achka boro, litio esmaltekunatapas sut'ita señalaspa maypichus yupasqa COE pisi willaq.
 
 ## Yana hierro, manganeso mitukuna {#dark-clays}
 

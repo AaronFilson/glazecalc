@@ -278,7 +278,7 @@
       "analysis": "<b>Sɛgɛsɛgɛli ni dan hakɛw</b>, glaze kɛcogo kɔrɔ, bɛ oxide kelen-kelen bɛɛ molew, mole % ani girinya jɛnilen % jira, girinya bɔlen jɛnili la ani funteni bonya-dɔgɔya jatebɔlen, jate min bɛ glazew suma.",
       "limits": "<b>Dan hakɛw</b> bɛ unity fɔrimili sigi dan hakɛ jɛkulu dɔ kunbɛn na: Hesselberth & Roy ka glaze sabatilenw dan hakɛw fo ni i ye Glazecalc yɛrɛ ta sugandi (sugandili bɛ mara n’i ka labɛncogow ye). A bɛ jɛnili yɔrɔ sɛgɛsɛgɛ glaze kɛcogo ka <b>Jɛnili</b> bɛ min di: a cone, walima a jɛrɛ. Jɛrɛ min bɛ tɛmɛ yɔrɔw cɛ, i n’a fɔ cone 6 fo 10, o bɛ yɔrɔ fila bɛɛ sɛgɛsɛgɛliw jira kɛrɛ ni kɛrɛ. Walasa ka yɔrɔ kelen dɔrɔn sɛgɛsɛgɛ, a sugandi dan hakɛw yɛrɛ ka <b>Dan hakɛw ye</b> kɛsu kɔnɔ, min bɛ tɛmɛ glaze kɛcogo jɛnili kan ani a bɛ mara ni glaze kɛcogo ye. Hesselberth & Roy jatew bɛ cone 6 ni cone 10 ye, o la jɛnili dɔgɔman na a b’a fɔ u tɛ baara kɛ. U ye ɲɛminɛlanw ye, tɛmɛli walima binni tɛ. San fɛ, sira kelen bɛ glaze ka boron, silica ani alumina suma n’a jɛnili ye, Katz ka boron sariya fɛ ani Hesselberth & Roy jatew fɛ dan hakɛ jɛkulu o jɛkulu i b’a sugandi: a bɛ kɔrɔsili di dɔrɔn ni u bɛnna a kan ko glaze bɛ i n’a fɔ jɛnili wɛrɛ, a b’a fɔ tuma min a tɛ se ka latigɛ (lead (Pb), lithium, raku ani suguw), ani a ye ɲɛminɛlan ye, kɔrɔbɔli tɛ.",
       "stull": "<b>Stull kariti</b> bɛ glaze ka silica sigi a ka alumina kunbɛn na, ni Stull ka manamanabali (matte), manamana-dɔɔnin (semi-matte) ani manamanalen yɔrɔw ni dan hakɛ jɛkulu ka jɛrɛw ye. A ye ɲɛminɛlan ye ɲɛda ma, kiriyɛli tɛ.",
-      "slurry": "<b>Specific gravity ni ji</b> bɛ baara kɛ ni Brongniart ka fɔrimili ye: glaze sumalen yɔrɔ pɛsɛ, o kɔ glaze jalen bɛ min fiyɛn kɔnɔ, ji min b’a se SG ma i bɛ min fɛ, walima ji batch kura ye, o ye. Tɛliyaw bɛ tugu i ka labɛncogo kɔ specific gravity, Baumé walima pint weight ye."
+      "slurry": "<b>Specific gravity ni ji</b> bɛ baara kɛ ni Brongniart ka fɔrimili ye: glaze sumalen yɔrɔ pɛsɛ, o kɔ glaze jalen bɛ min fiyɛn kɔnɔ, ji min b’a se SG ma i bɛ min fɛ, walima ji batch kura ye, o ye. Densitéw bɛ tugu i ka labɛncogo kɔ specific gravity, Baumé walima pint weight ye."
     },
     "print": {
       "heading": "A bɔ sɛbɛn kan glaze-so ye",
@@ -755,12 +755,12 @@
     },
     "measured": {
       "sg": "A ka SG sisan",
-      "baume": "A ka tɛliya sisan, °Bé",
+      "baume": "A ka densité sisan, °Bé",
       "pint": "A ka pinti girinya sisan, oz pinti imperiyali kelen kɔnɔ"
     },
     "target": {
       "sg": "I bɛ SG min fɛ",
-      "baume": "I bɛ tɛliya min fɛ, °Bé",
+      "baume": "I bɛ densité min fɛ, °Bé",
       "pint": "I bɛ pinti girinya min fɛ, oz"
     },
     "drySg": "Baarakɛminɛn jalenw SG",
@@ -768,10 +768,10 @@
     "drySgNeeded": "Baarakɛminɛn jalenw SG sɛbɛn walasa ka glaze jalen fiyɛn kɔnɔ ani ji batch kura ye sɔrɔ.",
     "estimate": {
       "sheet": "Jate surunya, {sg}, ka bɔ baarakɛminɛn kelen-kelen bɛɛ kunnafonisɛbɛn na. A falen ni i bɛ fisa dɔn.",
-      "mineral": "Jate surunya, {sg}, ka bɔ baarakɛminɛn kelen-kelen bɛɛ dilannen bɛ min na: a kabakurun tɛliya sumanlen. A falen ni i bɛ fisa dɔn.",
+      "mineral": "Jate surunya, {sg}, ka bɔ baarakɛminɛn kelen-kelen bɛɛ dilannen bɛ min na: a kabakurun ka densité sumanlen. A falen ni i bɛ fisa dɔn.",
       "kind": "Jate surunya, {sg}: feldsparuw ni bɔgɔw girinya ye 2.6 ɲɔgɔn ye. A falen ni i bɛ fisa dɔn.",
       "glass": "Jate surunya, {sg}, jatebɔlen ka bɔ fritiw oxidew la (u ye verre ye). A falen ni i bɛ fisa dɔn.",
-      "mixed": "Jate surunya, {sg}, ka bɔ baarakɛminɛn kelen-kelen bɛɛ la: a kabakurun tɛliya sumanlen, 2.6 ɲɔgɔn feldsparuw ni bɔgɔw ye, ani fritiw jatebɔlen ka bɔ u ka oxidew la. A falen ni i bɛ fisa dɔn.",
+      "mixed": "Jate surunya, {sg}, ka bɔ baarakɛminɛn kelen-kelen bɛɛ la: a kabakurun ka densité sumanlen, 2.6 ɲɔgɔn feldsparuw ni bɔgɔw ye, ani fritiw jatebɔlen ka bɔ u ka oxidew la. A falen ni i bɛ fisa dɔn.",
       "leftOut": "A tora kɛnɛma, barisa u ka SG ma dɔn: {names}.",
       "none": "Jate surunya tɛ nin glaze kɛcogo ye: {names} ka SG ma dɔn. A sɛbɛn ni i b’a dɔn.",
       "was": "I ka jate de kɛra. Jate surunya tun ye {sg} ye; yɔrɔ lankolon kɛ walasa ka kɔsegi a ma."

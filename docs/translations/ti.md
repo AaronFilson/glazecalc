@@ -156,7 +156,7 @@ Every row is **`Native check`** / **`No source`** for studio ceramics unless not
 | flint **show English**, quartz                    | ፍሊንት (flint)፣ ኳርትዝ (quartz)                             | No source, Native check.                |
 | frit **show English**                             | ፍሪት (frit)                                              | Loan. No source.                        |
 | wood ash, rice-straw ash, bone ash                | ናይ ዕንጨይቲ ሓሙዅሽቲ፣ ናይ ሓሰር ሩዝ ሓሙዅሽቲ፣ ናይ ዓጽሚ ሓሙዅሽቲ           | Attested `ሓሙዅሽቲ` (ash), `ዕንጨይቲ`, `ዓጽሚ`. |
-| colorant **show English**, stain **show English** | መሕበሪ (colorant)፣ ስቴይን (stain)                           | Never `ርስሓት` for stain. Native check.   |
+| colorant **show English**, stain **show English** | ሕብሪ ወሃቢ (colorant)፣ ስቴይን (stain)                        | Never `ርስሓት` for stain. Native check.   |
 | opacifier, zircon, suspender, calcined            | ኦፓሲፋየር፣ ዚርኮን፣ መንጠልጠሊ (suspender)፣ ቅድሚኡ ዝተቓጸለ (calcined) | No source, Native check.                |
 
 ### 2.3 Clay, ware, and firing stages

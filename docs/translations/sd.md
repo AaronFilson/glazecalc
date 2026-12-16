@@ -265,7 +265,7 @@ Every row carries either a source short name or "No source", and every row a nat
 | opacifier                                         | اپيڪ ڪندڙ مادو                              | No source. Native check.                                                                                                                                                   |
 | zircon                                            | زرڪون                                       | No source. Native check.                                                                                                                                                   |
 | suspender                                         | معلق ڪندڙ                                   | No source. Native check.                                                                                                                                                   |
-| refractory                                        | حرارت پروف                                  | No source. Native check.                                                                                                                                                   |
+| refractory                                        | حرارت برداشت ڪندڙ                           | No source. Native check.                                                                                                                                                   |
 | softening point, half-sphere point (fusion, flow) | نرم ٿيڻ جو نقطو؛ اڌ گول نقطو؛ وهڻ جو نقطو   | No source. Native check.                                                                                                                                                   |
 | substitute (stand-in, replacement)                | متبادل                                      | No source. Native check.                                                                                                                                                   |
 | sulfur                                            | سلفر                                        | No source. Native check.                                                                                                                                                   |
@@ -273,31 +273,31 @@ Every row carries either a source short name or "No source", and every row a nat
 
 ### 2.3 Clay, ware and firing stages
 
-| English                         | Sindhi                         | Notes                                                                                  |
-| ------------------------------- | ------------------------------ | -------------------------------------------------------------------------------------- |
-| clay body (body)                | مٽيءَ جو جسم                    | **show English**. No source. Native check.                                             |
-| ware (pot, piece)               | برتن؛ شيءِ                      | No source. Native check.                                                               |
-| functional ware                 | ڪم ايندڙ برتن                  | No source. Native check.                                                               |
-| hollowware, flatware            | کنڊا برتن؛ چپٽا برتن           | No source. Native check.                                                               |
-| earthenware                     | مٽيءَ جا برتن                   | **show English**. No source. Native check.                                             |
-| stoneware                       | اسٽون ويئر                     | **show English**. No source. Native check.                                             |
-| porcelain                       | چيني                           | No source. Native check.                                                               |
-| vitreous, vitrification         | شيشي جهڙو؛ شيشي جهڙو ٿيڻ       | No source. Native check.                                                               |
-| porous, porosity                | ڇيدار؛ ڇيدائي                  | No source. Native check.                                                               |
-| mature, maturity                | پختو ٿيڻ؛ پختگي                | No source. Native check.                                                               |
-| plastic, plasticity             | لچڪدار؛ لچڪ                    | No source. Native check.                                                               |
-| greenware                       | ڪچا برتن                       | **show English**. No source. Native check.                                             |
-| leather-hard                    | اڌ سُڪو                         | No source. Native check.                                                               |
-| bone dry                        | مڪمل سُڪو                       | Kashi study gives "khudoo" for the bone-dry stage, transliteration only. Native check. |
-| bisque (UK: biscuit)            | بسڪٽ (پھرين پچاءُ)              | **show English**. No source. Native check.                                             |
-| glaze firing (UK: glost firing) | گلیز پچاءُ                      | **show English**. No source. Native check.                                             |
-| once-firing (single firing)     | هڪ ڀيرو پچاءُ                   | **show English**. No source. Native check.                                             |
-| slip                            | سلپ                            | Kashi study gives "astar" for a white slip coat, transliteration only. Native check.   |
-| engobe                          | انگوب                          | No source. Native check.                                                               |
-| underglaze                      | انڊر گلیز                      | No source. Native check.                                                               |
-| foot                            | پيندو                          | No source. Native check.                                                               |
-| low fire, mid fire, high fire   | گهٽ پچاءُ؛ وچولو پچاءُ؛ وڏو پچاءُ | No source. Native check.                                                               |
-| raku                            | راڪو                           | No source. Native check.                                                               |
+| English                         | Sindhi                                     | Notes                                                                                  |
+| ------------------------------- | ------------------------------------------ | -------------------------------------------------------------------------------------- |
+| clay body (body)                | مٽيءَ جو مرڪب                               | **show English**. No source. Native check.                                             |
+| ware (pot, piece)               | برتن؛ شيءِ                                  | No source. Native check.                                                               |
+| functional ware                 | ڪم ايندڙ برتن                              | No source. Native check.                                                               |
+| hollowware, flatware            | کنڊا برتن؛ چپٽا برتن                       | No source. Native check.                                                               |
+| earthenware                     | مٽيءَ جا برتن                               | **show English**. No source. Native check.                                             |
+| stoneware                       | اسٽون ويئر                                 | **show English**. No source. Native check.                                             |
+| porcelain                       | پورسلين                                    | No source. Native check.                                                               |
+| vitreous, vitrification         | شيشي جهڙو؛ شيشي جهڙو ٿيڻ                   | No source. Native check.                                                               |
+| porous, porosity                | ڇيدار؛ ڇيدائي                              | No source. Native check.                                                               |
+| mature, maturity                | پختو ٿيڻ؛ پختگي                            | No source. Native check.                                                               |
+| plastic, plasticity             | لچڪدار؛ لچڪ                                | No source. Native check.                                                               |
+| greenware                       | ڪچا برتن                                   | **show English**. No source. Native check.                                             |
+| leather-hard                    | اڌ سُڪو                                     | No source. Native check.                                                               |
+| bone dry                        | مڪمل سُڪو                                   | Kashi study gives "khudoo" for the bone-dry stage, transliteration only. Native check. |
+| bisque (UK: biscuit)            | بِسڪ (پھرين پچاءُ)                           | **show English**. No source. Native check.                                             |
+| glaze firing (UK: glost firing) | گلیز پچاءُ                                  | **show English**. No source. Native check.                                             |
+| once-firing (single firing)     | هڪ ڀيرو پچاءُ                               | **show English**. No source. Native check.                                             |
+| slip                            | سلپ                                        | Kashi study gives "astar" for a white slip coat, transliteration only. Native check.   |
+| engobe                          | انگوب                                      | No source. Native check.                                                               |
+| underglaze                      | انڊر گلیز                                  | No source. Native check.                                                               |
+| foot                            | پيندو                                      | No source. Native check.                                                               |
+| low fire, mid fire, high fire   | گهٽ پچاءُ؛ وچولو پچاءُ؛ وڌيڪ گرميءَ وارو پچاءُ | No source. Native check.                                                               |
+| raku                            | راڪو                                       | No source. Native check.                                                               |
 
 ### 2.4 Kilns, cones and firing
 
@@ -356,7 +356,7 @@ Every row carries either a source short name or "No source", and every row a nat
 | defect                      | نقص                 | No source. Native check.                   |
 | crazing (craze)             | باريڪ درار          | **show English**. No source. Native check. |
 | crackle                     | ڪريڪل               | No source. Native check.                   |
-| shivering                   | ڇِرڪڻ                | **show English**. No source. Native check. |
+| shivering                   | پرت لهڻ             | **show English**. No source. Native check. |
 | crawling (crawl)            | پاڻ ڇڏڻ (crawling)  | **show English**. No source. Native check. |
 | pinholing (pinholes)        | ننڍا سوراخ          | **show English**. No source. Native check. |
 | blistering (blisters)       | ڦڦڙا                | No source. Native check.                   |
@@ -414,14 +414,14 @@ Every row carries either a source short name or "No source", and every row a nat
 | English                                                | Sindhi                                        | Notes                                                                           |
 | ------------------------------------------------------ | --------------------------------------------- | ------------------------------------------------------------------------------- |
 | dust                                                   | ڌوڙ                                           | No Sindh source. Native check.                                                  |
-| respirable crystalline silica (RCS)                    | سانس ۾ وڃڻ وارو ڪرسٽلائن سليڪا                | **show English**. No source. Native check.                                      |
+| respirable crystalline silica (RCS)                    | ساهه ۾ وڃڻ وارو ڪرسٽلائن سليڪا                | **show English**. No source. Native check.                                      |
 | crystalline silica, amorphous silica, cristobalite     | ڪرسٽلائن سليڪا؛ اڻ ڪرسٽلائن سليڪا؛ ڪرسٽوبلائٽ | No source. Native check.                                                        |
 | tridymite                                              | ٽرائڊائمائٽ                                   | No source. Native check.                                                        |
 | silicosis, COPD                                        | سليڪوسس؛ COPD                                 | No source. Native check.                                                        |
-| exposure limit, action level                           | نمائش جي حد؛ ايڪشن ليول                       | Sindh OSH Act 2017: no silica limit found. No source. Native check.             |
+| exposure limit, action level                           | اثر هيٺ اچڻ جي حد؛ عملي قدم جي سطح            | Sindh OSH Act 2017: no silica limit found. No source. Native check.             |
 | respirator                                             | تنفس جو ماسڪ                                  | Not وينٽيليٽر (ventilator). No source. Native check.                            |
 | N95, P100, FFP2, FFP3, P2, P3                          | N95، P100، FFP2، FFP3، P2، P3                 | Kept in English. Never translated.                                              |
-| half mask, powered respirator (PAPR)                   | اڌ ماسڪ؛ طاقت وارو تنفس ماسڪ                  | No source. Native check.                                                        |
+| half mask, powered respirator (PAPR)                   | اڌ ماسڪ؛ پاورڊ (پکي سان هلندڙ) تنفس ماسڪ      | No source. Native check.                                                        |
 | fit test                                               | فٽ ٽيسٽ                                       | No source. Native check.                                                        |
 | HEPA vacuum (dust Class M)                             | HEPA ويڪيوم                                   | No source. Native check.                                                        |
 | wet cleaning (wet mop, wet-wipe), dry sweeping         | گيلي صفائي؛ سُڪي جهاڙو                         | No source. Native check.                                                        |
@@ -577,6 +577,6 @@ Every row carries either a source short name or "No source", and every row a nat
 | kyanite, pyrophyllite                      | ڪايانائٽ؛ پائروفائلائيٽ                                       | As the records.                                                                                                                 |
 | boiling water, ice water (fit tests)       | اُبلندڙ پاڻي؛ برف وارو پاڻي                                    | As the clay guide: "اُبلندڙ پاڻيءَ کان برف واري پاڻيءَ ۾ (BWIW)". IWCT, BWIW and GBBT kept.                                        |
 | pressure cooker, autoclave                 | پريشر ڪڪر؛ آٽوڪليو                                            | Fit test; آٽوڪليو as the clay guide. ڪڪر here is the cooker, not a cloud.                                                       |
-| glaze-body bend test (GBBT)                | گلیز-جسم موڙ ٽيسٽ (GBBT)                                      | Fit test; موڙ as `vitrification.bowMm`. No source. Native check.                                                                |
-| fit result: passed, crazed, shivered       | پاس ٿيل؛ باريڪ درار پيل؛ ڇِرڪيل                                | One participle form for the three results, as the clay file's `recipeFit.benchmark.*`.                                          |
+| glaze-body bend test (GBBT)                | گلیز ۽ مٽيءَ جي مرڪب جو موڙ ٽيسٽ (GBBT)                        | Fit test; موڙ as `vitrification.bowMm`. No source. Native check.                                                                |
+| fit result: passed, crazed, shivered       | پاس ٿيل؛ باريڪ درار پيل؛ پرت لٿل                              | One participle form for the three results, as the clay file's `recipeFit.benchmark.*`.                                          |
 | Other (a class, a group of clays)          | ٻيو (a material class)؛ ٻيون (the directory's group of مٽيون) | Agrees with the noun it stands for.                                                                                             |

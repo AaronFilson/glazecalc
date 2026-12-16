@@ -157,7 +157,7 @@
 | flux balance                                 | тавозуни флюсҳо                                   | **No source**. **Native check**.                                                     |
 | oxide analysis (analysis, chemical analysis) | таҳлили оксидӣ (таҳлили кимиёӣ)                   | Фоизи вазнӣ.                                                                         |
 | formula (raw formula, fired)                 | формула (формулаи хом, формулаи пухта)            | **No source**. **Native check**.                                                     |
-| loss on ignition (LOI)                       | талафот ҳангоми сӯзонидан (ППП / LOI)             | **show English**. **No source**. **Native check**.                                   |
+| loss on ignition (LOI)                       | талафот ҳангоми сӯзонидан (LOI)                   | **show English**. **No source**. **Native check**.                                   |
 | mole                                         | мол                                               | Воҳиди СИ.                                                                           |
 | molecular weight                             | вазни молекулавӣ                                  | Истилоҳи стандартии кимиёӣ.                                                          |
 | equivalent weight, fired weight              | вазни эквивалентӣ; вазни баъди пухт               | **No source**. **Native check**.                                                     |

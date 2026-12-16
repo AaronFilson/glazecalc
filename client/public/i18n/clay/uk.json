@@ -80,7 +80,7 @@
     "wet": "% від маси вологої глини"
   },
   "materialClasses": {
-    "ballClay": "Кулькова глина (ball clay)",
+    "ballClay": "Пластична глина (ball clay)",
     "kaolin": "Каолін",
     "fireClay": "Вогнетривка глина",
     "stonewareClay": "Глина для кам’яної маси",

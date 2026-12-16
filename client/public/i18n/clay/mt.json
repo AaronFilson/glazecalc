@@ -12,7 +12,7 @@
   },
   "nav": {
     "shrinkage": "Kalkulatur tat-tiċkin",
-    "vitrification": "Vitrifikazzjoni u test tat-tgħolija",
+    "vitrification": "Vitrifikazzjoni u test tat-togħlija",
     "compareMaterials": "Qabbel materji primi",
     "fitGuide": "Gwida tal-qbil bejn tafal u glejż"
   },
@@ -20,7 +20,7 @@
     "directory": "Direttorju tat-tafal standard",
     "guide": "Gwida tat-tafal u l-qbil tal-glejż",
     "shrinkage": "Kalkulatur tat-tiċkin u d-daqs tal-għotjien",
-    "vitrification": "Vitrifikazzjoni u test tat-tgħolija"
+    "vitrification": "Vitrifikazzjoni u test tat-togħlija"
   },
   "fields": {
     "name": "Isem",
@@ -106,7 +106,7 @@
   },
   "fitResults": {
     "passed": "Għadda",
-    "crazed": "Għamel xegħir",
+    "crazed": "Għamel xquq fini",
     "shivered": "Tqaxxar"
   },
   "summary": {
@@ -154,7 +154,7 @@
     "findHeading": "Sib tafal",
     "nativeNote": "L-ismijiet u n-noti tat-tafal kummerċjali jintwerew bil-lingwa li jinbiegħu biha biex tkun tista’ tqabbel il-boroż u l-kodiċijiet tal-fornituri direttament (it-traduzzjoni tal-browser taħdem fuq kull paġna tat-tafal).",
     "notListedHeading": "Mhux fil-lista? Żid it-tafal tal-istudjo jew riċiklat tiegħek f’10 sekondi",
-    "notListedText": "M’għandekx bżonn riċetta ta’ materji primi. Issejvja tafal bl-isem biss biex iżżomm kont tat-tiċkin, it-testijiet tat-tgħolija u t-testijiet tal-qbil tal-glejż.",
+    "notListedText": "M’għandekx bżonn riċetta ta’ materji primi. Issejvja tafal bl-isem biss biex iżżomm kont tat-tiċkin, it-testijiet tat-togħlija u t-testijiet tal-qbil tal-glejż.",
     "addCustomCta": "Żid it-tafal tiegħi",
     "compareHeading": "Tqabbil ta’ {count} tipi ta’ tafal",
     "clearCompare": "Battal",
@@ -169,8 +169,8 @@
     "sheetHeading": "Data teknika ppubblikata",
     "classAbsorptionWindow": "Assorbiment tipiku tal-klassi",
     "classShrinkageWindow": "Tiċkin tipiku tal-klassi",
-    "missingCone6": "Dan it-tafal huwa mniżżel għal medda wiesgħa minn ħami medju sa għoli, iżda l-iskeda teknika tiegħu ma tippubblikax ċifra ta’ assorbiment tal-ilma fil-kon 5/6. Agħmel test tat-tgħolija b’2 użinijiet qabel tużah għal tazzi jew oġġetti tax-xorb fil-kon 6.",
-    "boilCheckLink": "Iftaħ il-kalkulatur tat-test tat-tgħolija",
+    "missingCone6": "Dan it-tafal huwa mniżżel għal medda wiesgħa minn ħami medju sa għoli, iżda l-iskeda teknika tiegħu ma tippubblikax ċifra ta’ assorbiment tal-ilma fil-kon 5/6. Agħmel test tat-togħlija b’2 użinijiet qabel tużah għal tazzi jew oġġetti tax-xorb fil-kon 6.",
+    "boilCheckLink": "Iftaħ il-kalkulatur tat-test tat-togħlija",
     "highIronWarning": "Tafal skur bil-ħadid jew bil-manganiż: aħmi l-bisque bil-mod b’ventilazzjoni qawwija tal-forn biex tevita toqob tal-labra jew nefħa, u ttestja l-glejżijiet direttament fuq dan it-tafal.",
     "readFitGuide": "Aqra l-gwida tal-qbil bejn tafal u glejż",
     "wakHeading": "Espansjoni termika (WAK)",
@@ -186,7 +186,7 @@
     "expectedFired": "Daqs mistenni wara l-ħami: {value} cm.",
     "fullShrinkageCalc": "Iftaħ il-kalkulatur sħiħ tat-tiċkin u l-għotjien",
     "trackHeading": "Żomm kont ta’ dan it-tafal fil-pitazz tal-istudjo",
-    "trackLead": "Ikkopja d-data ppubblikata ta’ dan it-tafal biex tirreġistra l-vireg tat-tiċkin SHAB, it-testijiet tat-tgħolija u l-glejżijiet ittestjati tiegħek.",
+    "trackLead": "Ikkopja d-data ppubblikata ta’ dan it-tafal biex tirreġistra l-vireg tat-tiċkin SHAB, it-testijiet tat-togħlija u l-glejżijiet ittestjati tiegħek.",
     "trackCta": "Irreġistra t-testijiet u l-glejżijiet tiegħi fuq dan it-tafal",
     "allClaysLink": "It-tafal standard kollu",
     "sourceHeading": "Sors u dikjarazzjoni ta’ ċaħda",
@@ -245,8 +245,8 @@
   },
   "vitrification": {
     "title": "Kalkulatur tal-vitrifikazzjoni, l-assorbiment tal-ilma u l-virga tat-test SHAB",
-    "lead": "Iċċekkja jekk tafal moħmi huwiex vitrifikat għal oġġetti tax-xorb b’test tat-tgħolija b’2 użinijiet, il-kalkoli sħaħ tal-virga tat-test ASTM C373 u l-SG tas-slip għall-forom.",
-    "boilHeading": "Test mgħaġġel tat-tgħolija b’2 użinijiet",
+    "lead": "Iċċekkja jekk tafal moħmi huwiex vitrifikat għal oġġetti tax-xorb b’test tat-togħlija b’2 użinijiet, il-kalkoli sħaħ tal-virga tat-test ASTM C373 u l-SG tas-slip għall-forom.",
+    "boilHeading": "Test mgħaġġel tat-togħlija b’2 użinijiet",
     "boilHelp": "Iżen biċċa moħmija niexfa u bla glejż, għalliha għal 2 sigħat (jew għalliha għal 1 siegħa u berredha fl-ilma), ixxotta l-ilma mill-wiċċ u erġa’ iżen.",
     "dryWeight": "Piż niexef wara l-ħami (g)",
     "boiledWeight": "Piż mgħolli / mxarrab sew (g)",
@@ -255,7 +255,7 @@
     "verdicts": {
       "tight": "Vitrifikat tajjeb għal oġġetti tal-ikel u tax-xorb (riskju baxx ta’ tnixxija).",
       "moderate": "Vitrifikat b’mod moderat — ivverifika mal-medda ta’ assorbiment tal-mira tiegħek u ttestja t-tazzi għal tnixxija.",
-      "porous": "Poruż / mhux vitrifikat biżżejjed għal tazzi jew reċipjenti tal-likwidu — il-glejż irid ikun mingħajr xegħir u l-qiegħ bla glejż jista’ jqatta’ l-ilma."
+      "porous": "Poruż / mhux vitrifikat biżżejjed għal tazzi jew reċipjenti tal-likwidu — il-glejż irid ikun mingħajr xquq fini u l-qiegħ bla glejż jista’ jqattar l-ilma."
     },
     "shabHeading": "Virga tat-test sħiħa SHAB / ASTM C373",
     "shabHelp": "Daħħal il-marki tat-tiċkin ittimbrati, il-piż niexef/mxarrab/sospiż u t-tgħawwiġ fakultattiv biex tikkalkula t-tiċkin, il-porożità, id-densità tal-massa u t-tgħawwiġ.",
@@ -286,7 +286,7 @@
   },
   "workspace": {
     "title": "Tafal u taħlitiet tat-tafal",
-    "lead": "Żomm kont tat-tafal kummerċjali, it-tafal riċiklat tal-istudjo, il-vireg tat-test SHAB, it-testijiet tat-tgħolija u riċetti fakultattivi tat-tafal jew tas-slip.",
+    "lead": "Żomm kont tat-tafal kummerċjali, it-tafal riċiklat tal-istudjo, il-vireg tat-test SHAB, it-testijiet tat-togħlija u riċetti fakultattivi tat-tafal jew tas-slip.",
     "newClay": "Tafal ġdid tal-istudjo",
     "newClayHeading": "Tafal ġdid",
     "addFromStandard": "Żid mit-Tafal Standard",
@@ -297,7 +297,7 @@
     "mixClayA": "Tafal A",
     "mixClayB": "Tafal B",
     "mixPercentA": "Sehem tat-Tafal A: {pct}%",
-    "reclaimEstimateNote": "L-istimi peżati huma biss punt tat-tluq — dejjem agħmel virga tat-tiċkin u test tat-tgħolija fuq taħlitiet riċiklati tal-istudjo.",
+    "reclaimEstimateNote": "L-istimi peżati huma biss punt tat-tluq — dejjem agħmel virga tat-tiċkin u test tat-togħlija fuq taħlitiet riċiklati tal-istudjo.",
     "useReclaimMix": "Ibda tafal ġdid minn din it-taħlita",
     "openBlends": "Taħlitiet lineari / triassjali",
     "openImport": "Ippejstja riċetta ta’ tafal / slip",
@@ -315,9 +315,9 @@
     "lidFiredCm": "Rimm mixtieq wara l-ħami (cm)",
     "lidResult": "Ifforma rimm {gallery} cm · għatu {lid} cm (2.5 mm spazju wara l-ħami)",
     "noShrinkageYet": "Żid tiċkin totali mill-iskeda jew virga tat-test moħmija biex tikkalkula d-daqsijiet imxarrbin għat-torn.",
-    "quickBoilHeading": "Test mgħaġġel tat-tgħolija b’2 użinijiet",
+    "quickBoilHeading": "Test mgħaġġel tat-togħlija b’2 użinijiet",
     "logBoilAsBar": "Irreġistra bħala virga tat-test",
-    "boilLogged": "It-test tat-tgħolija ġie miżjud bħala virga tat-test. Issejvja t-tafal biex iżżommu.",
+    "boilLogged": "It-test tat-togħlija ġie miżjud bħala virga tat-test. Issejvja t-tafal biex iżżommu.",
     "testedGlazesHeading": "Glejżijiet ittestjati fuq dan it-tafal",
     "noTestedGlazes": "Għad m’hemm l-ebda riċetta tal-glejż marbuta ma’ dan it-tafal. Agħżel dan it-tafal fuq kwalunkwe paġna ta’ riċetta tal-glejż biex issegwi l-qbil tiegħu hawn.",
     "glazeCol": "Riċetta tal-glejż",
@@ -379,13 +379,13 @@
     "resultUnset": "Riżultat tal-qbil…",
     "testUnset": "Test…",
     "removeFit": "Neħħi d-daħla tal-qbil tat-tafal",
-    "emptyHint": "Orbot tafal kummerċjali jew tal-istudjo biex tirreġistra testijiet tax-xegħir/tqaxxir u tara twissijiet għal oġġetti tal-ikel.",
-    "warnHighAbsorption": "Prekawzjoni għal uċuħ tal-ikel: l-assorbiment ta’ dan it-tafal ({abs}%) huwa ogħla minn 3%, għalhekk reċipjenti tal-użu ta’ kuljum jistgħu jqattgħu l-ilma jew jagħmlu xegħir.",
-    "warnMissingCone6": "Prekawzjoni għal uċuħ tal-ikel: dan it-tafal b’medda wiesgħa ma jippubblikax ċifra ta’ assorbiment fil-kon 5/6 — agħmel test tat-tgħolija qabel tużah għal oġġetti tal-mejda.",
-    "warnFoodCrazed": "Prekawzjoni għal uċuħ tal-ikel: dan il-glejż għamel ix-xegħir fuq dan it-tafal. Oġġetti ta’ kuljum bix-xegħir jistgħu jżommu l-umdità u jiddgħajfu maż-żmien.",
+    "emptyHint": "Orbot tafal kummerċjali jew tal-istudjo biex tirreġistra testijiet tal-qsim fin/tqaxxir u tara twissijiet għal oġġetti tal-ikel.",
+    "warnHighAbsorption": "Prekawzjoni għal uċuħ tal-ikel: l-assorbiment ta’ dan it-tafal ({abs}%) huwa ogħla minn 3%, għalhekk reċipjenti tal-użu ta’ kuljum jistgħu jqattru l-ilma jew jagħmlu xquq fini.",
+    "warnMissingCone6": "Prekawzjoni għal uċuħ tal-ikel: dan it-tafal b’medda wiesgħa ma jippubblikax ċifra ta’ assorbiment fil-kon 5/6 — agħmel test tat-togħlija qabel tużah għal oġġetti tal-mejda.",
+    "warnFoodCrazed": "Prekawzjoni għal uċuħ tal-ikel: dan il-glejż għamel xquq fini fuq dan it-tafal. Oġġetti ta’ kuljum bi xquq fini jistgħu jżommu l-umdità u jiddgħajfu maż-żmien.",
     "warnHighIron": "Tafal skur bil-ħadid/manganiż: aħmi l-bisque bil-mod b’ventilazzjoni qawwija u ċċekkja għal toqob tal-labra, nefħa jew tibdil fil-kulur.",
     "benchmark": {
-      "above-crazed": "Nota empirika tal-qbil ({peers} glejżijiet ittestjati fuq dan it-tafal): l-espansjoni ta’ dan il-glejż hija ugwali għal jew ogħla minn glejż li għamel xegħir hawn.",
+      "above-crazed": "Nota empirika tal-qbil ({peers} glejżijiet ittestjati fuq dan it-tafal): l-espansjoni ta’ dan il-glejż hija ugwali għal jew ogħla minn glejż li għamel xquq fini hawn.",
       "within-passed": "Nota empirika tal-qbil ({peers} glejżijiet ittestjati fuq dan it-tafal): l-espansjoni ta’ dan il-glejż taqa’ fil-medda tiegħek li għaddiet fuq dan it-tafal.",
       "below-shivered": "Nota empirika tal-qbil ({peers} glejżijiet ittestjati fuq dan it-tafal): l-espansjoni ta’ dan il-glejż hija ugwali għal jew inqas minn glejż li tqaxxar hawn.",
       "between": "Nota empirika tal-qbil ({peers} glejżijiet ittestjati fuq dan it-tafal): l-espansjoni ta’ dan il-glejż taqa’ bejn il-glejżijiet li għaddew u dawk li fallew — agħmel test BWIW.",

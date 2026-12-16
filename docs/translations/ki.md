@@ -88,7 +88,7 @@ Note: `Ndũkahe famĩrĩ yaku thumu` keeps the blunt direct warning of `"Don't p
   - `never` → **`ndũkaneke`** / **`gũtirĩ hĩndĩ`** / **`o na hanini ndũka-`**
   - `do not` → **`ndũka-`**
   - `at most` / `no more than` → **`ĩtakĩrĩtie`** / **`gũtakĩrĩtie`** (not exceeding — never `"less than"` `ĩnyiihĩte gũkĩra`)
-  - `at least` → **`o na haniini`** / **`ĩtaninyiha gũkĩra`**
+  - `at least` → **`… kana makĩria`** / **`gũtanyiihĩte gũkĩra`** (never `o na haniini`, which means "even a little")
 - **Clay vs soil**: `tĩĩri` is soil/dirt; potter's clay is **`rĩũmba`**.
 - **Glaze vs paint**: `rangi` alone is paint or colour; glaze is **`glaze`** (bridged `{{en: glaze}}` at first use per section, glossed _ũkabi wa gĩcicio igũrũ rĩa rĩũmba_).
 - **Kiln vs cooking stove**: never use kitchen stove words (`riiko rĩa kũruga`) alone for a kiln; write **`kiln`** (glossed _riiko rĩa gũcina rĩũmba_ at first use).
@@ -118,7 +118,7 @@ Rows marked **show English** carry `{{en: ...}}` in guides (at first use per sec
 | loss on ignition (LOI) **show English**        | kũraũka kwa ũritũ mwaki-inĩ (LOI)                                | LOI kept. No source / Native check. |
 | mole                                           | mole                                                             | Chemistry unit. No source.          |
 | melt (noun)                                    | glaze ĩnũhĩte                                                    | Native check.                       |
-| thermal expansion **show English**             | kũgambũka kwa ũrugarĩ                                            | No source / Native check.           |
+| thermal expansion **show English**             | gũtambũrũka kwa ũrugarĩ                                          | No source / Native check.           |
 | gloss, satin, matte                            | ĩkũmũka, satin, ĩtarĩ na rũheni                                  | Native check.                       |
 | opaque, transparent, translucent, clear        | ĩtahĩtũkagia ũtheri, ĩhĩtũkagia ũtheri, ĩhĩtũkagia hanini, therũ | Native check.                       |
 | alkali, alkaline                               | alkali, ya alkali                                                | Not pH sense. No source.            |
@@ -249,7 +249,7 @@ Formulas (`SiO₂`, `Al₂O₃`, `B₂O₃`, etc.), cone numbers (`022` to `42`)
 | extruding                                                                         | gũtindĩkĩria na extruder                                                          | Extruded: _gũtindĩkĩrio na extruder_ (the clay guide, the records). No source / Native check.                     |
 | slip, engobe, casting slip, terra sigillata                                       | slip, engobe, casting slip, terra sigillata                                       | Kept, as the clay file, the chemistry and the records.                                                            |
 | fire clay, molochite, kyanite, pyrophyllite, refractory, talc, wollastonite, grog | fire clay, molochite, kyanite, pyrophyllite, refractory, talc, wollastonite, grog | Kept; fire clay is two words in every file. No source.                                                            |
-| plasticizer                                                                       | kĩũmĩkia (plasticizer)                                                            | As the chemistry and the records. Native check.                                                                   |
+| plasticizer                                                                       | kĩũmbĩkia (plasticizer)                                                           | From `-ũmba` (mold), as the chemistry and the records. Native check.                                              |
 | ice water                                                                         | maaĩ ma barafu                                                                    | As the clay guide. Native check.                                                                                  |
 | pressure cooker                                                                   | pressure cooker                                                                   | Kept, as Kenyan kitchens say it. No source.                                                                       |
 | bend test                                                                         | kĩgeria gĩa kũinama                                                               | _kũinama_ (bow) as `vitrification.bowMm`. No source / Native check.                                               |

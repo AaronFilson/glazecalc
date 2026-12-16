@@ -107,7 +107,7 @@
   "fitResults": {
     "passed": "I suksesshëm",
     "crazed": "Me rrjetë krisjesh",
-    "shivered": "Me copëzim"
+    "shivered": "Me shkëputje në luspa"
   },
   "summary": {
     "shrinkage": "tkurrje {value}%",
@@ -379,7 +379,7 @@
     "resultUnset": "Rezultati i përshtatshmërisë…",
     "testUnset": "Testi…",
     "removeFit": "Hiqni hyrjen e përshtatshmërisë me argjilën",
-    "emptyHint": "Lidhni një argjilë komerciale ose studioje për të regjistruar testet e krisjeve/copëzimit dhe për të parë paralajmërimet për enët funksionale.",
+    "emptyHint": "Lidhni një argjilë komerciale ose studioje për të regjistruar testet e krisjeve/shkëputjes në luspa dhe për të parë paralajmërimet për enët funksionale.",
     "warnHighAbsorption": "Kujdes për sipërfaqen e ushqimit: thithja e kësaj argjile ({abs}%) është mbi 3%, prandaj enët funksionale mund të kullojnë ose të krijojnë krisje.",
     "warnMissingCone6": "Kujdes për sipërfaqen e ushqimit: kjo argjilë me diapazon të gjerë nuk publikon shifër thithjeje në konin 5/6 — bëni një test me zierje para përdorimit për enë ushqimi.",
     "warnFoodCrazed": "Kujdes për sipërfaqen e ushqimit: kjo glazurë krijoi rrjetë krisjesh në këtë argjilë. Enët funksionale me krisje mund të mbajnë lagështi dhe të dobësohen me kalimin e kohës.",
@@ -387,7 +387,7 @@
     "benchmark": {
       "above-crazed": "Shënim empirik i përshtatshmërisë ({peers} glazura të testuara në këtë argjilë): zgjerimi i kësaj glazure është i barabartë ose më i lartë se një glazurë që krijoi rrjetë krisjesh këtu.",
       "within-passed": "Shënim empirik i përshtatshmërisë ({peers} glazura të testuara në këtë argjilë): zgjerimi i kësaj glazure gjendet brenda diapazonit tuaj të suksesshëm në këtë argjilë.",
-      "below-shivered": "Shënim empirik i përshtatshmërisë ({peers} glazura të testuara në këtë argjilë): zgjerimi i kësaj glazure është i barabartë ose më i ulët se një glazurë që u copëzua këtu.",
+      "below-shivered": "Shënim empirik i përshtatshmërisë ({peers} glazura të testuara në këtë argjilë): zgjerimi i kësaj glazure është i barabartë ose më i ulët se një glazurë që u shkëput në luspa këtu.",
       "between": "Shënim empirik i përshtatshmërisë ({peers} glazura të testuara në këtë argjilë): zgjerimi i kësaj glazure gjendet mes provave tuaja të suksesshme dhe të dështuara — bëni një test BWIW.",
       "mixed": "Shënim empirik i përshtatshmërisë ({peers} glazura të testuara në këtë argjilë): provat e suksesshme dhe të dështuara mbivendosen në zgjerim — testoni drejtpërdrejt në këtë argjilë."
     },

@@ -224,7 +224,7 @@
     "famousGlaze": "Glazura {name} ({native}): tradicionalni recept ili historijska analiza, pečenje, Segerova formula i izvori, te verzija od sirovina koje se prodaju tamo gdje ste.",
     "clays": "Komercijalne keramičke mase i šlikeri iz cijelog svijeta: skupljanje, upijanje vode, raspon pečenja, toplotno širenje i podaci tehničkih listova.",
     "clayInfo": "{name}: podaci iz tehničkog lista o skupljanju, upijanju vode, rasponu pečenja i napomene u standardnoj biblioteci glina aplikacije Glazecalc.",
-    "shrinkage": "Besplatni kalkulator skupljanja gline za grnčare: preračunajte vlažne u pečene mjere, dimenzije za rad na kolu i zazor poklopca bez računa.",
+    "shrinkage": "Besplatni kalkulator skupljanja gline za grnčare: preračunajte vlažne u pečene mjere, dimenzije za rad na kolu i zazor poklopca bez korisničkog računa.",
     "vitrification": "Provjerite sinterovanje gline i propuštanje šolja: upijanje vode kuhanjem, SHAB skupljanje, ASTM C373 poroznost, gustoća i RG mase za livenje.",
     "materialsCompare": "Uporedite keramičke sirovine i gline jednu uz drugu: skupljanje, upijanje vode, plastičnost, veličina čestica, gustoća, oksidi i gubitak žarenjem.",
     "clayAndGlazeFit": "Jednostavan vodič za skupljanje gline, sinterovanje, propuštanje šolja, testove toplotnog šoka (BWIW i IWCT) i pečenje tamnih glina sa željezom.",

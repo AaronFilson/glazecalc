@@ -32,7 +32,7 @@ Recept uvádí suroviny, jako je živec, křída a kaolin. V peci část každé
 
 ### Povlaky a sušení
 
-**Šlikr**{{en: slip}} je hlína rozptýlená ve vodě, na lití, spojování nebo zdobení. **Engoba** je povlak podobný šlikru, často barevný, s větším podílem nehlinitých surovin. **Podglazurní barva**{{en: underglaze}} je barevný šlem nebo malba oxidy, obvykle překrytá transparentní glazurou.
+**Šlikr**{{en: slip}} je hlína rozptýlená ve vodě, na lití, spojování nebo zdobení. **Engoba** je povlak podobný šlikru, často barevný, s větším podílem nehlinitých surovin. **Podglazurní barva**{{en: underglaze}} je barevný šlikr nebo malba oxidy, obvykle překrytá transparentní glazurou.
 
 Nevypálené výrobky jsou **syrové výrobky**{{en: greenware}} (zdroje se neshodují, zda tento výraz zahrnuje všechny nevypálené výrobky, nebo jen suché). Jak schnou, stávají se **kožovitě tvrdými**{{en: leather-hard}}, pevnými, ale ještě trochu vlhkými, kdy se obtáčí a přidávají ucha; pak **zcela suchými**{{en: bone dry}}, bez volné vody, velmi křehkými a připravenými k výpalu.
 

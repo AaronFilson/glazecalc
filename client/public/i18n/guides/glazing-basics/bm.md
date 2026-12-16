@@ -100,11 +100,11 @@ Nimɔrɔ kelen min nafa ka bon ka tɛmɛ ye **silica ni alumina hakɛ suma** {{e
 Table: Silica ni alumina hakɛ suma bɛ mun jira (Glazy)
 Label: Silica ni alumina hakɛ suma
 
-| Hakɛ suma | Glazy ka kalanni                                    |
-| --------: | --------------------------------------------------- |
-|   9 ɲɔgɔn | Bɛ yɛlɛn manamanalen jira, ni tasuma bɔra ka se     |
-|       5–7 | Stoneware glaze sabatilen caman cogo kɛlen          |
-|       3–5 | Bɛ se ka kɛ manamanabali (matte) walima jɛnibali ye |
+| Hakɛ suma | Glazy ka kalanni                                          |
+| --------: | --------------------------------------------------------- |
+|   9 ɲɔgɔn | Bɛ yɛlɛn manamanalen jira, ni tasuma bɔra ka se           |
+|       5–7 | Stoneware glaze sabatilen caman cogo kɛlen                |
+|       3–5 | Bɛ se ka kɛ manamanabali (matte) walima jɛnili dɛsɛlen ye |
 
 Glazy t’a fɔ nimɔrɔ ninnu ye cone jumɛn kama. U kalan i n’a fɔ lasɔmini kɛcogo stoneware glaze-w kama, cone 6–10 ɲɔgɔn. Digitalfire b’a fɔ ko hakɛ suma min ka bon ni 8 ɲɔgɔn ye a ka teli ka kɛ manamanalen ye, nka glaze ni boron b’a la bɛ se ka kɛ manamanalen ye 8 la walima a duguma, ani jɛnili sumalenta 6 la hali. Hakɛ suma 5–7 tɛ manamanalen walima manamanabali fɔ a kelen: flux-w, boron ani cone bɛɛ bɛ dan taa. Glazy bɛ flux bɛnkan kɛlen di glaze sabatilenw kama 0.2 R₂O ni 0.8 RO ye, ka se 0.3 R₂O ni 0.7 RO ma. Alkali caman bɛ fɛn yɛlɛnnen kɛ jima ka caya ka a bonya-dɔgɔya kɔrɔta, ani o la **crazing** farati fana.
 
@@ -129,7 +129,7 @@ Gafe kɔrɔw bɛ jatebɔ nin kɛ ni bolo ye, ni **molecular girinya** (fɛn wali
 
 ## Danw ani Stull tabili {#stull-chart}
 
-**Stull tabili** {{en: Stull chart}} ye glaze-w karti ye. Sira fila b’a la, fila bɛɛ ka bɔ unity fɔrimili la: silica (SiO₂) duguma fɛ ani alumina (Al₂O₃) kɛrɛ fɛ ka taa sanfɛ. Glaze kelen-kelen bɛɛ ye yɔrɔ kelen (point) ye. Karti tilalen bɛ yɔrɔw la, i n’a fɔ manamanabali (matte), manamanalen (bright / glossy), jɛnibali (underfired) ani crazing kɛlen (crazed). Glazecalc ka [glaze kɛcogo sɛbɛn](/recipe) bɛ i ka glaze ci a kan.
+**Stull tabili** {{en: Stull chart}} ye glaze-w karti ye. Sira fila b’a la, fila bɛɛ ka bɔ unity fɔrimili la: silica (SiO₂) duguma fɛ ani alumina (Al₂O₃) kɛrɛ fɛ ka taa sanfɛ. Glaze kelen-kelen bɛɛ ye yɔrɔ kelen (point) ye. Karti tilalen bɛ yɔrɔw la, i n’a fɔ manamanabali (matte), manamanalen (bright / glossy), jɛnili dɛsɛlen (underfired) ani crazing kɛlen (crazed). Glazecalc ka [glaze kɛcogo sɛbɛn](/recipe) bɛ i ka glaze ci a kan.
 
 ::stull-chart
 
@@ -137,7 +137,7 @@ R. T. Stull ye tabili dilan ka bɔ kɔrɔbɔliw la a ye minnu bɔ san 1912. A y�
 
 I ka glaze ka teli ka danfara. Boron, flux wɛrɛw ani cone sumalenw bɛɛ bɛ yɔrɔw yɛlɛma. San 2025 Ceramics Monthly sɛbɛn dɔ ye cone 6 glaze dɔ kɔrɔbɔ min yɛlɛnna ni borate-w ye ani nɛgɛ caman b’a la. Tabili y’a bila i n’a fɔ crazed, matte ani underfired. Tiɲɛ na a yɛlɛnna ka dafa, a tun ye satin ye wa a ma craze. Sɛbɛnbagaw b’a fɔ ko glaze minnu bɛ ni borate-w ye, u tɛ ci ka ɲɛ tabili kan. O la baara kɛ ni yɔrɔw ye i n’a fɔ lasɔmini, jatebɔ sɛbɛ tɛ.
 
-**Crazing kɛlen** yɔrɔ ye Stull yɛrɛ ka kɔrɔbɔliw crazed yɔrɔ ye, a yɛrɛ ka bɔgɔ kan. A t’a fɔ i ye i ka glaze bɛ bɛn i ka bɔgɔ sɛbɛ ma cogo minna. Crazing bɛ bɔ glaze ni bɔgɔ fila bɛɛ ka **funteni bonya-dɔgɔya** {{en: thermal expansion}} la. Glazecalc ka bonya-dɔgɔya nimɔrɔ b’i dɛmɛ ka glaze-w suma ɲɔgɔn na, wa kɔrɔbɔli sɛbɛ de bɛ kiti tɛgɛ: galasi-ji kɔrɔbɔli min bɛ [Glaze bɛnkan ni kɔɔw](/guides/glazing-basics#fit-and-defects) kɔnɔ.
+**Crazing kɛlen** yɔrɔ ye Stull yɛrɛ ka kɔrɔbɔliw crazed yɔrɔ ye, a yɛrɛ ka bɔgɔ kan. A t’a fɔ i ye i ka glaze bɛ bɛn i ka bɔgɔ sɛbɛ ma cogo minna. Crazing bɛ bɔ glaze ni bɔgɔ fila bɛɛ ka **funteni bonya-dɔgɔya** {{en: thermal expansion}} la. Glazecalc ka bonya-dɔgɔya nimɔrɔ b’i dɛmɛ ka glaze-w suma ɲɔgɔn na, wa kɔrɔbɔli sɛbɛ de bɛ kiti tɛgɛ: galasi-ji kɔrɔbɔli min bɛ [Glaze bɛnkan ani défaut-w](/guides/glazing-basics#fit-and-defects) kɔnɔ.
 
 **Danfɔrimiliw (Limit formulas)** {{en: limit formula}} ye baarakɛminɛn wɛrɛ ye ɲininkali kelen kama: silica, alumina ani flux-w hakɛ yɔrɔw glaze sabatilenw kama cone dɔ la. [Dumuni lafiya](/guides/glazing-basics#food-safety) b’u ɲɛfɔ, ani mun na u tɛ fɛn si tiɲɛtigiya u kelen.
 
@@ -145,7 +145,7 @@ I ka glaze ka teli ka danfara. Boron, flux wɛrɛw ani cone sumalenw bɛɛ bɛ y
 
 ### Frit-w
 
-**Frit** {{en: frit}} ye galasi dilannen ye izini kɔnɔ: minɛrɛw yɛlɛnnen, sumalen ji la ani k’u susu. Frit-li bɛ fɛn yɛlɛntaw ji la i n’a fɔ borax kɛ fɛn yɛlɛnbali ye ji la, a bɛ oxide bagiw i n’a fɔ lead ani barium siri galasi sabatilen kɔnɔ, a bɛ fɛn kelen-kelen cogo kɛlen di ka tɛmɛ minɛrɛ kɛnɛw kan, wa a bɛ fiɲɛw gɛn ka bɔ, o la glaze minnu bɛ ni frit ye olu "kɔɔ dɔgɔyalen kosɛbɛ" (Digitalfire). Frit-w fana bɛ yɛlɛn joona: soda frit bɛ baara kɛ cone 06 la, k’a sɔrɔ feldspar "bɛ daminɛ ka nɔgɔya dɔrɔn cone 6 la". U sɔngɔ ka gɛlɛn ka tɛmɛ, u mako bɛ bɔgɔ la walasa ka to k’u jɔ ji la (Digitalfire ka misali ye 85% frit ni 15% bɔgɔ ye), wa u ye "hakili fɛ ji la yɛlɛnbali ye, nka baara yɛrɛ la, u tɛ ten".
+**Frit** {{en: frit}} ye galasi dilannen ye izini kɔnɔ: minɛrɛw yɛlɛnnen, sumalen ji la ani k’u susu. Frit-li bɛ fɛn yɛlɛntaw ji la i n’a fɔ borax kɛ fɛn yɛlɛnbali ye ji la, a bɛ oxide bagiw i n’a fɔ lead ani barium siri galasi sabatilen kɔnɔ, a bɛ fɛn kelen-kelen cogo kɛlen di ka tɛmɛ minɛrɛ kɛnɛw kan, wa a bɛ fiɲɛw gɛn ka bɔ, o la glaze minnu bɛ ni frit ye olu "défaut-w ka dɔgɔ ka tɛmɛ kosɛbɛ" (Digitalfire). Frit-w fana bɛ yɛlɛn joona: soda frit bɛ baara kɛ cone 06 la, k’a sɔrɔ feldspar "bɛ daminɛ ka nɔgɔya dɔrɔn cone 6 la". U sɔngɔ ka gɛlɛn ka tɛmɛ, u mako bɛ bɔgɔ la walasa ka to k’u jɔ ji la (Digitalfire ka misali ye 85% frit ni 15% bɔgɔ ye), wa u ye "hakili fɛ ji la yɛlɛnbali ye, nka baara yɛrɛ la, u tɛ ten".
 
 Ameriki saheli frit-w bɛ taa dilanbaga ni nimɔrɔ fɛ: Ferro Frit 3134 (Ferro kɛra Vibrantz ye sisan) bɛ frit baarakɛlen camanw cɛma Ameriki saheli. Angilɛtɛri glaze kɛcogow bɛ teli ka frit kɔmɔnw tɔgɔ fɔ, i n’a fɔ standard borax frit.
 
@@ -218,7 +218,7 @@ Table: Opacifier-w
 | Tin oxide                           | 5–7% ɲɔgɔn (an ka jatebɔ)         | A sɔngɔ ka gɛlɛn; a barika ka dɔgɔya jɛnili sanfɛta la, ani Digitalfire b’a fɔ ko 4% ma yeelen bali si di cone 10 reduction glaze jɛlen na |
 | Titanium dioxide                    | 5% ɲɔgɔn (an ka jatebɔ)           | Yeelen tɛmɛbaga dɔɔni silky; 5% ɲɔgɔn bɛ se ka sanfɛla yɛlɛma, wa a camanba bɛ teli ka matte di ni kisɛw ye                                |
 
-## Glaze bɛnkan ani kɔɔw {#fit-and-defects}
+## Glaze bɛnkan ani défaut-w {#fit-and-defects}
 
 Bɔgɔ ni glaze fila bɛɛ bɛ bonya u goniyali tuma ka dɔgɔya u sumali tuma, kelen-kelen bɛɛ ni a yɛrɛ ka hakɛ ye: a ka **funteni bonya-dɔgɔya** {{en: thermal expansion}}. **Glaze bɛnkan (Glaze fit)** {{en: glaze fit}} ye fila bɛnni cogo ye. Bɛnkan ɲuman bɛ glaze to a gɛrɛlen dɔɔni bɔgɔ fɛ; Digitalfire b’a fɔ ko gɛrɛli dɔɔni bɛ minɛn sabati, k’a sɔrɔ a camanba bɛ se k’a lafasa ka tiɲɛ hali.
 
@@ -231,23 +231,23 @@ Sɛbɛnw tɛ bɛn dɔbɛncogo fɔlɔ kan. Glazy bɛ silica walima alumina farali
 **Shivering** {{en: shivering}} ye a kɔfɛta ye: glaze ka bonya-dɔgɔya ka dɔgɔya ni bɔgɔ sɛbɛ ta ye kosɛbɛ, o la a bɛ gɛrɛ ka tɛmɛ ka bɔ da ni kɛrɛw la. Digitalfire bɛ lasɔmi ko kɔrɔtɔlenw bɛ se ka da i n’a fɔ muru wa mɔgɔ bɛ se k’u kunu, ani Glazy bɛ shivering wele ko "a farati ka bon ka tɛmɛ crazing kan hali baara minɛnw kan". Dɔbɛncogo ye glaze bonya-dɔgɔya kɔrɔtalen walima bɔgɔ sɛbɛ bonya-dɔgɔya jiginlen ye.
 
 > [!WARNING]
-> Aw kana baara kɛ ni minɛn ye min bɛ ni crazing walima shivering ye dumuni walima minfɛn kama. Sɛbɛnw tɛ bɛn a ma ni crazed minɛnw bɛ se ka saniya ka ɲɛ (kelen b’a fɔ ko minɛnko-masini b’a kɛ; wɛrɛ bɛ crazed baara minɛn wele ko kɔɔman), o la an bɛ hakilisigi fan ta.
+> Aw kana baara kɛ ni minɛn ye min bɛ ni crazing walima shivering ye dumuni walima minfɛn kama. Sɛbɛnw tɛ bɛn a ma ni crazed minɛnw bɛ se ka saniya ka ɲɛ (kelen b’a fɔ ko minɛnko-masini b’a kɛ; wɛrɛ bɛ crazed baara minɛn wele ko min bɛ ni défaut ye), o la an bɛ hakilisigi fan ta.
 
 ### Manamanalen ani manamanabali
 
 **Manamanalen (Gloss)** {{en: gloss}} sanfɛla bɛ yeelen segin k’a nɔgɔya, **satin** {{en: satin}} bɛ ni manamana dɔgɔman ye, ani **manamanabali (matte)** {{en: matte}} tɛ manamana. Gloss mako bɛ galasi yɛlɛnnen dafalen na. Matte bɛ se ka bɔ alumina caman na (silica ni alumina hakɛ suma jiginlen), flux-w la i n’a fɔ calcium, magnesium, barium walima strontium minnu bɛ kisɛ misɛnmanw dilan glaze sumali tuma, walima jɛnili dɛsɛ la.
 
-### Kɔɔ kɔmɔnw
+### Défaut kɔmɔnw
 
 Fɛn kelen yɛlɛma tuma kelen, wa i ka kɔrɔbɔli bɔgɔkuruw mara.
 
-Table: Glaze kɔɔ kɔmɔnw, u sababu kɛlenw ani dɔbɛncogo fɔlɔw
-Label: Glaze kɔɔ kɔmɔnw
+Table: Glaze défaut kɔmɔnw, u sababu kɛlenw ani dɔbɛncogo fɔlɔw
+Label: Glaze défaut kɔmɔnw
 
-| Kɔɔ        | A bɛ cogo minna                                  | Sababu kɛlenw                                                                                                                             | Dɔbɛncogo fɔlɔw                                                                           |
+| Défaut     | A bɛ cogo minna                                  | Sababu kɛlenw                                                                                                                             | Dɔbɛncogo fɔlɔw                                                                           |
 | ---------- | ------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
 | Crawling   | Glaze bɛ sama ka kɛ kuluw ye, ka bɔgɔ lakolon to | Bisque bugurima walima tulumalen; kɔsi bonba bɔgɔman min farala jalali tuma; zinc, zircon walima tin                                      | Bisque saniya; kɔsi misɛnman da; bɔgɔ dɔ calcine; sirifɛn fara i n’a fɔ CMC gum           |
-| Pinholing  | Dingɛ misɛnmanw walima kɔlɔw                     | Fiɲɛ ka bɔ bɔgɔ walima glaze la min ma datugu; glaze jɛnibali walima gɛlɛnman                                                             | A mara funteni sanfɛla la lɛrɛ tilancɛ ɲɔgɔn; kɔsi misɛnman da; zinc walima rutile dɔgɔya |
+| Pinholing  | Dingɛ misɛnmanw walima kɔlɔw                     | Fiɲɛ ka bɔ bɔgɔ walima glaze la min ma datugu; glaze jɛnili dɛsɛlen walima gɛlɛnman                                                       | A mara funteni sanfɛla la lɛrɛ tilancɛ ɲɔgɔn; kɔsi misɛnman da; zinc walima rutile dɔgɔya |
 | Blistering | Fɔnɔ da-da-kɛlenw                                | Jɛnili tɛmɛnen ka caya; kɔsi bonbaw; flux tɛɛntaw {{2192 °F; 1200 °C}} sanfɛ                                                              | A jɛni ka suma; kɔsi misɛnman da. Da-da-kɛlenw bɛ baara minɛn kɛ faratiman ye             |
 | Running    | Glaze bɛ boli ka jigin palakɛ kan                | Alumina dɔgɔyalenba; a bonya ka ca, i n’a fɔ yɔrɔ minna kɔsiw bɛ tɛmɛ ɲɔgɔn kan; nɛgɛ caman                                               | Kɔsi misɛnman da; alumina fara; glaze to sanfɛ ka janya sen na                            |
 | Dunting    | Faraliw daga la ka bɔ sumali walima goniyali la  | Sumali teliya **quartz yɛlɛma**, {{1063 °F; 573 °C}}, walima cristobalite yɛlɛma, {{428 °F; 220 °C}} ɲɔgɔn fɛ; kɛrɛ bɛnbaliw; bɛnkan jugu | A jɛni dɔɔni-dɔɔni fila bɛɛ fɛ, sanfɛ ni duguma; kɛrɛ kelen-kelenw                        |

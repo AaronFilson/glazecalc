@@ -1,7 +1,7 @@
 {
   "language": "uz",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-03",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:recipe:checks.manyMaterials#230",
@@ -26,28 +26,6 @@
       "rationale": "Ungrammatical 3rd-person plural passive 'yutilsalar' for singular substance potassium dichromate; should be 'yutilsa'."
     },
     {
-      "id": "guide:safe-mixing:cleaning#830",
-      "surface": "guide",
-      "severity": "minor",
-      "category": "safety_meaning",
-      "english": "As Digitalfire puts it, \"one should not confuse barium carbonate with table sugar when preparing coffee\".",
-      "backTranslation": "As Digitalfire puts it, \"one should not confuse barium carbonate with table salt/sugar when preparing coffee\".",
-      "translated": "Digitalfire ta’biri bilan aytganda, «kofe tayyorlayotganda bariy karbonatni osh tuzi/shakar bilan adashtirib yubormaslik kerak».",
-      "proposedFix": "Digitalfire ta’biri bilan aytganda, «kofe tayyorlayotganda bariy karbonatni shakar bilan adashtirib yubormaslik kerak».",
-      "rationale": "Spurious translator hedge 'osh tuzi/shakar' ('table salt/sugar') inserted into a direct quote for 'table sugar'."
-    },
-    {
-      "id": "guide:safe-mixing:materials#833",
-      "surface": "guide",
-      "severity": "minor",
-      "category": "grammar",
-      "english": "\"Highly toxic by inhalation or ingestion\" / may cause cancer if breathed in / vanadium \"highly toxic by inhalation\" / Lithium carbonate: \"Highly toxic by inhalation\"",
-      "backTranslation": "4 occurrences of ungrammatical 3pl passive 'nafas bilan yutilsalar' ('if [they] are inhaled') in the hazard table.",
-      "translated": "4 occurrences of 'yutilsalar' in the Materials that need most care table (Lead, Cobalt, Antimony/Vanadium, Lithium rows).",
-      "proposedFix": "Replace all 4 occurrences of 'yutilsalar' with 'yutilsa' using the 4 exact substring pairs below.",
-      "rationale": "Systematic ungrammatical 3rd-person plural passive 'yutilsalar' instead of standard singular passive 'yutilsa' across 4 GHS inhalation statements."
-    },
-    {
       "id": "i18n-json:records:lead-free-calcium-borosilicate-frit-ferro-1c8l6rb#420",
       "surface": "i18n-json",
       "severity": "minor",
@@ -68,17 +46,6 @@
       "translated": "Tarixiy: Vyetnam sholi qobigʻini yoqish orqali olinadigan biogen amorf kremnezem kuli boʻlib, anʼanaviy Bát Tràng men tro va men rạn kul sirlarining yuqori kremnezemli asosini taʼminlaydi. Tabiiy kul partiyadan partiyaga farq qiladi; oksid qiymatlari Vyetnam sholi qobigʻi kulining bitta namunasi XRF tahlilidan olingan (Pham et al., 2017).",
       "proposedFix": "Tarixiy: Vyetnam sholi qobigʻini yoqish orqali olinadigan biogen amorf kremnezem kuli boʻlib, an’anaviy Bát Tràng men tro va men rạn kul sirlarining yuqori kremnezemli asosini ta’minlaydi. Tabiiy kul partiyadan partiyaga farq qiladi; oksid qiymatlari Vyetnam sholi qobigʻi kulining bitta namunasi XRF tahlilidan olingan (Pham et al., 2017).",
       "rationale": "Uses U+02BC ('ʼ') instead of uz.md-prescribed U+2019 ('’') for tutuq belgisi in 'an’anaviy' and 'ta’minlaydi'."
-    },
-    {
-      "id": "i18n-json:records:historical-an-iron-bearing-nigerian-stoneware-vhvdhl#448",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "Historical: an iron-bearing Nigerian stoneware clay associated with Michael Cardew''s Abuja Pottery Training Centre. Adds alumina, suspension, and natural iron color to high-fire reduction glazes.",
-      "backTranslation": "Historical: an iron-bearing Nigerian stoneware clay associated with Michael Cardew's Abuja Pottery Training Centre. Adds alumina, suspension stability, and natural iron color to high-fire reduction glazes.",
-      "translated": "Tarixiy: Maykl Kardyuning (Michael Cardew) Abuja kulolchilik oʻquv markazi (Abuja Pottery Training Centre) bilan bogʻliq temirli Nigeriya toshsimon keramika gili. Yuqori haroratli tiklanish (reduction) sirlariga glinozyom, suspenziya barqarorligi va tabiiy temir rangini qoʻshadi.",
-      "proposedFix": "Tarixiy: Maykl Kardyuning (Michael Cardew) Abuja kulolchilik oʻquv markazi (Abuja Pottery Training Centre) bilan bogʻliq temirli Nigeriya toshsimon keramika gili. Yuqori haroratli tiklanish (reduction) sirlariga glinozem, suspenziya barqarorligi va tabiiy temir rangini qoʻshadi.",
-      "rationale": "Russian phonetic spelling 'glinozyom' instead of uz.md glossary 'glinozem'."
     },
     {
       "id": "i18n-json:records:danger-fluorsid-synthetic-cryolite-sds-h332-1ulx028#280",

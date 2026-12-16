@@ -12,7 +12,7 @@ Imbiza egqityiweyo asiyiyo i-glaze ehleli nje phezu kwesitena. Ngexesha lokutshi
 
 ## Ukucutheka, ukoma, nokulinganisa iziciko {#shrinkage-and-sizing}
 
-Udongo lucutheka kabini: okokuqala xa amanzi ephuma phakathi kweengqumba (**ukucutheka kokoma**), nakwesibini xa ii-flux zinyibilika zitsale iingqumba kunye kwi-kiln (**ukucutheka kokutshisa**). **Ukucutheka okupheleleyo** lutshintsho lwepesenti oluthe ngqo ukusuka kumanzi ukuya kutshiswe:
+Udongo lucutheka kabini: okokuqala xa amanzi ephuma phakathi kwamasuntswana (**ukucutheka kokoma**), nakwesibini xa ii-flux zinyibilika zitsale amasuntswana kunye kwi-kiln (**ukucutheka kokutshisa**). **Ukucutheka okupheleleyo** lutshintsho lwepesenti oluthe ngqo ukusuka kumanzi ukuya kutshiswe:
 
 - **Ubungakanani obumanzi ukusuka kobufunekayo obutshisiweyo:** `wet = fired / (1 - totalShrinkage / 100)`
 - **Ubungakanani obutshisiweyo ukusuka kobumanzi obulinganisiweyo:** `fired = wet * (1 - totalShrinkage / 100)`
@@ -23,7 +23,7 @@ Kwiimbiza **ezineziciko neetiphoti**, linganisa ububanzi bangaphakathi bendawo y
 
 ### Ukulinganisa eyakho ibha yokucutheka (SHAB)
 
-Inani lokucutheka okupheleleyo lomvelisi lithatha amanzi athile, indlela yokwenza ne-cone. Ukubumba ngevili kutsalela iingqumba zodongo kwicala levili; iimbiza ezikhutshwe nge-extruder okanye ezigalelwayo zingacutheka ngokwahlukileyo kubude xa kuthelekiswa nobubanzi. Ukulinganisa ukucutheka kwe-studio yakho:
+Inani lokucutheka okupheleleyo lomvelisi lithatha amanzi athile, indlela yokwenza ne-cone. Ukubumba ngevili kutsalela amasuntswana odongo kwicala levili; iimbiza ezikhutshwe nge-extruder okanye ezigalelwayo zingacutheka ngokwahlukileyo kubude xa kuthelekiswa nobubanzi. Ukulinganisa ukucutheka kwe-studio yakho:
 
 1. Qengqa ibha elinganayo uze ushicilele iimpawu ezimbini ezicacileyo ezahlulwe ngqo nge-**100 mm** ngoxa ilukhuni njengesikhumba okanye ithambile.
 2. Linganisa phakathi kweempawu yakuba yome qha (`drying shrinkage = (wet - dry) / wet * 100`).

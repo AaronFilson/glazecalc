@@ -221,7 +221,7 @@ A kiln's or controller's own manual is **دفترچه رهنمای کوره** (o
 | Cornish stone (Cornwall stone, china stone)       | سنگ کورنیش (Cornish stone)                            |                                                       |
 | kaolin (UK: china clay)                           | کائولن (خاک چینی)                                     | **show English**.                                     |
 | calcined                                          | کلسینه‌شده                                            |                                                       |
-| ball clay                                         | بال کلی (رس توپی)                                     | **show English**.                                     |
+| ball clay                                         | بال کلی (رس شکل‌پذیر)                                 | **show English**. Not «رس توپی» (false friend).       |
 | bentonite                                         | بنتونیت                                               |                                                       |
 | slip clay                                         | رس دوغابی گدازنده (slip clay)                         |                                                       |
 | whiting                                           | کربنات کلسیم (وایتینگ)                                | **show English**.                                     |

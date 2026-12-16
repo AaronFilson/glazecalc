@@ -19,7 +19,7 @@ Label: Lixda casho
 | 3     | Akhrinta UMF-ta, jaantuska silica–alumina       | Bogga habka, shaxda Stull      |
 | 4     | Laga bilaabo hab ilaa UMF                       | Sida UMF-ta loo xisaabiyo      |
 | 5     | Laga bilaabo UMF ilaa hab                       | U xalli bartilmaameed          |
-| 6     | Dhoobada jidhka iyo cilladaha glaze-ka          | Xadadka, Isbarbardhig          |
+| 6     | Nooca dhoobada iyo cilladaha glaze-ka           | Xadadka, Isbarbardhig          |
 
 ### Sida loo isticmaalo
 
@@ -318,20 +318,20 @@ Label: Warqad shaqo 5
 - Maxay tahay sababta afartan walax aysan siin karin si sax ah 0.2 K₂O iyo 0.1 Na₂O?
 - Maxaad ku dari lahayd walxaha si aad magnesia u keento?
 
-## Casho 6: Dhoobada jidhka iyo cilladaha glaze-ka {#body-and-defects}
+## Casho 6: Nooca dhoobada iyo cilladaha glaze-ka {#body-and-defects}
 
 > [!WARNING]
 > Glaze la gubay wuxuu biraha ka sii deyn karaa cuntada iyo cabitaanka, wuxuuna u ekaan karaa mid qumman inta uu taas sameynayo. Glaze-yada barium badan leh ama copper leh, iyo glaze kasta oo rasaas (lead, Pb) leh, biraha way ka soo bixin karaan. Tijaabo leach ah oo shaybaar oo weelka la gubay oo keliya ayaa muujisa waxa uu sii daayo; xisaab midna ma muujin karto. Akhri [Badbaadada cuntada](/guides/glazing-basics#food-safety) iyo [Walxaha u baahan taxaddarka ugu badan](/guides/safe-mixing#materials).
 
 ### Ujeeddooyin
 
-- Cabbir ku-yaraanta iyo nuugista biyaha ee dhoobada jidhka.
+- Cabbir ku-yaraanta iyo nuugista biyaha ee nooca dhoobada.
 - Magacaaw cilladaha caadiga ah, sababahooda caadiga ah iyo xal koowaad.
 - Ogow cilladaha ka dhiga weelasha kuwo aan ammaan ahayn.
 
 ### Diyaarso
 
-- Bar tijaabo ah oo dhoobada jidhkaaga ah, oo la calaamadeeyay 100 mm oo kala fog inta ay qoyan yihiin, la gubay iyo aan la gubin.
+- Bar tijaabo ah oo nooca dhoobadaada ah, oo la calaamadeeyay 100 mm oo kala fog inta ay qoyan yihiin, la gubay iyo aan la gubin.
 - Tile-yo cillado leh, haddii aad haysato: crazing, crawling, pinholing, qulqul.
 
 ### Tusaale la xalliyay
@@ -361,7 +361,7 @@ Label: Cillado
 
 ### Warqad shaqo
 
-Table: Warqad shaqo 6: dhoobada jidhka
+Table: Warqad shaqo 6: nooca dhoobada
 Label: Warqad shaqo 6
 
 | Bar | Dhererka la calaamadeeyay (mm) | Dhererka la gubay (mm) | Ku-yaraan (%) | Miisaanka qalalan (g) | Miisaanka la qooyay (g) | Nuugis (%) |

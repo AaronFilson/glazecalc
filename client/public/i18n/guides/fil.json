@@ -1,18 +1,18 @@
 {
   "version": {
-    "cones": "Ipinapakita ang gabay na ito para sa pagpapaputok sa cone, ayon sa itinakda sa Settings.",
-    "temperature": "Ipinapakita ang gabay na ito para sa pagpapaputok ayon sa temperatura, ayon sa itinakda sa Settings.",
-    "showTemperature": "Ipakita para sa pagpapaputok ayon sa temperatura",
-    "showCones": "Ipakita para sa pagpapaputok sa cone",
-    "sk": "Ipinapakita ang gabay na ito para sa pagpapaputok sa SK cone (JIS R 8101), ayon sa itinakda sa Settings.",
-    "showSk": "Ipakita para sa pagpapaputok sa SK cone (JIS R 8101)",
-    "showOrton": "Ipakita para sa pagpapaputok sa Orton cone"
+    "cones": "Ipinapakita ang gabay na ito para sa pagluluto sa cone, ayon sa itinakda sa Settings.",
+    "temperature": "Ipinapakita ang gabay na ito para sa pagluluto ayon sa temperatura, ayon sa itinakda sa Settings.",
+    "showTemperature": "Ipakita para sa pagluluto ayon sa temperatura",
+    "showCones": "Ipakita para sa pagluluto sa cone",
+    "sk": "Ipinapakita ang gabay na ito para sa pagluluto sa SK cone (JIS R 8101), ayon sa itinakda sa Settings.",
+    "showSk": "Ipakita para sa pagluluto sa SK cone (JIS R 8101)",
+    "showOrton": "Ipakita para sa pagluluto sa Orton cone"
   },
   "notTranslated": "Hindi pa naisasalin ang gabay na ito, kaya nasa English ito.",
   "sectionInEnglish": "Nagbago ang seksyong ito mula nang maisalin ito, kaya nasa English ito hanggang maisaayos ang pagsasalin.",
   "list": {
     "title": "Gabay",
-    "lead": "Mga gabay na madaling maintindihan para sa mga bagong potter: mula sa kung ano ang glaze hanggang sa pagpapaputok nito, at ang kaligtasan ng lahat sa buong proseso.",
+    "lead": "Mga gabay na madaling maintindihan para sa mga bagong potter: mula sa kung ano ang glaze hanggang sa pagluluto nito, at ang kaligtasan ng lahat sa buong proseso.",
     "note": "Tinitipon ng mga gabay na ito ang inilalathala ng mga manufacturer, ahensya ng kaligtasan, at mga bihasang potter, kasama ang mga pinagmulan sa dulo ng bawat isa. Panimulang gabay lamang ang mga ito, hindi kapalit ng safety data sheet ng mga material, ng manwal ng kiln, o ng lokal na patakaran.",
     "glazingBasics": {
       "title": "Pag-glaze mula sa mga pangunahing batayan",
@@ -64,7 +64,7 @@
     },
     "clays": {
       "title": "Mga karaniwang luwad",
-      "text": "Mga komersyal at sangguniang katawan ng luwad na may inilathalang pagliit, pagsipsip ng tubig, at saklaw ng pagpapaputok."
+      "text": "Mga komersyal at sangguniang katawan ng luwad na may inilathalang pagliit, pagsipsip ng tubig, at saklaw ng pagluluto."
     },
     "famous": {
       "title": "Mga kilalang glaze",
@@ -178,7 +178,7 @@
   "food": {
     "rulesIn": "Mga patakaran sa",
     "label": "Mga limit para sa ceramic ware sa {region}",
-    "caption": "Ano ang maaaring ilabas ng isang napaputok na piyesa sa legal na test, sa {region} (tiningnan noong {date})",
+    "caption": "Ano ang maaaring ilabas ng isang nilutong piyesa sa legal na test, sa {region} (tiningnan noong {date})",
     "article": "Uri ng piyesa",
     "lead": "Lead",
     "cadmium": "Cadmium",
@@ -249,7 +249,7 @@
     "atMost": "Pumapasa ang piyesa kung naglalabas ito ng hindi hihigit sa limit: sinasabi ng batas na “hindi hihigit sa”.",
     "ppm": "Ang ppm dito ay milligram kada litro ng test solution (mg/L).",
     "unknown": "Hindi pa namin nakukumpirma ang mga patakaran sa {region}.",
-    "none": "Walang batas sa {region} na nagtatakda ng limit para sa lead at cadmium na maaaring ilabas ng napaputok na piyesa (tiningnan noong {date}).",
+    "none": "Walang batas sa {region} na nagtatakda ng limit para sa lead at cadmium na maaaring ilabas ng nilutong piyesa (tiningnan noong {date}).",
     "noneSource": "Pinagmulan: <link>{law}</link>.",
     "choosePrompt": "Piliin ang bansa o rehiyon para makita ang mga patakaran nito."
   },
@@ -276,9 +276,9 @@
       "underfired": "underfired",
       "crazed": "nagka-crazing"
     },
-    "keyBright": "Tuldok na linya: kung saan pinakamaliwanag ang mga glaze ni Stull.",
+    "keyBright": "Tuldok na linya: kung saan pinakamakintab ang mga glaze ni Stull.",
     "keyCrazed": "Mga guhit: kung saan sila nagka-crazing.",
-    "note": "Gabay, hindi hula. Si R. T. Stull (Transactions of the American Ceramic Society, 1912) ay nagpaputok sa humigit-kumulang cone 11, na may mga flux na naka-fix sa 0.3 K₂O at 0.7 CaO; ang ibang flux at iba pang pagpapaputok ay nagpapalipat ng mga rehiyon, at ang glaze na matte dahil lang sa kulang na pagpapaputok ay maaari pa ring lumabas na bright. Ang mga rehiyon ay ayon sa pagguhit ng Glazy.",
-    "inGuide": "Silica (SiO₂) sa pahalang, mula mga 1 hanggang 7, at alumina (Al₂O₃) pataas, mula 0 hanggang 1, pareho mula sa unity formula. Ang mga wedge ay lumalawak mula sa kaliwa: hindi natunaw sa itaas kaliwa, pagkatapos matte, at pagkatapos semi-matte. Ang walang guhit na bahagi sa kanan nila ay bright, at ang tuldok na linya roon ay kung saan pinakamaliwanag ang mga glaze ni Stull. Nasa kanang ibaba ang underfired, na may kaunting alumina at maraming silica. Ang mga guhit, mababa sa chart at sa kaliwang gilid nito, ay kung saan nagka-crazing ang kanyang mga test."
+    "note": "Gabay, hindi hula. Si R. T. Stull (Transactions of the American Ceramic Society, 1912) ay nagluto sa humigit-kumulang cone 11, na may mga flux na naka-fix sa 0.3 K₂O at 0.7 CaO; ang ibang flux at iba pang pagluluto ay nagpapalipat ng mga rehiyon, at ang glaze na matte dahil lang sa kulang na pagluluto ay maaari pa ring lumabas na bright. Ang mga rehiyon ay ayon sa pagguhit ng Glazy.",
+    "inGuide": "Silica (SiO₂) sa pahalang, mula mga 1 hanggang 7, at alumina (Al₂O₃) pataas, mula 0 hanggang 1, pareho mula sa unity formula. Ang mga wedge ay lumalawak mula sa kaliwa: hindi natunaw sa itaas kaliwa, pagkatapos matte, at pagkatapos semi-matte. Ang walang guhit na bahagi sa kanan nila ay bright, at ang tuldok na linya roon ay kung saan pinakamakintab ang mga glaze ni Stull. Nasa kanang ibaba ang underfired, na may kaunting alumina at maraming silica. Ang mga guhit, mababa sa chart at sa kaliwang gilid nito, ay kung saan nagka-crazing ang kanyang mga test."
   }
 }

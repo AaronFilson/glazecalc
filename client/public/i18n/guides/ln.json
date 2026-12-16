@@ -36,7 +36,7 @@
     },
     "clayAndGlazeFit": {
       "title": "Mabele ya lima, vitrification mpe bokokani ya émail",
-      "text": "Bokɛmi mpe bonene ya ezipeli, bomeli ya mai mpe ba-kɔpɔ oyo ebimisaka mai, inversion du quartz mpe mabele ya moindo ya ebende."
+      "text": "Retrait mpe bonene ya ezipeli, bomeli ya mai mpe ba-kɔpɔ oyo ebimisaka mai, inversion du quartz mpe mabele ya moindo ya ebende."
     },
     "advice": {
       "title": "Toli mpo na émail",
@@ -64,7 +64,7 @@
     },
     "clays": {
       "title": "Mabele ya lima ya standard",
-      "text": "Ba-pâtes ya mabele ya mombongo mpe ya bokokanisi elongo na bokɛmi, bomeli ya mai mpe bandelo ya kotumba oyo ebimisami."
+      "text": "Ba-pâtes ya mabele ya mombongo mpe ya bokokanisi elongo na retrait, bomeli ya mai mpe bandelo ya kotumba oyo ebimisami."
     },
     "famous": {
       "title": "Ba-émaux eyebani mingi",
@@ -261,7 +261,7 @@
     "soldIn": "Etɛkamaka na",
     "closest": "{library, select, US {Oyo ebɛlɛmi mingi etɛkamaka na États-Unis} UK {Oyo ebɛlɛmi mingi etɛkamaka na Royaume-Uni} EU {Oyo ebɛlɛmi mingi etɛkamaka na UE} JP {Oyo ebɛlɛmi mingi etɛkamaka na Japon} other {Oyo ebɛlɛmi mingi etɛkamaka na Australie mpe Nouvelle-Zélande}}",
     "apart": "ekeseni na {grams} g na 100 g",
-    "noneClose": "Eloko mɔkɔ te na kati ya 15 g na 100 g: kokanisa na chimie.",
+    "noneClose": "Eloko mɔkɔ te na kati ya 15 g na 100 g: kokanisá na chimie.",
     "loading": "Ezali kofungola bibliotɛkɛ…",
     "failed": "Bibliotɛkɛ ekokaki kofungwama te. Meka lisusu na nsima.",
     "choosePrompt": "Pona mboka to etuka na yo mpo na komona oyo etɛkamaka kuna."

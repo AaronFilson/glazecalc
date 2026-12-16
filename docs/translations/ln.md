@@ -195,7 +195,7 @@ Rows marked **show English** take `<en>...</en>` in tagged UI messages and `{{en
 
 | English                                                                                | Lingala (`ln`)                                                             | Notes                                                                      |
 | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| electric / gas / manual kiln                                                           | four ya kura / ya gaze / ya mabɔkɔ                                         | `four` is standard in Kinshasa; distinguish from `lituka` (kitchen stove). |
+| electric / gas / manual kiln                                                           | four ya kura / ya gaz / ya mabɔkɔ                                          | `four` is standard in Kinshasa; distinguish from `lituka` (kitchen stove). |
 | firing, to fire, load                                                                  | kotumba; bokɔtisi na four (charge)                                         | Attested `kotumba` (to fire/bake).                                         |
 | kiln shelf, element                                                                    | plateau ya four, résistance ya four                                        | Never `étagère` or `élément` (chemical). **Native check**.                 |
 | cone (pyrometric cone) **show English**                                                | cône pyrométrique (cône)                                                   | Keep leading zero (`cône 06`).                                             |
@@ -233,7 +233,7 @@ Rows marked **show English** take `<en>...</en>` in tagged UI messages and `{{en
 | sieve, mesh                                                                                          | kiyungulu / tamis, mesh                                                                          | Attested `kiyungulu` / DRC French `tamis`. **Native check**. |
 | specific gravity (SG) **show English**, °Bé                                                          | densité spécifique (SG), degrés Baumé (°Bé)                                                      | Keep `SG`. **Native check**.                                 |
 | thixotropy **show English**, flocculant **show English**, deflocculant **show English**              | thixotropie, floculant, défloculant                                                              | DRC French chemistry. **Native check**.                      |
-| dipping, pouring, brushing, spraying                                                                 | kozindisa, kosopa, kopakola na pinceau, kopupola (spraying)                                      | **Native check**.                                            |
+| dipping, pouring, brushing, spraying                                                                 | kozindisa, kosopa, kopakola na pinceau, pulvérisation (spraying)                                 | **Native check**.                                            |
 | wax resist **show English**, test tile **show English**, line blend **show English**, triaxial blend | cire ya kobatela (wax resist), tuile ya momekano (test tile), mélange en ligne, mélange triaxial | **Native check**.                                            |
 
 ### 2.7 Health and safety
@@ -261,7 +261,7 @@ Never soften warnings or change modal verbs (`must` / `should` / `may` / `never`
 | recipe, Recipes           | recette; Ba-recette                                                  | **Native check**                                    |
 | studio notebook           | kaye ya atelie (carnet d’atelier)                                    | **Native check**                                    |
 | Materials, Additives      | Biloko ya émail (Biloko); Babakisi mpe ba-colorant                   | **Native check**                                    |
-| Compare, Settings         | Kokanisa; Paramètres                                                 | **Native check**                                    |
+| Compare, Settings         | Kokanisá (kokokanisa); Paramètres                                    | **Native check**                                    |
 | Library, Standard         | Bibliotɛkɛ; Standard                                                 | **Native check**                                    |
 | My materials              | Biloko na ngai                                                       | **Native check**                                    |
 | Save, Save as a copy      | Bomba; Bomba lokola kopi                                             | **Native check**                                    |

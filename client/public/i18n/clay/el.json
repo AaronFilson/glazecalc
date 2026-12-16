@@ -77,7 +77,7 @@
   },
   "waterBases": {
     "dry": "g ανά 100 g ξηρού πηλού",
-    "wet": "% του υγρού πηλού"
+    "wet": "% του νωπού πηλού"
   },
   "materialClasses": {
     "ballClay": "Ball clay",

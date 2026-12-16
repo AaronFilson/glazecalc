@@ -46,7 +46,7 @@
     "finer2um": "Ƙwayoyi ƙasa da 2 µm",
     "mesh": "Girman ƙwaya",
     "dryStrength": "Ƙarfi idan ya bushe",
-    "density": "Yawan daskararru",
+    "density": "Density na daskararru",
     "coneAt": "{cone} ({temperature})",
     "withUnit": "{label} ({unit})"
   },
@@ -258,7 +258,7 @@
       "porous": "Yana da ramuka / bai yi vitrification sosai ba don kofuna ko tukwanen ruwa — dole glaze ya kasance babu crazing kuma ƙasan da ba glaze na iya yoyon ruwa."
     },
     "shabHeading": "Cikakkiyar sandar gwajin SHAB / ASTM C373",
-    "shabHelp": "Shigar da alamomin raguwar girma, nauyin busasshe/jika/rataye a ruwa, da lanƙwasawa (na zaɓi) don lissafa raguwar girma, yawan ramuka (porosity), yawa da lanƙwasawa.",
+    "shabHelp": "Shigar da alamomin raguwar girma, nauyin busasshe/jika/rataye a ruwa, da lanƙwasawa (na zaɓi) don lissafa raguwar girma, yawan ramuka (porosity), bulk density da lanƙwasawa.",
     "markMm": "Alamar ɗanye (mm)",
     "dryMm": "Alamar busasshe (mm)",
     "firedMm": "Alamar gasasshe (mm)",
@@ -270,7 +270,7 @@
     "bowMm": "Lanƙwasawa (mm)",
     "sagMm": "Sunkuyawa (mm)",
     "porosity": "Yawan ramuka na zahiri",
-    "bulkDensity": "Jimillar yawa (bulk density)",
+    "bulkDensity": "Bulk density (yawan nauyi)",
     "deformation": "Canjin siffa",
     "slipHeading": "SG na casting slip (yumɓu mai ruwa)",
     "slipHelp": "Canza tsakanin SG na casting slip da ake so da ruwa a kowane 100 g na busasshen yumɓu.",

@@ -1037,7 +1037,7 @@
     "process": "Jarayon",
     "atmospheres": {
       "oxidation": "oksidlanish",
-      "reduction": "tiklanish",
+      "reduction": "qaytarilish",
       "neutral": "neytral"
     },
     "processes": {

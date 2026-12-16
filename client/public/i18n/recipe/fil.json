@@ -240,7 +240,7 @@
       "fluxes": "<b>Fluxes</b> (R₂O at RO) ay may kabuuang 1.000; pinatutunaw nila ang glaze.",
       "stabilizers": "<b>Stabilizers</b> (R₂O₃), pangunahin ang alumina, ay nagpapatatag sa tunaw para manatili ito sa palayok.",
       "glassFormers": "<b>Glass formers</b> (RO₂), pangunahin ang silica, ang bumubuo ng salamin.",
-      "ratio": "Ang <b>silica to alumina ratio</b> ay nagpapahiwatig ng ibabaw: ang mas mataas na ratio ay kadalasang mas makintab, ang mas mababa ay mas matte, bagaman mahalaga rin ang mga flux at ang pagpapaputok.",
+      "ratio": "Ang <b>silica to alumina ratio</b> ay nagpapahiwatig ng ibabaw: ang mas mataas na ratio ay kadalasang mas makintab, ang mas mababa ay mas matte, bagaman mahalaga rin ang mga flux at ang pagluluto.",
       "problems": "Kung hindi kilala ang isang material, hindi numero ang isang amount, o walang flux sa recipe, sasabihin ito ng calculator."
     },
     "additives": {
@@ -278,7 +278,7 @@
       "analysis": "Ang <b>Analysis and limits</b>, sa ilalim ng recipe, ay nagpapakita ng moles, mole % at fired weight % ng bawat oxide, ang loss on ignition at ang kinalkulang thermal expansion, isang tinatayang halaga para maikumpara ang mga glaze.",
       "limits": "Inihahambing ng <b>Limits</b> ang unity formula sa isang set ng limitasyon: ang stable glaze limits nina Hesselberth at Roy, maliban kung pipiliin mo ang sa Glazecalc (naka-save ang pagpili kasama ng iyong settings). Sinusuri nito ang firing band na ibinibigay ng <b>Firing</b> ng recipe: ang cone nito, o ang saklaw nito. Ang saklaw na tumatawid sa mga band, gaya ng cone 6 hanggang 10, ay nagpapakita ng checks ng parehong band sa tabi-tabi. Para suriin ang isang band lamang, piliin ito sa sariling kahon na <b>Mga limitasyon para sa</b> ng limits, na pumapalit sa firing ng recipe at naka-save kasama ng recipe. Ang mga figure nina Hesselberth at Roy ay para sa cone 6 at cone 10, kaya sa low fire ay sinasabi nitong hindi ito naaangkop. Ang mga ito ay gabay, hindi pasado o bagsak. Sa itaas, isang linya ang naghahambing sa boron, silica at alumina ng glaze sa firing nito, ayon sa boron rule ni Katz at sa mga figure nina Hesselberth at Roy anuman ang set ng limitasyong pipiliin mo: nagbibigay ito ng tala lamang kapag sumasang-ayon silang mukhang ibang firing ang glaze, sinasabi kung hindi ito makahusga (lead, lithium, raku at katulad), at gabay ito, hindi pagsusuri.",
       "stull": "Itinatala ng <b>Stull chart</b> ang silica ng glaze laban sa alumina nito, kasama ang matte, semi-matte at bright na rehiyon ni Stull at ang mga saklaw ng set ng limitasyon. Gabay ito sa ibabaw, hindi hula.",
-      "slurry": "Ginagamit ng <b>Specific gravity and water</b> ang formula ni Brongniart: timbangin ang sinukat na dami ng glaze, saka makikita ang tuyong glaze sa balde, ang tubig na magdadala nito sa SG na gusto mo, o ang tubig para sa bagong batch. Sumusunod ang density sa itinakdang specific gravity, Baumé o pint weight mo."
+      "slurry": "Ginagamit ng <b>Specific gravity at tubig</b> ang formula ni Brongniart: timbangin ang sinukat na dami ng glaze, saka makikita ang tuyong glaze sa balde, ang tubig na magdadala nito sa SG na gusto mo, o ang tubig para sa bagong batch. Sumusunod ang density sa itinakdang specific gravity, Baumé o pint weight mo."
     },
     "print": {
       "heading": "I-print para sa glaze room",
@@ -466,7 +466,7 @@
     "whitingProbably": "Sa {percent}%, malamang na magkaroon ito ng pinholes o blisters at lumabas na tuyo, matte o chalky.",
     "whitingTends": "Sa {percent}%, madalas itong magkaroon ng pinholes o blisters at lumabas na tuyo, matte o chalky.",
     "whitingFix": "Iwasan ang dalawang ito gamit ang calcium mula sa frit o mula sa wollastonite. (Ang 5% ay gabay ng app na ito; walang nailathalang limitasyon na nagbibigay nito.)",
-    "fluorine": "Naglalabas ng fluorine ang {name} habang pinapaputok. Lagyan ng maayos na bentilasyon ang hurno, o gumamit ng materyal na walang fluorine bilang kapalit.",
+    "fluorine": "Naglalabas ng fluorine ang {name} habang niluluto. Lagyan ng maayos na bentilasyon ang hurno, o gumamit ng materyal na walang fluorine bilang kapalit.",
     "clayLowWas": "{clay}% na lamang ang raw clay dito; {was}% ang nasa lumang recipe.",
     "clayLow": "{clay}% na lamang ang raw clay dito.",
     "clayNoneWas": "Walang raw clay dito; {was}% ang nasa lumang recipe.",
@@ -733,10 +733,10 @@
     "unclassified": "Ang glaze na ito, SiO₂ {silica} at Al₂O₃ {alumina} (ratio {ratio}), ay may mas kaunting alumina kaysa sa alinmang rehiyon ni Stull, kaya hindi sinasabi ng chart kung ano ang magiging ibabaw nito.",
     "noPoint": "Walang puntong mai-plot kung walang silica at alumina.",
     "keyPoint": "Tuldok: ang glaze na ito.",
-    "keyBright": "Tuldok-tuldok na linya: kung saan pinakamaliwanag ang mga glaze ni Stull.",
+    "keyBright": "Tuldok-tuldok na linya: kung saan pinakamakintab ang mga glaze ni Stull.",
     "keyLimits": "Mga putol na linya at shading: ang mga saklaw ng silica at alumina ng {name}.",
     "keyCrazed": "Mga guhit: kung saan sila nagka-crazing.",
-    "note": "Gabay, hindi hula. Si R. T. Stull (Transactions of the American Ceramic Society, 1912) ay nagpaputok sa humigit-kumulang cone 11, na nakapirmi ang mga flux sa 0.3 K₂O at 0.7 CaO; ang ibang flux at firing ay naglilipat ng mga rehiyon, at ang glaze na matte lamang dahil underfired ay maaari pa ring lumabas na bright sa plot. Ang mga rehiyon ay ayon sa pagguhit ng Glazy."
+    "note": "Gabay, hindi hula. Si R. T. Stull (Transactions of the American Ceramic Society, 1912) ay nagluto sa humigit-kumulang cone 11, na nakapirmi ang mga flux sa 0.3 K₂O at 0.7 CaO; ang ibang flux at firing ay naglilipat ng mga rehiyon, at ang glaze na matte lamang dahil underfired ay maaari pa ring lumabas na bright sa plot. Ang mga rehiyon ay ayon sa pagguhit ng Glazy."
   },
   "slurry": {
     "heading": "Specific gravity at tubig",
@@ -768,7 +768,7 @@
     "drySgNeeded": "Ilagay ang SG ng tuyong materials para makita ang tuyong glaze sa balde at ang tubig para sa bagong batch.",
     "estimate": {
       "sheet": "Tantiya na {sg}, mula sa data sheet ng bawat materyal. Baguhin ito kung mas alam mo.",
-      "mineral": "Tantiya na {sg}, mula sa kung ano ang gawa ng bawat material: ang sinukat na density ng mineral nito. Baguhin ito kung mas alam mo.",
+      "mineral": "Tantiya na {sg}, mula sa kung saan gawa ang bawat material: ang sinukat na density ng mineral nito. Baguhin ito kung mas alam mo.",
       "kind": "Tantiya na {sg}: tumitimbang ng humigit-kumulang 2.6 ang mga feldspar at clay. Baguhin ito kung mas alam mo.",
       "glass": "Tantiya na {sg}, kinalkula mula sa mga oxide ng frits (salamin ang mga ito). Baguhin ito kung mas alam mo.",
       "mixed": "Tantiya na {sg}, mula sa bawat material: ang sinukat na density ng mineral nito, humigit-kumulang 2.6 para sa mga feldspar at clay, at ang frits ay kinalkula mula sa kanilang mga oxide. Baguhin ito kung mas alam mo.",
@@ -907,7 +907,7 @@
     "defaultName": "{titles} blend",
     "chemistry": {
       "heading": "Kimika bawat tile",
-      "help": "Kinalkula mula sa mga recipe, bilang gabay. Ipinapakita ng mga naipaputok na tile kung ano talaga ang nangyayari.",
+      "help": "Kinalkula mula sa mga recipe, bilang gabay. Ipinapakita ng mga nilutong tile kung ano talaga ang nangyayari.",
       "firing": "Ang mga babala at cone fit ay sumusunod sa firing ng recipe {letter}.",
       "tile": "Tile",
       "cautions": "Mga babala",
@@ -1008,9 +1008,9 @@
     "batchPlaceholder": "hal. 1000"
   },
   "firing": {
-    "heading": "Pagpapaputok",
-    "summary": "Pagpapaputok: {what}",
-    "summaryNone": "Pagpapaputok: hindi nakatakda",
+    "heading": "Pagluluto",
+    "summary": "Pagluluto: {what}",
+    "summaryNone": "Pagluluto: hindi nakatakda",
     "whatIsCone": "Ano ang ibig sabihin ng cone?",
     "scale": "Scale",
     "scales": {
@@ -1032,7 +1032,7 @@
     "lowTemperature": "Mula sa ({unit})",
     "highTemperature": "Hanggang sa ({unit})",
     "rangeToggle": "Isang saklaw",
-    "testedLegend": "Nasubukan sa: lagyan ng tsek ang bawat cone na napaputukan mo rito",
+    "testedLegend": "Nasubukan sa: lagyan ng tsek ang bawat cone kung saan mo ito niluto",
     "atmosphere": "Atmospera",
     "process": "Proseso",
     "atmospheres": {
@@ -1054,23 +1054,23 @@
     "witness": "Kinumpirma ng witness cone",
     "foodSurface": "Para sa ibabaw na dadampian ng pagkain (liner)",
     "liner": {
-      "note": "Nakasalalay ang kaligtasan sa pagkain sa pagpapaputok ng glaze na ito sa cone kung saan ito sinubukan: ang underfired na glaze ay maaaring kumawala.",
+      "note": "Nakasalalay ang kaligtasan sa pagkain sa pagluluto ng glaze na ito sa cone kung saan ito sinubukan: ang underfired na glaze ay maaaring kumawala.",
       "range": "Ibinigay bilang saklaw ang firing ng glaze na ito, kaya subukan ito sa mababang dulo ng saklaw, kung saan ito pinakakaunting natutunaw.",
       "untested": "Wala pang cone na minarkahang nasubukan.",
-      "test": "Tanging pagsusuri ng pagkalas sa sarili mong naputukang palayok ang magpapakita kung ligtas ito para sa pagkain."
+      "test": "Tanging pagsusuri ng pagkalas sa sarili mong nilutong palayok ang magpapakita kung ligtas ito para sa pagkain."
     },
-    "helpSummary": "Tungkol sa pagpapaputok",
+    "helpSummary": "Tungkol sa pagluluto",
     "help": {
-      "cone": "Ang cone na pinaputukan mo ang glaze na ito. Sinusukat ng mga cone ang heatwork (oras at temperatura), hindi lamang ang temperatura, kaya mas malamig nang malaki ang cone 06 kaysa sa cone 6.",
-      "range": "Kung gumagana ito sa isang saklaw, ibigay ang pinakamababa at pinakamataas na cone, at lagyan ng tsek ang mga cone na talagang pinaputukan mo rito: unang lilitaw ang nasubukang cone. Maaaring magmukha at kumilos nang magkaiba ang glaze sa bawat dulo.",
+      "cone": "Ang cone kung saan mo niluto ang glaze na ito. Sinusukat ng mga cone ang heatwork (oras at temperatura), hindi lamang ang temperatura, kaya mas malamig nang malaki ang cone 06 kaysa sa cone 6.",
+      "range": "Kung gumagana ito sa isang saklaw, ibigay ang pinakamababa at pinakamataas na cone, at lagyan ng tsek ang mga cone kung saan mo talaga ito niluto: unang lilitaw ang nasubukang cone. Maaaring magmukha at kumilos nang magkaiba ang glaze sa bawat dulo.",
       "convert": "Itinatago ang cone gaya ng ibinigay mo. Tantiya lamang ang anumang pagko-convert sa ibang scale o sa temperatura: yumuyuko ang isang cone sa ibang temperatura sa ibang bilis ng pag-init, at hindi magkapareho ang SK at Orton cones na may parehong numero.",
-      "move": "Ang paglipat ng glaze sa ibang cone ay kadalasang nangangahulugang muling pagbubuo ng formula, hindi lamang pagpapaputok nang mas mainit o mas malamig. Ang Duplicate para sa ibang cone ay nagpapanatili ng parehong bersyon."
+      "move": "Ang paglipat ng glaze sa ibang cone ay kadalasang nangangahulugang muling pagbubuo ng formula, hindi lamang pagluluto nang mas mainit o mas malamig. Ang Duplicate para sa ibang cone ay nagpapanatili ng parehong bersyon."
     },
     "temperatureProblem": "Magbigay ng temperatura mula {min} hanggang {max}.",
     "rateProblem": "Ibigay ang bilis bilang buong bilang ng degrees kada oras.",
     "holdProblem": "Ibigay ang hawak sa buong minuto, hanggang isang araw.",
     "testedAt": "Nasubukan sa {cones}",
-    "testedOne": "Pinaputukan ko na ito sa {cone}",
+    "testedOne": "Niluto ko na ito sa {cone}",
     "statedUntested": "Nakasaad na {cone}; hindi minarkahang nasubukan",
     "claimedRange": "sinabing saklaw {range}",
     "rangeUntested": "Saklaw {range}; walang cone na minarkahang nasubukan",
@@ -1086,7 +1086,7 @@
     "rateText": "{rate} kada oras sa nakaraang oras",
     "holdText": "hinawakan nang {minutes} min",
     "witnessText": "tiningnan gamit ang witness cone",
-    "asGiven": "Pagpapaputok, ayon sa ibinigay ng may-akda:",
+    "asGiven": "Pagluluto, ayon sa ibinigay ng may-akda:",
     "filterCone": "Ipakita ang mga recipe para sa isang cone",
     "anyCone": "Anumang cone",
     "filterAtmosphere": "Ipakita ang mga recipe para sa isang atmospera o proseso",
@@ -1094,20 +1094,20 @@
     "duplicate": "Duplicate para sa ibang cone",
     "duplicateName": "I-duplicate ang {title} para sa ibang cone",
     "duplicateTitle": "{title} (ibang cone)",
-    "duplicateNote": "Kopya ng {title}, hindi pa naka-save: piliin ang bagong cone nito sa Firing. Ang paglipat ng glaze sa ibang cone ay kadalasang nangangahulugang muling pagbubuo ng formula, hindi lamang pagpapaputok nang mas mainit o mas malamig, kaya tingnan ang mga limitasyon at subukan ito."
+    "duplicateNote": "Kopya ng {title}, hindi pa naka-save: piliin ang bagong cone nito sa Firing. Ang paglipat ng glaze sa ibang cone ay kadalasang nangangahulugang muling pagbubuo ng formula, hindi lamang pagluluto nang mas mainit o mas malamig, kaya tingnan ang mga limitasyon at subukan ito."
   },
   "firings": {
-    "heading": "Mga log ng pagpapaputok",
-    "open": "I-link ang mga log ng pagpapaputok",
-    "fetchFailed": "Hindi makuha ang iyong mga log ng pagpapaputok.",
-    "noLogs": "Wala pang log ng pagpapaputok.",
-    "toLogs": "Magtala ng pagpapaputok",
-    "saveFailed": "Hindi na-save ang pagbabago sa mga link ng log ng pagpapaputok.",
+    "heading": "Mga log ng pagluluto",
+    "open": "I-link ang mga log ng pagluluto",
+    "fetchFailed": "Hindi makuha ang iyong mga log ng pagluluto.",
+    "noLogs": "Wala pang log ng pagluluto.",
+    "toLogs": "Magtala ng pagluluto",
+    "saveFailed": "Hindi na-save ang pagbabago sa mga link ng log ng pagluluto.",
     "resultFor": "Resulta sa {title}",
     "resultPlaceholder": "Paano ito lumabas: makintab, walang crazing...",
     "unlink": "Alisin ang link",
     "unlinkName": "Alisin ang link ng {title}",
-    "choose": "Isang log ng pagpapaputok na i-link",
+    "choose": "Isang log ng pagluluto na i-link",
     "link": "I-link",
     "fill": "Lagyan ng tsek ang mga cone na tinutukoy ng mga log: {cones}",
     "replaceAsk": "Nakalagay ng tsek bilang nasubukan ang {now}. Papalitan ba ito ng mga cone na tinutukoy ng mga log, {logs}?",
@@ -1117,20 +1117,20 @@
   "coneCards": {
     "heading": "Mga resulta ayon sa cone",
     "unplaced": "Hindi nailagay sa cone",
-    "unplacedNote": "Hindi pa nailalagay sa cone ang mga log ng pagpapaputok na ito: piliin kung saan pinaputukan ang bawat isa.",
+    "unplacedNote": "Hindi pa nailalagay sa cone ang mga log ng pagluluto na ito: piliin kung saan niluto ang bawat isa.",
     "approx": "≈ {temperature}",
     "cautions": "{count, plural, =0 {walang babala sa limitasyon} one {# babala sa limitasyon} other {# babala sa limitasyon}}",
-    "logs": "{count, plural, =0 {walang log ng pagpapaputok} one {# log ng pagpapaputok} other {# log ng pagpapaputok}}",
+    "logs": "{count, plural, =0 {walang log ng pagluluto} one {# log ng pagluluto} other {# log ng pagluluto}}",
     "outside": "nasa labas ng nakasaad na firing",
     "outsideChoice": "{place} (nasa labas ng nakasaad na firing)",
     "summaryLabel": "Paano ito lumabas sa {place}",
     "summaryPlaceholder": "Ibabaw, kulay, pagtakbo, crazing...",
     "noAtmosphere": "hindi ibinigay ang atmospera",
-    "placeLabel": "Saan pinaputukan ang {title}",
+    "placeLabel": "Saan niluto ang {title}",
     "notPlaced": "Hindi nailagay",
     "add": "Magdagdag ng resulta para sa",
     "addButton": "Idagdag",
-    "saveFailed": "Hindi na-save kung saan pinaputukan ang log ng pagpapaputok."
+    "saveFailed": "Hindi na-save kung saan niluto ang log ng pagluluto."
   },
   "layout": {
     "label": "Ayos ng form",

@@ -60,7 +60,7 @@
     "paperClay": "Argila amb paper"
   },
   "forming": {
-    "throwing": "Torneig",
+    "throwing": "Tornejat",
     "handbuilding": "Modelat a mà",
     "casting": "Colada de barbotina",
     "pressing": "Premsat",
@@ -213,7 +213,7 @@
   },
   "shrinkage": {
     "title": "Calculadora de contracció d’argila i mida de tapes",
-    "lead": "Calculeu mides de torneig en humit a partir de mides cuites desitjades, mides cuites a partir de mesures en humit i folgances de galeries i tapes—sense necessitat de compte.",
+    "lead": "Calculeu mides de tornejat en humit a partir de mides cuites desitjades, mides cuites a partir de mesures en humit i folgances de galeries i tapes—sense necessitat de compte.",
     "rateHeading": "Percentatge de contracció total",
     "rateLabel": "Contracció total (%)",
     "unitLabel": "Unitats",
@@ -309,12 +309,12 @@
     "coneHigh": "Con màxim",
     "targetAbsMax": "Absorció màxima objectiu",
     "highIronLabel": "Pasta rica en ferro o manganès (avisos d’argila fosca / pigallada)",
-    "sizingHeading": "Mides de torneig i tapes",
+    "sizingHeading": "Mides de tornejat i tapes",
     "shrinkFromBars": "Fent servir les vostres barres mesurades ({rate} % de contracció total mitjana)",
     "shrinkFromSheet": "Fent servir la contracció total publicada / de fitxa ({rate} %)",
     "lidFiredCm": "Galeria cuita objectiu (cm)",
     "lidResult": "Tornegeu galeria {gallery} cm · tapa {lid} cm (2,5 mm de folgança cuita)",
-    "noShrinkageYet": "Afegiu una contracció total de fitxa o una barra de prova cuita per calcular mides de torneig en humit.",
+    "noShrinkageYet": "Afegiu una contracció total de fitxa o una barra de prova cuita per calcular mides de tornejat en humit.",
     "quickBoilHeading": "Prova ràpida d’ebullició de 2 pesos",
     "logBoilAsBar": "Registrar com a barra de prova",
     "boilLogged": "Prova d’ebullició afegida com a barra de prova. Deseu l’argila per conservar-la.",

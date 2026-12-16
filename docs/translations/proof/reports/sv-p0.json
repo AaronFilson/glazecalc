@@ -1,7 +1,7 @@
 {
   "language": "sv",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-04",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:recipe:limits.sets.glazecalc#235",

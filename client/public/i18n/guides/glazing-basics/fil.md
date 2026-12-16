@@ -5,7 +5,7 @@ lead: Ano ang gawa sa glaze, paano ito tinutunaw ng hurno tungo sa salamin, at a
 
 ## Ano ang glaze {#what-a-glaze-is}
 
-Ang **glaze** ay manipis na patong ng salamin na tinunaw sa palayok{{en: pot}}. Sabi ng Glazy, ang bukas na database ng glaze recipe, ito ay "isang formula ng salamin na inayos para matunaw at dumikit sa luwad{{en: clay}} sa ilang temperatura". Inilalagay ito bilang patong ng pulbos at natutunaw sa hurno{{en: kiln}}, at nagiging patong na parang salamin na tumatakip sa luwad, kaya mas hindi tumatagas, nababahiran o nasisira ang palayok. Sa pinakadulo ng pagpapaputok{{en: firing}}, ang tunaw ay tumutugon din sa luwad, kadalasang lumilikha ng manipis na layer sa pagitan nila na nagpapakapit sa glaze. Sa earthenware, na pinapaputok sa mas mababang init, manipis ang layer na ito at nananatili ang glaze sa ibabaw. Sa stoneware at porcelain, na pinapaputok nang mas mainit, mas makapal ang layer at mas mahigpit na kumakapit ang glaze sa luwad. Nananatiling salamin ang glaze, hindi ito nagiging bahagi ng luwad.
+Ang **glaze** ay manipis na patong ng salamin na tinunaw sa palayok{{en: pot}}. Sabi ng Glazy, ang bukas na database ng glaze recipe, ito ay "isang formula ng salamin na inayos para matunaw at dumikit sa luwad{{en: clay}} sa ilang temperatura". Inilalagay ito bilang patong ng pulbos at natutunaw sa hurno{{en: kiln}}, at nagiging patong na parang salamin na tumatakip sa luwad, kaya mas hindi tumatagas, nababahiran o nasisira ang palayok. Sa pinakadulo ng pagluluto{{en: firing}}, ang tunaw ay tumutugon din sa luwad, kadalasang lumilikha ng manipis na layer sa pagitan nila na nagpapakapit sa glaze. Sa earthenware, na niluluto sa mas mababang init, manipis ang layer na ito at nananatili ang glaze sa ibabaw. Sa stoneware at porcelain, na niluluto nang mas mainit, mas makapal ang layer at mas mahigpit na kumakapit ang glaze sa luwad. Nananatiling salamin ang glaze, hindi ito nagiging bahagi ng luwad.
 
 Naglilista ang recipe ng mga hilaw na materyal, gaya ng feldspar, whiting at kaolin. Sa hurno, ang bahagi ng bawat isa ay umaalis bilang gas (tubig o carbon dioxide), at ang natitira ay nagiging **oxides**: mga compound ng isang elemento na may oxygen, gaya ng silica (SiO₂) o calcium oxide (CaO). Gawa sa oxides ang tapos nang salamin, kaya inilalarawan ng mga potter ang glaze sa pamamagitan nila. Bawat oxide ay may isa sa tatlong tungkulin.
 
@@ -13,56 +13,56 @@ Naglilista ang recipe ng mga hilaw na materyal, gaya ng feldspar, whiting at kao
 - **Fluxes** ang nagpapababa ng temperatura ng pagkatunaw para maabot ng hurno. Ang **alkalis**, na isinusulat na **R₂O**, ay ang mga oxide ng sodium, potassium at lithium (Na₂O, K₂O, Li₂O); gumagana ang mga ito mula cone 06 pataas, hanggang sa mid at high fire. Ang **alkaline earths**, na isinusulat na **RO**, ay ang mga oxide ng calcium, magnesium, barium at strontium (CaO, MgO, BaO, SrO), kasama ang zinc oxide (ZnO) na nakapangkat din; pinakamahusay silang gumana mula cone 5 hanggang cone 10. Ang R ay kumakatawan sa alinmang metal sa pamilyang iyon.
 - **Alumina** (Al₂O₃) ang **stabilizer**. Pinatitibay nito ang tunaw para manatili sa tuwid na pader, at nagdaragdag ng tigas at tibay. Babala ni Glazy: kapag sobrang kulang sa alumina, "maaaring tumakbo ang glaze; ang sobra ay maaaring patigasin ang tunaw bilang matte". Ang alumina ay pangunahing galing sa luwad at feldspar.
 
-Malabo ang hangganan ng **boron** (B₂O₃). Itinuturing ito ng mga chemist na glass former, pero sa temperatura ng studio ay kumikilos itong flux, at ganoon din ang trato dito ng mga potter. Ito ang pangunahing flux sa low at mid fire: mas malamig ang pagpapaputok, mas maraming boron ang kailangan ng glaze. Sa cone 10, karaniwang hindi na ito kailangan. (Ang cone, ang paraan ng mga potter sa pagtawag sa isang pagpapaputok, ay ipinaliwanag sa ibaba.)
+Malabo ang hangganan ng **boron** (B₂O₃). Itinuturing ito ng mga chemist na glass former, pero sa temperatura ng studio ay kumikilos itong flux, at ganoon din ang trato dito ng mga potter. Ito ang pangunahing flux sa low at mid fire: mas malamig ang pagluluto, mas maraming boron ang kailangan ng glaze. Sa cone 10, karaniwang hindi na ito kailangan. (Ang cone, ang paraan ng mga potter sa pagtawag sa isang pagluluto, ay ipinaliwanag sa ibaba.)
 
 > [!NOTE]
 > Isipin ito sa ganitong paraan: ang silica ang salamin, ang mga flux ang nagpapatunaw nito sa temperaturang kayang abutin ng hurno, at ang alumina ang nagpapakapal nito para manatili kung saan mo ito ilalagay.
 
-## Luwad, mga patong at dalawang pagpapaputok {#clay-and-firings}
+## Luwad, mga patong at dalawang pagluluto {#clay-and-firings}
 
 ### Clay bodies
 
 Ang **clay body** ay ang luwad na pinaggawaan ng palayok. May tatlong pangunahing uri.
 
-- **Earthenware**: body na para sa low fire, mga cone 06–02, na porous sa mababang cone at nagiging mas siksik habang mas mainit ang pagpapaputok. Madalas pula o buff ang kulay, at kailangan nito ng glaze para humawak ng tubig.
+- **Earthenware**: body na para sa low fire, mga cone 06–02, na porous sa mababang cone at nagiging mas siksik habang mas mainit ang pagluluto. Madalas pula o buff ang kulay, at kailangan nito ng glaze para humawak ng tubig.
 - **Stoneware**: body na para sa mid- hanggang high fire, mga cone 5–10, na nagiging vitreous o halos ganoon.
 - **Porcelain**: puting body na mayaman sa kaolin, madalas translucent. Karamihan ng porcelain ay high fire, pero may mga porcelain na cone 6 din.
 
-**Vitreous** ay nangangahulugang nagiging parang salamin at walang butas; ang **vitrification** ay ang pagiging ganoon ng body habang pinapaputok. Ang mga potter sa UK ay kadalasang gumuguhit ng linya ayon sa temperatura: ang stoneware ay pinapaputok sa itaas ng {{2192 °F; 1200 °C}}, ang earthenware sa ibaba nito. Ang mid fire, cone 5–6, ay nasa magkabilang panig lang ng linyang iyon.
+**Vitreous** ay nangangahulugang nagiging parang salamin at walang butas; ang **vitrification** ay ang pagiging ganoon ng body habang niluluto. Ang mga potter sa UK ay kadalasang gumuguhit ng linya ayon sa temperatura: ang stoneware ay niluluto sa itaas ng {{2192 °F; 1200 °C}}, ang earthenware sa ibaba nito. Ang mid fire, cone 5–6, ay nasa magkabilang panig lang ng linyang iyon.
 
 ### Mga patong at pagpapatuyo
 
 **Slip** ay luwad na nakasuspinde sa tubig, para sa casting, pagdurugtong o dekorasyon. Ang **engobe** ay patong na parang slip, madalas may kulay, at may mas maraming materyal na hindi luwad. Ang **underglaze** ay may kulay na slip o dekorasyon ng oxide, na karaniwang tinatakpan ng malinaw na glaze.
 
-Ang ware na hindi pa napapaputok ay **greenware** (hindi nagkakasundo ang mga sanggunian kung kasama rito ang lahat ng hindi pa napapaputok o ang tuyo lang). Habang natutuyo ito, nagiging **leather-hard**, matigas pero bahagyang basa pa, ang yugto para sa pag-trim at paggawa ng hawakan. Pagkatapos ay **bone dry** na ito, wala nang libreng tubig, napakadaling mabasag, at handa nang paputukan.
+Ang ware na hindi pa naluluto ay **greenware** (hindi nagkakasundo ang mga sanggunian kung kasama rito ang lahat ng hindi pa naluluto o ang tuyo lang). Habang natutuyo ito, nagiging **leather-hard**, matigas pero bahagyang basa pa, ang yugto para sa pag-trim at paggawa ng hawakan. Pagkatapos ay **bone dry** na ito, wala nang libreng tubig, napakadaling mabasag, at handa nang lutuin.
 
-### Ang dalawang pagpapaputok
+### Ang dalawang pagluluto
 
-Ang una, mas mababang pagpapaputok ay ang **bisque** (UK: **biscuit**), kadalasan sa cone 08–04 (karaniwang 06–04), mga {{1728–1945 °F; 942–1063 °C}}. Nag-iiwan ito ng ware na matibay pero may butas. Iminumungkahi ng Digitalfire, isang sangguniang site tungkol sa glaze, na sa pangkalahatan ay mahigit 15% ang porosity, kaya hinuhugot ng bisque ang tubig mula sa glaze habang ipinapatong ito. Ang malambot na bisque (cone 08–06) ay mas maraming butas; ang matigas na bisque (kadalasan cone 04) ay mas matibay pero mas mabagal tanggapin ang glaze.
+Ang una, mas mababang pagluluto ay ang **bisque** (UK: **biscuit**), kadalasan sa cone 08–04 (karaniwang 06–04), mga {{1728–1945 °F; 942–1063 °C}}. Nag-iiwan ito ng ware na matibay pero may butas. Iminumungkahi ng Digitalfire, isang sangguniang site tungkol sa glaze, na sa pangkalahatan ay mahigit 15% ang porosity, kaya hinuhugot ng bisque ang tubig mula sa glaze habang ipinapatong ito. Ang malambot na bisque (cone 08–06) ay mas maraming butas; ang matigas na bisque (kadalasan cone 04) ay mas matibay pero mas mabagal tanggapin ang glaze.
 
 Table: Paano binabago ng bisque ang pag-glaze (Digitalfire)
 Label: Paano binabago ng bisque ang pag-glaze
 
-| Bisque                                  | Ano ang nangyayari                                                                                                                                         |
-| --------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Under-fired, very absorbent             | Kulang sa pagpapaputok, sobrang sumisipsip. Masyadong makapal ang ipinapatong na glaze, at pagkatapos ay nagbibitak at nagkakaroon ng crawling             |
-| Over-fired, dense                       | Sobrang pagpapaputok, siksik. Mas matagal ang dipping at pagpapatuyo                                                                                       |
-| Fired hotter, or held longer at the top | Mas mainit ang pagpapaputok, o mas matagal ang hold sa tuktok. Mas maraming gas ang nasusunog na ngayon, kaya mas kaunting bula ang dadaan sa glaze mamaya |
+| Bisque                                  | Ano ang nangyayari                                                                                                                                      |
+| --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Under-fired, very absorbent             | Kulang sa pagluluto, sobrang sumisipsip. Masyadong makapal ang ipinapatong na glaze, at pagkatapos ay nagbibitak at nagkakaroon ng crawling             |
+| Over-fired, dense                       | Sobrang pagluluto, siksik. Mas matagal ang dipping at pagpapatuyo                                                                                       |
+| Fired hotter, or held longer at the top | Mas mainit ang pagluluto, o mas matagal ang hold sa tuktok. Mas maraming gas ang nasusunog na ngayon, kaya mas kaunting bula ang dadaan sa glaze mamaya |
 
-Ipinapayo ng Potclays, isang supplier sa UK, ang pagpapaputok ng bisque hanggang humigit-kumulang {{1000 °C; 1832 °F}}, mga cone 06. Kapag pinagsama ang mga sanggunian, iminumungkahi namin ang cone 06–04 para sa unang bisque: {{1828–1945 °F; 998–1063 °C}} sa medium rate ng Orton.
+Ipinapayo ng Potclays, isang supplier sa UK, ang pagluluto ng bisque hanggang humigit-kumulang {{1000 °C; 1832 °F}}, mga cone 06. Kapag pinagsama ang mga sanggunian, iminumungkahi namin ang cone 06–04 para sa unang bisque: {{1828–1945 °F; 998–1063 °C}} sa medium rate ng Orton.
 
-Tinutunaw ng **glaze firing** (maaaring sabihin ng mga potter sa Britanya na **glost** firing) ang glaze at, para sa stoneware, pinapa-mature din ang luwad. Ang **once-firing** ay naglalagay ng glaze sa hindi pa napapaputok na ware at pinapaputok ito nang isang beses lang. Iniulat ng Digitalfire ang isang kaso sa produksyon kung saan ang raw-glazed na ware ay nag-crawling sa mga gilid hanggang naayos ito ng bisque firing, kaya magsimula sa dalawang pagpapaputok. Ang [Pagpapaputok sa pangunahing hurno](/guides/firing) ay nagbibigay ng schedule para sa pareho.
+Tinutunaw ng **glaze firing** (maaaring sabihin ng mga potter sa Britanya na **glost** firing) ang glaze at, para sa stoneware, pinapa-mature din ang luwad. Ang **once-firing** ay naglalagay ng glaze sa hindi pa nalulutong ware at niluluto ito nang isang beses lang. Iniulat ng Digitalfire ang isang kaso sa produksyon kung saan ang raw-glazed na ware ay nag-crawling sa mga gilid hanggang naayos ito ng bisque firing, kaya magsimula sa dalawang pagluluto. Ang [Pagpapaputok sa pangunahing hurno](/guides/firing) ay nagbibigay ng schedule para sa pareho.
 
 ## Cone at heatwork {#cones}
 
-Pinapangalanan ng mga potter ang isang pagpapaputok sa pamamagitan ng **cone**: isang payat na ceramic na pyramid na yumuyuko kapag nakatanggap na ng nakatakdang dami ng init. Tinatawag ng Orton, na siyang gumagawa nito, na mga indicator ng oras at temperatura (heatwork) ang cone: ipinapakita nila ang pinagsamang epekto ng oras at temperatura, hindi lang ng temperatura.
+Pinapangalanan ng mga potter ang isang pagluluto sa pamamagitan ng **cone**: isang payat na ceramic na pyramid na yumuyuko kapag nakatanggap na ng nakatakdang dami ng init. Tinatawag ng Orton, na siyang gumagawa nito, na mga indicator ng oras at temperatura (heatwork) ang cone: ipinapakita nila ang pinagsamang epekto ng oras at temperatura, hindi lang ng temperatura.
 
-Ang **heatwork** ang dahilan: ang glaze, luwad at cone ay parehong tumutugon sa tagal ng init at sa init mismo. Ang mabagal na pagpapaputok ay nagpapayuko sa cone sa mas mababang temperatura, ang mabilis sa mas mataas. Sa chart ng Orton, ang cone 6 ay yumuyuko sa {{2165 °F; 1185 °C}} kapag ang pagpapaputok ay umaakyat ng {{27 °F; 15 °C}} kada oras sa dulo, sa {{2232 °F; 1222 °C}} kapag {{108 °F; 60 °C}} kada oras, at sa {{2269 °F; 1243 °C}} kapag {{270 °F; 150 °C}} kada oras, na ang bilis ay sinusukat sa huling {{180 °F; 100 °C}}. Tapos na ang cone kapag nayuko na ang dulo nito ng 90°. Madalas itong tawagin ng mga potter na posisyong 5 o'clock.
+Ang **heatwork** ang dahilan: ang glaze, luwad at cone ay parehong tumutugon sa tagal ng init at sa init mismo. Ang mabagal na pagluluto ay nagpapayuko sa cone sa mas mababang temperatura, ang mabilis sa mas mataas. Sa chart ng Orton, ang cone 6 ay yumuyuko sa {{2165 °F; 1185 °C}} kapag ang pagluluto ay umaakyat ng {{27 °F; 15 °C}} kada oras sa dulo, sa {{2232 °F; 1222 °C}} kapag {{108 °F; 60 °C}} kada oras, at sa {{2269 °F; 1243 °C}} kapag {{270 °F; 150 °C}} kada oras, na ang bilis ay sinusukat sa huling {{180 °F; 100 °C}}. Tapos na ang cone kapag nayuko na ang dulo nito ng 90°. Madalas itong tawagin ng mga potter na posisyong 5 o'clock.
 
 Ang numero ng cone ay mula 022 hanggang 42. Ang nangungunang zero ay nagmamarka ng mas malamig na serye, kung saan ang mas malaking numero ay mas malamig: mas malamig ang cone 06 kaysa cone 04, at mas malamig ang cone 01 kaysa cone 1.
 
-Table: Mga saklaw ng pagpapaputok: Orton self-supporting cones sa {{108 °F; 60 °C}} kada oras
-Label: Mga saklaw ng pagpapaputok
+Table: Mga saklaw ng pagluluto: Orton self-supporting cones sa {{108 °F; 60 °C}} kada oras
+Label: Mga saklaw ng pagluluto
 
 | Saklaw    | Cones |          °F |          °C | Ginagamit para sa            |
 | --------- | ----- | ----------: | ----------: | ---------------------------- |
@@ -71,7 +71,7 @@ Label: Mga saklaw ng pagpapaputok
 | High fire | 9–10  | 2,300–2,345 | 1,260–1,285 | Stoneware at porcelain       |
 
 > [!NOTE]
-> Pangalanan at i-program ang mga pagpapaputok ayon sa cone, at ituring na tinatayang lang ang mga temperatura. Ang **witness cone** sa isang shelf kasama ng mga palayok, o ang **cone pack** na tatlo (guide, firing at guard cone), ay nagpapakita ng heatwork na talagang natanggap ng mga palayok.
+> Pangalanan at i-program ang mga pagluluto ayon sa cone, at ituring na tinatayang lang ang mga temperatura. Ang **witness cone** sa isang shelf kasama ng mga palayok, o ang **cone pack** na tatlo (guide, firing at guard cone), ay nagpapakita ng heatwork na talagang natanggap ng mga palayok.
 
 Iba-iba ang nalalathalang temperatura. Ibinibigay ng Glazy ang high fire, cone 9–11, bilang mga {{2336–2390 °F; 1280–1310 °C}}, na tugma sa mabilis na column ng Orton, at ibinibigay ng Digitalfire ang cone 6 bilang mga {{2200 °F; 1204 °C}}. Ang payo namin: gamitin ang medium-rate na figure ng Orton, gaya ng ginagawa ng gabay na ito, i-program ayon sa cone, at hayaang ang witness cone ang magpasya.
 
@@ -91,7 +91,7 @@ Label: Mula recipe tungo sa unity formula
 | 3. Moles          | Nagiging **moles**, bilang ng mga molekula, ang mga timbang, dahil "maaaring mapanlinlang ang gramo dahil mas mabigat ang ilang oxide kaysa sa iba" | Ang 60.1 g ng SiO₂ ay isang mole, kaya ang 67.4 g ay humigit-kumulang 1.12 moles                                                                  |
 | 4. Unity          | Hinahati ang lahat sa kabuuan ng mga flux, para ang mga flux ay magkabuuang 1                                                                       | Ang mga flux ay 0.303 ang kabuuan; sa paghahati: K₂O 0.26, CaO 0.74, Al₂O₃ 0.41, SiO₂ 3.70                                                        |
 
-Ginagawa ng [recipe page](/recipe) ng Glazecalc ang apat na hakbang habang tina-type ang mga halaga, at ipinapakita ang resulta sa tatlong column: fluxes (R₂O at RO) na may kabuuang 1; stabilizers (R₂O₃: alumina, kung saan madalas ilagay ang boron); at glass formers (RO₂: silica). "Ang unification ay isa lamang kasangkapan sa pag-scale," sabi ng Glazy: ang dalawang recipe na gawa sa magkaibang materyal pero may parehong unity formula ay "halos magkatulad ang kilos kapag napaputok na". Kaya ang 1 ay pamantayang pinagbabatayan, hindi halagang tinitimbang. Dagdag ng Digitalfire na hindi gaanong gumagana ang pamamaraan "sa mas mababang temperatura", kung saan hindi simpleng flux ang boron, at na ang mga unity formula ay "paghahambing at pinakamainam na tingnan sa konteksto". Inihahanay ng **Compare** ang formula ng dalawang recipe, isang oxide sa bawat pagkakataon.
+Ginagawa ng [recipe page](/recipe) ng Glazecalc ang apat na hakbang habang tina-type ang mga halaga, at ipinapakita ang resulta sa tatlong column: fluxes (R₂O at RO) na may kabuuang 1; stabilizers (R₂O₃: alumina, kung saan madalas ilagay ang boron); at glass formers (RO₂: silica). "Ang unification ay isa lamang kasangkapan sa pag-scale," sabi ng Glazy: ang dalawang recipe na gawa sa magkaibang materyal pero may parehong unity formula ay "halos magkatulad ang kilos kapag naluto na". Kaya ang 1 ay pamantayang pinagbabatayan, hindi halagang tinitimbang. Dagdag ng Digitalfire na hindi gaanong gumagana ang pamamaraan "sa mas mababang temperatura", kung saan hindi simpleng flux ang boron, at na ang mga unity formula ay "paghahambing at pinakamainam na tingnan sa konteksto". Inihahanay ng **Compare** ang formula ng dalawang recipe, isang oxide sa bawat pagkakataon.
 
 ### Ang ratio ng silica sa alumina
 
@@ -123,7 +123,7 @@ Label: Loss on ignition
 | Kaolin                                | Humigit-kumulang 12–14%, pangunahing tubig na nakagapos sa mga kristal nito                                     |
 | Feldspars                             | Mas mababa sa 1%                                                                                                |
 
-Ang gas na lumalabas pagkatapos magsimulang matunaw ang glaze ay kailangang dumaan sa tunaw at gumawa ng bula, na nagdudulot, sa mga salita ng Digitalfire, ng "mga bula, blisters, pinholes, crawling". Sa isang pagsubok ng Digitalfire, patuloy na naglabas ng gas ang talc hanggang humigit-kumulang {{1650 °F; 899 °C}}. Nakatutulong ang frit, ang **calcined** na materyal (pinainit nang maaga para mailabas ang gas nito), at ang mga pagbabago sa pagpapaputok.
+Ang gas na lumalabas pagkatapos magsimulang matunaw ang glaze ay kailangang dumaan sa tunaw at gumawa ng bula, na nagdudulot, sa mga salita ng Digitalfire, ng "mga bula, blisters, pinholes, crawling". Sa isang pagsubok ng Digitalfire, patuloy na naglabas ng gas ang talc hanggang humigit-kumulang {{1650 °F; 899 °C}}. Nakatutulong ang frit, ang **calcined** na materyal (pinainit nang maaga para mailabas ang gas nito), at ang mga pagbabago sa pagluluto.
 
 Mas matatandang aklat ang gumagawa ng aritmetikang ito nang manu-mano, gamit ang **molecular weight** (ang bigat ng isang mole ng materyal o oxide) at **equivalent weight** (ang bigat ng materyal na nagbibigay ng isang mole ng isang oxide). Sa aming aritmetika, ang humigit-kumulang 100 g ng whiting ay nagbibigay ng isang mole, 56 g, ng calcium oxide. Kaya ng calculator ang pareho.
 
@@ -133,7 +133,7 @@ Ang **Stull chart** ay mapa ng mga glaze. May dalawang axis ito, parehong mula s
 
 ::stull-chart
 
-Si R. T. Stull ang gumawa ng chart mula sa mga pagsubok na inilathala niya noong 1912. Pinaputok niya ang mga ito sa humigit-kumulang cone 11, at pareho ang mga flux ng lahat ng pagsubok: 0.3 potash (K₂O) at 0.7 calcium oxide (CaO). Silica at alumina lang ang nagbago. Kaya totoo ang chart para sa mga glaze na iyon sa init na iyon.
+Si R. T. Stull ang gumawa ng chart mula sa mga pagsubok na inilathala niya noong 1912. Niluto niya ang mga ito sa humigit-kumulang cone 11, at pareho ang mga flux ng lahat ng pagsubok: 0.3 potash (K₂O) at 0.7 calcium oxide (CaO). Silica at alumina lang ang nagbago. Kaya totoo ang chart para sa mga glaze na iyon sa init na iyon.
 
 Malamang na iba ang glaze na ginagamit ngayon. Ginagalaw ng boron, ng iba pang flux at ng mas mababang cone ang mga rehiyon. Noong 2025, sinubukan ng isang artikulo sa Ceramics Monthly ang isang cone 6 na glaze na pinatunaw ng mga borate at maraming iron bilang flux. Inilagay ito ng chart sa nagka-crazing, matte at underfired. Sa totoo lang, ganap itong natunaw, satin, at hindi nagka-crazing. Sabi ng mga awtor, hindi maayos na naipoplot sa chart ang mga glaze na may borate. Kaya gamitin ang mga rehiyon bilang gabay, hindi bilang hula.
 
@@ -181,7 +181,7 @@ Label: Mga karaniwang materyal ng glaze
 - **Whiting** ay calcium carbonate, dinurog na chalk o limestone.
 
 > [!NOTE]
-> Hatulan ang materyal ayon sa mga oxide na ibinibigay nito, hindi ayon sa pangalan. Ganito ang gawa ng Glazecalc: maaaring ilagay ang analysis ng supplier sa [Materials page](/material), at ang **Try modern materials and compare**, **Suggest amounts and compare** at **Match with what I have** ay tumutugma lahat sa mga oxide na napaputok, hindi sa mga pangalan.
+> Hatulan ang materyal ayon sa mga oxide na ibinibigay nito, hindi ayon sa pangalan. Ganito ang gawa ng Glazecalc: maaaring ilagay ang analysis ng supplier sa [Materials page](/material), at ang **Try modern materials and compare**, **Suggest amounts and compare** at **Match with what I have** ay tumutugma lahat sa mga nilutong oxide, hindi sa mga pangalan.
 
 Nagbabago rin ang mga materyal. Iniuulat ng US Geological Survey na ang mga minahan at planta na gumawa ng Custer feldspar, sa South Dakota, ay huminto sa operasyon noong Nobyembre 2023. Nagsara ang orihinal na minahan ng Gerstley Borate mga 1999–2000; patuloy pa ring ibinebenta ng Laguna ang produktong may ganoong pangalan, at ang Gillespie Borate ang pangunahing kapalit. Hindi nagkakasundo ang mga sanggunian kung ang Gillespie ay pamalit sa Gerstley Borate pound for pound (sabi ng gumawa nito at ng Potclays, oo; ang Digitalfire at iba pa, hindi), kaya ihambing ang dalawa sa Glazecalc, at pagkatapos ay subukan ang maliit na batch.
 
@@ -244,13 +244,13 @@ Baguhin ang isang bagay sa isang pagkakataon, at itabi ang mga test tile.
 Table: Mga karaniwang defect ng glaze, ang karaniwang sanhi nito at ang unang lunas
 Label: Mga karaniwang defect ng glaze
 
-| Defect     | Itsura                                                        | Karaniwang sanhi                                                                                                                                    | Unang lunas                                                                                                                  |
-| ---------- | ------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| Crawling   | Umuurong ang glaze sa mga bead, at naiiwan ang hubad na luwad | Maalikabok o madulas na bisque; makapal na patong na mayaman sa luwad na nagbitak habang natutuyo; zinc, zircon o tin                               | Linisin ang bisque; gawing mas manipis ang patong; i-calcine ang ilan sa luwad; magdagdag ng binder gaya ng CMC gum          |
-| Pinholing  | Maliliit na butas o lubak                                     | Gas mula sa body o glaze na hindi naghilom; underfired o matigas na glaze                                                                           | Hawakan sa pinakamataas na temperatura nang mga kalahating oras; gawing mas manipis ang patong; mas kaunting zinc o rutile   |
-| Blistering | Matatalim na gilid na lubak                                   | Kadalasan sobrang pagpapaputok; napakakapal na patong; mga volatile flux na higit sa humigit-kumulang {{2192 °F; 1200 °C}}                          | Paputukan nang mas malamig; gawing mas manipis ang patong. Ginagawang hindi ligtas ang functional ware ng matatalim na gilid |
-| Running    | Dumadaloy ang glaze patungo sa shelf                          | Kulang sa alumina; sobrang kapal, gaya sa mga lugar kung saan nagsasapawan ang pagbuhos; maraming iron                                              | Gawing mas manipis ang patong; magdagdag ng alumina; panatilihing malayo sa foot ang glaze                                   |
-| Dunting    | Mga bitak sa palayok mula sa stress ng paglamig o pag-init    | Mabilis na paglamig sa quartz inversion, {{1063 °F; 573 °C}}, o cristobalite inversion, mga {{428 °F; 220 °C}}; hindi pantay na pader; mahinang fit | Dahan-dahang paputukan sa dalawang ito, pataas at pababa; pantay na pader                                                    |
+| Defect     | Itsura                                                        | Karaniwang sanhi                                                                                                                                    | Unang lunas                                                                                                                |
+| ---------- | ------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Crawling   | Umuurong ang glaze sa mga bead, at naiiwan ang hubad na luwad | Maalikabok o madulas na bisque; makapal na patong na mayaman sa luwad na nagbitak habang natutuyo; zinc, zircon o tin                               | Linisin ang bisque; gawing mas manipis ang patong; i-calcine ang ilan sa luwad; magdagdag ng binder gaya ng CMC gum        |
+| Pinholing  | Maliliit na butas o lubak                                     | Gas mula sa body o glaze na hindi naghilom; underfired o matigas na glaze                                                                           | Hawakan sa pinakamataas na temperatura nang mga kalahating oras; gawing mas manipis ang patong; mas kaunting zinc o rutile |
+| Blistering | Matatalim na gilid na lubak                                   | Kadalasan sobrang pagluluto; napakakapal na patong; mga volatile flux na higit sa humigit-kumulang {{2192 °F; 1200 °C}}                             | Lutuin nang mas malamig; gawing mas manipis ang patong. Ginagawang hindi ligtas ang functional ware ng matatalim na gilid  |
+| Running    | Dumadaloy ang glaze patungo sa shelf                          | Kulang sa alumina; sobrang kapal, gaya sa mga lugar kung saan nagsasapawan ang pagbuhos; maraming iron                                              | Gawing mas manipis ang patong; magdagdag ng alumina; panatilihing malayo sa foot ang glaze                                 |
+| Dunting    | Mga bitak sa palayok mula sa stress ng paglamig o pag-init    | Mabilis na paglamig sa quartz inversion, {{1063 °F; 573 °C}}, o cristobalite inversion, mga {{428 °F; 220 °C}}; hindi pantay na pader; mahinang fit | Dahan-dahang lutuin sa dalawang ito, pataas at pababa; pantay na pader                                                     |
 
 ## Kaligtasan sa pagkain {#food-safety}
 
@@ -275,7 +275,7 @@ Sa US, ang pandekorasyong ceramic ware na mukhang magagamit sa pagkain ay itinut
 Sabi ng FDA na maaaring ipakita ng mga home swab kit ang lead na nag-leach, pero ipinakikita ng mga pag-aaral na madalas na mali ang mga kit na ito sa glazed ware: maaari nilang ipakitang may lead na wala naman, at maaari nilang makaligtaan ang lead na nag-leach. Ituring na dahilan para ihinto ang paggamit ng piraso ang positibong resulta, at ang negatibo ay hindi nagpapatunay ng anuman. Ang laboratory leach test ng tapos nang piraso (ASTM C738 sa US; EN 1388 o ISO 6486 sa Europe) ang tunay na sagot.
 
 > [!WARNING]
-> Ang "food safe" ay nangangahulugang ang glaze na ito, sa luwad na ito, napaputok sa cone na ito sa hurnong ito at inilapat sa ganitong paraan, ay naglalabas ng mas mababa sa mga legal na limit. Makatutulong ang Glazecalc sa pagbuo ng stable na glaze, at ang **Replace lead** ay makabubuo muli ng lumang recipe na may lead nang wala ang lead, pero walang calculator na makapagpapatunay ng isang palayok. Tanging pagsubok sa tapos nang piraso ang makapagpapatunay nito.
+> Ang "food safe" ay nangangahulugang ang glaze na ito, sa luwad na ito, niluto sa cone na ito sa hurnong ito at inilapat sa ganitong paraan, ay naglalabas ng mas mababa sa mga legal na limit. Makatutulong ang Glazecalc sa pagbuo ng stable na glaze, at ang **Replace lead** ay makabubuo muli ng lumang recipe na may lead nang wala ang lead, pero walang calculator na makapagpapatunay ng isang palayok. Tanging pagsubok sa tapos nang piraso ang makapagpapatunay nito.
 
 ## Specific gravity at paglalagay ng glaze {#application}
 
@@ -330,7 +330,7 @@ Bentonite
 : Napakapinong luwad, idinadagdag sa humigit-kumulang 1–2% para pigilan ang pagtira ng glaze. Ang higit sa 3% ay maaaring magbitak ng glaze habang natutuyo.
 
 Bisque (UK: biscuit)
-: Ang una, mas mababang pagpapaputok, kadalasan sa cone 08–04 (karaniwang 06–04), na nag-iiwan ng matibay pero may butas na ware.
+: Ang una, mas mababang pagluluto, kadalasan sa cone 08–04 (karaniwang 06–04), na nag-iiwan ng matibay pero may butas na ware.
 
 Boron (B₂O₃)
 : Sa pormal na depinisyon ay glass former, pero ginagamit bilang flux; kailangan mula cone 06 hanggang cone 6.
@@ -345,7 +345,7 @@ Cone
 : Calibrated na ceramic na pyramid na yumuyuko sa nakatakdang heatwork. Ipinapakita ng witness cone kung ano ang natanggap ng mga palayok.
 
 Crawling
-: Umuurong ang glaze sa mga bead habang pinapaputok, at naiiwan ang hubad na luwad.
+: Umuurong ang glaze sa mga bead habang niluluto, at naiiwan ang hubad na luwad.
 
 Crazing
 : Pinong bitak sa glaze na mas lumiliit kaysa sa body nito; crackle kapag gusto.
@@ -357,7 +357,7 @@ Dunting
 : Bitak sa palayok mula sa stress ng paglamig o pag-init, kadalasan sa quartz inversion, {{1063 °F; 573 °C}}.
 
 Earthenware
-: Low-fire na body (mga cone 06–02), porous sa mababang cone at nagiging siksik kapag mas mainit ang pagpapaputok.
+: Low-fire na body (mga cone 06–02), porous sa mababang cone at nagiging siksik kapag mas mainit ang pagluluto.
 
 Feldspar
 : Mineral na nagbibigay ng alkali flux kasama ang alumina at silica: potash, soda o nepheline syenite.
@@ -378,10 +378,10 @@ Glass former
 : Ang oxide na bumubuo ng salamin, kadalasan silica.
 
 Glaze
-: Patong ng salamin na natutunaw sa pagpapaputok para mag-seal at magdekorasyon ng palayok.
+: Patong ng salamin na natutunaw sa pagluluto para mag-seal at magdekorasyon ng palayok.
 
 Glaze firing (UK: glost firing)
-: Ang pagpapaputok na nagpapatunaw ng glaze.
+: Ang pagluluto na nagpapatunaw ng glaze.
 
 Glaze fit
 : Kung gaano kahusay ang pagtutugma ng expansion ng glaze at body; ang mahusay na fit ay nag-iiwan ng bahagyang compression sa glaze.
@@ -390,7 +390,7 @@ Gloss, satin and matte
 : Makintab at makinis; may mahinang kinang; malabo.
 
 Greenware
-: Hindi pa napapaputok na ware: leather-hard kapag matigas pero basa pa, bone dry kapag wala nang libreng tubig.
+: Hindi pa nalulutong ware: leather-hard kapag matigas pero basa pa, bone dry kapag wala nang libreng tubig.
 
 Heatwork
 : Pinagsamang epekto ng temperatura at oras sa hurno; ito ang sinusukat ng cone.
@@ -414,16 +414,16 @@ Liner glaze
 : Matatag, kadalasang malinaw o puting glaze para sa mga ibabaw na dumidikit sa pagkain.
 
 LOI (loss on ignition)
-: Timbang na nawawala sa pagpapaputok bilang tubig, carbon dioxide, organikong bagay o sulfur.
+: Timbang na nawawala sa pagluluto bilang tubig, carbon dioxide, organikong bagay o sulfur.
 
 Once-firing (single firing)
-: Paglalagay ng glaze sa hindi pa napapaputok na ware at pagpapaputok nito nang isang beses lang.
+: Paglalagay ng glaze sa hindi pa nalulutong ware at pagluluto nito nang isang beses lang.
 
 Opacifier
 : Materyal, gaya ng zircon, tin oxide o titanium dioxide, na nagpapagawa sa glaze na opaque.
 
 Oxidation and reduction
-: Pagpapaputok na maraming oxygen (electric kiln), o may limitadong oxygen (kadalasan gas o kahoy).
+: Pagluluto na maraming oxygen (electric kiln), o may limitadong oxygen (kadalasan gas o kahoy).
 
 Oxide
 : Compound ng isang elemento na may oxygen; inilalista ng oxide analysis ang mga ito ayon sa porsiyento ng timbang.
@@ -468,13 +468,13 @@ Unity molecular formula (UMF, Seger formula)
 : Mga oxide ng glaze bilang dami ng molekula, na inayos para ang mga flux ay magkabuuang 1.
 
 Vitrification
-: Pagiging salamin at walang butas ng body habang pinapaputok.
+: Pagiging salamin at walang butas ng body habang niluluto.
 
 Wax resist
 : Waks na ipinipinta kung saan hindi dapat mapunta ang glaze, kadalasan sa foot.
 
 Whiting
-: Calcium carbonate, ang pangunahing calcium flux; nawawalan ng humigit-kumulang 44% ng timbang nito sa pagpapaputok, bilang carbon dioxide.
+: Calcium carbonate, ang pangunahing calcium flux; nawawalan ng humigit-kumulang 44% ng timbang nito sa pagluluto, bilang carbon dioxide.
 
 ## Mga sanggunian {#sources}
 

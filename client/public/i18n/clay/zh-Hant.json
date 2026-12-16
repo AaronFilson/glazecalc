@@ -80,14 +80,14 @@
     "wet": "占濕泥的 %"
   },
   "materialClasses": {
-    "ballClay": "球狀黏土",
+    "ballClay": "球土",
     "kaolin": "高嶺土",
     "fireClay": "耐火黏土",
     "stonewareClay": "炻器黏土",
     "earthenwareClay": "陶器黏土或紅土",
     "plasticizer": "皂土或其他增塑劑",
     "feldspar": "長石",
-    "nephelineSyenite": "霞石正長石",
+    "nephelineSyenite": "霞石正長岩",
     "silica": "二氧化矽",
     "talc": "滑石",
     "wollastonite": "矽灰石",

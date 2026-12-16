@@ -100,7 +100,7 @@ Milaza ny HSE fa "matetika tsy ilaina" ny saron-tava fiarovana rivotra rehefa at
 - manokatra kitapo na mandraraka vovoka;
 - mandanja vovoka sy mangaroharo azy ao anaty rano;
 - mikiky, mikosoka na mitoto émail maina na biscuit{{en: bisque}};
-- manao fanadiovana maina, na manadio mpitsetsitra vovoka;
+- manao fanadiovana maina, na manaisotra ny vovoka ao anaty mpitsetsitra vovoka;
 - mandrakotra amin’ny tifitra ny émail (ao anaty trano kely fanaovana tifitra: jereo eto ambany).
 
 ### Izay tsy saron-tava fiarovana rivotra
@@ -117,7 +117,7 @@ Miverina eny amin’ny rivotra isaky ny voakitika ny vovoka mipetraka eo amin’
 
 - **Fafao amin’ny lamba mando sy rano.** Manoro ny famafana mando ny tany sy ny toeram-piasana isan’andro ny University of Utah, ary mangataka ny toeram-piasana hanasa amin’ny rano amin’ny faran’ny andro tsirairay ny HSE. Ao an-trano, manoro hevitra izahay ny hamafa sy hanadio mando aorian’ny fotoana fampifangaroana tsirairay.
 - **Aza mamafa maina amin’ny kifafa, miborosy maina na mampiasa rivotra voatsindry mihitsy.** Mandrara ireo ny OSHA rehefa manampy fiparitahana izy ireo, ary milaza ny HSE mba tsy hiborosy na hitsoka vovoka hiala amin’ny hoditra na akanjo mihitsy.
-- **Tsy mitsetsitra vovoka afa-tsy amin’ny milina natao ho an’ny vovoka madinika mampidi-doza:** **HEPA** any Etazonia (sivana izay misambotra farafahakeliny 99.97% amin’ny sombiny 0.3 µm ny sakany), na **vovoka Sokajy M** farafahakeliny any amin’ny Fanjakana Mitambatra sy UE. Any an-kafa, mitadiava mari-pankatoavana mitovy aminy. Tsy voamarina amin’izany fomba izany ny mpitsetsitra vovoka mahazatra ao amin’ny atrikasa sy tokantrano, ary tsy hampiasa azy ireo izahay, satria mety handalo sy hivoaka avy ao amin’ny fivoahan-drivotra ny vovoka madinika. Manaova saron-tava fiarovana rivotra hanadiovana azy.
+- **Aza mitsetsitra vovoka afa-tsy amin’ny milina natao ho an’ny vovoka madinika mampidi-doza:** **HEPA** any Etazonia (sivana izay misambotra farafahakeliny 99.97% amin’ny sombiny 0.3 µm ny sakany), na **vovoka Sokajy M** farafahakeliny any amin’ny Fanjakana Mitambatra sy UE. Any an-kafa, mitadiava mari-pankatoavana mitovy aminy. Tsy voamarina amin’izany fomba izany ny mpitsetsitra vovoka mahazatra ao amin’ny atrikasa sy tokantrano, ary tsy hampiasa azy ireo izahay, satria mety handalo sy hivoaka avy ao amin’ny fivoahan-drivotra ny vovoka madinika. Manaova ny saron-tava fiarovana rivotra anao hanaisorana ny vovoka ao anatiny.
 
 ### Akanjo, sakafo ary tanana
 

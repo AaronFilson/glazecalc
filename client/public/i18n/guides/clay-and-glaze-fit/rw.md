@@ -36,12 +36,12 @@ Umubare wo kwiyegeranya kose utangwa n’uruganda uba ushingiye ku gipimo cyihar
 Table: Interuro zisanzwe zo kunywa amazi ukurikije icyiciro cy’ibumba
 Label: Kunywa amazi gasanzwe ukurikije icyiciro cy’ibumba
 
-| Icyiciro cy’ibumba | Kunywa amazi gasanzwe | Icyo bisobanura mu mikoreshereze y’ibikoresho                |
-| ------------------ | --------------------: | ------------------------------------------------------------ |
-| Porcelain          |                0–0,5% | Vitrified burundu, gifite ubucucike, kibonerana iyo ari gito |
-| Stoneware          |              0,5–2,5% | Vitrified; munsi ya ~2% ni byo bisanzwe ku bikombe           |
-| Earthenware yera   |                 8–15% | Kinywa amazi; gishingira gusa ku ikoti ritagira crazing      |
-| Terra cotta        |                 6–15% | Kinywa amazi; ibyibo by’indabyo n’ibitwikwa ku rwego ruto    |
+| Icyiciro cy’ibumba | Kunywa amazi gasanzwe | Icyo bisobanura mu mikoreshereze y’ibikoresho                              |
+| ------------------ | --------------------: | -------------------------------------------------------------------------- |
+| Porcelain          |                0–0,5% | Vitrified burundu, gifite ubucucike, kibonerana iyo gifite umubyimba muto  |
+| Stoneware          |              0,5–2,5% | Vitrified; munsi ya ~2% ni byo bisanzwe ku bikombe                         |
+| Earthenware yera   |                 8–15% | Kinywa amazi; gishingira gusa ku ikoti ritangiritse kandi ritagira crazing |
+| Terra cotta        |                 6–15% | Kinywa amazi; inkono z’indabyo n’ibitwikwa ku rwego ruto                   |
 
 ### Umutego w’ibumba rya Cone 5–10
 

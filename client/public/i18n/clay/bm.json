@@ -46,7 +46,7 @@
     "finer2um": "Kisɛw minnu ka misɛn ni 2 µm ye",
     "mesh": "Kisɛ bonya",
     "dryStrength": "Jalen barika",
-    "density": "Fɛn jalenw tɛliya",
+    "density": "Fɛn jalenw ka densité",
     "coneAt": "{cone} ({temperature})",
     "withUnit": "{label} ({unit})"
   },
@@ -60,7 +60,7 @@
     "paperClay": "Papiye bɔgɔ"
   },
   "forming": {
-    "throwing": "Bɔgɔ muruli",
+    "throwing": "Tour kan dilanni (tournage)",
     "handbuilding": "Bolo la dilanni",
     "casting": "Bɔgɔji bɔnni",
     "pressing": "Bɔgɔ digili",
@@ -181,7 +181,7 @@
     "sizingHeading": "Kɛnɛ ↔ jɛnilen suma lajɛli",
     "sizingLead": "Ni dɔgɔyali bɛɛ lajɛlen bɔlen {rate}% ye:",
     "targetFiredCm": "Jɛnilen suma ɲininen (cm)",
-    "throwWet": "A dilan / a muru {value} cm kɛnɛ na.",
+    "throwWet": "A dilan tour kan walima bolo la {value} cm kɛnɛ na.",
     "measuredWetCm": "Kɛnɛ suma sumanlen (cm)",
     "expectedFired": "Jɛnilen suma makɔnɔnen: {value} cm.",
     "fullShrinkageCalc": "Dɔgɔyali ni datugulan jatebɔlan dafalen dayɛlɛn",
@@ -223,7 +223,7 @@
     "wetHeading": "Kɛnɛ suma ka bɔ jɛnilen suma ɲininen na",
     "wetHelp": "A bɛ baara kɛ ni kɛnɛ = jɛnilen / (1 − dɔgɔyali/100) ye walasa minɛnw ka jɛni ka se suma ɲininen sɛbɛ ma.",
     "targetFired": "Jɛnilen suma ɲininen ({unit})",
-    "throwTo": "a dilan / a muru kɛnɛ na",
+    "throwTo": "a dilan tour kan / bolo la kɛnɛ na",
     "firedHeading": "Jɛnilen suma ka bɔ kɛnɛ suma sumanlen na",
     "firedHelp": "A bɛ suma laban fɔ jali ni jɛnili dɔgɔyali kɔ.",
     "actualWet": "Kɛnɛ suma sumanlen ({unit})",
@@ -258,7 +258,7 @@
       "porous": "Wo b’a la / a ma vitrify ka bɔ a la kɔpuw walima ji-minɛnw ye — glaze ka kan ka taa fara misɛnniw kɔ ani sɛn glazebali bɛ se ka ji bɔ."
     },
     "shabHeading": "SHAB / ASTM C373 kɔrɔbɔli bara dafalen",
-    "shabHelp": "Dɔgɔyali taamasiɲɛw, jalen/suulen/ji-kɔnɔ girinyaw ani kuru sugandili sɛbɛn walasa ka dɔgɔyali, wo-hakɛ, tɛliya ani jiginni jatebɔ.",
+    "shabHelp": "Dɔgɔyali taamasiɲɛw, jalen/suulen/ji-kɔnɔ girinyaw ani kuru sugandili sɛbɛn walasa ka dɔgɔyali, wo-hakɛ, densité bɛɛ lajɛlen ani jiginni jatebɔ.",
     "markMm": "Taamasiɲɛ kɛnɛ (mm)",
     "dryMm": "Taamasiɲɛ jalen (mm)",
     "firedMm": "Taamasiɲɛ jɛnilen (mm)",
@@ -270,7 +270,7 @@
     "bowMm": "Kuru (mm)",
     "sagMm": "Jiginni (mm)",
     "porosity": "Wo-hakɛ jiralen",
-    "bulkDensity": "Tɛliya bɛɛ lajɛlen",
+    "bulkDensity": "Densité bɛɛ lajɛlen",
     "deformation": "Cogoya-falen",
     "slipHeading": "Casting slip ka specific gravity (SG)",
     "slipHelp": "Yɛlɛmali kɛ casting slip SG ɲininen ni ji cɛ bɔgɔ jalen 100 g kelen-kelen bɛɛ ye.",

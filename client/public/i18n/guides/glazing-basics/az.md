@@ -137,7 +137,7 @@ R. T. Stull diaqramı 1912-ci ildə dərc etdiyi sınaqlardan yaradıb. Onları 
 
 Sizin şiriniz böyük ehtimalla fərqlidir. Bor, digər əridicilər və aşağı konuslar hamısı sahələri sürüşdürür. 2025-ci ildə Ceramics Monthly məqaləsi boratlarla əridilmiş və tərkibində çox dəmir olan konus 6 şirini sınaqdan keçirib. Diaqram onu xırda çatlamış, mat və az bişmiş sahəyə qoymuşdu. Əslində isə tam ərimiş, ipək parıltılı və çatsız idi. Müəlliflər deyirlər ki, boratlı şirlər diaqramda yaxşı əks olunmur. Ona görə sahələri proqnoz kimi deyil, bələdçi kimi işlədin.
 
-**Xırda çatlamış** sahə Stull-un öz sınaqlarının onun öz gilində çatladığı yerdir. O, şirinizin sizin gil kütlənizə necə uyğunlaşdığını demir. Krazinq həm şirin, həm də gilin istilik genişlənməsindən asılıdır. Glazecalc-ın genişlənmə rəqəmi şirləri müqayisə etməyə kömək edir, əsl sınaq isə qərar verir: [Şir və gil uyğunluğu və qüsurlar](/guides/glazing-basics#fit-and-defects) bölməsindəki buzlu su sınağı.
+**Xırda çatlamış** sahə Stull-un öz sınaqlarının onun öz gilində çatladığı yerdir. O, şirinizin sizin gil kütlənizə necə uyğunlaşdığını demir. Xırda çatlama həm şirin, həm də gilin istilik genişlənməsindən asılıdır. Glazecalc-ın genişlənmə rəqəmi şirləri müqayisə etməyə kömək edir, əsl sınaq isə qərar verir: [Şir və gil uyğunluğu və qüsurlar](/guides/glazing-basics#fit-and-defects) bölməsindəki buzlu su sınağı.
 
 **Hədd formulları** eyni sual üçün başqa alətdir: müəyyən konusda sabit şirlər üçün silisium dioksid, alüminium oksid və əridici diapazonları. [Qida təhlükəsizliyi](/guides/glazing-basics#food-safety) onları və təkbaşına niyə heç nə sübut etmədiklərini izah edir.
 

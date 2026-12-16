@@ -1,7 +1,7 @@
 {
   "language": "ceb",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-03",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:account:secondStep.leadRecovery#2",
@@ -378,17 +378,6 @@
       "rationale": "ceb.md L127 and L148 specify 'oksido' for 'oxide'."
     },
     {
-      "id": "i18n-json:recipe:limits.topNote#262",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "register",
-      "english": "The published glaze limits we found stop at cone 10, and Glazecalc reads them no further than cone 11, so a firing from cone 12 up is not checked against limits. Your test tiles decide.",
-      "backTranslation": "The published glaze limits that we found stop at cone 10, and Glazecalc reads them no higher than cone 11, so firing [Tagalog: pagpaputok = exploding/shooting] from cone 12 and up is not checked against a limit. Your test tiles decide.",
-      "translated": "Ang gi-publish nga glaze limits nga among nakit-an mohunong sa cone 10, ug ang Glazecalc mobasa niini dili molabaw sa cone 11, busa ang pagpaputok gikan sa cone 12 pataas dili sinusi batok sa limitasyon. Ang imong test tiles ang magdesisyon.",
-      "proposedFix": "Ang gi-publish nga glaze limits nga among nakit-an mohunong sa cone 10, ug ang Glazecalc mobasa niini dili molabaw sa cone 11, busa ang pagpaputok gikan sa cone 12 pataas dili sinusi batok sa limitasyon. Ang mga test tile ang magdesisyon.",
-      "rationale": "Uses second-person pronoun 'imong', departing from the impersonal register specified in ceb.md L24 and L28."
-    },
-    {
       "id": "i18n-json:regions:applies-to-respirable-crystalline-silica-7-rm9x7a#521",
       "surface": "i18n-json",
       "severity": "minor",
@@ -697,17 +686,6 @@
       "rationale": "Awkward calque \"Dako ang kulang niini sa boron ug dako ang dugang sa silica kaysa...\" -> natural Cebuano comparative \"Mas gamay kaayo ang boron niini ug mas daghan kaayo ang silica kaysa...\"."
     },
     {
-      "id": "i18n-json:records:standard-lead-bisilicate-frit-pbo-2sio2-o4pnqi#402",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "Standard lead bisilicate frit (PbO·2SiO2 with a little alumina) for low-fired earthenware and majolica glazes; it is the Dutch counterpart of UK lead bisilicate. Sold by Cock Keramiek, Ve-Ka (as 3647) and De Beeldhouwwinkel (Keramikos 10.05).",
-      "backTranslation": "Standard lead bisilicate frit (PbO·2SiO2 with a little alumina) for low-detonation/low-blasting [mistranslation of low-fire: \"ubos-pagpaputok\"] earthenware and majolica glazes; this is the Dutch equivalent of UK lead bisilicate. Sold by Cock Keramiek, Ve-Ka (as 3647) and De Beeldhouwwinkel (Keramikos 10.05).",
-      "translated": "Standard lead bisilicate frit (PbO·2SiO2 nga gamay ug alumina) para sa ubos-pagpaputok nga earthenware ug majolica glaze; mao kini ang Dutch katumbas sa UK lead bisilicate. Gibaligya sa Cock Keramiek, Ve-Ka (isip 3647) ug De Beeldhouwwinkel (Keramikos 10.05).",
-      "proposedFix": "Standard lead bisilicate frit (PbO·2SiO2 nga adunay gamay nga alumina) para sa low-fired nga earthenware ug majolica glaze; mao kini ang Dutch katumbas sa UK lead bisilicate. Gibaligya sa Cock Keramiek, Ve-Ka (isip 3647) ug De Beeldhouwwinkel (Keramikos 10.05).",
-      "rationale": "ceb.md line 247 keeps \"low fire\" in English (\"ubos-pagpaputok\" -> \"low-fired\"), and \"nga gamay ug alumina\" -> \"nga adunay gamay nga alumina\" (\"with a little alumina\")."
-    },
-    {
       "id": "i18n-json:records:kaolin-the-related-eckalite-1-sds-57l3rd#407",
       "surface": "i18n-json",
       "severity": "minor",
@@ -739,28 +717,6 @@
       "translated": "Standard nga low-solubility nga lead bisilicate frit (mga 65% lead oxide) para sa suwabe, glossy nga earthenware glaze sa 950-1050°C (Walker; expansion 72 x10^-7). Gibaligya sa Australia isip 4064 o 3531 sa Walker Ceramics, Keane Ceramics, NR Pottery Supplies, Ipswich Pottery Supplies ug Blackwattle Pottery (''Frit 3531 (replaces 4064)'').",
       "proposedFix": "Standard nga low-solubility nga lead bisilicate frit (mga 65% lead oxide) para sa hayag, glossy nga earthenware glaze sa 950-1050°C (Walker; expansion 72 x10^-7). Gibaligya sa Australia isip 4064 o 3531 sa Walker Ceramics, Keane Ceramics, NR Pottery Supplies, Ipswich Pottery Supplies ug Blackwattle Pottery (''Frit 3531 (replaces 4064)'').",
       "rationale": "\"suwabe\" means \"smooth\", whereas the English source says \"bright\" (\"hayag\")."
-    },
-    {
-      "id": "i18n-json:records:historical-potters-made-their-own-by-1uwnwyu#436",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "grammar",
-      "english": "Historical: potters made their own by burning rice straw, and it is not sold as a standard material. This is one sample, of Colombian rice straw burnt in an outdoor furnace and then heated to 800 °C for 2 hours, not washed. Straw ash varies with the straw, the soil and the burning: in the same study, hotter burning gave more silica and less potash, and Digitalfire''s rice straw ash has 77.26% SiO₂ but only 3.29% K₂O. Its 0.59% chlorine and 1.74% sulfur are counted here as lost on firing.",
-      "backTranslation": "Historical: potters burned rice straw, and it is not sold as a standard material. This is one sample, of Colombian rice straw burned in an outdoor furnace and then heated to 800 °C for 2 hours, unwashed. Straw ash varies by straw, soil and burning: in the same study, hotter burning gave more silica and less potash, and Digitalfire's rice straw ash has 77.26% SiO₂ but only 3.29% K₂O. Its 0.59% chlorine and 1.74% sulfur are treated here as lost on detonation/blasting [mistranslation of firing: \"pagpaputok\"].",
-      "translated": "Historikal: nagsunog sila ug rice straw ang mga potter, ug dili kini gibaligya isip standard nga materyales. Kini usa ka sample, sa Colombian rice straw nga gisunog sa outdoor furnace ug unya gipainit ngadto sa 800 °C sulod sa 2 ka oras, wala hinugasi. Ang straw ash magkalainlain sumala sa straw, yuta ug pagsunog: sa samang pagtuon, mas init nga pagsunog naghatag ug mas daghan nga silica ug mas gamay nga potash, ug ang rice straw ash sa Digitalfire adunay 77.26% SiO₂ apan 3.29% K₂O ra. Ang 0.59% chlorine ug 1.74% sulfur niini giisip dinhi isip nawala sa pagpaputok.",
-      "proposedFix": "Historikal: ang mga potter naghimo sa ilang kaugalingon pinaagi sa pagsunog og rice straw, ug dili kini gibaligya isip standard nga materyales. Kini usa ka sample, sa Colombian rice straw nga gisunog sa outdoor furnace ug unya gipainit ngadto sa 800 °C sulod sa 2 ka oras, wala hinugasi. Ang straw ash magkalainlain sumala sa straw, yuta ug pagsunog: sa samang pagtuon, mas init nga pagsunog naghatag ug mas daghan nga silica ug mas gamay nga potash, ug ang rice straw ash sa Digitalfire adunay 77.26% SiO₂ apan 3.29% K₂O ra. Ang 0.59% chlorine ug 1.74% sulfur niini giisip dinhi isip nawala sa pagpaputok.",
-      "rationale": "Redundant broken subject \"nagsunog sila ug rice straw ang mga potter\" omits \"made their own\"; rewritten cleanly while keeping \"pagpaputok\" per ceb.md line 255."
-    },
-    {
-      "id": "i18n-json:records:raw-virginia-kyanite-concentrate-92-98-1btk0qv#441",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "Raw Virginia kyanite concentrate (92–98% Al2O3·SiO2 with 2–8% quartz). Its bladed crystals interlock to boost green strength and irreversibly expand on converting to mullite around 1200–1450 °C, offsetting body shrinkage and improving thermal-shock resistance in sculpture, raku, flameware and kiln-wash recipes.",
-      "backTranslation": "Raw Virginia kyanite concentrate (92–98% Al2O3·SiO2 with 2–8% quartz). Its thin and horizontal/lying-down [\"pinahigda\"] crystals cluster/interlock to increase strength while still raw and irreversibly [lit. will no longer return] expand when converting to mullite at about 1200–1450 °C, offsetting body shrinkage and improving thermal shock resistance in sculpture, raku, flameware and kiln-wash recipes.",
-      "translated": "Hilaw nga Virginia kyanite concentrate (92–98% Al2O3·SiO2 nga may 2–8% quartz). Ang nipis ug pinahigda nga mga kristal niini magkumpol aron mopataas sa kusog samtang hilaw pa ug dili na mobalik nga modako kung mahimong mullite sa mga 1200–1450 °C, nga mopabalanse sa pagkipos sa body ug mopalambo sa pagbatok sa thermal shock sa eskultura, raku, flameware ug kiln-wash nga resipe.",
-      "proposedFix": "Hilaw nga Virginia kyanite concentrate (92–98% Al2O3·SiO2 nga may 2–8% quartz). Ang nipis ug bladed nga mga kristal niini magkumpol aron mopataas sa kusog samtang hilaw pa ug dili na mobalik nga modako kung mahimong mullite sa mga 1200–1450 °C, nga mopabalanse sa pagkipos sa body ug mopalambo sa pagbatok sa thermal shock sa eskultura, raku, flameware ug kiln-wash nga resipe.",
-      "rationale": "\"pinahigda\" means \"horizontal/lying down\", not \"bladed\" (mineral habit); replaced with \"bladed\"."
     },
     {
       "id": "i18n-json:records:vanadium-pentoxide-v2o5-an-orange-yellow-lms742#468",
@@ -928,39 +884,6 @@
       "rationale": "\"sulod sa tibuok adlaw\" can read as daytime-only; \"adlaw ug gabii\" (\"day and night\") unambiguously renders \"around the clock\"."
     },
     {
-      "id": "guide:home-safety:if-something-is-swallowed#817",
-      "surface": "guide",
-      "severity": "minor",
-      "category": "omission",
-      "english": "We suggest saving your region's numbers in your phone today, and on a card inside the studio door.",
-      "backTranslation": "We suggest saving today the regional numbers on the phone, and [keeping — verb omitted] a card inside the studio door.",
-      "translated": "Among gisugyot nga i-save karong adlawa ang mga numero sa rehiyon sa telepono, ug usa ka kard sulod sa pultahan sa studio.",
-      "proposedFix": "Among gisugyot nga i-save karong adlawa ang mga numero sa rehiyon sa telepono, ug isulat sa usa ka kard sulod sa pultahan sa studio.",
-      "rationale": "Missing preposition/verb before 'usa ka kard', making the clause read 'saving the numbers in the phone, and a card inside the studio door' instead of 'on a card'."
-    },
-    {
-      "id": "guide:home-safety:if-something-is-swallowed#817",
-      "surface": "guide",
-      "severity": "minor",
-      "category": "naturalness",
-      "english": "- The material's name exactly as written on the bag or bucket, and its label or **safety data sheet** (SDS: the supplier's sheet of a material's hazards and first aid). A photo of the bag works.",
-      "backTranslation": "- The name of the material clearly written on the bag or bucket, and the label or **safety data sheet** (SDS: the manufacturer's sheet that lists the hazard and first aid of the material). A photo of the bag helps.",
-      "translated": "- Ang ngalan sa materyales nga tin-aw nga nahisulat sa bag o timba, ug ang label o **safety data sheet** (SDS: ang sheet sa tiggama nga naglista sa peligro ug unang tabang sa materyales). Makatabang ang litrato sa bag.",
-      "proposedFix": "- Ang ngalan sa materyales nga eksakto sama sa nahisulat sa bag o timba, ug ang label o **safety data sheet** (SDS: ang sheet sa supplier nga naglista sa peligro ug unang tabang sa materyales). Makatabang ang litrato sa bag.",
-      "rationale": "Minor precision drift: 'tin-aw nga nahisulat' ('clearly written') weakens 'exactly as written' ('eksakto sama sa nahisulat'), and 'tiggama' ('manufacturer') shifts 'supplier' ('supplier', used in safe-mixing)."
-    },
-    {
-      "id": "guide:home-safety:most-dangerous#818",
-      "surface": "guide",
-      "severity": "minor",
-      "category": "omission",
-      "english": "300 mg is far less than a spoonful of powder.",
-      "backTranslation": "300 mg is less than a spoon/tablespoon (usa ka kutsara — note: kutsara = tablespoon/spoon, vs kutsarita = teaspoon) of powder.",
-      "translated": "Ang 300 mg mas gamay pa kaysa usa ka kutsara nga pulbos.",
-      "proposedFix": "Ang 300 mg mas gamay pa kaayo kaysa usa ka kutsara nga pulbos.",
-      "rationale": "Note: 'usa ka kutsara' accurately matches English 'a spoonful' (not a teaspoon error), but 'mas gamay pa kaysa' drops the intensifier 'far' in 'far less than' ('mas gamay pa kaayo kaysa')."
-    },
-    {
       "id": "guide:home-safety:storing-materials#819",
       "surface": "guide",
       "severity": "minor",
@@ -992,72 +915,6 @@
       "translated": "Among gisugyot ang tabon sa timba: ang sludge adunay parehas nga metal sama sa glaze, ug ang mga mananap moinom sa tubig nga nagtindog.",
       "proposedFix": "Among gisugyot ang tabon sa timba: ang sludge adunay parehas nga metal sama sa glaze, ug ang mga mananap moinom sa tubig nga napondo.",
       "rationale": "Awkward literal calque: 'tubig nga nagtindog' means 'water standing upright'; natural Cebuano for 'standing water' is 'tubig nga napondo'."
-    },
-    {
-      "id": "guide:home-safety:lead-and-children#821",
-      "surface": "guide",
-      "severity": "minor",
-      "category": "omission",
-      "english": "The CDC's **blood lead reference value** is 3.5 µg/dL, lowered from 5 µg/dL in 2021.",
-      "backTranslation": "The CDC's blood lead reference value is 3.5 µg/dL, from 5 µg/dL in 2021.",
-      "translated": "Ang blood lead reference value sa CDC mao ang 3.5 µg/dL, gikan sa 5 µg/dL niadtong 2021.",
-      "proposedFix": "Ang blood lead reference value sa CDC mao ang 3.5 µg/dL, nga gipaubos gikan sa 5 µg/dL niadtong 2021.",
-      "rationale": "Minor omission: drops 'lowered' ('nga gipaubos') before 'from 5 µg/dL in 2021'."
-    },
-    {
-      "id": "guide:home-safety:lead-and-children#821",
-      "surface": "guide",
-      "severity": "minor",
-      "category": "grammar",
-      "english": "A result below it does not mean lead did no harm.",
-      "backTranslation": "A result below this does not mean lead caused no harm.",
-      "translated": "Ang resulta nga ubos niini dili magpasabot nga walay nadaot ang lead.",
-      "proposedFix": "Ang resulta nga ubos niini dili magpasabot nga wala makadaot ang lead.",
-      "rationale": "Awkward voice in Cebuano: patient-focus 'walay nadaot ang lead' literally reads 'the lead was not damaged'; actor-focus 'wala makadaot ang lead' unambiguously means 'lead did no harm'."
-    },
-    {
-      "id": "guide:home-safety:pets#822",
-      "surface": "guide",
-      "severity": "minor",
-      "category": "grammar",
-      "english": "We found no veterinary study or guidance written for pets in potters' homes.",
-      "backTranslation": "We did not find a veterinary study or guide to be written [wrong aspect: isulat = 'to be written' instead of gisulat 'written'] for the household animals of people who play house.",
-      "translated": "Wala kami makakitag pagtuon o giya sa beterinaryo nga isulat alang sa mga mananap sa balay sa mga magbalobalay.",
-      "proposedFix": "Wala kami makakitag pagtuon o giya sa beterinaryo nga gisulat alang sa mga mananap sa balay sa mga magbalobalay.",
-      "rationale": "Wrong verbal aspect: 'isulat' means 'to be written (future)' rather than past 'gisulat' ('written'). Note: 'magbalobalay' is preserved per ceb.md line 91."
-    },
-    {
-      "id": "guide:home-safety:pets#822",
-      "surface": "guide",
-      "severity": "minor",
-      "category": "omission",
-      "english": "Birds are a special case: a University of Illinois vet explains that \"Birds have a highly sophisticated and ultra efficient respiratory system, making them particularly vulnerable to the inhalation of fumes and aerosols.\"",
-      "backTranslation": "Birds are a special case: the University of Illinois says \"Birds have a complex and very highly effective (taas kaayo nga epektibo) breathing system, making them especially vulnerable to inhaling smoke/fumes (aso) and aerosols.\"",
-      "translated": "Ang mga langgam usa ka espesyal nga kaso: giingon sa University of Illinois nga “Ang mga langgam adunay komplikado ug taas kaayo nga epektibo nga sistema sa pagginhawa, nga naghimo kanila nga labi ka huyang sa pagginhawa sa aso ug aerosol.”",
-      "proposedFix": "Ang mga langgam usa ka espesyal nga kaso: gipasabot sa usa ka beterinaryo sa University of Illinois nga “Ang mga langgam adunay komplikado ug epektibo kaayo nga sistema sa pagginhawa, nga naghimo kanila nga labi ka huyang sa pagginhawa sa aso ug aerosol.”",
-      "rationale": "Minor omission of 'vet' ('beterinaryo') and awkward calque 'taas kaayo nga epektibo' ('epektibo kaayo')."
-    },
-    {
-      "id": "guide:home-safety:pets#822",
-      "surface": "guide",
-      "severity": "minor",
-      "category": "grammar",
-      "english": "- Keep pets out of the studio, with the door shut.",
-      "backTranslation": "- Keep household animals away from the studio, door closed (sirad, truncated form of sirado).",
-      "translated": "- Ilayo ang mga mananap sa balay sa studio, sirad ang pultahan.",
-      "proposedFix": "- Ilayo ang mga mananap sa balay sa studio, sirado ang pultahan.",
-      "rationale": "Truncated non-standard spelling 'sirad' for Cebuano 'sirado'."
-    },
-    {
-      "id": "guide:home-safety:pets#822",
-      "surface": "guide",
-      "severity": "minor",
-      "category": "grammar",
-      "english": "Keep them in a far room with the door shut while you handle dry materials and while the kiln fires.",
-      "backTranslation": "Put them in a distant room with the door closed (sirad) while handling dry materials and while the kiln is firing.",
-      "translated": "Ibutang sila sa layo nga kuwarto nga sirad ang pultahan samtang nagdumala sa uga nga materyales ug samtang nagpaputok ang kiln.",
-      "proposedFix": "Ibutang sila sa layo nga kuwarto nga sirado ang pultahan samtang nagdumala sa uga nga materyales ug samtang nagpaputok ang kiln.",
-      "rationale": "Truncated non-standard spelling 'sirad' for Cebuano 'sirado'."
     },
     {
       "id": "guide:home-safety:the-kiln#823",
@@ -1324,39 +1181,6 @@
       "rationale": "Missing comma after 'kung dili' creates a garden-path reading ('if the controller does not shut off the kiln'), and adding 'mahimong' restores the modal 'may'. Preserves {{38 °C; 100 °F}} verbatim."
     },
     {
-      "id": "guide:safe-mixing:materials#833",
-      "surface": "guide",
-      "severity": "minor",
-      "category": "grammar",
-      "english": "A shorter list is toxic in its own right, by breathing, swallowing or skin contact.",
-      "backTranslation": "A shorter list is poisonous (makahilo) on its own, by inhalation, swallowing, or skin contact.",
-      "translated": "Ang mas mubo nga lista makahilo sa kaugalingon niini, pinaagi sa paginhawa, paglunok o kontak sa panit.",
-      "proposedFix": "Ang mas mubo nga lista makahilo sa kaugalingon niini, pinaagi sa pagginhawa, paglunok o kontak sa panit.",
-      "rationale": "Minor spelling typo: 'paginhawa' should be 'pagginhawa' ('breathing/inhalation')."
-    },
-    {
-      "id": "guide:safe-mixing:materials#833",
-      "surface": "guide",
-      "severity": "minor",
-      "category": "register",
-      "english": "IARC 2A since July 2024; talc contaminated with asbestos counts as asbestos, Group 1.",
-      "backTranslation": "IARC 2A since July 2024; talc contaminated with asbestos is considered asbestos, Group 1.",
-      "translated": "IARC 2A sukad Hulyo 2024; ang talc nga nahugawan og asbestos giisip nga asbestos, Group 1.",
-      "proposedFix": "IARC 2A sukad July 2024; ang talc nga nahugawan og asbestos giisip nga asbestos, Group 1.",
-      "rationale": "Per ceb.md §1 (Numbers and units), month names are kept as English writes them ('July 2024') rather than translated ('Hulyo 2024')."
-    },
-    {
-      "id": "guide:safe-mixing:materials#833",
-      "surface": "guide",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "Glazecalc can compare the chemistry of the original and the swap; then test the new glaze.",
-      "backTranslation": "Glazecalc can compare the chemistry of the original and the transfer/switch (pagbalhin, lit. 'moving/transfer'); then test the new glaze.",
-      "translated": "Mahimong itandi sa Glazecalc ang chemistry sa orihinal ug sa pagbalhin; unya i-test ang bag-ong glaze.",
-      "proposedFix": "Mahimong itandi sa Glazecalc ang chemistry sa orihinal ug sa swap; unya i-test ang bag-ong glaze.",
-      "rationale": "Glossary consistency: ceb.md §2.8 keeps 'swap' in English for the app's material-swap feature, whereas 'pagbalhin' means 'moving / transfer'."
-    },
-    {
       "id": "guide:safe-mixing:gloves-and-eyes#834",
       "surface": "guide",
       "severity": "minor",
@@ -1421,6 +1245,17 @@
       "translated": "Ang tradisyonal nga seladon sa Sawankhalok usa ka walay tingga, taas-og-kainit nga calcium-silicate nga glaze gikan sa abo sa kahoy. Ang uga nga abo sa kahoy makasunog ug ang mga yutang kulonon adunay crystalline silica; pagsul-ob og gwantes, proteksyon sa mata, ug respirator kon magtimbang og uga nga materyales, ug sagola nga basa.",
       "proposedFix": "Ang tradisyonal nga seladon sa Sawankhalok usa ka walay tingga, high-fired nga calcium-silicate nga glaze gikan sa abo sa kahoy. Ang uga nga abo sa kahoy makapaso (caustic) ug ang mga yutang kulonon adunay crystalline silica; pagsul-ob og gwantes, proteksyon sa mata, ug respirator kon magtimbang og uga nga materyales, ug sagola nga basa.",
       "rationale": "'makasunog' can be misread as 'flammable/burns with fire' rather than chemically caustic; 'makapaso (caustic)' (used in idx 852 and 857) unambiguously conveys chemical burn hazard, and 'high-fired' matches ceb.md."
+    },
+    {
+      "id": "guide:safe-mixing:materials#845",
+      "surface": "guide",
+      "severity": "minor",
+      "category": "naturalness",
+      "english": "## Materials that need most care {#materials}\n\nMost glaze materials, including silica, clays, feldspars and frits, are mainly a dust hazard, which the habits above control. A shorter list is toxic in its own right, by breathing, swallowing or skin contact. Digitalfire adds that stains are generally much safer than raw oxides, and that \"unbalanced glazes that release toxic metals can be made from any materials\": food safety depends on the whole recipe, not on one ingredient.\n\nAn **IARC group** is a cancer classification: Group 1 means \"carcinogenic to humans\", Group 2A \"probably carcinogenic to humans\", Group 2B \"possibly carcinogenic to humans\", and Group 3 \"not classifiable as to its carcinogenicity to humans\", which means too little evidence to judge either way.\n\nTable: Glaze materials t…",
+      "backTranslation": "## Materials that require the most care {#materials}\n\nMost glaze [in English] materials, including silica [in English], clay, feldspar [in English] and frit [in English], are primarily a dust hazard, which is controlled by the habits/practices above. A shorter list are poisonous/toxic on their own, through inhalation, swallowing or skin contact. Digitalfire adds that stains [in English] are usually safer than raw oxides [in English], and that “an unbalanced glaze [in English] that releases toxic metal can be made from any material”: food safety depends on the whole recipe, not on a single ingredient.\n\nThe **IARC group** [in English] is a cancer classification: Group 1 [in English] means “causes cancer in humans”, Group 2A [in English] “probably causes cancer in humans”, Group 2B [in Englis…",
+      "translated": "## Mga materyales nga nagkinahanglan og labing daghang pag-amping {#materials}\n\nKadaghanan sa mga materyales sa glaze, lakip ang silica, luwad, feldspar ug frit, panguna nga peligro sa abog, nga kontrolado sa mga batasan sa ibabaw. Ang mas mubo nga lista makahilo sa kaugalingon niini, pinaagi sa pagginhawa, pagtulon o kontak sa panit. Gidugangan sa Digitalfire nga ang mga stain kasagaran mas luwas kaysa raw oxides, ug nga “ang dili balanse nga glaze nga nagpagawas og makahilong metal mahimong himoon gikan sa bisan unsang materyales”: ang kaluwasan sa pagkaon nagdepende sa tibuok resipe, dili sa usa ka sagol.\n\nAng **IARC group** usa ka klasipikasyon sa kanser: Group 1 nagpasabot og “makahinabo og kanser sa tawo”, Group 2A “lagmit makahinabo og kanser sa tawo”, Group 2B “mahimong makahinabo …",
+      "proposedFix": "Itom nga stain sa ubos nga porsiyento imbes; i-ventilate ang kiln. -> Itom nga stain sa ubos nga porsiyento imbes niini; i-ventilate ang kiln.; pangitaa ang bersyon nga naggamit og frit o stain imbes. -> pangitaa ang bersyon nga naggamit og frit o stain imbes niini.; ang chemistry sa orihinal ug sa pagbalhin; -> ang chemistry sa orihinal ug sa swap;",
+      "rationale": "Clause-final bare 'imbes' calques trailing English 'instead' ('imbes niini' / 'na lang' is idiomatic Cebuano), and 'pagbalhin' ('transfer/move') is less accurate than glossary term 'swap' for 'the swap'."
     }
   ]
 }

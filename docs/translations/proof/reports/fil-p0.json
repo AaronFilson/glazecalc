@@ -1,7 +1,7 @@
 {
   "language": "fil",
   "model": "gemini-4-neon-xhigh",
-  "auditedAt": "2026-12-03",
+  "auditedAt": "2026-12-16",
   "findings": [
     {
       "id": "i18n-json:account:settings.lead.help#8",
@@ -15,17 +15,6 @@
       "rationale": "Translates 'fired piece' as 'pirasong napaputok' (lit. detonated/exploded piece), contradicting fil.md 2.1 ('raw, fired: show English') and inconsistent with 'fired piece' used in recipe warnings."
     },
     {
-      "id": "i18n-json:guides:food.caption#86",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "What a fired piece may release in the legal test, in {region} (checked {date})",
-      "backTranslation": "What a fired (lit. detonated/shot, 'napaputok') piece may release in a legal test, in {region} (checked on {date})",
-      "translated": "Ano ang maaaring ilabas ng isang napaputok na piyesa sa legal na test, sa {region} (tiningnan noong {date})",
-      "proposedFix": "Ano ang maaaring ilabas ng isang fired na piyesa sa legal na test, sa {region} (tiningnan noong {date})",
-      "rationale": "Translates 'fired piece' as 'napaputok na piyesa' (lit. detonated/shot piece), violating fil.md 2.1 ('raw, fired: show English')."
-    },
-    {
       "id": "i18n-json:guides:food.judged.averageOf#145",
       "surface": "i18n-json",
       "severity": "minor",
@@ -35,17 +24,6 @@
       "translated": "average ng {count} na piyesa",
       "proposedFix": "average ng {count} piyesa",
       "rationale": "Hard-coded linker 'na' after '{count}' is ungrammatical for numbers ending in vowels (e.g. 2, 3, 5, 7, 8, 9, 10); omitting 'na' matches fil.md Plural forms ('2 materyal')."
-    },
-    {
-      "id": "i18n-json:guides:food.none#153",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "There is no law in {region} that sets limits for the lead and cadmium a fired piece may release (checked {date}).",
-      "backTranslation": "There is no law in {region} that sets a limit for lead and cadmium that a fired (lit. detonated/shot, 'napaputok') piece may release (checked on {date}).",
-      "translated": "Walang batas sa {region} na nagtatakda ng limit para sa lead at cadmium na maaaring ilabas ng napaputok na piyesa (tiningnan noong {date}).",
-      "proposedFix": "Walang batas sa {region} na nagtatakda ng limit para sa lead at cadmium na maaaring ilabas ng fired na piyesa (tiningnan noong {date}).",
-      "rationale": "Translates 'fired piece' as 'napaputok na piyesa' (lit. detonated/shot piece), violating fil.md 2.1 ('raw, fired: show English')."
     },
     {
       "id": "i18n-json:recipe:lead.antimony#161",
@@ -134,17 +112,6 @@
       "translated": "Halos hindi natutunaw ang whiting sa cone 06-04, at naglalabas ito ng gas habang nasisira.",
       "proposedFix": "Halos hindi natutunaw ang whiting sa cone 06-04, at naglalabas ito ng gas habang nagde-decompose.",
       "rationale": "'habang nasisira' means 'while getting ruined/damaged', whereas English describes thermal decomposition of calcium carbonate."
-    },
-    {
-      "id": "i18n-json:recipe:checks.fluorine#208",
-      "surface": "i18n-json",
-      "severity": "minor",
-      "category": "terminology",
-      "english": "{name} releases fluorine as it fires. Vent the kiln well, or use a material without fluorine in its place.",
-      "backTranslation": "{name} releases fluorine while being fired (lit. detonated/shot, 'pinapaputok'). Put proper ventilation on the kiln/oven ('hurno'), or use a fluorine-free material instead.",
-      "translated": "Naglalabas ng fluorine ang {name} habang pinapaputok. Lagyan ng maayos na bentilasyon ang hurno, o gumamit ng materyal na walang fluorine bilang kapalit.",
-      "proposedFix": "Naglalabas ng fluorine ang {name} habang nasa firing. Lagyan ng maayos na bentilasyon ang hurno, o gumamit ng materyal na walang fluorine bilang kapalit.",
-      "rationale": "'pinapaputok' literally means 'being detonated/shot' (fil.md 2.4 flags fire-as-verb for Native check) and is inconsistent with 'firing' used throughout recipe/fil.json."
     },
     {
       "id": "i18n-json:recipe:checks.expansionRisesFix#225",

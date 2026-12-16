@@ -225,8 +225,8 @@
     "clays": "Yumɓun kasuwa da slip daga masanaʼantu a duniya: raguwar girma, shanye ruwa, kewayon gasa, faɗaɗawa saboda zafi da bayanan TDS.",
     "clayInfo": "{name}: raguwar girma ta TDS, shanye ruwa, kewayon gasa da bayanan yumɓu a laburaren yumɓu na yau da kullum na Glazecalc.",
     "shrinkage": "Kalkuletar raguwar girman yumɓu kyauta ga magina: canza girman ɗanye zuwa gasasshe, lissafa girman ginawa da murfi da tazara cikin sauƙi.",
-    "vitrification": "Duba vitrification na yumɓu da kofuna masu yoyo: lissafa shanye ruwan tafasa, raguwar SHAB, yawan ramukan ASTM C373 da SG na casting slip.",
-    "materialsCompare": "Kwatanta kayan aikin tukwane da yumɓu gefe da gefe: raguwar girma, shanye ruwa, taushi, girman ƙwaya, yawa, oxide da LOI daga takardun bayani.",
+    "vitrification": "Duba vitrification na yumɓu da kofuna masu yoyo: lissafa shanye ruwan tafasa, raguwar SHAB, yawan ramukan ASTM C373, bulk density da SG na casting slip.",
+    "materialsCompare": "Kwatanta kayan aikin tukwane da yumɓu gefe da gefe: raguwar girma, shanye ruwa, taushi, girman ƙwaya, density, oxide da LOI daga takardun bayani.",
     "clayAndGlazeFit": "Jagora cikin sauƙi kan raguwar yumɓu, vitrification, kofuna masu yoyo, gwajin BWIW da IWCT, da gasa yumɓu mai duhu mai ƙarfe ko manganese.",
     "imageAlt": "Tambarin Glazecalc da takensa, sinadaran glaze kyauta don maginan tukwane, kusa da hoton cone da aka gasa."
   },

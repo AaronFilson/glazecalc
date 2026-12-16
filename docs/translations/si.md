@@ -763,26 +763,26 @@ articles or Google's suggestions use, in no Sinhala teaching source; **No source
 
 ### 2.5 Defects and glaze fit
 
-| English                     | Sinhala                        | Notes                                                                                                                                                      |
-| --------------------------- | ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| glaze fit (fit)             | ග්ලේස් ගැළපීම (ගැළපීම)             | **show English**. Tier 4. No source. Not fitness or a seizure. "only just fitted your clay" → "ඔබේ මැටියට යන්තම් ගැළපුණි". "Over-compressed" → "අධික ලෙස සම්පීඩිත". |
-| defect                      | දෝෂය                           | Tier 4. No source.                                                                                                                                         |
-| crazing (craze)             | ක්‍රේසිං (සියුම් ඉරිතැලීම්)            | **show English**. Tier 1. No source. Not "crazy" (පිස්සු).                                                                                                    |
-| crackle                     | ක්‍රැකල්                         | Tier 1. No source. Crazing made on purpose.                                                                                                                |
-| shivering                   | ෂිවරිං (ග්ලේස් පතුරු ගැලවීම)          | **show English**. Tier 1. No source. Not shivering with cold (වෙව්ලීම).                                                                                      |
-| crawling (crawl)            | ක්‍රෝලිං (ග්ලේස් හැකිළීම)            | **show English**. Tier 1. No source. The home-safety guide's crawling babies → "බඩගාන ළදරුවන්".                                                              |
-| pinholing (pinholes)        | පින්හෝලිං (ඉඳිකටු සිදුරු)              | **show English**. Tier 1. No source.                                                                                                                       |
-| blistering (blisters)       | බුබුළු නැගීම (බුබුළු)                 | Tier 4. No source.                                                                                                                                         |
-| running (run, runny)        | ගලා යාම (ගලා යන)               | Tier 4. No source. Not running as in operating ("the vent runs" → "වෙන්ට් එක ක්‍රියාත්මක වේ").                                                                  |
-| devitrification             | ඩිවිට්‍රිෆිකේෂන් (අනවශ්‍ය ස්ඵටික වර්ධනය) | **show English**. Tier 1. No source.                                                                                                                       |
-| dunting                     | ඩන්ටිං (සිසිලන ඉරිතැලීම්)             | **show English**. Tier 1. No source.                                                                                                                       |
-| leaching (leach, leachable) | ලීචිං (ලෝහ කාන්දු වීම)              | **show English**. Tier 1. No source. Not the leech (කූඩැල්ලා).                                                                                               |
-| specks                      | ලප                             | Tier 4. No source.                                                                                                                                         |
-| milky, clouding             | කිරි පැහැ වීම, බොඳ වීම             | Tier 4. No source.                                                                                                                                         |
-| dry, chalky                 | වියළි, හුණු වැනි                    | Tier 4. No source.                                                                                                                                         |
-| breaks (over edges)         | දාරවල වර්ණ වෙනස                 | Tier 4. No source. Not breaking apart (කැඩීම).                                                                                                              |
-| flashing (flash)            | ෆ්ලෑෂිං (වර්ණ තැවරීම)              | Tier 1. No source. Not a camera flash.                                                                                                                     |
-| thermal shock               | තාප කම්පනය                      | Tier 3. Wikipedia (si) (9 pages).                                                                                                                          |
+| English                     | Sinhala                            | Notes                                                                                                                                                      |
+| --------------------------- | ---------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| glaze fit (fit)             | ග්ලේස් ගැළපීම (ගැළපීම)                 | **show English**. Tier 4. No source. Not fitness or a seizure. "only just fitted your clay" → "ඔබේ මැටියට යන්තම් ගැළපුණි". "Over-compressed" → "අධික ලෙස සම්පීඩිත". |
+| defect                      | දෝෂය                               | Tier 4. No source.                                                                                                                                         |
+| crazing (craze)             | ක්‍රේසිං (සියුම් ඉරිතැලීම්)                | **show English**. Tier 1. No source. Not "crazy" (පිස්සු).                                                                                                    |
+| crackle                     | ක්‍රැකල්                             | Tier 1. No source. Crazing made on purpose.                                                                                                                |
+| shivering                   | ෂිවරිං (ග්ලේස් පතුරු ගැලවීම)              | **show English**. Tier 1. No source. Not shivering with cold (වෙව්ලීම).                                                                                      |
+| crawling (crawl)            | ක්‍රෝලිං (ග්ලේස් ඉවතට ඇදී හිස් තැන් ඇති වීම) | **show English**. Tier 1. No source. The home-safety guide's crawling babies → "බඩගාන ළදරුවන්".                                                              |
+| pinholing (pinholes)        | පින්හෝලිං (ඉඳිකටු සිදුරු)                  | **show English**. Tier 1. No source.                                                                                                                       |
+| blistering (blisters)       | බුබුළු නැගීම (බුබුළු)                     | Tier 4. No source.                                                                                                                                         |
+| running (run, runny)        | ගලා යාම (ගලා යන)                   | Tier 4. No source. Not running as in operating ("the vent runs" → "වෙන්ට් එක ක්‍රියාත්මක වේ").                                                                  |
+| devitrification             | ඩිවිට්‍රිෆිකේෂන් (අනවශ්‍ය ස්ඵටික වර්ධනය)     | **show English**. Tier 1. No source.                                                                                                                       |
+| dunting                     | ඩන්ටිං (සිසිලන ඉරිතැලීම්)                 | **show English**. Tier 1. No source.                                                                                                                       |
+| leaching (leach, leachable) | ලීචිං (ලෝහ කාන්දු වීම)                  | **show English**. Tier 1. No source. Not the leech (කූඩැල්ලා).                                                                                               |
+| specks                      | ලප                                 | Tier 4. No source.                                                                                                                                         |
+| milky, clouding             | කිරි පැහැ වීම, බොඳ වීම                 | Tier 4. No source.                                                                                                                                         |
+| dry, chalky                 | වියළි, හුණු වැනි                        | Tier 4. No source.                                                                                                                                         |
+| breaks (over edges)         | දාරවල වර්ණ වෙනස                     | Tier 4. No source. Not breaking apart (කැඩීම).                                                                                                              |
+| flashing (flash)            | ෆ්ලෑෂිං (වර්ණ තැවරීම)                  | Tier 1. No source. Not a camera flash.                                                                                                                     |
+| thermal shock               | තාප කම්පනය                          | Tier 3. Wikipedia (si) (9 pages).                                                                                                                          |
 
 ### 2.6 Making and applying glaze
 

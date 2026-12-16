@@ -9,14 +9,14 @@ Sir{{en: glaze}} bilan ishlashda asosiy uzoq muddatli xavf — chang, eng avvalo
 
 Vaqt oʻtishi bilan uni nafas bilan yutish **silikoz** — HSE «jiddiy va qaytarib boʻlmaydigan» hamda «umrbod nogironlik va erta oʻlimga olib kelishi mumkin» deb ta’riflaydigan oʻpka kasalligini keltirib chiqarishi mumkin. U shuningdek chekish yanada ogʻirlashtiradigan **OʻSOK** (oʻpkaning surunkali obstruktiv kasalligi: uzoq muddatli bronxit va emfizema) ga ham olib kelishi mumkin. Jahon sogʻliqni saqlash tashkilotining saraton agentligi IARC nafas bilan yutiladigan kristall kremniy dioksidini 1-guruhga, ya’ni «odamlar uchun kanserogen» toifasiga kiritadi.
 
-Kremnezem xumdonda bugʻga aylanmaydi va hoʻl sir, agar purkalmasa, nafas olish xavfini tugʻdirmaydi: purkash tumani kremniy dioksidini tashiydi va qurib changga aylanadi (quyidagi «Purkash»ga qarang). Ehtiyot boʻlish kerak boʻlgan paytlar — material quruq boʻlganda: qoplarni ochish, tortish, kukunni suvga aralashtirish hamda tomchilar, purkash tumani va chiqindilar qurib yana changga aylangandan keyin tozalash.
+Kremniy dioksidi xumdonda bugʻga aylanmaydi va hoʻl sir, agar purkalmasa, nafas olish xavfini tugʻdirmaydi: purkash tumani kremniy dioksidini tashiydi va qurib changga aylanadi (quyidagi «Purkash»ga qarang). Ehtiyot boʻlish kerak boʻlgan paytlar — material quruq boʻlganda: qoplarni ochish, tortish, kukunni suvga aralashtirish hamda tomchilar, purkash tumani va chiqindilar qurib yana changga aylangandan keyin tozalash.
 
 ### Ruxsat etilgan chegaraviy konsentratsiyalar
 
 Ish joyi qoidalari **ruxsat etilgan chegaraviy konsentratsiya**ni belgilaydi: ishchi 8 soatlik ish kuni davomida oʻrtacha nafas olishi mumkin boʻlgan eng koʻp kremniy dioksidi miqdori, bir kub metr havodagi milligramm (mg) yoki mikrogrammda (µg, milligrammning mingdan bir qismi).
 
 Table: Nafas yoʻllariga kiruvchi kristall kremniy dioksidi uchun ish joyi chegaralari (8 soatlik oʻrtacha)
-Label: Kremnezem chegaraviy konsentratsiyalari
+Label: Kremniy dioksidi chegaraviy konsentratsiyalari
 
 | Mintaqa          |               Chegara | Izohlar                                                                                       |
 | ---------------- | --------------------: | --------------------------------------------------------------------------------------------- |
@@ -117,7 +117,7 @@ Pollar, stollar va kiyimlarga oʻtiradigan chang har safar qoʻzgʻatilganda yan
 
 - **Suv bilan arting va yuving.** Yuta universiteti har kuni pol va ish yuzalarini nam latta bilan artishni tavsiya qiladi, HSE esa ish joylaridan har kun oxirida yuvib tashlashni soʻraydi. Uyda har bir aralashtirish mashgʻulotidan keyin artish va yuvishni tavsiya qilamiz.
 - **Hech qachon quruq supurmang, quruq choʻtkalamang yoki siqilgan havo ishlatmang.** OSHA ta’sirni oshiradigan joylarda bularni taqiqlaydi, HSE esa teri yoki kiyimdagi changni hech qachon choʻtka yoki havo bilan qoqmaslikni aytadi.
-- **Changyutkichdan faqat mayda xavfli chang uchun moʻljallangan mashina bilan foydalaning:** AQSHda **HEPA** (0,3 µm oʻlchamdagi zarrachalarning kamida 99,97% ini tutib qoladigan filtr) yoki Buyuk Britaniya va YeIda kamida **M sinf changi**. Boshqa joylarda shunga teng darajani qidiring. Oddiy ustaxona va uy changyutkichlari bunday tasnifga ega emas va biz ularni ishlatmagan boʻlardik, chunki mayda chang filtrdan oʻtib chiqarish teshigidan qaytib chiqishi mumkin. Uni boʻshatishda respiratoringizni taqing.
+- **Changyutkichdan faqat mayda xavfli chang uchun moʻljallangan mashina bilan foydalaning:** AQSHda **HEPA** (0,3 µm oʻlchamdagi zarrachalarning kamida 99,97% ini tutib qoladigan filtr) yoki Buyuk Britaniya va YeIda kamida **chang boʻyicha M sinfi**. Boshqa joylarda shunga teng darajani qidiring. Oddiy ustaxona va uy changyutkichlari bunday tasnifga ega emas va biz ularni ishlatmagan boʻlardik, chunki mayda chang filtrdan oʻtib chiqarish teshigidan qaytib chiqishi mumkin. Uni boʻshatishda respiratoringizni taqing.
 
 ### Kiyim, ovqat va qoʻllar
 
@@ -183,7 +183,7 @@ Raku katta miqdorda tutun va CO chiqaradi; Yuta uni ochiq havoda, havo kirish te
 
 ## Eng koʻp ehtiyotkorlik talab qiladigan materiallar {#materials}
 
-Koʻpchilik sir materiallari, jumladan kremnezem, gillar, dala shpatlari va frittalar, asosan chang xavfini tugʻdiradi va yuqoridagi odatlar ularni nazorat qiladi. Qisqaroq roʻyxatdagi materiallar esa nafas olish, yutib yuborish yoki teriga tegish orqali oʻz-oʻzidan zaharlidir. Digitalfire pigmentlar odatda xom oksidlardan ancha xavfsizroq ekanini va «zaharli metallarni chiqaradigan muvozanatsiz sirlarni har qanday materiallardan ham tayyorlash mumkin»ligini qoʻshimcha qiladi: oziq-ovqat xavfsizligi bitta tarkibiy qismga emas, butun retseptga bogʻliq.
+Koʻpchilik sir materiallari, jumladan kremniy dioksidi, gillar, dala shpatlari va frittalar, asosan chang xavfini tugʻdiradi va yuqoridagi odatlar ularni nazorat qiladi. Qisqaroq roʻyxatdagi materiallar esa nafas olish, yutib yuborish yoki teriga tegish orqali oʻz-oʻzidan zaharlidir. Digitalfire pigmentlar odatda xom oksidlardan ancha xavfsizroq ekanini va «zaharli metallarni chiqaradigan muvozanatsiz sirlarni har qanday materiallardan ham tayyorlash mumkin»ligini qoʻshimcha qiladi: oziq-ovqat xavfsizligi bitta tarkibiy qismga emas, butun retseptga bogʻliq.
 
 **IARC guruhi** — saraton tasnifi: 1-guruh «odamlar uchun kanserogen», 2A guruhi «odamlar uchun ehtimoliy kanserogen», 2B guruhi «odamlar uchun boʻlishi mumkin boʻlgan kanserogen» va 3-guruhi «odamlar uchun kanserogenligi boʻyicha tasniflanmaydi» degani boʻlib, bu u yoki bu tomonga hukm chiqarish uchun dalillar juda kamligini bildiradi.
 
@@ -245,11 +245,11 @@ Xavf belgilari va xavf bayonotlari **GHS** dan (kimyoviy moddalarni markalashnin
 
 Bular oʻqishga eng arziydigan birlamchi manbalardir. Koʻpchiligi ish joylari uchun yozilgan, lekin ularning maslahatlari uy ustaxonasiga ham yaxshi toʻgʻri keladi.
 
-- **AQSH:** OSHA ning [kremnezem standarti](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1053) (29 CFR 1910.1053) va uning [respirator taqishni tanlagan odamlar uchun maslahatlari](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.134AppD); NIOSH ning [silikoz haqida ogohlantirishi](https://www.cdc.gov/niosh/docs/92-107).
+- **AQSH:** OSHA ning [kremniy dioksidi standarti](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1053) (29 CFR 1910.1053) va uning [respirator taqishni tanlagan odamlar uchun maslahatlari](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.134AppD); NIOSH ning [silikoz haqida ogohlantirishi](https://www.cdc.gov/niosh/docs/92-107).
 - **Buyuk Britaniya:** HSE ning keramika uchun COSHH muhim varaqalari (COSHH — Sogʻliq uchun xavfli moddalarni nazorat qilish qoidalari), ayniqsa [sirlar va boʻyoqlarni tayyorlash boʻyicha CR1](https://www.hse.gov.uk/PUBNS/guidance/cr1.pdf) va [ularni purkash boʻyicha CR5](https://www.hse.gov.uk/PUBNS/guidance/cr5.pdf), shuningdek HSE ning [zich oʻtirishni tekshirish asoslari](https://www.hse.gov.uk/respiratory-protective-equipment/fit-testing-basics.htm).
-- **Yevropa Ittifoqi:** (EU) 2017/2398 Direktivasi majburiy kremnezem chegarasini belgilaydi; har bir a’zo davlatning oʻz chegarasi va mehnat xavfsizligi boʻyicha milliy organi yuqoridagi «Ruxsat etilgan chegaraviy konsentratsiyalar»da keltirilgan. Yevropa kimyoviy moddalar agentligi ECHA boratlar kabi moddalar uchun tasniflarni nashr etadi.
+- **Yevropa Ittifoqi:** (EU) 2017/2398 Direktivasi majburiy kremniy dioksidi chegarasini belgilaydi; har bir a’zo davlatning oʻz chegarasi va mehnat xavfsizligi boʻyicha milliy organi yuqoridagi «Ruxsat etilgan chegaraviy konsentratsiyalar»da keltirilgan. Yevropa kimyoviy moddalar agentligi ECHA boratlar kabi moddalar uchun tasniflarni nashr etadi.
 - **Avstraliya:** Safe Work Australia ning [kristall kremniy dioksidi va silikoz sahifalari](https://www.safeworkaustralia.gov.au/safety-topic/hazards/crystalline-silica-and-silicosis/research-lower-workplace-exposure-standard-respirable-crystalline-silica-0).
-- **Yangi Zelandiya:** WorkSafe New Zealand ish joyidagi ta’sir standartlarini belgilaydi; MBIE ning [kremnezem standarti tarixi](https://mbie.govt.nz/building-and-energy/building/building-and-construction-consultations/work-with-engineered-stone-and-materials-containing-crystalline-silica/annex-iii) sanalarni beradi.
+- **Yangi Zelandiya:** WorkSafe New Zealand ish joyidagi ta’sir standartlarini belgilaydi; MBIE ning [kremniy dioksidi standarti tarixi](https://mbie.govt.nz/building-and-energy/building/building-and-construction-consultations/work-with-engineered-stone-and-materials-containing-crystalline-silica/annex-iii) sanalarni beradi.
 - **Xumdonlar:** Skutt ning [xumdon xonasi qoʻllanmasi](https://cdn.shopify.com/s/files/1/0889/3726/7497/files/Designing-A-Kiln-Room-1.pdf), [Orton va CCSA ning xumdon bugʻlari haqidagi varaqasi](https://assets.noviams.com/novi-file-uploads/ccsa/Product_Safety/Fumes.pdf) va eng avvalo oʻz xumdoningizning yoʻriqnomasi.
 
 ## Manbalar {#sources}

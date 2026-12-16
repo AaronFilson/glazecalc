@@ -42,7 +42,12 @@ Notable changes to Glazecalc. Versions before 0.3.0 were numbered afterwards, fr
   Hausa "ulcer" for a mould, Burmese "bicycle" and Punjabi "chalk" for the potter's wheel, Fula "cool water" for
   boiling water, Italian "a little" for "some" (fine quartz, sulfur, cristobalite), a Sindhi cleaning line that
   allowed an abrasive cleaner, and Digitalfire's warning in the safe-mixing guide, which in 16 languages said not to
-  mix barium carbonate with sugar (in one, "table salt/sugar") where it says not to mistake it for sugar.
+  mix barium carbonate with sugar (in one, "table salt/sugar") where it says not to mistake it for sugar. A full
+  104-language Tier 3 cross-model proofing pass then audited all changed entries, fixed verified terminology and
+  safety defects across 74 languages (including Hausa lead-free wording, Filipino reclaim, Wolof `< 1%` silica
+  thresholds and copper/hazard terms, Luganda wet-cleanup and respirator guidance, Sindhi kiln/mixing rules, Xhosa
+  kiln-sitter warnings, Kikuyu frit softening, and Cebuano swallowing/firing verbs), and blindly re-verified every
+  edited safety entry to zero critical or major findings.
 
 ### Fixed
 

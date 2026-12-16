@@ -1,18 +1,18 @@
 {
   "version": {
-    "cones": "Kini nga giya gipakita alang sa pagpaputok ngadto sa cone, sumala sa gitakda sa Settings.",
-    "temperature": "Kini nga giya gipakita alang sa pagpaputok sumala sa temperatura, sumala sa gitakda sa Settings.",
-    "showTemperature": "Ipakita kini alang sa pagpaputok sumala sa temperatura",
-    "showCones": "Ipakita kini alang sa pagpaputok ngadto sa cone",
-    "sk": "Kini nga giya gipakita alang sa pagpaputok ngadto sa SK cone (JIS R 8101), sumala sa gitakda sa Settings.",
-    "showSk": "Ipakita kini alang sa pagpaputok ngadto sa SK cone (JIS R 8101)",
-    "showOrton": "Ipakita kini alang sa pagpaputok ngadto sa Orton cone"
+    "cones": "Kini nga giya gipakita alang sa pagluto ngadto sa cone, sumala sa gitakda sa Settings.",
+    "temperature": "Kini nga giya gipakita alang sa pagluto sumala sa temperatura, sumala sa gitakda sa Settings.",
+    "showTemperature": "Ipakita kini alang sa pagluto sumala sa temperatura",
+    "showCones": "Ipakita kini alang sa pagluto ngadto sa cone",
+    "sk": "Kini nga giya gipakita alang sa pagluto ngadto sa SK cone (JIS R 8101), sumala sa gitakda sa Settings.",
+    "showSk": "Ipakita kini alang sa pagluto ngadto sa SK cone (JIS R 8101)",
+    "showOrton": "Ipakita kini alang sa pagluto ngadto sa Orton cone"
   },
   "notTranslated": "Kini nga giya wala pa hubaraa, mao nga gipakita kini sa English.",
   "sectionInEnglish": "Kini nga seksyon nausab na human mahubad, mao nga gipakita kini sa English hangtod nga mapaayo ang hubad niini.",
   "list": {
     "title": "Mga giya",
-    "lead": "Yano nga mga giya para sa bag-ong mga potter: gikan sa unsa ang glaze hangtod sa pagpaputok niini, ug pagpabilin nga luwas ang tanan samtang nagtrabaho.",
+    "lead": "Yano nga mga giya para sa bag-ong mga potter: gikan sa unsa ang glaze hangtod sa pagluto niini, ug pagpabilin nga luwas ang tanan samtang nagtrabaho.",
     "note": "Kini nga mga giya nagtigum sa gipatik sa mga tiggama, mga ahensya sa kaluwasan ug mga bihasang potter, uban ang mga tinubdan sa katapusan sa matag usa. Sinugdanan lamang kini, dili puli sa safety data sheet sa imong mga materyales, sa manwal sa imong kiln o sa lokal nga mga balaod.",
     "glazingBasics": {
       "title": "Glazing gikan sa sinugdanan",
@@ -20,7 +20,7 @@
     },
     "makingAGlaze": {
       "title": "Unsaon paghimo ug glaze",
-      "text": "Pagpalit, pagtipig, pagtimbang, paghalo ug pagsala sa glaze, unya pagsulay niini ug pagtipig sa mga rekord."
+      "text": "Pagpalit, pagtipig, pagtimbang, pagsagol ug pagsala sa glaze, unya pagsulay niini ug pagtipig sa mga rekord."
     },
     "safeMixing": {
       "title": "Luwas nga pagsagol ug bentilasyon",
@@ -28,11 +28,11 @@
     },
     "homeSafety": {
       "title": "Ayaw hiloi ang pamilya",
-      "text": "Pagpalayok sa balay uban ang mga bata ug mananap: pagtipig, abog, ang kiln, ug unsa ang buhaton kung adunay nalunok."
+      "text": "Pagpalayok sa balay uban ang mga bata ug mananap: pagtipig, abog, ang kiln, ug unsa ang buhaton kung adunay natulon."
     },
     "firing": {
-      "title": "Pagpaputok sa yano nga kiln",
-      "text": "Mga cone, kiln sitter ug manual nga switch, uban ang mga iskedyul para sa bisque ug glaze nga pagpaputok."
+      "title": "Pagluto sa yano nga kiln",
+      "text": "Mga cone, kiln sitter ug manual nga switch, uban ang mga iskedyul para sa bisque ug glaze nga pagluto."
     },
     "clayAndGlazeFit": {
       "title": "Mga luwad, vitrification ug glaze fit",
@@ -64,7 +64,7 @@
     },
     "clays": {
       "title": "Mga standard nga luwad",
-      "text": "Mga komersyal ug reperensya nga luwad nga adunay gipatik nga pagkuyos, pagsuyop sa tubig ug sakup sa pagpaputok."
+      "text": "Mga komersyal ug reperensya nga luwad nga adunay gipatik nga pagkuyos, pagsuyop sa tubig ug sakup sa pagluto."
     },
     "famous": {
       "title": "Famous glazes",
@@ -178,7 +178,7 @@
   "food": {
     "rulesIn": "Mga balaod sa",
     "label": "Mga limitasyon sa ceramic ware sa {region}",
-    "caption": "Unsa ang mahimong mogawas gikan sa napaputok nga piyesa sa legal nga test, sa {region} (gisusi {date})",
+    "caption": "Unsa ang mahimong mogawas gikan sa naluto nga piyesa sa legal nga test, sa {region} (gisusi {date})",
     "article": "Klase sa piyesa",
     "lead": "Lead",
     "cadmium": "Cadmium",
@@ -249,7 +249,7 @@
     "atMost": "Ang piyesa makapasar kung dili kini mopagawas og labaw sa limitasyon: ang balaod nagsulti og “labing daghan”.",
     "ppm": "Ang ppm dinhi mao ang milligrams kada litro sa test solution (mg/L).",
     "unknown": "Wala pa namo makumpirma ang mga balaod sa {region}.",
-    "none": "Walay balaod sa {region} nga nagtakda ug limitasyon sa lead ug cadmium nga mahimong mogawas gikan sa napaputok nga piyesa (gisusi {date}).",
+    "none": "Walay balaod sa {region} nga nagtakda ug limitasyon sa lead ug cadmium nga mahimong mogawas gikan sa naluto nga piyesa (gisusi {date}).",
     "noneSource": "Tinubdan: <link>{law}</link>.",
     "choosePrompt": "Pilia ang imong nasod o rehiyon aron makita ang mga balaod niini."
   },
@@ -276,9 +276,9 @@
       "underfired": "underfired",
       "crazed": "crazed"
     },
-    "keyBright": "Tuldok nga linya: diin labing matin-aw ang mga glaze ni Stull.",
+    "keyBright": "Tuldok nga linya: diin labing sinaw ang mga glaze ni Stull.",
     "keyCrazed": "Hatching: diin sila nagka-crazing.",
-    "note": "Usa ka giya, dili prediksyon. R. T. Stull (Transactions of the American Ceramic Society, 1912) nagpaputok sa mga cone 11 nga adunay mga flux nga gitakda sa 0.3 K₂O ug 0.7 CaO; ang laing flux ug pagpaputok magbalhin sa mga rehiyon, ug ang glaze nga matte tungod lamang kay kulang sa pagpaputok mahimo gihapon mo-plot ingon bright. Ang mga rehiyon mao sama sa gi-drowing sa Glazy.",
-    "inGuide": "Silica (SiO₂) sa kilid, gikan sa mga 1 hangtod 7, ug alumina (Al₂O₃) paitaas, gikan sa 0 hangtod 1, parehas gikan sa unity formula. Ang mga wedge nagabukas gikan sa wala: unfused sa taas-wala, unya matte, unya semi-matte. Ang wala’y landong sa tuo niini bright, ug ang tuldok nga linya niini mao ang diin labing matin-aw ang mga glaze ni Stull. Underfired anaa sa ubos-tuo, nga gamay ang alumina ug daghan ang silica. Ang hatching, ubos sa chart ug sa wala nga kilid niini, mao ang diin nagka-crazing ang iyang mga test."
+    "note": "Usa ka giya, dili prediksyon. R. T. Stull (Transactions of the American Ceramic Society, 1912) nagluto sa mga cone 11 nga adunay mga flux nga gitakda sa 0.3 K₂O ug 0.7 CaO; ang laing flux ug pagluto magbalhin sa mga rehiyon, ug ang glaze nga matte tungod lamang kay kulang sa pagluto mahimo gihapon mo-plot ingon bright. Ang mga rehiyon mao sama sa gi-drowing sa Glazy.",
+    "inGuide": "Silica (SiO₂) nga pinahigda sa ubos, gikan sa mga 1 hangtod 7, ug alumina (Al₂O₃) paitaas, gikan sa 0 hangtod 1, parehas gikan sa unity formula. Ang mga wedge nagabukas gikan sa wala: unfused sa taas-wala, unya matte, unya semi-matte. Ang wala’y landong sa tuo niini bright, ug ang tuldok nga linya niini mao ang diin labing sinaw ang mga glaze ni Stull. Underfired anaa sa ubos-tuo, nga gamay ang alumina ug daghan ang silica. Ang hatching, ubos sa chart ug sa wala nga kilid niini, mao ang diin nagka-crazing ang iyang mga test."
   }
 }

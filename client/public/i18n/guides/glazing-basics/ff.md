@@ -5,7 +5,7 @@ lead: Ko émail waɗiraa, no four oo waylirta ɗum haa laatoo weero, e kala konn
 
 ## Ko woni émail {#what-a-glaze-is}
 
-**Émail** ({{en: glaze}}) ko cuurel weero ɓuttuɗo ɓolwinaaɗo e dow pottital. Glazy, tuugnorde receteeji émail udditiinde, ina nodda ɗum « formule weero teelaaɗo ngam ɓolwude e jokkondirde e loope e nguleekiiji toɗɗaaɗi ». Omo waɗee e mbaadi layre comci, o ɓolwa e nder four haa o laatoo cuurel weero uddoowel loope ɗee, ngam pottital ngal famɗa siiɗde, taaññeede walla ɓooyde. E dow gulol ngol ɓolwugol ngol ina jaaboo kadi e loope ɗee, ina heewi mahde layre hakkunde mum en jokkondiroore émail oo no tiiɗi. E faïence (earthenware), gulaaɗo ɓurɗo buubde, ndeen layre ina famɗi, kadi émail oo ina heddoo ko ɓuri heewde e dow. E grès e porcelaine, gulaaɗi ɓurɗi wulde, layre ndee ina tekki, kadi émail oo ina jagga loope ɗee no tiiɗi. Émail oo ina heddoo ko weero, kono: wontataa feccere e loope ɗee.
+**Émail** ({{en: glaze}}) ko cuurel weero cewngel ɓolwinaangel e dow loonde. Glazy, tuugnorde receteeji émail udditiinde, ina nodda ɗum « formule weero teelaaɗo ngam ɓolwude e jokkondirde e loope e nguleekiiji toɗɗaaɗi ». Omo waɗee e mbaadi layre conndi, o ɓolwa e nder four haa o laatoo cuurel weero uddoowel loope ɗee, ngam loonde ndee famɗa siiɗde, taaññeede walla hiiɗde. E dow gulol ngol ɓolwugol ngol ina jaaboo kadi e loope ɗee, ina heewi mahde layre hakkunde mum en jokkondiroore émail oo no tiiɗi. E faïence (earthenware), gulaaɗo ɓurɗo buubde, ndeen layre ina famɗi, kadi émail oo ina heddoo ko ɓuri heewde e dow. E grès e porcelaine, gulaaɗi ɓurɗi wulde, layre ndee ina tekki, kadi émail oo ina jagga loope ɗee no tiiɗi. Émail oo ina heddoo ko weero, kono: wontataa feccere e loope ɗee.
 
 Recette ina limta geɗe gadane, hono feldspath, whiting e kaolin. E nder four oo, feccere e heen gootel fof ina yalta e mbaadi gaas (ndiyam walla dioksid karbon) e ko heddii ina laatoo **oksiduuji** ({{en: oxides}}): jillondiral geɗel tuugnorde e oksijen, hono silis (SiO₂) walla oksid kalsiyom (CaO). Weero gulngo ngoo waɗiraa ko oksiduuji, ko ɗum waɗi mahooɓe loope ina ciforoo émail e mum en. Kala oksid ina waɗa gootel e golle tati.
 
@@ -22,13 +22,13 @@ Recette ina limta geɗe gadane, hono feldspath, whiting e kaolin. E nder four oo
 
 ### Sifaaji loope
 
-**Loope ɗee** ({{en: clay body}}) ko loope ɗe pottital waɗiraa. Ina woodi sifaaji tati mawɗi.
+**Loope ɗee** ({{en: clay body}}) ko loope ɗe loonde waɗiraa. Ina woodi sifaaji tati mawɗi.
 
-- **Faïence (earthenware)**: loope gulol les, fotde koon 06–02, jogiiɗe wurdere e kooneeji les e ɓurɗe tekkude so ngulaama ɓuri wulde. Keewɗe wonde boɗeeje walla oole, ina cokli émail ngam jogaade ndiyam.
+- **Faïence (earthenware)**: loope gulol les, fotde koon 06–02, jogiiɗe guli pamari (poreuses) e kooneeji les e ɓurɗe tiiɗde e moɓtaade so ngulaama ɓuri wulde. Keewɗe wonde boɗeeje walla oole, ina cokli émail ngam jogaade ndiyam.
 - **Grès (stoneware)**: loope gulol hakkunde haa toowngol, fotde koon 5–10, laatotooɗe weerooje walla ko ɓadtindii ɗuum.
-- **Porcelaine (porcelain)**: loope daneeje keewɗe kaolin, keewɗe jalbude annoore. Ko ɓuri heewde e porcelaine ko gulol toowngol, kono ina woodi porcelaine koon 6 kadi.
+- **Porcelaine (porcelain)**: loope daneeje keewɗe kaolin, keewɗe wonde translucide (annoore ina rewa heen). Ko ɓuri heewde e porcelaine ko gulol toowngol, kono ina woodi porcelaine koon 6 kadi.
 
-**Vitreous** (weeroojo) ina firti ko nanndi e weero e alaa wurdere; **vitrifikasioŋ** ko loope laatotooɗe noon tuma nde ngulata. Mahooɓe loope UK ina keewi diidde keerol ngol e nguleeki wonaa ɗuum: grès ina wulee dow {{2192 °F; 1200 °C}}, faïence les. Gulol hakkunde, koon 5–6, ina jana hakkunde banngeeji ɗiɗi ngoon keerol.
+**Vitreous** (weeroojo) ina firti ko nanndi e weero e alaa guli (wonaa poreux); **vitrifikasioŋ** ko loope laatotooɗe noon tuma nde ngulata. Mahooɓe loope UK ina keewi diidde keerol ngol e nguleeki wonaa ɗuum: grès ina wulee dow {{2192 °F; 1200 °C}}, faïence les. Gulol hakkunde, koon 5–6, ina jana hakkunde banngeeji ɗiɗi ngoon keerol.
 
 ### Cuuɗi e yoornde
 
@@ -38,7 +38,7 @@ Kaake ɗe ngulaaka ko **greenware** (tuugnorɗe ina luurdi so konngol ngol ina w
 
 ### Guli ɗiɗi ɗii
 
-Gulol gadanol, ɓurngol lesɗude ko **bisque** (UK: **biscuit**), ko heewi ko koon 08–04 (ko ɓuri heewde 06–04), fotde {{1728–1945 °F; 942–1063 °C}}. Ina woppa kaake ɗee ina tiiɗi kono ina njogii wurdere. Digitalfire, lowre tuugnorde émail, ina wasiyoo ko heewi ko ɓuri 15% wurdere, ngam bisque oo ɓuuɓta ndiyam ummoraade e émail oo tuma nde waɗetee. Bisque ɓuttuɗo (koon 08–06) ina ɓuri jogaade wurdere; bisque tiiɗɗo (ko heewi koon 04) ina ɓuri semmbude kono ina famɗi ɓuuɓtude émail.
+Gulol gadanol, ɓurngol lesɗude ko **bisque** (UK: **biscuit**), ko heewi ko koon 08–04 (ko ɓuri heewde 06–04), fotde {{1728–1945 °F; 942–1063 °C}}. Ina woppa kaake ɗee ina tiiɗi kono ina njogii guli (poreux). Digitalfire, lowre tuugnorde émail, ina wasiyoo ko heewi ko ɓuri 15% porosité, ngam bisque oo ɓuuɓta ndiyam ummoraade e émail oo tuma nde waɗetee. Bisque neewɗo (koon 08–06) ina ɓuri jogaade guli (poreux); bisque tiiɗɗo (ko heewi koon 04) ina ɓuri semmbude kono ina famɗi ɓuuɓtude émail.
 
 Table: No bisque waylirta émailler (Digitalfire)
 Label: How the bisque changes glazing
@@ -46,7 +46,7 @@ Label: How the bisque changes glazing
 | Bisque                                        | Ko waɗata                                                                       |
 | --------------------------------------------- | ------------------------------------------------------------------------------- |
 | Wulaani haa heewi, ina ɓuuɓta no feewi        | Émail ina waɗoo haa tekki no feewi, rewi heen fecca e crawls                    |
-| Ɓurtii wulde, tekkii                          | Suuwgol e yoornde ina ɓuri juutde                                               |
+| Ɓurtii wulde, tiiɗii moɓtii                   | Suuwgol e yoornde ina ɓuri juutde                                               |
 | Gulaaɗo ɓuri wulde, walla jogaaɗo ɓuri juutde | Gaas ɓurɗo heewde ina suma jooni, ko ɗum waɗi buulooji ina pamɗi e émail caggal |
 
 Potclays, yeeyoowo UK, ina cifa gulol biscuit haa fotde {{1000 °C; 1832 °F}}, fotde koon 06. E janngude ɗee tuugnorɗe e wootere, min ngasiyoo koon 06–04 ngam bisque gadano: {{1828–1945 °F; 998–1063 °C}} e yaawre hakkundeere Orton.
@@ -171,7 +171,7 @@ Label: Common glaze materials
 | Bentonit                                        | Suspension             | Loope laaɓɗe no feewi, ko heewi 1–2%, ngam dartinde jooɗaade les. Ko ɓuri 3% ina waawi feccude émail oo tuma nde yoorata                                          |
 
 > [!WARNING]
-> Geɗe émail ko comci laaɓɗi. Punndi silis ina mbonna koyɗe tawa maande yiyotaako e fuɗɗoode, kadi geɗe goɗɗe, hono karbonaat bariyom e karbonaat litiyom, ko tooke so moɗaama. Jogoro comci no feewi, laaɓtin e ndiyam, kadi ɓoorno maske foofde fotɗo tuma nde golloto-ɗaa e yoorɗi. [Jillude e hisnaade e henndu moƴƴu](/guides/safe-mixing) e [Hoto tooke ɓesngu maa](/guides/home-safety) ina paamnina no.
+> Geɗe émail ko comci laaɓɗi. Punndi silis ina mbonna koyɗe tawa maande yiyotaako e fuɗɗoode, kadi geɗe goɗɗe, hono karbonaat bariyom e karbonaat litiyom, ko tooke so moɗaama. Jogoro comci no feewi, laaɓtin e ndiyam, kadi ɓoorno maske foofde fotɗo tuma nde golloto-ɗaa e yoorɗi. [Jillude e hisnaade e henndu moƴƴu](/guides/safe-mixing) e [Woto tooknu ɓesngu maa](/guides/home-safety) ina paamnina no.
 
 ### Inɗe diiwanuuji
 
@@ -231,7 +231,7 @@ Tuugnorɗe ina ceerti e safaara gadano oo. Glazy ina wasiyoo ɓeydude silis wall
 **Shivering** ko luural mum: yaajugol émail oo ina famɗi no feewi e loope ɗee, ko ɗum waɗi ina ɓiɗtinaa haa ɓurtii, ina ɓorsitoo e daaɗe e kereteeji. Digitalfire ina jeertina wonde pecce ɗee ina mbaawi wonde ceewɗe hono laɓi e ina mbaawi moɗeede, kadi Glazy ina nodda shivering « ɓurde bonde no feewi e crazing e kaake kuutorteeɗe ». Safaara oo ko émail yaajugol ɓurngol toowde walla loope yaajugol ɓurngol lesɗude.
 
 > [!WARNING]
-> Woto huutoro kaake jogiiɗe crazing walla shivering ngam nguura walla njaraa. Tuugnorɗe ina luurdi so pottiti crazed ina mbaawi laaɓtineede no heewi (gooto ina wiya laaɓtinirgal asiyet ina waawi; goɗɗo ina nodda kaake kuutorteeɗe crazed bonɗe), ko ɗum waɗi min ƴettata bannge reentinooɗo oo.
+> Woto huutoro kaake jogiiɗe crazing walla shivering ngam nguura walla njaram. Tuugnorɗe ina luurdi so pottiti crazed ina mbaawi laaɓtineede no heewi (gooto ina wiya laaɓtinirgal asiyet ina waawi; goɗɗo ina nodda kaake kuutorteeɗe crazed bonɗe), ko ɗum waɗi min ƴettata bannge reentinooɗo oo.
 
 ### Jalboowo (gloss) e ñaamngal (matte)
 
@@ -244,17 +244,17 @@ Waylu huunde wootere e sahaa gooto, moftaa kareeji maa ƴeewndo.
 Table: Ayibuuji émail koowaaɗi, sabaabuuji mum en e safaaraaji gadani
 Label: Common glaze defects
 
-| Ayibu      | No wayi                                           | Sabaabuuji koowaaɗi                                                                                                                                         | Safaaraaji gadani                                                                           |
-| ---------- | ------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| Crawling   | Émail ina ruttitoo haa laatoo buulol, woppa loope | Bisque jogiiɗo punndi walla nebbam; cuurel tekkungel keewngel loope feccungel tuma yoornde; zink, sirkon walla eteeñ                                        | Laaɓtin bisque oo; cuurel ɓurngel ɓuttude; kaalsin loope seeɗa; ɓeydu binder hono CMC       |
-| Pinholing  | Wurdere tokoose walla luggere                     | Gaas ummoriiɗo e loope walla émail mo udditaaki; émail mo wulaani haa heewi walla tiiɗɗo                                                                    | Darto e nguleeki toowki fotde feccere waktu; cuurel ɓurngel ɓuttude; ustu zink walla rutiil |
-| Blistering | Luggere jogiinde kereteeji ceewɗi                 | Ko heewi ko ɓurtude wulde; cuuɗi tekkunɗi no feewi; fluxuuji diwɗi dow fotde {{2192 °F; 1200 °C}}                                                           | Wul les; cuurel ɓurngel ɓuttude. Kereteeji ceewɗi mbaɗata kaake nguura ñawɗe                |
-| Ilugol     | Émail ina ila e dow etaajer                       | Alumina ina famɗi no feewi; ina tekki no feewi, hono to loorɗi kawrata; njamndi keewndi                                                                     | Cuurel ɓurngel ɓuttude; ɓeydu alumina; jogoro émail dow koyngal ngal no moƴƴi               |
-| Dunting    | Pecci e pottital ummoriiɗi e buubugol walla gulol | Buubugol yaawngol rewrude e waylagol quartz, {{1063 °F; 573 °C}}, walla waylagol cristobalite, fotde {{428 °F; 220 °C}}; mahe ɗe pottaani; fottugol bonngol | Wul seeɗa-seeɗa rewrude e ɗiɗi ɗii fof, dow e les; mahe potɗe                               |
+| Ayibu      | No wayi                                           | Sabaabuuji koowaaɗi                                                                                                                                         | Safaaraaji gadani                                                                          |
+| ---------- | ------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| Crawling   | Émail ina ruttitoo haa laatoo buulol, woppa loope | Bisque jogiiɗo punndi walla nebbam; cuurel tekkungel keewngel loope feccungel tuma yoornde; zink, sirkon walla eteeñ                                        | Laaɓtin bisque oo; cuurel ɓurngel seewde; kaalsin loope seeɗa; ɓeydu binder hono CMC       |
+| Pinholing  | Wurdere tokoose walla luggere                     | Gaas ummoriiɗo e loope walla émail mo udditaaki; émail mo wulaani haa heewi walla tiiɗɗo                                                                    | Darto e nguleeki toowki fotde feccere waktu; cuurel ɓurngel seewde; ustu zink walla rutiil |
+| Blistering | Luggere jogiinde kereteeji ceewɗi                 | Ko heewi ko ɓurtude wulde; cuuɗi tekkunɗi no feewi; fluxuuji diwɗi dow fotde {{2192 °F; 1200 °C}}                                                           | Wul les; cuurel ɓurngel seewde. Kereteeji ceewɗi mbaɗata kaake nguura ñawɗe                |
+| Ilugol     | Émail ina ila e dow etaajer                       | Alumina ina famɗi no feewi; ina tekki no feewi, hono to loorɗi kawrata; njamndi keewndi                                                                     | Cuurel ɓurngel seewde; ɓeydu alumina; jogoro émail dow koyngal ngal no moƴƴi               |
+| Dunting    | Pecci e pottital ummoriiɗi e buubugol walla gulol | Buubugol yaawngol rewrude e waylagol quartz, {{1063 °F; 573 °C}}, walla waylagol cristobalite, fotde {{428 °F; 220 °C}}; mahe ɗe pottaani; fottugol bonngol | Wul seeɗa-seeɗa rewrude e ɗiɗi ɗii fof, dow e les; mahe potɗe                              |
 
 ## Kisal nguura {#food-safety}
 
-**Loordugol** ({{en: leaching}}) ko njamndi loortotoondi ummoraade e émail gulɗo fayde nguura walla njaraa, kadi émail ina waawi wayde no timmuɗo haa jooni waɗa ɗuum. Ƴeewndooji sariya ina loora pece gulɗo oo e nder ndiyam asid, mbeta plomb e kadmiyom yaltuɗi.
+**Loordugol** ({{en: leaching}}) ko njamndi loortotoondi ummoraade e émail gulɗo fayde nguura walla njaram, kadi émail ina waawi wayde no timmuɗo haa jooni waɗa ɗuum. Ƴeewndooji sariya ina loora pece gulɗo oo e nder ndiyam asid, mbeta plomb e kadmiyom yaltuɗi.
 
 ### Alaa plomb wonaa gootum e hisnude e nguura
 
@@ -281,25 +281,25 @@ FDA ina wiya kuutorɗe ƴeewndo to galle ina mbaawi hollude plomb loortotooɗo, 
 
 ### Teddeendi keeriindi
 
-Comci émail jillaaɗi e ndiyam ko **mbulku** (slurry). **Teddeendi mum keeriindi** (**SG**) ko teddeendi mum yerondiraandi e mbaadi ndiyam potndi, jogiindi SG 1,0: no toowri, ko noon comci ɓuri heewde e siwo oo. Glazy ina nodda 1,4–1,5 « puɗɗorde moƴƴere ngam ko ɓuri heewde e émailuuji ». Ngam ɓetde ɗum, beetu 100 mL tigi e mbulku (Glazy ina wasiyoo siringe) feccaa e 100: 145 g ina firti SG 1,45. Hidromeeteruuji nattataa hoolnaade e émailuuji taƴaaɗi, kadi ndiyam ina moññoo, ko ɗum waɗi ƴeewto kadi ko adii nde émailler-taa.
+Conndi émail jillaaɗi e ndiyam ko **mbulku** (slurry). **Teddeendi mum keeriindi** (**SG**) ko teddeendi mum yerondiraandi e mbaadi ndiyam potndi, jogiindi SG 1,0: no toowri, ko noon conndi ɓuri heewde e siwo oo. Glazy ina nodda 1,4–1,5 « puɗɗorde moƴƴere ngam ko ɓuri heewde e émailuuji ». Ngam ɓetde ɗum, beetu 100 mL tigi e mbulku (Glazy ina wasiyoo siringe) feccaa e 100: 145 g ina firti SG 1,45. Hidromeeteruuji nattataa hoolnaade e émailuuji taƴaaɗi, kadi ndiyam ina moññoo, ko ɗum waɗi ƴeewto kadi ko adii nde émailler-taa.
 
 Paandaale ina ceerti e tuugnorde. Digitalfire ina waɗa émailuuji suuwugol e 1,40–1,50 e émailuuji boroosugol yeeyooɓe e 1,25–1,55, tawa Potclays ina hokka 1,71–1,81 ngam boroosugol e 1,71 ngam piisugol. Wasiya amen: suuw e fotde 1,45 tawa émail oo taƴaama seeɗa, rew e etikeet oo ngam émail boroosugol, winndaa ko gollorotoo.
 
-**Floculant** (lamɗam Epsom, vineegar walla kilorür kalsiyom) ina taƴa mbulku seeɗa, waɗa ɗum **thixotropic**: ina ila so jillee, ina jooɗoo so darii, ngam « cuurel émail fottungel, ngel toɓɓataa ». **Défloculant** (silikaat sodiyom walla Darvan) ina loota ɗum. [No émail waɗirtee](/guides/making-a-glaze) ina yaajni jillugol e moyyingol.
+**Floculant** (lamɗam Epsom, vineegar walla chlorure de calcium) ina taƴa mbulku seeɗa, waɗa ɗum **thixotropic**: ina ila so jillee, ina jooɗoo so darii, ngam « cuurel émail fottungel, ngel toɓɓataa ». **Défloculant** (silikaat sodiyom walla Darvan) ina selbina ɗum. [No émail waɗirtee](/guides/making-a-glaze) ina yaajni jillugol e moyyingol.
 
 ### Waɗde émail e dow
 
 Laaɓtin punndi e nebbam e bisque oo ko adii e eponj ɓuuɓɗo seeɗa tan wonaa lootde ɗum, ko ɓuuɓnata ɗum. Woto wuttin punndi ndii e henndu ɓiɗtinaandu walla boroosude ɗum e yoorngol: ɗuum ina waɗa punndi silis e henndu nduu ([Jillude e hisnaade e henndu moƴƴu](/guides/safe-mixing#cleaning)).
 
 - **Suuwugol** ({{en: dipping}}) « ina heewi hokkude cuurel potngel tekkugol » (Robin Hopper). Sahaa suuwugol oo ina fawa tekkugol ngol: Digitalfire ina teskoo wonde émailuuji suuwugol yeeyooɓe ina mbaɗee e fotde 1,4 ngam suuwugol leƴƴanɗe 5 e 1,5 ngam suuwugol leƴƴannde 1.
-- **Loorgol** ({{en: pouring}}) émail foti « ɓurde ɓuttude seeɗa e tuma nde huutortee ngam suuwde »; to loorɗi kawrata, cuurel ngel ina cowdee e ina waawi ilde.
+- **Loorgol** ({{en: pouring}}) émail foti « ɓurde selbude seeɗa e tuma nde huutortee ngam suuwde »; to loorɗi kawrata, cuurel ngel ina cowdee e ina waawi ilde.
 - **Boroosugol** ({{en: brushing}}) émailuuji ina njogii gomm hono **gommu CMC**, ballitoowo émail oo ilde e ɗakkude, rewi heen suma yaha. Ko ɓuri heewde ina cokli cuuɗi keewɗi, ko heewi ɗiɗi walla tati; rew e etikeet oo.
-- **Piisugol** ({{en: spraying}}) ina huutoroo émail ɓurɗo ɓuttude no feewi, waɗaaɗo e « cuuɗi ɓuttuɗi keewɗi, ina mahira tekkugol ngol seeɗa-seeɗa ».
+- **Piisugol** ({{en: spraying}}) ina huutoroo émail ɓurɗo selbude no feewi, waɗaaɗo e « cuuɗi ceewɗi keewɗi, ina mahira tekkugol ngol seeɗa-seeɗa ».
 
 > [!WARNING]
 > Piis tan e nder kabin piisugol jogiiɗo vent, tawa aɗa ɓoornii maske foofde fotɗo no moƴƴi. Ƴeew [Jillude e hisnaade e henndu moƴƴu](/guides/safe-mixing).
 
-Cuurel tekkungel no feewi ina waawi crawling, blistering walla ilde. Tuugnorɗe yeeyooɓe ina njaha gila tekkugol kart banke haa ngol dime Amerik, e hiisa amen fotde 1 mm émail yoorɗo; kareeji ƴeewndo e tekkugol seeɗa-seeɗa ko ƴeewndo hoolnaango. **Wax resist** e koyngal ina riiwta émail, ngam pottital ngal waawa ɗakkude e etaajer oo, e **kiln wash**, cuurel muññoowel nguleeki keewngel wonde kaolin e silis, ina reena etaajeruuji e toɓɓe.
+Cuurel tekkungel no feewi ina waawi crawling, blistering walla ilde. Tuugnorɗe yeeyooɓe ina njaha gila tekkugol kart banke haa ngol dime Amerik, e hiisa amen fotde 1 mm émail yoorɗo; kareeji ƴeewndo e tekkugol seeɗa-seeɗa ko ƴeewndo hoolnaango. **Wax resist** e koyngal ina riiwta émail, ngam loonde ndee waawaa ɗakkude e etaajer oo, e **kiln wash**, cuurel muññoowel nguleeki keewngel wonde kaolin e silis, ina reena etaajeruuji e toɓɓe.
 
 ## Oksidasiyoŋ e reduksiyoŋ {#atmosphere}
 
@@ -330,7 +330,7 @@ Bentonit (Bentonite)
 : Loope laaɓɗe no feewi ɓeydaaɗe e fotde 1–2% ngam haɗde émail jooɗaade les. Ko ɓuri 3% ina waawi feccude émail oo tuma nde yoorata.
 
 Bisque (UK: biscuit)
-: Gulol gadanol, ɓurngol lesɗude, ko heewi koon 08–04 (ko ɓuri heewde 06–04), woppowol kaake ɗee ina tiiɗi kono ina njogii wurdere.
+: Gulol gadanol, ɓurngol lesɗude, ko heewi koon 08–04 (ko ɓuri heewde 06–04), woppowol kaake ɗee ina tiiɗi kono ina njogii guli (poreux).
 
 Bor (B₂O₃)
 : E laawol ko waɗoowo weero kono huutortee hono flux; ina haani gila koon 06 haa koon 6.
@@ -342,7 +342,7 @@ Geɗel noone e taaññoore (Colorant and stain)
 : Oksid walla karbonaat njamndi noondoowo émail; taaññoore ko geɗel noone waɗaangel to isin, ɓurngel darniide.
 
 Koon (Cone)
-: Piramid seramik fotndaaɗo tuuroowo e golle nguleeki toɗɗaaɗe. Koon seede ina holla ko pottiti ɗii keɓi.
+: Piramid seramik fotndaaɗo tuuroowo e golle nguleeki toɗɗaaɗe. Koon seede ina holla ko looɗe ɗee keɓi.
 
 Crawling
 : Émail ruttotooɗo haa laatoo buulol e gulol, woppa loope meehɗe.
@@ -354,16 +354,16 @@ Devitrifikasioŋ (Devitrification)
 : Kiriistaluuji mawnooji yaltude weero ngoo ko yaawi e buubugol, to ɗi njiɗaaka.
 
 Dunting
-: Pecci e pottital ummoriiɗi e tiiɗnaare buubugol walla gulol, ko heewi e waylagol quartz, {{1063 °F; 573 °C}}.
+: Pecci e loonde ummoriiɗi e tiiɗnaare buubugol walla gulol, ko heewi e waylagol quartz, {{1063 °F; 573 °C}}.
 
 Faïence (Earthenware)
-: Loope gulol les (fotde koon 06–02), jogiiɗe wurdere e kooneeji les e ɓurɗe tekkude so ngulaama ɓuri wulde.
+: Loope gulol les (fotde koon 06–02), jogiiɗe guli (poreuses) e kooneeji les e ɓurɗe tiiɗde e moɓtaade so ngulaama ɓuri wulde.
 
 Feldspath (Feldspar)
 : Miniral hokkoowal flux alkali e alumina e silis: potas, sood walla nefelin sienit.
 
 Floculant e défloculant (Flocculant and deflocculant)
-: Geɗe ɓeydaaɗe taƴinooje mbulku (lamɗam Epsom, vineegar) walla lootooje ɗum (silikaat sodiyom, Darvan).
+: Geɗe ɓeydaaɗe taƴinooje mbulku (lamɗam Epsom, vineegar) walla selbinooje ɗum (silikaat sodiyom, Darvan).
 
 Flux
 : Oksid jippinoowo nguleeki ɓolwugol silis.
@@ -378,7 +378,7 @@ Waɗoowo weero (Glass former)
 : Oksid mahoowo weero ngoo, ko heewi silis.
 
 Émail (Glaze)
-: Cuurel weero ɓolwata e gulol ngam uddude e fawnude pottital.
+: Cuurel weero ɓolwata e gulol ngam uddude e fawnude loonde.
 
 Gulol émail (UK: glost firing)
 : Gulol ngol ɓolwata émail oo.
@@ -402,7 +402,7 @@ Kiln wash
 : Cuurel muññoowel nguleeki reenoowel etaajeruuji four e toɓɓe.
 
 Loordugol (Leaching)
-: Njamndiiji loortotooɗi ummoraade e émail gulɗo fayde nguura walla njaraa.
+: Njamndiiji loortotooɗi ummoraade e émail gulɗo fayde nguura walla njaram.
 
 Formule keerol (Limit / target formula)
 : Keeri formule de l’unité koowaaɗi ngam émailuuji darniɗi e koon; tinndinoore, wonaa garantii.
@@ -432,7 +432,7 @@ Pinholing e blistering
 : Wurdere tokoose, walla luggere jogiinde kereteeji ceewɗi, to gaas ruttii rewrude e ɓolwugol ngol.
 
 Porcelaine (Porcelain)
-: Loope daneeje, keewɗe kaolin, gulol toowngol, keewɗe jalbude annoore.
+: Loope daneeje, keewɗe kaolin, gulol toowngol, keewɗe wonde translucide (annoore ina rewa heen).
 
 R₂O e RO
 : Fluxuuji alkali (Na₂O, K₂O, Li₂O) e fluxuuji leɗɗe alkali (CaO, MgO, BaO, SrO, e ZnO).
@@ -468,7 +468,7 @@ Formule de l’unité (UMF, formule Seger)
 : Oksiduuji émail e mbaadi limoore molekuluuji, beetaaɗi ngam fluxuuji ɗii timmina 1.
 
 Vitrifikasioŋ (Vitrification)
-: Loope laatotooɗe weerooje e ɗe ngalaa wurdere e gulol.
+: Loope laatotooɗe weerooje e ɗe ngalaa guli (ɗe ngonaa poreuses) e gulol.
 
 Wax resist
 : Siiro pentiraaɗo to émail fotaani yahde, ko heewi koyngal ngal.
