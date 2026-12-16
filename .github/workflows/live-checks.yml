@@ -45,12 +45,12 @@ jobs:
       LIVE_URL: ${{ inputs.url || 'https://glazecalcapp.com' }}
     steps:
       # The deployed commit's own checks, which expect what it serves; one from
-      # before the checks existed is checked with this workflow's. setup-node
-      # below intentionally omits `cache: npm` so checking out inputs.ref never
-      # writes to the default branch's GitHub Actions cache. Only people with
-      # write access can start these runs, and the commit is a published master
-      # commit (deploy.yml and staging.yml check its 40 hex) or one on a branch
-      # of this repository (staging.yml).
+      # before the checks existed is checked with this workflow's. That runs the
+      # commit's code (npm ci, the checks) with the default branch's cache
+      # access, which code scanning reports as cache poisoning (two alerts,
+      # dismissed as by design): only people with write access can start these
+      # runs, and the commit is a published master commit (deploy.yml and
+      # staging.yml check its 40 hex) or one on a branch of this repository (staging.yml).
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ inputs.ref }}
@@ -70,9 +70,14 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
+          cache: npm
 
       - name: Install
         run: npm ci --ignore-scripts
+
+      - name: Install the MCP conformance tools
+        working-directory: scripts/mcp-conformance
+        run: npm ci --ignore-scripts --no-audit --no-fund
 
       - name: Browser
         run: |
@@ -94,10 +99,7 @@ jobs:
           node scripts/live-check.mjs >"$log_dir/http.log" 2>&1 &
           http_pid=$!
 
-          (
-            (cd scripts/mcp-conformance && npm ci --ignore-scripts --no-audit --no-fund) \
-              && MCP_INSPECTOR_ONLY=1 MCP_URL="$LIVE_URL/mcp" npm run test:mcp
-          ) >"$log_dir/mcp.log" 2>&1 &
+          MCP_INSPECTOR_ONLY=1 MCP_URL="$LIVE_URL/mcp" node scripts/mcp-conformance.mjs >"$log_dir/mcp.log" 2>&1 &
           mcp_pid=$!
 
           npx playwright test --config playwright.live.config.js
