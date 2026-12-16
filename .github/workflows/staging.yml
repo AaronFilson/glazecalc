@@ -175,11 +175,8 @@ jobs:
             org.opencontainers.image.source=https://github.com/${{ github.repository }}
             org.opencontainers.image.revision=${{ steps.commit.outputs.sha }}
             com.glazecalcapp.staging=1
-          # Production's publish cache to start from, never written to from a branch.
-          cache-from: |
-            type=gha,scope=staging-arm64
-            type=gha,scope=linux/arm64
-          cache-to: type=gha,mode=max,scope=staging-arm64
+          # No GHA buildx cache: exporting volatile prerendered layers takes ~5 minutes
+          # per run and evicts the repository's 10 GB cache budget.
 
   # The image from whichever of the two jobs above ran (the other is skipped).
   # The group is on this job, as in Deploy, so a run skipped above never takes

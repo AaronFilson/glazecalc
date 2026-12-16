@@ -166,13 +166,14 @@ jobs:
           REPO: ${{ github.repository }}
           CURRENT_RUN: ${{ github.run_id }}
         run: |
-          runs=$(gh api "/repos/$REPO/actions/workflows/deploy.yml/runs?branch=master&status=completed&per_page=50" \
-            | jq -r --arg repo "$REPO" --arg current "$CURRENT_RUN" \
-              '.workflow_runs[] | select(.head_repository.full_name == $repo and (.id | tostring) != $current) | .id' || true)
+          runs=$(gh api "/repos/$REPO/actions/artifacts?name=indexnow-last&per_page=30" \
+            | jq -r --arg current "$CURRENT_RUN" \
+              '.artifacts[] | select(.name == "indexnow-last" and .expired == false and .workflow_run != null and (.workflow_run.id | tostring) != $current and .workflow_run.head_branch == "master") | .workflow_run.id' || true)
           for id in $runs; do
-            found=$(gh api "/repos/$REPO/actions/runs/$id/artifacts?name=indexnow-last" \
-              | jq -r '.artifacts[] | select(.name == "indexnow-last" and .expired == false) | .id' | head -n 1 || true)
-            if [ -n "$found" ]; then
+            ok=$(gh api "/repos/$REPO/actions/runs/$id" \
+              | jq -r --arg repo "$REPO" \
+                'select(.head_repository.full_name == $repo and .path == ".github/workflows/deploy.yml" and .status == "completed") | .id' || true)
+            if [ -n "$ok" ]; then
               echo "run_id=$id" >> "$GITHUB_OUTPUT"
               break
             fi

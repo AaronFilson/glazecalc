@@ -357,7 +357,7 @@ const NO_FLUX_NOTES = {
         <a class="btn btn-light border all-link" routerLink="/materials">{{ t('reference.material.allLink') }}</a>
         @if (showClaySheet()) {
           <a class="btn btn-light border all-link" routerLink="/materials/compare" [queryParams]="{ m: slug() }">{{
-            t('clay.materialSheet.compareLink')
+            compareLinkText()
           }}</a>
         }
         @if (auth.shownSession()) {
@@ -501,6 +501,13 @@ export class MaterialInfoPage {
   });
   protected readonly regions = computed(() => listOf(this.material().region ?? [], 'unit'));
   protected readonly showClaySheet = computed(() => isClayScopeTranslated(this.language));
+  protected readonly compareLinkText = computed(() => {
+    if (this.translated() && this.language !== 'en') {
+      const val = this.transloco.getTranslation(this.language)['materials.compareLink'];
+      if (typeof val === 'string' && val.trim()) return val;
+    }
+    return translate(marker('clay.materialSheet.compareLink'));
+  });
   protected readonly materialClassLabel = computed(() => materialClassLabel(this.material().traits?.materialClass));
   private readonly locale = inject(LocaleService);
   protected readonly sheetRows = computed(() => sheetRows(this.material().sheet));

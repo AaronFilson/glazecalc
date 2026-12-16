@@ -2,11 +2,11 @@ import { APP_BASE_HREF, DOCUMENT } from '@angular/common';
 import { ApplicationInitStatus, PLATFORM_ID } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { Meta } from '@angular/platform-browser';
-import { TRANSLOCO_LOADER, TranslocoService } from '@jsverse/transloco';
-import { of } from 'rxjs';
+import { TRANSLOCO_CONFIG, TRANSLOCO_LOADER, TranslocoConfig, TranslocoService } from '@jsverse/transloco';
+import { firstValueFrom, of, throwError } from 'rxjs';
 import { OG_IMAGES } from '../../../lib/og-images';
 import { PAGE_LANGUAGE } from './language';
-import { provideI18n } from './provide-i18n';
+import { ensureServerMessages, provideI18n } from './provide-i18n';
 
 // The page's language comes from the document's address, so the same code reads
 // the browser's address in the browser and the page being rendered at build time.
@@ -33,7 +33,10 @@ describe('provideI18n', () => {
       }
     });
 
-  async function start(pathname: string, language?: string, platform = 'server') {
+  let requested: string[] = [];
+
+  async function start(pathname: string, language?: string, platform = 'server', failPath?: string) {
+    requested = [];
     const doc = document.implementation.createHTMLDocument('');
     for (const [attr, name] of [
       ['name', 'description'],
@@ -52,7 +55,16 @@ describe('provideI18n', () => {
         { provide: PLATFORM_ID, useValue: platform },
         { provide: DOCUMENT, useValue: withAddress(doc, pathname) },
         ...provideI18n(language),
-        { provide: TRANSLOCO_LOADER, useValue: { getTranslation: (path: string) => of(FILES[path] ?? {}) } }
+        {
+          provide: TRANSLOCO_LOADER,
+          useValue: {
+            getTranslation: (path: string) => {
+              requested.push(path);
+              if (path === failPath) return throwError(() => new Error('load failed'));
+              return of(FILES[path] ?? {});
+            }
+          }
+        }
       ]
     });
     await TestBed.inject(ApplicationInitStatus).donePromise;
@@ -106,5 +118,37 @@ describe('provideI18n', () => {
     expect(doc.querySelector('meta[name="description"]')?.getAttribute('content')).toBe('English');
     expect(doc.querySelector('meta[property="og:description"]')?.getAttribute('content')).toBe('English');
     expect(doc.querySelector('meta[property="og:image:alt"]')?.getAttribute('content')).toBe('Ein Bild');
+  });
+
+  it('disables English fallback fetching for complete live languages and keeps it enabled for non-live languages', async () => {
+    await start('/de/guides');
+    const germanConfig = TestBed.inject(TRANSLOCO_CONFIG) as TranslocoConfig;
+    expect(germanConfig.missingHandler.useFallbackTranslation).toBe(false);
+
+    TestBed.resetTestingModule();
+    await start('/guides', 'en-XA');
+    const pseudoConfig = TestBed.inject(TRANSLOCO_CONFIG) as TranslocoConfig;
+    expect(pseudoConfig.missingHandler.useFallbackTranslation).toBe(true);
+  });
+
+  it('does not preload server/<lang> during app init, and ensureServerMessages loads and caches it once', async () => {
+    await start('/de/guides');
+    expect([...requested].sort()).toEqual(['chemistry/de', 'de']);
+    expect(requested).not.toContain('server/de');
+
+    const transloco = TestBed.inject(TranslocoService);
+    await firstValueFrom(ensureServerMessages(transloco));
+    await firstValueFrom(ensureServerMessages(transloco));
+    expect(requested.filter((p) => p === 'server/de')).toHaveLength(1);
+
+    TestBed.resetTestingModule();
+    await start('/guides');
+    expect(requested).toEqual(['en']);
+    await firstValueFrom(ensureServerMessages(TestBed.inject(TranslocoService)));
+    expect(requested).not.toContain('server/en');
+
+    TestBed.resetTestingModule();
+    await start('/de/guides', undefined, 'browser', 'server/de');
+    expect(await firstValueFrom(ensureServerMessages(TestBed.inject(TranslocoService)))).toEqual({});
   });
 });

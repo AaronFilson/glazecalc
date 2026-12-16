@@ -10,7 +10,9 @@
 # Each run has its own copy of the source, network and MongoDB container, so
 # two runs on one machine leave each other be (npm run test:e2e:both).
 # E2E_WORKERS and E2E_BLOB pass through to Playwright (playwright.config.js);
-# E2E_NPM_CACHE is a directory for npm's cache in place of a Docker volume (CI).
+# E2E_NPM_CACHE is a directory for npm's cache in place of a Docker volume (CI);
+# E2E_PREBUILT_DIST unpacks a prebuilt dist/glazecalc/browser archive into the
+# run's workspace, and E2E_BUILD passes through to scripts/e2e-build.mjs.
 set -euo pipefail
 TAR=$1
 RESULTS=$2
@@ -42,6 +44,10 @@ tar -xf "$TAR" -C "$WORK"
 for SUBMODULE in "$(dirname "$TAR")"/submodule-*.tar; do
   if [ -e "$SUBMODULE" ]; then tar -xf "$SUBMODULE" -C "$WORK"; fi
 done
+# Prebuilt browser client archive (CI builds dist/glazecalc/browser once for non-prerender shards).
+if [ -n "${E2E_PREBUILT_DIST:-}" ] && [ -f "$E2E_PREBUILT_DIST" ]; then
+  zstd -dc "$E2E_PREBUILT_DIST" | tar -xf - -C "$WORK"
+fi
 
 # The containers go before their network, which Docker will not remove while
 # one is still on it. It runs once, however the script ends: done, failed, or
@@ -74,7 +80,7 @@ status=0
 docker run --rm --init --name "$RUN-tests" --network "$RUN" -v "$WORK":/app -v "${E2E_NPM_CACHE:-glazecalc-npm-cache}":/root/.npm -w /app \
   -e TINI_KILL_PROCESS_GROUP=1 -e CI=true -e E2E_MONGO_URI="mongodb://$RUN-mongo/glazecalc_e2e" \
   -e E2E_WORKERS="${E2E_WORKERS:-}" -e E2E_BLOB="${E2E_BLOB:-}" -e E2E_BLOB_NAME="${E2E_BLOB_NAME:-}" \
-  -e E2E_PRERENDER="${E2E_PRERENDER:-}" "$IMAGE" \
+  -e E2E_PRERENDER="${E2E_PRERENDER:-}" -e E2E_BUILD="${E2E_BUILD:-}" "$IMAGE" \
   bash -c 'npm ci --no-audit --no-fund --loglevel=error && exec npx playwright test "$@"' bash "$@" &
 wait $! || status=$?
 

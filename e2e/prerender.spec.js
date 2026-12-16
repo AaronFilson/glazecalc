@@ -345,6 +345,8 @@ test.describe('prerendered pages', () => {
     expect(carried).toContain('/i18n/advice/th.json');
     expect(carried).not.toContain('/i18n/records/');
     expect(carried).not.toContain('/i18n/server/en.json');
+    expect(carried).not.toContain('/i18n/en.json');
+    expect(carried).not.toContain('/i18n/server/th.json');
     const early = [];
     let ready = false;
     page.on('request', (r) => {

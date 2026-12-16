@@ -62,6 +62,7 @@ if [ -z "${GLAZECALC_STAGING_LOCKED:-}" ]; then
   flock -n 9 || fail "staging.sh is already running."
   export GLAZECALC_STAGING_LOCKED=1
 fi
+docker_lock=${GLAZECALC_DOCKER_LOCK:-/run/glazecalc-docker.lock}
 
 # Deploying an image: its tag names its commit, and the image's revision label
 # must name the same one (checked once it is pulled).
@@ -70,6 +71,7 @@ sha=
 previous=
 err=
 installer=
+ssm_tmp=
 pulled_staging=no
 if [[ "$arg" =~ ^(staging|sha)-([0-9a-f]{40})$ ]]; then
   tag=$arg
@@ -84,6 +86,7 @@ put_back_compose() { if [ -f "$file.prev" ]; then mv "$file.prev" "$file"; fi; }
 cleanup_on_exit() {
   if [ -n "$err" ]; then rm -f "$err"; fi
   if [ -n "$installer" ]; then rm -f "$installer"; fi
+  if [ -n "$ssm_tmp" ]; then rm -rf "$ssm_tmp"; fi
   rm -f "$env_file.new"
   put_back_compose
   # Only a staging-<sha> image: a sha-<sha> one is production's build, which
@@ -97,10 +100,22 @@ trap cleanup_on_exit EXIT
 # That commit's staging files, checked below as any others. If staging.sh
 # changed, the new one runs instead, once: it sees GLAZECALC_STAGING_SELF.
 if [ -n "$sha" ] && [ "${GLAZECALC_STAGING_SELF:-}" != "$sha" ]; then
-  for f in staging.sh mongo-users.sh compose.staging.yaml; do
-    curl -fsSL "$raw/$f" -o "$dir/$f.new" \
-      || fail "Could not download deploy/$f at ${sha:0:12}: is the commit pushed to GitHub? Staging is unchanged."
+  staging_files=(staging.sh mongo-users.sh compose.staging.yaml)
+  staging_pids=()
+  for f in "${staging_files[@]}"; do
+    curl -fsSL "$raw/$f" -o "$dir/$f.new" &
+    staging_pids+=("$!")
   done
+  failed_file=
+  for i in "${!staging_files[@]}"; do
+    if ! wait "${staging_pids[$i]}" && [ -z "$failed_file" ]; then
+      failed_file=${staging_files[$i]}
+    fi
+  done
+  if [ -n "$failed_file" ]; then
+    rm -f "$dir/staging.sh.new" "$dir/mongo-users.sh.new" "$dir/compose.staging.yaml.new"
+    fail "Could not download deploy/$failed_file at ${sha:0:12}: is the commit pushed to GitHub? Staging is unchanged."
+  fi
   bash -n "$dir/staging.sh.new" && bash -n "$dir/mongo-users.sh.new" \
     || fail "The staging scripts at ${sha:0:12} do not parse; staging is unchanged."
   chmod 750 "$dir/staging.sh.new" "$dir/mongo-users.sh.new"
@@ -248,9 +263,13 @@ docker network inspect glazecalc_data > /dev/null 2>&1 \
 
 region=$(region)
 
+# Serialize Docker prune and pull across deploy.sh and staging.sh so a
+# concurrent prune cannot race with an in-flight pull.
 # Reclaim stopped containers and any older staging images (keeping $previous
 # only when it is actually running for restore_previous) before pulling, and
 # refuse to pull unless / has headroom for both staging and production's MongoDB.
+exec 6> "$docker_lock"
+flock -w 300 6 || fail "Could not acquire Docker lock $docker_lock within 300s; staging is unchanged."
 docker container prune -f > /dev/null 2>&1 || true
 docker builder prune -af > /dev/null 2>&1 || true
 docker image prune -af --filter 'label!=com.glazecalcapp.staging' > /dev/null 2>&1 || true
@@ -279,14 +298,52 @@ ref=$(docker image inspect -f '{{ index .Config.Labels "org.opencontainers.image
   || fail "$image:$tag is not built for this instance's architecture; staging is unchanged."
 
 # staging.env, from /glazecalc/staging/* and the shared SMTP setting. Written
-# whole and moved into place, root-only.
+# whole and moved into place, root-only. All parameters are read concurrently
+# with singular ssm:GetParameter into a root-only temp directory (cleaned up
+# below and in cleanup_on_exit).
 umask 077
-app_secret=$(param /glazecalc/staging/app-secret)
-mfa_key=$(param /glazecalc/staging/mfa-key)
-mongo_password=$(param /glazecalc/staging/mongo-password)
+ssm_tmp=$(mktemp -d)
+ssm_pids=()
+fetch_ssm() {
+  local key=$1 name=$2
+  (
+    if aws ssm get-parameter --region "$region" --name "$name" --with-decryption \
+        --query Parameter.Value --output text > "$ssm_tmp/$key.val" 2> "$ssm_tmp/$key.err"; then
+      printf '0\n' > "$ssm_tmp/$key.rc"
+    else
+      printf '1\n' > "$ssm_tmp/$key.rc"
+    fi
+  ) &
+  ssm_pids+=("$!")
+}
+fetch_ssm app-secret /glazecalc/staging/app-secret
+fetch_ssm mfa-key /glazecalc/staging/mfa-key
+fetch_ssm mongo-password /glazecalc/staging/mongo-password
+fetch_ssm mail-allowlist /glazecalc/staging/mail-allowlist
+fetch_ssm smtp-url /glazecalc/smtp-url
+for provider in google github microsoft; do
+  fetch_ssm "$provider-id" "/glazecalc/staging/$provider-client-id"
+  fetch_ssm "$provider-secret" "/glazecalc/staging/$provider-client-secret"
+done
+wait "${ssm_pids[@]}"
+
+require_ssm() {
+  local key=$1 name=$2
+  if [ "$(< "$ssm_tmp/$key.rc")" != 0 ]; then
+    cat "$ssm_tmp/$key.err" >&2
+    echo "Could not read $name (deploy/README.md, Staging); staging is unchanged." >&2
+    return 1
+  fi
+  cat "$ssm_tmp/$key.val"
+}
+
+app_secret=$(require_ssm app-secret /glazecalc/staging/app-secret)
+mfa_key=$(require_ssm mfa-key /glazecalc/staging/mfa-key)
+mongo_password=$(require_ssm mongo-password /glazecalc/staging/mongo-password)
 # Required: without it a staging database could email real people.
-if ! allowlist=$(param /glazecalc/staging/mail-allowlist); then
-  grep -q ParameterNotFound "$err" && echo "Staging never starts without a mail allowlist (deploy/README.md, Staging)." >&2
+if ! allowlist=$(require_ssm mail-allowlist /glazecalc/staging/mail-allowlist); then
+  grep -q ParameterNotFound "$ssm_tmp/mail-allowlist.err" \
+    && echo "Staging never starts without a mail allowlist (deploy/README.md, Staging)." >&2
   exit 1
 fi
 allowlist=$(printf '%s' "$allowlist" | tr -d ' ')
@@ -318,13 +375,14 @@ fi
 } > "$env_file.new"
 unset app_secret mfa_key mongo_password
 # The shared SES setting, as deploy.sh reads it: MAIL_ALLOWLIST keeps it to the owner.
-if smtp=$(param /glazecalc/smtp-url 2> /dev/null); then
+if [ "$(< "$ssm_tmp/smtp-url.rc")" = 0 ]; then
+  smtp=$(< "$ssm_tmp/smtp-url.val")
   printf 'MAIL_TRANSPORT=smtp\nSMTP_URL=%s\n' "$smtp" >> "$env_file.new"
   echo "Email: on, to $allowlist only."
-elif grep -q ParameterNotFound "$err"; then
+elif grep -q ParameterNotFound "$ssm_tmp/smtp-url.err"; then
   echo "Email: off (no /glazecalc/smtp-url)."
 else
-  cat "$err" >&2
+  cat "$ssm_tmp/smtp-url.err" >&2
   fail "Could not read /glazecalc/smtp-url; staging is unchanged."
 fi
 unset smtp
@@ -335,22 +393,33 @@ unset smtp
 # until both of its parameters exist.
 for provider in google github microsoft; do
   upper=$(printf '%s' "$provider" | tr '[:lower:]' '[:upper:]')
-  if client_id=$(param "/glazecalc/staging/$provider-client-id" 2> /dev/null) \
-    && client_secret=$(param "/glazecalc/staging/$provider-client-secret" 2> /dev/null); then
+  id_rc=$(< "$ssm_tmp/$provider-id.rc")
+  sec_rc=$(< "$ssm_tmp/$provider-secret.rc")
+  if [ "$id_rc" = 0 ] && [ "$sec_rc" = 0 ]; then
+    client_id=$(< "$ssm_tmp/$provider-id.val")
+    client_secret=$(< "$ssm_tmp/$provider-secret.val")
     if in_production_env "${upper}_CLIENT_SECRET=$client_secret"; then
       fail "/glazecalc/staging/$provider-client-secret is production's; staging needs its own app. Staging is unchanged."
     fi
     printf '%s_CLIENT_ID=%s\n%s_CLIENT_SECRET=%s\n' "$upper" "$client_id" "$upper" "$client_secret" >> "$env_file.new"
     echo "Sign in with $provider: on."
-  elif grep -q ParameterNotFound "$err"; then
+  elif [ "$id_rc" != 0 ] && grep -q ParameterNotFound "$ssm_tmp/$provider-id.err"; then
+    echo "Sign in with $provider: off (no /glazecalc/staging/$provider-client-id or -client-secret)."
+  elif [ "$id_rc" = 0 ] && grep -q ParameterNotFound "$ssm_tmp/$provider-secret.err"; then
     echo "Sign in with $provider: off (no /glazecalc/staging/$provider-client-id or -client-secret)."
   else
-    cat "$err" >&2
+    if [ "$id_rc" != 0 ]; then
+      cat "$ssm_tmp/$provider-id.err" >&2
+    else
+      cat "$ssm_tmp/$provider-secret.err" >&2
+    fi
     fail "Could not read /glazecalc/staging/$provider-client-id or -client-secret; staging is unchanged."
   fi
   unset client_id client_secret
 done
 grep -q '^MAIL_ALLOWLIST=.' "$env_file.new" || fail "No MAIL_ALLOWLIST; staging is unchanged."
+rm -rf "$ssm_tmp"
+ssm_tmp=
 mv "$env_file.new" "$env_file"
 umask 022
 
@@ -402,7 +471,7 @@ nginx_failed=no
 installer=$(mktemp)
 if ! curl -fsSL "$raw/install-nginx.sh" -o "$installer" 2> /dev/null; then
   echo "${sha:0:7} has no install-nginx.sh; staging's nginx site is unchanged."
-elif ! bash "$installer" staging "$sha"; then
+elif ! bash "$installer" staging "$sha" 6>&-; then
   nginx_failed=yes
 fi
 rm -f "$installer"
@@ -412,6 +481,7 @@ docker image ls --format '{{.Repository}}:{{.Tag}}' "$image" \
   | grep -E ":staging-[0-9a-f]{40}$" \
   | grep -vxF -e "$image:$tag" \
   | xargs -r docker image rm > /dev/null 2>&1 || true
+exec 6>&-
 
 echo "Staged $tag (previous: ${previous:-none}): https://staging.glazecalcapp.com"
 echo "Health: $(healthy)"

@@ -143,7 +143,11 @@ describe('disk safety on the instance', () => {
       const sha = '4ca56f14f3aa5a3f7147aa4128637e8fe4e77529';
       const run = spawnSync(bash, [scriptPath, `sha-${sha}`], {
         encoding: 'utf8',
-        env: { ...process.env, PATH: `${bin}:${process.env.PATH}` }
+        env: {
+          ...process.env,
+          PATH: `${bin}:${process.env.PATH}`,
+          GLAZECALC_DOCKER_LOCK: path.join(tmp, 'docker.lock')
+        }
       });
       expect(run.status).to.equal(1);
       expect(run.stderr).to.include('Only 512 MB free on /');
@@ -157,11 +161,19 @@ describe('disk safety on the instance', () => {
 
   it('serializes deploy, backup, restore and mongo-users with flock and syncs systemd units on deploy', () => {
     const deploy = fs.readFileSync(path.join(DEPLOY, 'deploy.sh'), 'utf8');
+    const staging = fs.readFileSync(path.join(DEPLOY, 'staging.sh'), 'utf8');
     const backup = fs.readFileSync(path.join(DEPLOY, 'backup.sh'), 'utf8');
     const restore = fs.readFileSync(path.join(DEPLOY, 'restore.sh'), 'utf8');
     const mongoUsers = fs.readFileSync(path.join(DEPLOY, 'mongo-users.sh'), 'utf8');
 
     expect(deploy).to.include('/run/glazecalc-prod.lock');
+    expect(deploy.slice(0, deploy.indexOf('docker pull --quiet "$image:$tag"'))).to.include(
+      '/run/glazecalc-docker.lock'
+    );
+    expect(staging).to.include('/run/glazecalc-staging.lock');
+    expect(staging.slice(0, staging.indexOf('docker pull --quiet "$image:$tag"'))).to.include(
+      '/run/glazecalc-docker.lock'
+    );
     expect(deploy).to.include('systemctl daemon-reload');
     expect(deploy).to.include('glazecalc-watchdog.timer');
     expect(deploy).to.not.include('staging.tag');

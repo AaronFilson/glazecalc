@@ -37,11 +37,18 @@ COPY data ./data
 COPY scripts/check-submodules.mjs scripts/prerender.mjs scripts/advice-i18n.mjs scripts/material-i18n.mjs scripts/famous-glazes.mjs scripts/locale-fallback.mjs scripts/service-worker.mjs scripts/outbox-sync.js scripts/build-skills.mjs ./scripts/
 RUN npm run build
 
-# Only the packages the server needs at run time.
-FROM node:24-slim@sha256:d6aa754f16b3197301076f047b5def2f02ea1dbbc2ca920407d46d7ec7f87b20 AS prod-deps
+# Only the packages the server needs at run time. All runtime dependencies are
+# pure JS except bcrypt@6.0.0, which bundles prebuilt Linux x64 and arm64 .node
+# binaries inside the package. Running prod-deps on $BUILDPLATFORM lets a single
+# buildx multi-platform build produce both amd64 and arm64 with zero QEMU and
+# only one client/prerender build; the test -f checks fail fast if a future
+# bcrypt upgrade drops either prebuild.
+FROM --platform=$BUILDPLATFORM node:24-slim@sha256:d6aa754f16b3197301076f047b5def2f02ea1dbbc2ca920407d46d7ec7f87b20 AS prod-deps
 WORKDIR /app
 COPY package.json package-lock.json ./
-RUN --mount=type=cache,target=/root/.npm npm ci --omit=dev --no-audit --no-fund
+RUN --mount=type=cache,target=/root/.npm npm ci --omit=dev --no-audit --no-fund \
+  && test -f node_modules/bcrypt/prebuilds/linux-x64/bcrypt.glibc.node \
+  && test -f node_modules/bcrypt/prebuilds/linux-arm64/bcrypt.glibc.node
 
 FROM node:24-slim@sha256:d6aa754f16b3197301076f047b5def2f02ea1dbbc2ca920407d46d7ec7f87b20 AS runtime
 # This code honours two-step sign-in. deploy/deploy.sh refuses an image without

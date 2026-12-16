@@ -6,9 +6,11 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const dir = path.join(__dirname, 'server', 'test');
-// CPU-heavy famous_glazes_tests.ts starts first alongside the largest files so
-// its 21-glaze regional solver finishes while shorter files fill the other workers.
-const weight = (name) => (name === 'famous_glazes_tests.ts' ? 1e9 : fs.statSync(path.join(dir, name)).size);
+// CPU-heavy famous_glazes_tests.ts and famous_glazes_versions_tests.ts start first
+// on parallel workers so their 21-glaze regional solvers run concurrently while
+// shorter files fill the remaining workers.
+const HEAVY_SPECS = new Set(['famous_glazes_tests.ts', 'famous_glazes_versions_tests.ts']);
+const weight = (name) => (HEAVY_SPECS.has(name) ? 1e9 : fs.statSync(path.join(dir, name)).size);
 const spec = fs
   .readdirSync(dir)
   .filter((name) => name.endsWith('_tests.ts'))

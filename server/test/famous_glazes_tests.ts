@@ -1,7 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import chemistry from '../../lib/chemistry/index.js';
-import type { Meter } from '../../lib/chemistry/index.js';
 import * as famous from '../../lib/famous-glazes.js';
 import type { FamousGlaze } from '../../lib/famous-glazes.js';
 import * as famousVersions from '../../lib/famous-versions.js';
@@ -270,7 +269,7 @@ describe('famous glazes: the data', function () {
 });
 
 describe('famous glazes: the versions', function () {
-  // Every published glaze's versions are searched for twice in the test that compares them: longer under c8 coverage.
+  // Uses the built files (all 21 glazes' regional version searches), longer under c8 coverage.
   this.timeout(300_000);
 
   /** A glaze as a built per-glaze file gives it (lib/famous-glazes.js resolveGlaze), with its versions. */
@@ -308,120 +307,6 @@ describe('famous glazes: the versions', function () {
     // Worked out once, for every language's file alike.
     const versionsIn = (code: string) => shipped(code).map((glaze) => glaze.versions);
     for (const code of ['de', 'ja', 'ta']) expect(versionsIn(code), code).to.eql(versionsIn('en'));
-  });
-
-  // As the page worked a version out in the browser until 2026-11-13 (client/app/pages/famous-glazes/famous-glaze.ts
-  // then), from the glaze as its file gives it: the target (the native recipe's unity formula, or a lead glaze's
-  // analysis with its lead's share of the fluxes handed to others), the materials offered (a region's base
-  // materials as the app's bundle has them, or the proposal's own) and the solve, on the meter given. Kept apart
-  // from lib/famous-versions.js, which does it for the build now, so that a change there that would change what a
-  // page shows is seen here.
-  const BASE_KINDS = ['feldspar', 'clay', 'frit', 'boron', 'flux', 'silica', 'alumina'];
-  const isFlux = (oxide: string) => ['R2O', 'RO'].includes(chemistry.OXIDE_GROUPS[oxide]!);
-  const STANDARD: MaterialRecord[] = fs
-    .readFileSync('lib/catalog/data/materials.ndjson', 'utf8')
-    .split('\n')
-    .filter((line) => line.trim())
-    .map((line) => {
-      const { _id, ...rest } = JSON.parse(line);
-      return { ...rest, _id: typeof _id === 'string' ? _id : _id.$oid };
-    });
-  const COLORANT_OXIDES = new Set([
-    'CuO',
-    'CoO',
-    'MnO',
-    'NiO',
-    'Cr2O3',
-    'SnO2',
-    'ZrO2',
-    'Sb2O3',
-    'Pr2O3',
-    'V2O5',
-    'CeO2'
-  ]);
-  const pageTarget = (glaze: Shipped): Record<string, number> | null => {
-    if (!glaze.lead) {
-      if (glaze.recipe) {
-        return chemistry.calculateUMF(
-          glaze.recipe.lines.map((line) => ({ material: line.record, amount: line.amount }))
-        ).umf;
-      }
-      if (!glaze.analysis) return null;
-      const additiveOxides = new Set(
-        (glaze.analysis.additives ?? []).flatMap((line) => (line.record?.fields ?? []).map((field) => field.name))
-      );
-      const base = Object.fromEntries(
-        Object.entries(glaze.analysis.oxides).filter(
-          ([oxide]) => !COLORANT_OXIDES.has(oxide) && !additiveOxides.has(oxide)
-        )
-      );
-      return recipe.targetOf({ kind: 'analysis', oxides: base }).unity;
-    }
-    if (!glaze.analysis || !glaze.leadFree) return null;
-    const colorants = new Set(
-      glaze.leadFree.additives.flatMap((line) => (line.record.fields ?? []).map((field) => field.name))
-    );
-    const base = Object.fromEntries(Object.entries(glaze.analysis.oxides).filter(([oxide]) => !colorants.has(oxide)));
-    const target = chemistry.leadFreeTarget(recipe.targetOf({ kind: 'analysis', oxides: base }).moles, {
-      celsius: glaze.leadFree.celsius
-    });
-    const fluxes = Object.entries(target).reduce((sum, [oxide, amount]) => (isFlux(oxide) ? sum + amount : sum), 0);
-    return Object.fromEntries(Object.entries(target).map(([oxide, amount]) => [oxide, amount / fluxes]));
-  };
-  /** The lines the page drew, each amount as text, and how near they came; null where it drew none. */
-  const pageVersion = (glaze: Shipped, library: string, meter: Meter) => {
-    const target = pageTarget(glaze);
-    const offered: MaterialRecord[] = library
-      ? STANDARD.filter(
-          (material) =>
-            BASE_KINDS.includes(material.category ?? '') &&
-            !material.soluble &&
-            recipe.suggestable(material, { region: library })
-        )
-      : [...(glaze.leadFree?.prefer ?? [])];
-    if (!target || !offered.length) return null;
-    try {
-      const solved = recipe.solveTarget(
-        { kind: 'unity', oxides: target },
-        offered.map((material) => ({ material, must: false })),
-        { meter }
-      );
-      return {
-        lines: solved.materials.map((material) => [material.name, material.amount]),
-        verdict: solved.report.closeness!.verdict
-      };
-    } catch {
-      return null;
-    }
-  };
-  /** A shipped version as the page draws it: each amount as text. */
-  const drawn = (version: GlazeVersion | undefined) =>
-    version ? { lines: version.lines.map(([name, amount]) => [name, String(amount)]), verdict: version.verdict } : null;
-
-  it('ships for every published glaze and region the version a fresh search makes, and the one the page made', () => {
-    let compared = 0;
-    let asTheBrowserMadeIt = 0;
-    for (const glaze of shipped()) {
-      for (const library of CHOICES) {
-        const label = `${glaze.slug} ${library || 'proposal'}`;
-        // Fresh, as the build searches: with no bound on the work.
-        const fresh = pageVersion(glaze, library, chemistry.newMeter(Infinity));
-        expect(drawn(glaze.versions[library]), label).to.eql(fresh);
-        compared++;
-        // As the browser searched, within the library's bound (lib/chemistry/fit.js WORK). A search it did not
-        // cut short is the same search, step for step: none was cut on 2026-11-13 (Shino from the UK's materials
-        // came nearest, at 0.55 of the bound), so every page shows what it showed. One that a later glaze's
-        // search would have cut short is shipped in full.
-        const meter = chemistry.newMeter();
-        const browser = pageVersion(glaze, library, meter);
-        if (!meter.cut) {
-          expect(browser, label).to.eql(fresh);
-          asTheBrowserMadeIt++;
-        }
-      }
-    }
-    expect(compared).to.equal(shipped().length * CHOICES.length);
-    expect(asTheBrowserMadeIt).to.be.above(0);
   });
 
   it('stops the build for a version whose search would be cut short, naming the glaze and the materials', () => {
@@ -495,8 +380,9 @@ describe('famous glazes: the versions', function () {
     expect(famousVersions.targetUnity({ ...iznik, leadFree: null })).to.equal(null);
     const offered = famousVersions.offeredIn(iznik, 'US');
     expect(offered.length).to.be.above(10);
+    const baseKinds = ['feldspar', 'clay', 'frit', 'boron', 'flux', 'silica', 'alumina'];
     for (const material of offered) {
-      expect(BASE_KINDS, material.name).to.include(material.category);
+      expect(baseKinds, material.name).to.include(material.category);
       expect(material.soluble, material.name).to.not.equal(true);
       expect(recipe.hasLead(material), material.name).to.equal(false);
     }

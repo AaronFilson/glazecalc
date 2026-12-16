@@ -15,6 +15,7 @@ import {
 import { guideText } from './pages/guides/guide-text';
 import {
   knownMaterial,
+  materialClayScope,
   materialDescriptionKey,
   materialDescriptionSummaryResolver,
   materialListWords,
@@ -220,9 +221,10 @@ export const routes: Routes = [
     title: marker('titles.materialInfo'),
     canMatch: [knownMaterial],
     data: { descriptionFallback: marker('meta.materialInfo') },
-    providers: [provideTranslocoScope('reference', 'clay')],
+    providers: [provideTranslocoScope('reference')],
     resolve: {
       messages: scopeTranslations,
+      clay: materialClayScope,
       words: materialWords,
       material: materialOf,
       titleParams: materialTitleParams,

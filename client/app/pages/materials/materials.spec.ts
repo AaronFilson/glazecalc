@@ -997,12 +997,12 @@ describe('the cone chart', () => {
     expect(sk.querySelector('caption')?.textContent).toContain('nominal melt-down temperatures');
 
     const reading = page.querySelector('#reading-cones')!.closest('section')!;
-    const img = reading.querySelector<HTMLImageElement>('img.cone-pack-img');
-    expect(img).not.toBeNull();
-    expect(img?.getAttribute('src')).toBe('/images/cone-pack-reading-1200.webp');
-    expect(img?.getAttribute('alt')).toContain('guide cone 5');
-    expect(img?.getAttribute('alt')).toContain('target cone 6');
-    expect(img?.getAttribute('alt')).toContain('guard cone 7');
+    const svg = reading.querySelector<SVGSVGElement>('svg.cone-pack-svg');
+    expect(svg).not.toBeNull();
+    const title = svg?.querySelector('#cone-pack-svg-title')?.textContent;
+    expect(title).toContain('guide cone 5');
+    expect(title).toContain('target cone 6');
+    expect(title).toContain('guard cone 7');
     const legendLabels = [...reading.querySelectorAll('.cone-pack-legend .cone-pack-label')].map((el) =>
       el.textContent?.trim()
     );
