@@ -75,21 +75,64 @@ jobs:
       - name: Install
         run: npm ci --ignore-scripts
 
-      - name: Pages and headers
-        run: node scripts/live-check.mjs
-
-      - name: Install Chromium
-        run: npx playwright install --with-deps chromium
-
-      - name: Pages in a browser
-        run: npx playwright test --config playwright.live.config.js
-
       - name: Install the MCP conformance tools
         working-directory: scripts/mcp-conformance
         run: npm ci --ignore-scripts --no-audit --no-fund
 
-      - name: MCP endpoint
-        run: MCP_INSPECTOR_ONLY=1 MCP_URL="$LIVE_URL/mcp" npm run test:mcp
+      - name: Browser
+        run: |
+          if [ -x /usr/bin/google-chrome ] && grep -q PLAYWRIGHT_LIVE_CHANNEL playwright.live.config.js; then
+            echo "Using preinstalled Google Chrome (/usr/bin/google-chrome)."
+            echo "PLAYWRIGHT_LIVE_CHANNEL=chrome" >> "$GITHUB_ENV"
+          else
+            npx playwright install --with-deps chromium
+          fi
+
+      - name: Pages, headers, browser, and MCP endpoint
+        run: |
+          set +e
+          log_dir=$(mktemp -d)
+          trap 'rm -rf "$log_dir"' EXIT
+
+          # Run HTTP checks and MCP conformance concurrently alongside Playwright
+          # so they overlap completely while keeping each check's output separate.
+          node scripts/live-check.mjs >"$log_dir/http.log" 2>&1 &
+          http_pid=$!
+
+          MCP_INSPECTOR_ONLY=1 MCP_URL="$LIVE_URL/mcp" node scripts/mcp-conformance.mjs >"$log_dir/mcp.log" 2>&1 &
+          mcp_pid=$!
+
+          npx playwright test --config playwright.live.config.js
+          browser_rc=$?
+
+          wait "$http_pid"
+          http_rc=$?
+
+          wait "$mcp_pid"
+          mcp_rc=$?
+
+          if [ "$http_rc" -eq 0 ]; then
+            echo "::group::Pages and headers (passed)"
+            cat "$log_dir/http.log"
+            echo "::endgroup::"
+          else
+            echo "::error::Pages and headers failed (exit $http_rc)"
+            cat "$log_dir/http.log"
+          fi
+
+          if [ "$mcp_rc" -eq 0 ]; then
+            echo "::group::MCP endpoint (passed)"
+            cat "$log_dir/mcp.log"
+            echo "::endgroup::"
+          else
+            echo "::error::MCP endpoint failed (exit $mcp_rc)"
+            cat "$log_dir/mcp.log"
+          fi
+
+          if [ "$http_rc" -ne 0 ] || [ "$browser_rc" -ne 0 ] || [ "$mcp_rc" -ne 0 ]; then
+            echo "Live checks failed (headers=$http_rc, browser=$browser_rc, mcp=$mcp_rc)." >&2
+            exit 1
+          fi
 
       - name: Keep what failed (screenshots, traces)
         if: failure()

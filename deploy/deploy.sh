@@ -65,7 +65,11 @@ fi
 # that was running and removes any newly pulled image, so neither the rollback
 # nor a reboot starts the new one nor leaves a failed pull filling the disk.
 pulled_image=
+ssm_tmp=
 put_back_tag() {
+  if [ -n "${ssm_tmp:-}" ]; then
+    rm -rf "$ssm_tmp"
+  fi
   if [ -n "$previous" ] && [ -n "$previous_image" ]; then
     docker tag "$previous_image" "$image:$previous" || true
   fi
@@ -78,6 +82,19 @@ trap put_back_tag EXIT
 # Megabytes free on /, checked before pulling so a deploy can never fill the
 # root disk and starve MongoDB or the SSM worker.
 free_mb() { df -Pm / | awk 'NR==2 {print $4}'; }
+
+# Serialize Docker prune, pull, start and post-deploy prune across deploy.sh and
+# staging.sh so a concurrent prune cannot race with an in-flight pull or remove a
+# newly pulled image before its container starts (inherited across re-exec).
+docker_lock=${GLAZECALC_DOCKER_LOCK:-/run/glazecalc-docker.lock}
+if [ -z "${GLAZECALC_DOCKER_LOCKED:-}" ]; then
+  exec 6> "$docker_lock"
+  flock -w 300 6 || {
+    echo "Could not acquire Docker lock $docker_lock within 300s; nothing was changed." >&2
+    exit 1
+  }
+  export GLAZECALC_DOCKER_LOCKED=1
+fi
 
 # Reclaim stopped containers, build cache and unused images before pulling
 # (skipped on the GLAZECALC_DEPLOY_REF re-exec, which already pulled $image:$tag).
@@ -149,7 +166,7 @@ fi
 if [ -z "${GLAZECALC_BACKED_UP:-}" ] && [ "${GLAZECALC_SKIP_BACKUP:-}" != 1 ] \
   && [ -n "$(docker compose -f compose.prod.yaml ps -q --status running mongo 2>/dev/null)" ]; then
   echo "Backing up MongoDB before deploying."
-  if ! ./backup.sh; then
+  if ! ./backup.sh 6>&-; then
     echo "The backup failed, so nothing was deployed. To deploy without one, by hand:" >&2
     echo "GLAZECALC_SKIP_BACKUP=1 $0 $tag" >&2
     exit 1
@@ -160,8 +177,21 @@ fi
 # This commit's scripts. If deploy.sh itself changed, run the new one instead,
 # once: it sees GLAZECALC_DEPLOY_REF and skips this step.
 if [ "${GLAZECALC_DEPLOY_REF:-}" != "$ref" ]; then
-  for f in deploy.sh backup.sh restore.sh enable-https.sh; do
-    curl -fsSL "$raw/$ref/deploy/$f" -o "$f.new"
+  core_scripts=(deploy.sh backup.sh restore.sh enable-https.sh)
+  core_pids=()
+  for f in "${core_scripts[@]}"; do
+    curl -fsSL "$raw/$ref/deploy/$f" -o "$f.new" &
+    core_pids+=("$!")
+  done
+  core_failed=no
+  for pid in "${core_pids[@]}"; do
+    if ! wait "$pid"; then core_failed=yes; fi
+  done
+  if [ "$core_failed" = yes ]; then
+    rm -f deploy.sh.new backup.sh.new restore.sh.new enable-https.sh.new
+    exit 1
+  fi
+  for f in "${core_scripts[@]}"; do
     bash -n "$f.new"
     chmod 750 "$f.new"
   done
@@ -179,8 +209,15 @@ if [ "${GLAZECALC_DEPLOY_REF:-}" != "$ref" ]; then
 fi
 # Optional helper scripts outside the step above: commits before them have none
 # (a rollback), in which case the copies here stay.
-for opt_script in install-nginx.sh alert.sh watchdog.sh; do
-  if curl -fsSL "$raw/$ref/deploy/$opt_script" -o "$opt_script.new" 2>/dev/null; then
+opt_scripts=(install-nginx.sh alert.sh watchdog.sh)
+opt_pids=()
+for opt_script in "${opt_scripts[@]}"; do
+  curl -fsSL "$raw/$ref/deploy/$opt_script" -o "$opt_script.new" 2>/dev/null &
+  opt_pids+=("$!")
+done
+for i in "${!opt_scripts[@]}"; do
+  opt_script=${opt_scripts[$i]}
+  if wait "${opt_pids[$i]}"; then
     bash -n "$opt_script.new"
     chmod 750 "$opt_script.new"
     mv "$opt_script.new" "$opt_script"
@@ -199,16 +236,40 @@ curl -fsSL "$raw/$ref/deploy/compose.prod.yaml" -o compose.prod.yaml.new
 # as do the MongoDB password and the two-step sign-in key below. SITE_URL is no
 # secret: compose.prod.yaml sets it.
 # app.env is written whole and then moved into place, so a failed read leaves
-# the old one.
+# the old one. All parameters are read concurrently with singular ssm:GetParameter
+# into a root-only temp directory (cleaned up below and on EXIT).
 umask 077
-if ! secret=$(aws ssm get-parameter --region "$region" --name /glazecalc/app-secret --with-decryption \
-    --query Parameter.Value --output text 2>ssm-error.txt); then
-  cat ssm-error.txt >&2
+ssm_tmp=$(mktemp -d)
+ssm_pids=()
+fetch_ssm() {
+  local key=$1 name=$2
+  (
+    if aws ssm get-parameter --region "$region" --name "$name" --with-decryption \
+        --query Parameter.Value --output text >"$ssm_tmp/$key.val" 2>"$ssm_tmp/$key.err"; then
+      printf '0\n' >"$ssm_tmp/$key.rc"
+    else
+      printf '1\n' >"$ssm_tmp/$key.rc"
+    fi
+  ) &
+  ssm_pids+=("$!")
+}
+fetch_ssm app-secret /glazecalc/app-secret
+fetch_ssm mongo-password /glazecalc/mongo-password
+fetch_ssm mfa-key /glazecalc/mfa-key
+for provider in google github microsoft; do
+  fetch_ssm "$provider-id" "/glazecalc/$provider-client-id"
+  fetch_ssm "$provider-secret" "/glazecalc/$provider-client-secret"
+done
+fetch_ssm smtp-url /glazecalc/smtp-url
+wait "${ssm_pids[@]}"
+
+if [ "$(< "$ssm_tmp/app-secret.rc")" != 0 ]; then
+  cat "$ssm_tmp/app-secret.err" >&2
   echo "Could not read /glazecalc/app-secret; the running version is unchanged." >&2
-  rm -f ssm-error.txt compose.prod.yaml.new
+  rm -f compose.prod.yaml.new
   exit 1
 fi
-rm -f ssm-error.txt
+secret=$(< "$ssm_tmp/app-secret.val")
 if [[ ! "$secret" =~ ^[A-Za-z0-9+/=_-]{32,}$ ]]; then
   echo "/glazecalc/app-secret must be 32 or more characters (openssl rand -base64 48); the running version is unchanged." >&2
   rm -f compose.prod.yaml.new
@@ -219,14 +280,13 @@ unset secret
 # The password of the app's MongoDB user. The app gets it in its connection
 # string, and MongoDB (mongo.env) uses it to create the user in a new database.
 # Letters and digits only (openssl rand -hex 32), so the string needs no escaping.
-if ! mongo_password=$(aws ssm get-parameter --region "$region" --name /glazecalc/mongo-password --with-decryption \
-    --query Parameter.Value --output text 2>ssm-error.txt); then
-  cat ssm-error.txt >&2
+if [ "$(< "$ssm_tmp/mongo-password.rc")" != 0 ]; then
+  cat "$ssm_tmp/mongo-password.err" >&2
   echo "Could not read /glazecalc/mongo-password (deploy/README.md, MongoDB sign-in); the running version is unchanged." >&2
-  rm -f ssm-error.txt app.env.new mongo.env.new compose.prod.yaml.new
+  rm -f app.env.new mongo.env.new compose.prod.yaml.new
   exit 1
 fi
-rm -f ssm-error.txt
+mongo_password=$(< "$ssm_tmp/mongo-password.val")
 if [[ ! "$mongo_password" =~ ^[A-Za-z0-9]{20,}$ ]]; then
   echo "/glazecalc/mongo-password must be 20 or more letters and digits (openssl rand -hex 32); the running version is unchanged." >&2
   rm -f app.env.new mongo.env.new compose.prod.yaml.new
@@ -240,14 +300,13 @@ unset mongo_password
 # production without it, so stop here with the running version unchanged
 # (deploy/README.md, "Two-step sign-in key"). Never replace it once in use: a
 # new key undoes every authenticator app and recovery code made with the old.
-if ! mfa_key=$(aws ssm get-parameter --region "$region" --name /glazecalc/mfa-key --with-decryption \
-    --query Parameter.Value --output text 2>ssm-error.txt); then
-  cat ssm-error.txt >&2
+if [ "$(< "$ssm_tmp/mfa-key.rc")" != 0 ]; then
+  cat "$ssm_tmp/mfa-key.err" >&2
   echo "Could not read /glazecalc/mfa-key (deploy/README.md, Two-step sign-in key); the running version is unchanged." >&2
-  rm -f ssm-error.txt app.env.new mongo.env.new compose.prod.yaml.new
+  rm -f app.env.new mongo.env.new compose.prod.yaml.new
   exit 1
 fi
-rm -f ssm-error.txt
+mfa_key=$(< "$ssm_tmp/mfa-key.val")
 if [[ ! "$mfa_key" =~ ^[A-Za-z0-9+/]{43}=$ ]]; then
   echo "/glazecalc/mfa-key must be 32 bytes in base64 (openssl rand -base64 32); the running version is unchanged." >&2
   rm -f app.env.new mongo.env.new compose.prod.yaml.new
@@ -263,41 +322,48 @@ unset mfa_key
 # deploy here, rather than turning a provider off.
 for provider in google github microsoft; do
   upper=$(printf '%s' "$provider" | tr '[:lower:]' '[:upper:]')
-  if client_id=$(aws ssm get-parameter --region "$region" --name "/glazecalc/$provider-client-id" \
-      --with-decryption --query Parameter.Value --output text 2>ssm-error.txt) \
-    && client_secret=$(aws ssm get-parameter --region "$region" --name "/glazecalc/$provider-client-secret" \
-      --with-decryption --query Parameter.Value --output text 2>ssm-error.txt); then
+  id_rc=$(< "$ssm_tmp/$provider-id.rc")
+  sec_rc=$(< "$ssm_tmp/$provider-secret.rc")
+  if [ "$id_rc" = 0 ] && [ "$sec_rc" = 0 ]; then
+    client_id=$(< "$ssm_tmp/$provider-id.val")
+    client_secret=$(< "$ssm_tmp/$provider-secret.val")
     printf '%s_CLIENT_ID=%s\n%s_CLIENT_SECRET=%s\n' "$upper" "$client_id" "$upper" "$client_secret" >> app.env.new
     echo "Sign in with $provider: on."
-  elif grep -q ParameterNotFound ssm-error.txt; then
+  elif [ "$id_rc" != 0 ] && grep -q ParameterNotFound "$ssm_tmp/$provider-id.err"; then
+    echo "Sign in with $provider: off (no /glazecalc/$provider-client-id or -client-secret)."
+  elif [ "$id_rc" = 0 ] && grep -q ParameterNotFound "$ssm_tmp/$provider-secret.err"; then
     echo "Sign in with $provider: off (no /glazecalc/$provider-client-id or -client-secret)."
   else
-    cat ssm-error.txt >&2
+    if [ "$id_rc" != 0 ]; then
+      cat "$ssm_tmp/$provider-id.err" >&2
+    else
+      cat "$ssm_tmp/$provider-secret.err" >&2
+    fi
     echo "Could not read /glazecalc/$provider-client-id or -client-secret; the running version is unchanged." >&2
-    rm -f ssm-error.txt app.env.new mongo.env.new compose.prod.yaml.new
+    rm -f app.env.new mongo.env.new compose.prod.yaml.new
     exit 1
   fi
-  rm -f ssm-error.txt
   unset client_id client_secret
 done
 # Email (Amazon SES over SMTP) is on once /glazecalc/smtp-url exists (see
 # deploy/aws/create-mailer.sh); until then reset by email says it is unavailable.
 # Any other error reading it (throttling, the network) stops the deploy here,
 # rather than turning email off.
-if smtp=$(aws ssm get-parameter --region "$region" --name /glazecalc/smtp-url --with-decryption \
-    --query Parameter.Value --output text 2>ssm-error.txt); then
+if [ "$(< "$ssm_tmp/smtp-url.rc")" = 0 ]; then
+  smtp=$(< "$ssm_tmp/smtp-url.val")
   printf 'MAIL_TRANSPORT=smtp\nSMTP_URL=%s\n' "$smtp" >> app.env.new
   echo "Email: on (SMTP settings from /glazecalc/smtp-url)."
-elif grep -q ParameterNotFound ssm-error.txt; then
+elif grep -q ParameterNotFound "$ssm_tmp/smtp-url.err"; then
   echo "Email: off (no /glazecalc/smtp-url)."
 else
-  cat ssm-error.txt >&2
+  cat "$ssm_tmp/smtp-url.err" >&2
   echo "Could not read /glazecalc/smtp-url; the running version is unchanged." >&2
-  rm -f ssm-error.txt app.env.new mongo.env.new compose.prod.yaml.new
+  rm -f app.env.new mongo.env.new compose.prod.yaml.new
   exit 1
 fi
-rm -f ssm-error.txt
 unset smtp
+rm -rf "$ssm_tmp"
+ssm_tmp=
 mv app.env.new app.env
 mv mongo.env.new mongo.env
 umask 022
@@ -360,6 +426,8 @@ fi
 # staging's active image: exited containers and old images are cleared now too.
 docker container prune -f >/dev/null 2>&1 || true
 docker image prune -af --filter 'label!=com.glazecalcapp.staging' >/dev/null 2>&1 || true
+exec 6>&-
+unset GLAZECALC_DOCKER_LOCKED
 if curl -fsSL "$raw/$ref/deploy/journald/glazecalc.conf" -o journald.conf.new 2>/dev/null; then
   mkdir -p /etc/systemd/journald.conf.d
   if ! cmp -s journald.conf.new /etc/systemd/journald.conf.d/glazecalc.conf; then
@@ -373,9 +441,18 @@ rm -f journald.conf.new
 # Keep systemd units in step with git (timeouts, OnFailure= alerts and the
 # 15-minute host watchdog timer).
 systemd_changed=no
-for unit in glazecalc.service glazecalc-backup.service glazecalc-backup.timer mongodb-thp.service \
-  glazecalc-alert@.service glazecalc-watchdog.service glazecalc-watchdog.timer; do
-  if curl -fsSL "$raw/$ref/deploy/systemd/$unit" -o "systemd-$unit.new" 2>/dev/null; then
+systemd_units=(
+  glazecalc.service glazecalc-backup.service glazecalc-backup.timer mongodb-thp.service
+  glazecalc-alert@.service glazecalc-watchdog.service glazecalc-watchdog.timer
+)
+systemd_pids=()
+for unit in "${systemd_units[@]}"; do
+  curl -fsSL "$raw/$ref/deploy/systemd/$unit" -o "systemd-$unit.new" 2>/dev/null &
+  systemd_pids+=("$!")
+done
+for i in "${!systemd_units[@]}"; do
+  unit=${systemd_units[$i]}
+  if wait "${systemd_pids[$i]}"; then
     if ! cmp -s "systemd-$unit.new" "/etc/systemd/system/$unit"; then
       chmod 644 "systemd-$unit.new"
       mv "systemd-$unit.new" "/etc/systemd/system/$unit"

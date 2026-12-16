@@ -28,8 +28,8 @@ echo "SSM command: $command_id"
 
 status=Pending
 targets=0
-for _ in $(seq 1 210); do
-  sleep 5
+for _ in $(seq 1 525); do
+  sleep 2
   # list-commands is eventually consistent right after send-command (it may
   # briefly return None), and a throttled request is asked again on the next turn.
   if state=$(aws ssm list-commands --command-id "$command_id" \

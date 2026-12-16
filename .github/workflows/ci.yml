@@ -47,26 +47,68 @@ jobs:
       - name: Install
         run: npm ci
 
-      - name: Lint
-        run: npm run lint
+      - name: Restore Prettier cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .prettiercache
+          key: prettier-${{ hashFiles('.prettierrc.json', 'package-lock.json') }}-${{ github.run_id }}
+          restore-keys: |
+            prettier-${{ hashFiles('.prettierrc.json', 'package-lock.json') }}-
 
-      - name: Shell scripts
-        run: git ls-files '*.sh' | xargs shellcheck -e SC1091 --severity=warning
+      # Run the six independent read-only checks in parallel (lint, shellcheck,
+      # typecheck, i18n messages, Prettier formatting, and vulnerability audit).
+      # High and critical advisories fail check:audit unless listed in
+      # scripts/audit-allowed.json with why they can wait and their last day.
+      - name: Run checks in parallel
+        shell: bash
+        run: |
+          set -u
+          logs=$(mktemp -d)
+          trap 'rm -rf "$logs"' EXIT
 
-      # The server's TypeScript, and the chemistry library's JavaScript against its declarations (lib/tsconfig.json).
-      - name: Type-check the server and the chemistry library
-        run: npm run typecheck
+          names=(lint shellcheck typecheck i18n format audit)
+          titles=(
+            "Lint"
+            "Shell scripts"
+            "Type-check the server and the chemistry library"
+            "Messages (every key has its English; translations match it)"
+            "Check formatting"
+            "Check for known vulnerabilities"
+          )
 
-      - name: Messages (every key has its English; translations match it)
-        run: npm run check:i18n
+          npm run lint >"$logs/lint.log" 2>&1 &
+          pids=($!)
+          (set -o pipefail; git ls-files '*.sh' | xargs shellcheck -e SC1091 --severity=warning) >"$logs/shellcheck.log" 2>&1 &
+          pids+=($!)
+          npm run typecheck >"$logs/typecheck.log" 2>&1 &
+          pids+=($!)
+          npm run check:i18n >"$logs/i18n.log" 2>&1 &
+          pids+=($!)
+          npx prettier --check --cache --cache-location .prettiercache --cache-strategy content . >"$logs/format.log" 2>&1 &
+          pids+=($!)
+          npm run check:audit >"$logs/audit.log" 2>&1 &
+          pids+=($!)
 
-      - name: Check formatting
-        run: npm run format:check
+          failed=0
+          for i in "${!names[@]}"; do
+            name="${names[$i]}"
+            title="${titles[$i]}"
+            rc=0
+            wait "${pids[$i]}" || rc=$?
+            if [ "$rc" -eq 0 ]; then
+              echo "::group::$title (passed)"
+            else
+              echo "::group::$title (FAILED, exit $rc)"
+              failed=1
+            fi
+            cat "$logs/$name.log"
+            echo "::endgroup::"
+            if [ "$rc" -ne 0 ]; then
+              echo "::error::$title failed (exit $rc)"
+            fi
+          done
 
-      # High and critical advisories fail the run, but those allowed for a while in
-      # scripts/audit-allowed.json, each with why it can wait and its last day.
-      - name: Check for known vulnerabilities
-        run: npm run check:audit
+          exit "$failed"
 
   server:
     name: Server, mail forwarder and MCP tests
@@ -99,8 +141,12 @@ jobs:
       - name: Install
         run: npm ci
 
-      # The server tests serve the built client's pages too.
+      # The server tests serve the built client's pages too. client_routes_tests.ts
+      # only checks de/, and site_tests.ts checks up to 50 files; full 105-language
+      # prerendering is verified on every run by the docker job.
       - name: Build client
+        env:
+          PRERENDER_CODES: en,de
         run: npm run build
 
       # With coverage (c8), whose summary, and the count of tests that passed,
@@ -234,13 +280,47 @@ jobs:
           path: coverage/glazecalc/
           retention-days: 7
 
+  # Builds dist/glazecalc/browser once so all non-prerender browser test shards
+  # skip rebuilding Angular inside Docker.
+  build-e2e:
+    name: Build client for browser tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          submodules: true
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Build browser client
+        run: npm run build:browser
+
+      - name: Pack browser dist
+        run: tar -cf - dist/glazecalc/browser | zstd -T0 -3 -o /tmp/e2e-browser-dist.tar.zst
+
+      - name: Upload browser dist
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: e2e-browser-dist
+          path: /tmp/e2e-browser-dist.tar.zst
+          retention-days: 1
+
   # In Playwright's image for its version, with its own MongoDB, exactly as
   # npm run test:e2e:linux runs them on a developer's machine: broken into
   # parallel units so every job finishes under 5 minutes. Units that do not
-  # test prerendered HTML skip prerendering (full 105-language prerendering is
-  # verified on every run by the server and docker jobs).
+  # test prerendered HTML reuse build-e2e's browser bundle and skip prerendering
+  # (full 105-language prerendering is verified on every run by the docker job).
   e2e:
     name: Browser tests (${{ matrix.name }})
+    needs: build-e2e
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     strategy:
@@ -263,8 +343,12 @@ jobs:
             args: --project=offline
             prerender: none
             workers: '2'
-          - name: accessibility
-            args: --project=accessibility
+          - name: accessibility-1
+            args: --project=accessibility --shard=1/2
+            prerender: none
+            workers: '4'
+          - name: accessibility-2
+            args: --project=accessibility --shard=2/2
             prerender: none
             workers: '4'
           - name: i18n
@@ -327,7 +411,17 @@ jobs:
         if: steps.image.outputs.cache-hit == 'true'
         run: zstd -dc /tmp/e2e-image.tar.zst | docker load && rm -f /tmp/e2e-image.tar.zst
 
+      - name: Download prebuilt browser dist
+        if: matrix.prerender == 'none'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: e2e-browser-dist
+          path: /tmp
+
       - name: Browser tests
+        env:
+          E2E_PREBUILT_DIST: ${{ matrix.prerender == 'none' && '/tmp/e2e-browser-dist.tar.zst' || '' }}
+          E2E_BUILD: ${{ matrix.prerender == 'none' && 'never' || '' }}
         run: npm run test:e2e:linux -- ${{ matrix.args }}
 
       - name: Save the test image
@@ -441,7 +535,10 @@ jobs:
         run: npm ci --ignore-scripts --no-audit --no-fund
         working-directory: scripts/lighthouse
 
+      # scripts/lighthouse.mjs only audits 4 English pages, so only en needs prerendering.
       - name: Lighthouse
+        env:
+          E2E_PRERENDER: en
         run: npm run lighthouse
 
       - name: Count the scores

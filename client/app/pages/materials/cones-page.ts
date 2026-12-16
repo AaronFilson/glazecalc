@@ -779,24 +779,28 @@ const MASTER_ORTON_SOURCE: readonly MasterConeSourceRow[] = [
       <h2 id="reading-cones">{{ t('reference.cones.readingHeading') }}</h2>
       <div class="cone-reading-grid">
         <figure class="cone-pack-figure">
-          <img
-            class="cone-pack-img"
-            src="/images/cone-pack-reading-1200.webp"
-            srcset="/images/cone-pack-reading-640.webp 640w, /images/cone-pack-reading-1200.webp 1200w"
-            sizes="(min-width: 768px) 30rem, 100vw"
-            width="1200"
-            height="800"
-            loading="lazy"
-            decoding="async"
-            [alt]="
-              t('reference.cones.diagramTitle', {
-                guide: '5',
-                target: '6',
-                angle: '80–90°',
-                guard: '7'
-              })
-            "
-          />
+          <svg
+            class="cone-pack-svg"
+            viewBox="0 0 420 166"
+            role="img"
+            aria-labelledby="cone-pack-svg-title"
+            focusable="false"
+          >
+            <title id="cone-pack-svg-title">
+              {{ t('reference.cones.diagramTitle', { guide: '5', target: '6', angle: '80–90°', guard: '7' }) }}
+            </title>
+            <rect x="16" y="150" width="388" height="8" rx="2" class="svg-shelf" />
+            <rect x="28" y="132" width="364" height="18" rx="3" class="svg-plaque" />
+            <path d="M 56 132 C 63 86, 108 83, 126 131 C 96 89, 73 102, 72 132 Z" class="svg-cone-muted" />
+            <path d="M 64 132 C 68 94, 102 86, 126 131" class="svg-cone-ridge" />
+            <line x1="170" y1="132" x2="256" y2="132" class="svg-target-line" />
+            <path d="M 180 132 C 191 65, 231 70, 242 129 C 217 74, 201 79, 196 132 Z" class="svg-cone-target" />
+            <path d="M 188 132 C 196 72, 224 72, 242 129" class="svg-cone-ridge-target" />
+            <circle cx="242" cy="129" r="2.5" class="svg-target-dot" />
+            <line x1="320" y1="132" x2="320" y2="28" class="svg-plumb-line" />
+            <polygon points="312,132 328,132 335,26" class="svg-cone-muted" />
+            <line x1="322" y1="132" x2="335" y2="26" class="svg-cone-ridge" />
+          </svg>
           <figcaption class="cone-pack-legend" dir="ltr">
             <span class="cone-pack-label">
               <bdi>{{ t('reference.cones.diagramGuide', { cone: '5' }) }}</bdi>
@@ -1072,13 +1076,64 @@ const MASTER_ORTON_SOURCE: readonly MasterConeSourceRow[] = [
       border: 1px solid var(--gc-border);
       border-radius: 8px;
     }
-    .cone-pack-img {
+    .cone-pack-svg {
       display: block;
       width: 100%;
+      max-width: 26rem;
       height: auto;
-      aspect-ratio: 1200 / 800;
-      object-fit: cover;
-      border-radius: 6px;
+      margin: 0 auto;
+    }
+    .svg-shelf {
+      fill: var(--gc-border);
+      stroke: var(--gc-muted);
+      stroke-width: 1;
+    }
+    .svg-plaque {
+      fill: var(--gc-surface);
+      stroke: var(--gc-muted);
+      stroke-width: 1.5;
+    }
+    .svg-cone-muted {
+      fill: var(--gc-muted);
+      stroke: var(--gc-text);
+      stroke-width: 1.2;
+      stroke-linejoin: round;
+    }
+    .svg-cone-target {
+      fill: var(--gc-primary);
+      stroke: var(--gc-primary-hover);
+      stroke-width: 1.2;
+      stroke-linejoin: round;
+    }
+    .svg-cone-ridge {
+      fill: none;
+      stroke: var(--gc-surface);
+      stroke-width: 1;
+      stroke-linecap: round;
+      opacity: 0.65;
+    }
+    .svg-cone-ridge-target {
+      fill: none;
+      stroke: var(--gc-on-primary);
+      stroke-width: 1;
+      stroke-linecap: round;
+      opacity: 0.7;
+    }
+    .svg-target-line {
+      stroke: var(--gc-primary);
+      stroke-width: 1.5;
+      stroke-dasharray: 4 3;
+    }
+    .svg-target-dot {
+      fill: var(--gc-primary);
+      stroke: var(--gc-surface);
+      stroke-width: 1.2;
+    }
+    .svg-plumb-line {
+      stroke: var(--gc-muted);
+      stroke-width: 1.2;
+      stroke-dasharray: 3 3;
+      opacity: 0.8;
     }
     .cone-pack-legend {
       display: grid;

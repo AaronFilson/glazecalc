@@ -43,10 +43,10 @@ const PRERENDERED = path.join(OUT, 'prerendered');
 const BUNDLE = path.join(ROOT, 'dist', 'prerender', 'server', 'main.server.mjs');
 
 /**
- * Workers rendering at the same time, at most: PRERENDER_WORKERS where set (a larger CI runner), or 4, which
- * a 4-core runner fills. Each render is one thread's work, and about 11,000 pages take a few minutes.
+ * Workers rendering at the same time, at most: PRERENDER_WORKERS where set (a larger CI runner), or up to 8
+ * cores on the current machine. Each render is one thread's work, and about 25,000 pages take a few minutes.
  */
-const WORKERS = Number(process.env.PRERENDER_WORKERS) || 4;
+const WORKERS = Number(process.env.PRERENDER_WORKERS) || Math.min(8, os.availableParallelism());
 /** Failed pages named in the error; the rest are counted. */
 const SHOWN = 12;
 /** A page with less text than this did not render its content. */
@@ -262,13 +262,15 @@ async function renderAll({ jobs, start, faces }) {
     PRERENDER_PUBLISHED
   } = await import(pathToFileURL(BUNDLE).href);
   const dates = pageDates();
-  // The translations and guides, read from the built files the server also sends.
-  const readFileUnder = async (file) => {
-    try {
-      return await readFile(path.join(BROWSER, 'i18n', ...file.split('/')), 'utf8');
-    } catch {
-      return null;
+  // The translations and guides, read from the built files the server also sends and memoized per worker.
+  const fileCache = new Map();
+  const readFileUnder = (file) => {
+    let pending = fileCache.get(file);
+    if (!pending) {
+      pending = readFile(path.join(BROWSER, 'i18n', ...file.split('/')), 'utf8').catch(() => null);
+      fileCache.set(file, pending);
     }
+    return pending;
   };
   // An error in a render is logged by Angular, not thrown.
   let logged = [];
@@ -290,7 +292,7 @@ async function renderAll({ jobs, start, faces }) {
         ]
       });
       const html = withFontPreloads(rendered, faces);
-      const gz = gzipSync(html);
+      const gz = gzipSync(html, { level: 4 });
       const problems = [
         ...problemsWith(html, start, code),
         ...pageProblems(html, page, code, modified, gz.length),

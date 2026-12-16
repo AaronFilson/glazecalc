@@ -36,8 +36,18 @@ const PAGES = [
   '/signin'
 ];
 
-for (const address of PAGES) {
-  test(`${address} loads with no violations or script errors`, async ({ page }) => {
+const mid = Math.ceil(PAGES.length / 2);
+const BATCHES = [PAGES.slice(0, mid), PAGES.slice(mid)];
+
+test.describe.configure({ mode: 'parallel' });
+
+for (const [index, batch] of BATCHES.entries()) {
+  test(`public pages load with no violations or script errors (batch ${index + 1} of ${BATCHES.length})`, async ({
+    page
+  }) => {
+    // One shared browser context and page per batch keeps the HTTP cache warm
+    // for scripts, styles and fonts across all pages in the batch.
+    test.setTimeout(180_000);
     const problems = [];
     await page.exposeFunction('reportViolation', (v) => problems.push(v));
     await page.addInitScript(() => {
@@ -50,11 +60,15 @@ for (const address of PAGES) {
     });
     page.on('pageerror', (err) => problems.push('script error: ' + err.message));
 
-    const response = await page.goto(address);
-    expect(response.status()).toBe(200);
-    expect(response.headers()['content-security-policy']).toContain("default-src 'self'");
-    await expect(page.locator('h1').first()).toBeVisible();
-    await page.waitForLoadState('networkidle');
-    expect(problems).toEqual([]);
+    for (const address of batch) {
+      problems.length = 0;
+      const response = await page.goto(address);
+      expect(response.status(), address).toBe(200);
+      expect(response.headers()['content-security-policy'], address).toContain("default-src 'self'");
+      await expect(page.locator('h1').first(), address).toBeVisible();
+      await page.waitForFunction(() => globalThis.document.documentElement.hasAttribute('data-app-ready'));
+      await page.waitForLoadState('load');
+      expect(problems, address).toEqual([]);
+    }
   });
 }

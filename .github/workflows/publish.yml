@@ -1,10 +1,12 @@
 name: Publish image
 
-# After CI passes on master, builds the production image natively for amd64 and
-# arm64 (Graviton) and publishes one multi-architecture image to GHCR, tagged
-# with the full commit SHA, and "latest" if it is still master's newest commit,
-# with an SBOM and SLSA build provenance attached, and the provenance signed
-# through GitHub (gh attestation verify). deploy/deploy.sh pulls these tags.
+# After CI passes on master, builds the production image for amd64 and arm64
+# (Graviton) in one buildx multi-platform build (zero QEMU: deps, build and
+# prod-deps all run natively on $BUILDPLATFORM) and publishes one multi-arch
+# image to GHCR, tagged with the full commit SHA, and "latest" if it is still
+# master's newest commit, with an SBOM and SLSA build provenance attached, and
+# the provenance signed through GitHub (gh attestation verify). deploy/deploy.sh
+# pulls these tags.
 #
 # The commit it builds, in the run's title: Deploy reads it there, since a run
 # started by another's end carries master's newest commit as its own, which
@@ -26,22 +28,18 @@ env:
   IMAGE: ghcr.io/aaronfilson/glazecalc
 
 jobs:
-  build:
-    name: Build ${{ matrix.platform }}
+  publish:
+    name: Build and publish multi-arch image
     if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push'
-    strategy:
-      matrix:
-        include:
-          - platform: linux/amd64
-            runner: ubuntu-26.04
-          - platform: linux/arm64
-            runner: ubuntu-26.04-arm
-    runs-on: ${{ matrix.runner }}
+    runs-on: ubuntu-26.04
     # The image's build prerenders about 11,500 pages: a few minutes more than before.
     timeout-minutes: 30
     permissions:
       contents: read
       packages: write
+      # To sign the image's build provenance (Sigstore, through GitHub) and keep it as an attestation.
+      id-token: write
+      attestations: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -68,87 +66,43 @@ jobs:
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
 
-      # Pushed by digest only; the merge job below gives the image its tags.
+      # One multi-platform build pushes both linux/amd64 and linux/arm64 under
+      # sha-<commit>. No GHA buildx cache: exporting ~1.8 GB of volatile
+      # prerendered layers burns ~5 minutes per run and evicts the repository's
+      # 10 GB cache budget.
       - name: Build and push
         id: build
         uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
         with:
           context: .
-          platforms: ${{ matrix.platform }}
+          platforms: linux/amd64,linux/arm64
+          push: true
+          tags: ${{ env.IMAGE }}:sha-${{ github.event.workflow_run.head_sha }}
           labels: |
             org.opencontainers.image.source=https://github.com/${{ github.repository }}
             org.opencontainers.image.revision=${{ github.event.workflow_run.head_sha }}
-          outputs: type=image,name=${{ env.IMAGE }},push-by-digest=true,name-canonical=true,push=true
           # Attached to each platform's image: how it was built (SLSA provenance, in full) and
           # what is in it (an SBOM), readable with docker buildx imagetools inspect.
           provenance: mode=max
           sbom: true
-          cache-from: type=gha,scope=${{ matrix.platform }}
-          cache-to: type=gha,mode=max,scope=${{ matrix.platform }}
 
-      - name: Save the digest
-        env:
-          DIGEST: ${{ steps.build.outputs.digest }}
-        run: |
-          mkdir -p /tmp/digests
-          touch "/tmp/digests/${DIGEST#sha256:}"
-
-      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: digest-${{ strategy.job-index }}
-          path: /tmp/digests/*
-          retention-days: 1
-
-  merge:
-    name: Tag multi-architecture image
-    needs: build
-    runs-on: ubuntu-26.04
-    timeout-minutes: 10
-    permissions:
-      contents: read
-      packages: write
-      # To sign the image's build provenance (Sigstore, through GitHub) and keep it as an attestation.
-      id-token: write
-      attestations: write
-    steps:
-      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
-        with:
-          path: /tmp/digests
-          pattern: digest-*
-          merge-multiple: true
-
-      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
-
-      - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
-        with:
-          registry: ghcr.io
-          username: ${{ github.actor }}
-          password: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Create and push tags
-        id: tags
-        working-directory: /tmp/digests
+      - name: Tag latest if still master HEAD
         env:
           SHA: ${{ github.event.workflow_run.head_sha }}
+          DIGEST: ${{ steps.build.outputs.digest }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          sources=()
-          for digest in *; do sources+=("$IMAGE@sha256:$digest"); done
-          tags=(--tag "$IMAGE:sha-$SHA")
           # "latest" only for master's newest commit, so a run that finishes late,
           # or a re-run for an older commit, cannot move it back.
           head=$(curl -fsS -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.sha' \
             "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/commits/master")
           if [ "$head" = "$SHA" ]; then
-            tags+=(--tag "$IMAGE:latest")
+            docker buildx imagetools create --tag "$IMAGE:latest" "$IMAGE@$DIGEST"
           else
             echo "Not tagging latest: master is now at $head."
           fi
-          docker buildx imagetools create "${tags[@]}" "${sources[@]}"
           docker buildx imagetools inspect "$IMAGE:sha-$SHA"
-          digest=$(docker buildx imagetools inspect "$IMAGE:sha-$SHA" --format '{{json .Manifest}}' | jq -r .digest)
-          echo "digest=$digest" >> "$GITHUB_OUTPUT"
-          echo "Published $IMAGE:sha-$SHA ($digest)" >> "$GITHUB_STEP_SUMMARY"
+          echo "Published $IMAGE:sha-$SHA ($DIGEST)" >> "$GITHUB_STEP_SUMMARY"
 
       # A signed record of where and how the image was built (SLSA build provenance), kept by
       # GitHub and pushed beside the image. Anyone can check an image with
@@ -157,5 +111,5 @@ jobs:
         uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
         with:
           subject-name: ${{ env.IMAGE }}
-          subject-digest: ${{ steps.tags.outputs.digest }}
+          subject-digest: ${{ steps.build.outputs.digest }}
           push-to-registry: true

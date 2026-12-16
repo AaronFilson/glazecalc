@@ -14,9 +14,9 @@ import {
   provideTranslocoMissingHandler,
   provideTranslocoTranspiler
 } from '@jsverse/transloco';
-import { firstValueFrom, forkJoin, map, of } from 'rxjs';
+import { Observable, catchError, firstValueFrom, forkJoin, map, of, shareReplay } from 'rxjs';
 import { ogImageFile } from '../../../lib/og-images';
-import { LANGUAGE_CODES, languageFor } from '../../../lib/regions/languages';
+import { LANGUAGE_CODES, LIVE_LANGUAGES, languageFor } from '../../../lib/regions/languages';
 import { useCodedMessages } from './coded';
 import { IcuTranspiler } from './icu-transpiler';
 import { PAGE_LANGUAGE, baseHrefFor, languageOfPath } from './language';
@@ -40,16 +40,23 @@ export function provideI18n(language?: string): Array<Provider | EnvironmentProv
     // After provideTransloco, whose config this replaces: the language is only known once the app is injecting.
     {
       provide: TRANSLOCO_CONFIG,
-      useFactory: (): TranslocoConfig => ({
-        ...defaultConfig,
-        availableLangs: [...LANGUAGE_CODES],
-        defaultLang: inject(PAGE_LANGUAGE),
-        // A message not yet translated shows the English.
-        fallbackLang: 'en',
-        missingHandler: { ...defaultConfig.missingHandler, useFallbackTranslation: true, logMissingKey: false },
-        reRenderOnLangChange: false,
-        prodMode: !isDevMode()
-      })
+      useFactory: (): TranslocoConfig => {
+        const lang = inject(PAGE_LANGUAGE);
+        return {
+          ...defaultConfig,
+          availableLangs: [...LANGUAGE_CODES],
+          defaultLang: lang,
+          // A message not yet translated shows the English (all LIVE_LANGUAGES are complete per check:i18n).
+          fallbackLang: 'en',
+          missingHandler: {
+            ...defaultConfig.missingHandler,
+            useFallbackTranslation: !LIVE_LANGUAGES.includes(lang),
+            logMissingKey: false
+          },
+          reRenderOnLangChange: false,
+          prodMode: !isDevMode()
+        };
+      }
     },
     // After provideTransloco, which provides its own defaults.
     provideTranslocoTranspiler(IcuTranspiler),
@@ -68,9 +75,9 @@ export function provideI18n(language?: string): Array<Provider | EnvironmentProv
       const root = document.documentElement;
       root.lang = language;
       root.dir = languageFor(language)?.dir ?? 'ltr';
-      // In another language, the server's and the chemistry's messages too, which come with their English.
-      const coded =
-        language === 'en' ? [] : ['server', 'chemistry'].map((scope) => transloco.load(`${scope}/${language}`));
+      // In another language, the chemistry's messages too, which come with their English.
+      // Server messages load lazily on the first /api/ request (core/server-i18n.interceptor.ts).
+      const coded = language === 'en' ? [] : [transloco.load(`chemistry/${language}`)];
       return firstValueFrom(forkJoin([transloco.load(language), ...coded])).then(() => {
         useCodedMessages(transloco);
         // The description search results show, and a link preview's text, as the render writes them (and the
@@ -122,3 +129,23 @@ export const scopeTranslations: ResolveFn<boolean> = () => {
   if (!needed.length) return of(true);
   return forkJoin(needed.map((scope) => transloco.load(`${scope}/${language}`))).pipe(map(() => true));
 };
+
+const serverMessagesLoaded = new WeakMap<TranslocoService, Observable<unknown>>();
+
+/**
+ * Loads `/i18n/server/<lang>.json` at most once per `TranslocoService` instance so coded server
+ * errors show in the page's language without embedding server messages in public prerendered HTML.
+ */
+export function ensureServerMessages(transloco: TranslocoService): Observable<unknown> {
+  const lang = transloco.getActiveLang();
+  if (lang === 'en') return of(null);
+  let loaded$ = serverMessagesLoaded.get(transloco);
+  if (!loaded$) {
+    loaded$ = transloco.load(`server/${lang}`).pipe(
+      catchError(() => of(null)),
+      shareReplay(1)
+    );
+    serverMessagesLoaded.set(transloco, loaded$);
+  }
+  return loaded$;
+}

@@ -14,6 +14,7 @@ import { provideServiceWorker } from '@angular/service-worker';
 import { routes } from './app.routes';
 import { offlineFilesInterceptor } from './core/offline-files.interceptor';
 import { offlineRecordsInterceptor } from './core/offline-records.interceptor';
+import { serverI18nInterceptor } from './core/server-i18n.interceptor';
 import { sessionExpiredInterceptor } from './core/session-expired.interceptor';
 import { redirectLegacyHashUrl } from './core/legacy-hash-url';
 import { reloadIfCodeIsMissing } from './core/stale-build';
@@ -40,7 +41,12 @@ export const appConfig: ApplicationConfig = {
     // user's records if they asked for them to be kept (core/offline-records.ts).
     provideHttpClient(
       withFetch(),
-      withInterceptors([sessionExpiredInterceptor, offlineRecordsInterceptor, offlineFilesInterceptor])
+      withInterceptors([
+        serverI18nInterceptor,
+        sessionExpiredInterceptor,
+        offlineRecordsInterceptor,
+        offlineFilesInterceptor
+      ])
     ),
     // The prerendered pages are adopted, not drawn again. Only the translation and guide files go in the
     // page for the browser to reuse, so it makes no request for them before it hydrates. No event

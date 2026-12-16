@@ -120,6 +120,26 @@ export const materialWords: ResolveFn<boolean> = async (route) => {
   return true;
 };
 
+/**
+ * Loads the `clay` scope only for materials that carry a physical data sheet or clay material class
+ * (or in English, which has no per-material i18n file carrying `compareLink`). Non-clay materials in
+ * translated languages skip the 20–50 kB clay scope entirely.
+ */
+export const materialClayScope: ResolveFn<boolean> = async (route) => {
+  const transloco = inject(TRANSLOCO_TRANSPILER, { optional: true }) ? inject(TranslocoService) : null;
+  if (!transloco) return true;
+  const language = transloco.getActiveLang();
+  const material = language === 'en' ? undefined : await atAddress(route);
+  if (language === 'en' || Boolean(material?.sheet || material?.traits?.materialClass)) {
+    try {
+      await firstValueFrom(transloco.load(`clay/${language}`));
+    } catch {
+      // Leave the page to render with its remaining messages if the scope cannot load.
+    }
+  }
+  return true;
+};
+
 /** The values the title and description have in them (i18n/titles.ts). */
 export const materialTitleParams: ResolveFn<{ name: string }> = async (route) => {
   const http = inject(HttpClient, { optional: true });

@@ -24,10 +24,23 @@ import { pathToFileURL } from 'node:url';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const RECORDS = path.join(ROOT, 'client', 'public', 'i18n', 'records');
+const CLAY = path.join(ROOT, 'client', 'public', 'i18n', 'clay');
 const MATERIAL_NAMES = path.join(ROOT, 'data', 'material-names.json');
 export const OUT = path.join(ROOT, 'dist', 'i18n-generated');
 
 const require = createRequire(import.meta.url);
+
+/** Localized "Compare side by side" button label from `clay/<language>.json`, or undefined if missing. */
+function clayCompareLink(language) {
+  if (language === 'en') return undefined;
+  try {
+    const raw = JSON.parse(readFileSync(path.join(CLAY, `${language}.json`), 'utf8'));
+    const text = raw?.materialSheet?.compareLink;
+    return typeof text === 'string' && text.trim() ? text : undefined;
+  } catch {
+    return undefined;
+  }
+}
 
 /** Localized generic material names and synonyms by language (`data/material-names.json`). */
 export const materialNames = () => JSON.parse(readFileSync(MATERIAL_NAMES, 'utf8'));
@@ -54,10 +67,10 @@ export function famousGlazesByMaterial() {
   return bySlug;
 }
 
-/** Extra localized name, alias, and famous-glaze entries added to `/i18n/materials/<lang>[/<slug>].json`. */
+/** Extra localized name, alias, famous-glaze, and compare-link entries added to `/i18n/materials/<lang>[/<slug>].json`. */
 export function extraMaterialEntries(
   language,
-  { namesByLang = materialNames(), famousBySlug = null, materials = null } = {}
+  { namesByLang = materialNames(), famousBySlug = null, materials = null, compareLink = clayCompareLink(language) } = {}
 ) {
   if (language === 'en') return {};
   const { materialSlug } = require('../lib/material-slug.js');
@@ -79,6 +92,7 @@ export function extraMaterialEntries(
       );
     }
   }
+  if (compareLink) out.compareLink = compareLink;
   return out;
 }
 
@@ -123,6 +137,7 @@ export function perMaterialFiles() {
     .sort()) {
     const language = name.slice(0, -'.json'.length);
     const records = JSON.parse(readFileSync(path.join(RECORDS, name), 'utf8'));
+    const compareLink = clayCompareLink(language);
     const files = (out[language] = {});
     for (const [material, slug, keys] of materials) {
       const fromRecords = Object.fromEntries(
@@ -131,7 +146,8 @@ export function perMaterialFiles() {
       const extras = extraMaterialEntries(language, {
         namesByLang,
         famousBySlug,
-        materials: [material]
+        materials: [material],
+        compareLink
       });
       files[slug] = JSON.stringify({ ...fromRecords, ...extras });
     }
@@ -179,7 +195,7 @@ export const materialNameFiles = () => {
     .filter((file) => file.endsWith('.json') && file !== 'en.json')
     .sort()) {
     const language = name.slice(0, -'.json'.length);
-    out[name] = JSON.stringify(extraMaterialEntries(language, { namesByLang, materials }));
+    out[name] = JSON.stringify(extraMaterialEntries(language, { namesByLang, materials, compareLink: null }));
   }
   return out;
 };

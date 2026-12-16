@@ -10,6 +10,7 @@ export function extraMaterialEntries(
     namesByLang?: Record<string, Record<string, { name: string; aliases: string[] }>>;
     famousBySlug?: Record<string, Array<{ slug: string; names: Record<string, string> }>> | null;
     materials?: Array<{ name: string }> | null;
+    compareLink?: string;
   }
 ): Record<string, string>;
 /** The standard materials, as lib/catalog/data/materials.ndjson has them. */

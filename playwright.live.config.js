@@ -20,7 +20,8 @@ module.exports = defineConfig({
   use: {
     baseURL,
     headless: true,
-    trace: 'retain-on-failure'
+    trace: 'retain-on-failure',
+    ...(process.env.PLAYWRIGHT_LIVE_CHANNEL ? { channel: process.env.PLAYWRIGHT_LIVE_CHANNEL } : {})
   },
   projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'] } }]
 });
