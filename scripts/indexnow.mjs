@@ -64,7 +64,7 @@ export function affectedUrls(site, files) {
       }
     } else if (
       (m =
-        /^client\/public\/i18n\/(?:guides\/[^/]+|guides|site|reference|records|famous|safety|regions|recipe)\/([A-Za-z0-9-]+)\.(?:json|md)$/.exec(
+        /^client\/public\/i18n\/(?:guides\/[^/]+|guides|site|reference|records|famous|safety|regions|recipe|clay)\/([A-Za-z0-9-]+)\.(?:json|md)$/.exec(
           file
         ))
     ) {
@@ -98,6 +98,7 @@ export function affectedUrls(site, files) {
     } else if (file === 'lib/catalog/cones.ts' || file === 'lib/cones/index.js') {
       addPage('/cones');
     } else if (
+      file === 'data/clays.ndjson' ||
       file === 'lib/catalog/data/materials.ndjson' ||
       file === 'lib/catalog/data/additives.ndjson' ||
       /^lib\/regions\/(?:safety|workplace|food|suppliers)\.js$/.test(file)

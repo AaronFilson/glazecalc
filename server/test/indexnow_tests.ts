@@ -203,6 +203,39 @@ describe('IndexNow', function () {
     expect(unpubUrls).to.include(SITE + '/de/famous-glazes');
     expect(unpubUrls).not.to.include(SITE + '/famous-glazes/unpublished-example');
 
+    // Clay scope edits target that language's clay tools, native clays, and clay/data-sheet materials only.
+    const deClayUrls = affectedUrls(SITE, ['client/public/i18n/clay/de.json'])!;
+    expect(deClayUrls).to.be.an('array');
+    expect(deClayUrls).to.include(SITE + '/de/clays');
+    expect(deClayUrls).to.include(SITE + '/de/clays/witgert-nr-10');
+    expect(deClayUrls).to.include(SITE + '/de/shrinkage');
+    expect(deClayUrls).to.include(SITE + '/de/vitrification');
+    expect(deClayUrls).to.include(SITE + '/de/materials/compare');
+    expect(deClayUrls).to.include(SITE + '/de/materials/epk-kaolin');
+    expect(deClayUrls).not.to.include(SITE + '/de/materials/cornwall-stone');
+    expect(deClayUrls).not.to.include(SITE + '/de/cones');
+    expect(deClayUrls).not.to.include(SITE + '/clays/reference-stoneware-cone-6');
+    expect(deClayUrls).not.to.include(SITE + '/ja/clays/seto-jikido');
+
+    // Standard clay catalog edits target /clays across live languages and each /clays/<slug> in its native language.
+    const clayDataUrls = affectedUrls(SITE, ['data/clays.ndjson'])!;
+    expect(clayDataUrls).to.be.an('array');
+    expect(clayDataUrls).to.include(SITE + '/clays');
+    expect(clayDataUrls).to.include(SITE + '/de/clays');
+    expect(clayDataUrls).to.include(SITE + '/clays/reference-stoneware-cone-6');
+    expect(clayDataUrls).to.include(SITE + '/de/clays/witgert-nr-10');
+    expect(clayDataUrls).to.include(SITE + '/ja/clays/seto-jikido');
+    expect(clayDataUrls).not.to.include(SITE + '/de/clays/reference-stoneware-cone-6');
+    expect(clayDataUrls).not.to.include(SITE + '/clays/witgert-nr-10');
+    expect(clayDataUrls).not.to.include(SITE + '/materials/epk-kaolin');
+
+    // Every i18n scope folder under client/public/i18n is classified (either targeted URLs or [] for app-only scopes).
+    const i18nRoot = path.join(import.meta.dirname, '..', '..', 'client', 'public', 'i18n');
+    for (const entry of fs.readdirSync(i18nRoot, { withFileTypes: true })) {
+      if (!entry.isDirectory()) continue;
+      expect(affectedUrls(SITE, [`client/public/i18n/${entry.name}/de.json`]), entry.name).to.be.an('array');
+    }
+
     // Advice data sends only /advice across all live languages.
     expect(affectedUrls(SITE, ['data/advice.ndjson'])).to.have.length(languages.LIVE_LANGUAGES.length);
     const advice = fakeFetch(200);
