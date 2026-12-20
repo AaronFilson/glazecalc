@@ -5,7 +5,7 @@
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/conformance": "0.2.0-alpha.12",
-    "@modelcontextprotocol/inspector": "2.18.0"
+    "@modelcontextprotocol/inspector": "2.19.0"
   },
   "overrides": {
     "ws": "8.23.1"
