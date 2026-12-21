@@ -120,7 +120,7 @@ jobs:
       mongodb:
         # The image compose.yaml and deploy/compose.prod.yaml pin, by the same
         # digest: Dependabot updates theirs, not this one, so move it with them.
-        image: mongo:9.0@sha256:b0c835c26e5997413e985000f1013c275377cd9607761c1784d486f6dd620b7f
+        image: mongo:9.0@sha256:798193aa1672bb8afd04afd2d1cca5db88e9f2f4a269215e984fbb9ecebcdee5
         # For Linux 6.19 through 7.0.13, as compose.yaml says.
         env:
           GLIBC_TUNABLES: glibc.pthread.rseq=1
@@ -510,7 +510,7 @@ jobs:
     services:
       mongodb:
         # As the server job: compose.yaml's image, by digest.
-        image: mongo:9.0@sha256:b0c835c26e5997413e985000f1013c275377cd9607761c1784d486f6dd620b7f
+        image: mongo:9.0@sha256:798193aa1672bb8afd04afd2d1cca5db88e9f2f4a269215e984fbb9ecebcdee5
         # For Linux 6.19 through 7.0.13, as compose.yaml says.
         env:
           GLIBC_TUNABLES: glibc.pthread.rseq=1
