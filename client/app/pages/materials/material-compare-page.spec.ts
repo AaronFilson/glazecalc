@@ -106,7 +106,7 @@ describe('MaterialComparePage', () => {
     expect(selects1[1]!.value).toBe('grolleg-china-clay');
     single.destroy();
 
-    // 2. Single slug ?m=grolleg-china-clay pairs with epk-kaolin
+    // 2. Single slug ?m=grolleg-china-clay pairs with epk-kaolin, and a non-default material pairs with its own substitute/replaces target
     TestBed.resetTestingModule();
     setup({ m: 'grolleg-china-clay' });
     const second = TestBed.createComponent(MaterialComparePage);
@@ -115,6 +115,24 @@ describe('MaterialComparePage', () => {
     expect(selects2[0]!.value).toBe('grolleg-china-clay');
     expect(selects2[1]!.value).toBe('epk-kaolin');
     second.destroy();
+
+    TestBed.resetTestingModule();
+    setup({ m: 'custer-spar' });
+    const spar = TestBed.createComponent(MaterialComparePage);
+    await settle(spar);
+    const sparSelects = spar.nativeElement.querySelectorAll('select') as NodeListOf<HTMLSelectElement>;
+    expect(sparSelects[0]!.value).toBe('custer-spar');
+    expect(sparSelects[1]!.value).toBe('g-200-eu-feldspar');
+    spar.destroy();
+
+    TestBed.resetTestingModule();
+    setup({ m: 'silica' });
+    const noSubs = TestBed.createComponent(MaterialComparePage);
+    await settle(noSubs);
+    const noSubsSelects = noSubs.nativeElement.querySelectorAll('select') as NodeListOf<HTMLSelectElement>;
+    expect(noSubsSelects[0]!.value).toBe('silica');
+    expect(noSubsSelects[1]!.value).toBe('epk-kaolin');
+    noSubs.destroy();
 
     // 3. Unknown slug only & signed-in /materials/getAll failure falls back cleanly to default pair
     TestBed.resetTestingModule();

@@ -15,10 +15,23 @@ import { Breadcrumb } from '../../shared/breadcrumb';
 import { fixed } from '../../shared/format';
 import { PageHeader } from '../../shared/page-header';
 import { StructuredData, type Crumb, referencePage, withoutBrand } from '../../shared/structured-data';
-import { STANDARD_MATERIALS, materialBySlug, materialPath, materialSlug } from './standard-materials';
+import { STANDARD_MATERIALS, materialBySlug, materialNamed, materialPath, materialSlug } from './standard-materials';
 
 const DEFAULT_SLUGS = ['epk-kaolin', 'grolleg-china-clay'];
 const MAX_ITEMS = 4;
+
+/** Best default comparison partner when `/materials/compare?m=<single-slug>` is opened from a material page. */
+function companionSlug(slug: string): string {
+  if (!DEFAULT_SLUGS.includes(slug)) {
+    const mat = materialBySlug(slug);
+    for (const ref of [...(mat?.replaces ?? []), ...(mat?.substitutes ?? [])]) {
+      const found = materialNamed(ref);
+      const candidate = found ? materialSlug(found.name) : '';
+      if (candidate && candidate !== slug) return candidate;
+    }
+  }
+  return DEFAULT_SLUGS.find((s) => s !== slug) ?? 'grolleg-china-clay';
+}
 
 /**
  * Side-by-side raw-material / clay comparison (/materials/compare): compares primary-TDS physical
@@ -247,8 +260,7 @@ export class MaterialComparePage implements OnInit {
         .filter((s) => !!materialBySlug(s))
         .slice(0, MAX_ITEMS);
       if (slugs.length === 1) {
-        const fallback = DEFAULT_SLUGS.find((s) => s !== slugs[0]) ?? 'grolleg-china-clay';
-        this.slots.set([slugs[0]!, fallback]);
+        this.slots.set([slugs[0]!, companionSlug(slugs[0]!)]);
       } else if (slugs.length >= 2) {
         this.slots.set(slugs);
       }
