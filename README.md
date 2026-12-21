@@ -45,7 +45,7 @@ For anyone reading the code; the [highlights](#highlights) below give the detail
   and images published with an SBOM and signed SLSA build provenance.
 - **AI assistants:** an MCP server in the official MCP Registry, with its own OAuth authorization server: apps reach
   a person's records only with their consent, and, if the person chooses, an app's changes wait for their approval.
-- **Reach on a small budget:** 105 languages, right to left (RTL) included; over 24,400 public pages prerendered (SSG)
+- **Reach on a small budget:** 105 languages, right to left (RTL) included; over 25,200 public pages prerendered (SSG)
   and hydrated; offline once visited (PWA); one $13-a-month Graviton instance, with automatic rollback. A load test
   on a container that size, at full CPU, serves about 250 requests a second, with a 95th percentile of 270 ms; the
   instance runs at full CPU only while its CPU credits last.
@@ -218,7 +218,7 @@ Every feature, as a potter meets it.
 
 - **Your own colors:** light, dark or as the device is set, and six palettes named for glazes,
   each readable in both.
-- **A standard library of 196 materials and 41 colorants and additives,** from manufacturers'
+- **A standard library of 204 materials and 41 colorants and additives,** from manufacturers'
   data sheets (and, for ashes and historical native materials, published research), for the US, UK, EU, Australia, New Zealand, Japan and the other regions, each with its source and other names, and hazards where the data sheet gives them, and each material with its own public page in every language. Discontinued materials
   stay for old recipes, each pointing to its modern replacement. Count colorants in the unity
   formula or leave them out, to compare with other calculators.

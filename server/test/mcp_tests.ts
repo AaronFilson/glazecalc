@@ -465,7 +465,7 @@ describe('MCP: the public tools', () => {
 
     const llms = readFileSync(new URL('../../client/public/llms.txt', import.meta.url), 'utf8');
     expect(llms).to.include('105 languages');
-    expect(llms).to.include('196 ceramic raw materials');
+    expect(llms).to.include('204 ceramic raw materials');
     expect(llms).to.include('21 cited famous glazes');
     expect(llms).to.include('com.glazecalcapp/glazecalc');
   });

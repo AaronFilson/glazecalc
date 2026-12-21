@@ -188,7 +188,7 @@ test('keeps nothing that is a person’s: no reply from the API, and little else
     expect(files.filter((file) => file.path === page_)).toEqual([]);
   }
   expect(JSON.stringify(files)).not.toContain(email);
-  // The app and one language and English, on a phone with little room (grew past 3 MiB at 95 languages and catalog 0.2).
+  // The app and one language and English, on a phone with little room (grew past 4 MiB at 105 languages and 204 materials).
   const bytes = files.reduce((sum, file) => sum + file.bytes, 0);
-  expect(bytes, 'bytes kept').toBeLessThan(4 * 1024 * 1024);
+  expect(bytes, 'bytes kept').toBeLessThan(5 * 1024 * 1024);
 });
