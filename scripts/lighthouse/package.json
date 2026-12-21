@@ -4,7 +4,7 @@
   "description": "Lighthouse CI at an exact version with a lockfile, for scripts/lighthouse.mjs; installed apart from the app with npm ci.",
   "license": "MIT",
   "dependencies": {
-    "@lhci/cli": "0.16.1"
+    "@lhci/cli": "0.17.0"
   },
   "overrides": {
     "basic-ftp": "6.2.4",

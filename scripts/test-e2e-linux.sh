@@ -67,7 +67,7 @@ docker network create "$RUN" >/dev/null
 # GLIBC_TUNABLES: for Linux 6.19 through 7.0.13, as compose.yaml says. The
 # image is compose.yaml's, by its digest (CI's services too): move them together.
 docker run -d --name "$RUN-mongo" --network "$RUN" -e GLIBC_TUNABLES=glibc.pthread.rseq=1 \
-  mongo:9.0@sha256:b0c835c26e5997413e985000f1013c275377cd9607761c1784d486f6dd620b7f >/dev/null
+  mongo:9.0@sha256:798193aa1672bb8afd04afd2d1cca5db88e9f2f4a269215e984fbb9ecebcdee5 >/dev/null
 
 # The tests run in a container named for this run, so cleanup can stop it.
 # --init gives it an init process that passes Ctrl-C (SIGINT) on to npm and

@@ -65,9 +65,14 @@ const BLANK_GUM_B: Material = {
 };
 
 describe('MaterialComparePage', () => {
-  afterEach(() => httpMock().verify());
+  beforeEach(() => localStorage.clear());
+  afterEach(() => {
+    localStorage.clear();
+    httpMock().verify();
+  });
 
   const setup = (query: Record<string, string> = {}, options: { signedIn?: boolean; language?: string } = {}) => {
+    localStorage.clear();
     TestBed.configureTestingModule({
       providers: [
         ...testProviders(),
