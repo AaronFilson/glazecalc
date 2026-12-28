@@ -11,6 +11,8 @@ export interface Settings {
   readonly region: string;
   /** The site's domain: SES sends and receives mail for it. */
   readonly domain: string;
+  /** The Route 53 hosted zone id for domain, so ACM validates the viewer certificate in DNS by itself. */
+  readonly hostedZoneId: string;
   /** owner/name on GitHub: only its production and staging environments may assume the deploy roles. */
   readonly repository: string;
   /** The launch template's instance type (deploy/aws/README.md, "Defaults"). */
@@ -54,6 +56,7 @@ export const DEFAULTS: Settings = {
   account: '724654236968',
   region: 'us-west-2',
   domain: 'glazecalcapp.com',
+  hostedZoneId: 'Z383KEIS9CPHD5',
   repository: 'AaronFilson/glazecalc',
   instanceType: 't4g.small',
   launchTemplateVersion: '1',
@@ -69,6 +72,7 @@ const PATTERNS: Partial<Record<keyof Settings, RegExp>> = {
   account: /^\d{12}$/,
   region: /^[a-z]{2}(-[a-z]+)+-\d$/,
   domain: /^([a-z0-9-]+\.)+[a-z]{2,}$/,
+  hostedZoneId: /^Z[A-Z0-9]{4,31}$/,
   repository: /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/,
   instanceType: /^[a-z][a-z0-9-]*\.[a-z0-9]+$/,
   launchTemplateVersion: /^[1-9]\d*$/,
@@ -114,6 +118,7 @@ export function readSettings(node: Node): Settings {
     account: read('account'),
     region: read('region'),
     domain: read('domain'),
+    hostedZoneId: read('hostedZoneId'),
     repository: read('repository'),
     instanceType: read('instanceType'),
     launchTemplateVersion: read('launchTemplateVersion'),

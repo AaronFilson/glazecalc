@@ -77,6 +77,12 @@ for pair in "${files[@]}"; do
   curl -fsSL "$raw/$src" -o "$new/${dest##*/}" || fail "Could not download deploy/$src at $ref; nginx is unchanged."
   cmp -s "$new/${dest##*/}" "$dest" || changed+=("$pair")
 done
+if [ "$site" = production ] && grep -q 'snippets/glazecalc-cloudfront\.conf' "$new/glazecalc"; then
+  cf_pair=nginx/glazecalc-cloudfront.conf:/etc/nginx/snippets/glazecalc-cloudfront.conf
+  curl -fsSL "$raw/nginx/glazecalc-cloudfront.conf" -o "$new/glazecalc-cloudfront.conf" \
+    || fail "Could not download deploy/nginx/glazecalc-cloudfront.conf at $ref; nginx is unchanged."
+  cmp -s "$new/glazecalc-cloudfront.conf" /etc/nginx/snippets/glazecalc-cloudfront.conf || changed+=("$cf_pair")
+fi
 # Staging's site comes from any branch staged: it may name only staging's host
 # and never be the default server, so it can never answer for production.
 if [ "$site" = staging ]; then

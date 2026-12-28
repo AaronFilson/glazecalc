@@ -3,4 +3,38 @@ User-agent: *
 Disallow: /api/
 Disallow: /mcp
 
+# Pace Applebot so it does not sweep all 105 language trees at tens of thousands of requests a day.
+User-agent: Applebot
+Crawl-delay: 5
+Disallow: /api/
+Disallow: /mcp
+
+# Bulk commercial SEO and AI scrapers that exhaust outbound bandwidth without sending readers
+# (enforced by nginx as well: deploy/nginx/glazecalc.conf).
+User-agent: AhrefsBot
+User-agent: Amazonbot
+User-agent: AwarioBot
+User-agent: Barkrowler
+User-agent: BLEXBot
+User-agent: Bytespider
+User-agent: CCBot
+User-agent: DataForSeoBot
+User-agent: DotBot
+User-agent: ExaSearchBot
+User-agent: ExaUser
+User-agent: KeenableBot
+User-agent: Meta-ExternalAgent
+User-agent: Meta-ExternalFetcher
+User-agent: meta-webindexer
+User-agent: MirendilBot
+User-agent: MJ12bot
+User-agent: PetalBot
+User-agent: RiverBot
+User-agent: SemrushBot
+User-agent: SentinelOracle
+User-agent: SERankingBacklinksBot
+User-agent: serpstatbot
+User-agent: ShapBot
+Disallow: /
+
 Sitemap: https://glazecalcapp.com/sitemap.xml

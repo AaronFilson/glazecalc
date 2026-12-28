@@ -1,9 +1,10 @@
-// The four stacks, as bin/glazecalc.ts runs them under the CDK CLI and the
+// The five stacks, as bin/glazecalc.ts runs them under the CDK CLI and the
 // tests build them in memory. Each stack is its own CloudFormation stack, so
-// the live resources can be imported one stack at a time (README.md).
+// the live resources can be imported or deployed one stack at a time (README.md).
 import { App, RemovalPolicies, Validations, type AppProps } from 'aws-cdk-lib';
 import { AwsSolutionsChecks } from 'cdk-nag';
 import { AccessStack } from './access-stack.ts';
+import { EdgeStack } from './edge-stack.ts';
 import { InboundStack } from './inbound-stack.ts';
 import { MailStack } from './mail-stack.ts';
 import { ServerStack } from './server-stack.ts';
@@ -16,6 +17,7 @@ export interface GlazecalcApp {
   readonly server: ServerStack;
   readonly mail: MailStack;
   readonly inbound: InboundStack;
+  readonly edge: EdgeStack;
 }
 
 export function glazecalcApp(props: AppProps = {}): GlazecalcApp {
@@ -46,6 +48,13 @@ export function glazecalcApp(props: AppProps = {}): GlazecalcApp {
     ...stackProps,
     description: 'glazecalc: SES receiving for six addresses, the mail bucket and the forwarder'
   });
+  // CloudFront requires its viewer ACM certificate in us-east-1, regardless of
+  // where the origin runs.
+  const edge = new EdgeStack(app, 'glazecalc-edge', {
+    ...stackProps,
+    env: { account: settings.account, region: 'us-east-1' },
+    description: 'glazecalc: CloudFront distribution, static cache policy and viewer certificate'
+  });
 
   // Every resource is kept if it leaves its stack, is replaced, or the stack
   // is deleted: these are live resources (the instance holds the database),
@@ -60,5 +69,5 @@ export function glazecalcApp(props: AppProps = {}): GlazecalcApp {
   // with its reason.
   Validations.of(app).addPlugins(new AwsSolutionsChecks(app, { verbose: true }));
 
-  return { app, settings, access, server, mail, inbound };
+  return { app, settings, access, server, mail, inbound, edge };
 }

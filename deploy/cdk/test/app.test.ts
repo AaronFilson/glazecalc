@@ -31,7 +31,7 @@ describe('the app', () => {
       assert.equal(resource.DeletionPolicy, 'RetainExceptOnCreate', `${stack}/${id}`);
       assert.equal(resource.UpdateReplacePolicy, 'Retain', `${stack}/${id}`);
     }
-    for (const stack of [built.access, built.server, built.mail, built.inbound]) {
+    for (const stack of [built.access, built.server, built.mail, built.inbound, built.edge]) {
       assert.equal(stack.terminationProtection, true, stack.stackName);
     }
   });
@@ -75,6 +75,7 @@ describe('the app', () => {
     // Every other stack is the same.
     assert.deepEqual(live.access.toJSON(), normal.access.toJSON());
     assert.deepEqual(live.mail.toJSON(), normal.mail.toJSON());
+    assert.deepEqual(live.edge.toJSON(), normal.edge.toJSON());
 
     // Server: no TLS-only policy on the backup bucket (it has none live), and
     // no termination protection on the instance.
@@ -94,24 +95,28 @@ describe('the app', () => {
   it('checks the settings, from cdk.json or -c', () => {
     const settings = (context: Record<string, unknown>) => readSettings(glazecalcApp({ context }).app.node);
     assert.equal(settings({}).account, '724654236968');
+    assert.equal(settings({}).hostedZoneId, 'Z383KEIS9CPHD5');
     assert.equal(settings({ import: 'true' }).import, true);
     assert.equal(settings({ import: false }).import, false);
     assert.equal(settings({ ownerInboxVersion: '3' }).ownerInboxVersion, 3);
     assert.deepEqual(settings({ oldServers: 'i-0123456789abcdef0' }).oldServers, ['i-0123456789abcdef0']);
     assert.throws(() => settings({ account: '72465423696' }), /account must match/);
     assert.throws(() => settings({ region: 'Oregon' }), /region must match/);
+    assert.throws(() => settings({ hostedZoneId: '/hostedzone/Z383KEIS9CPHD5' }), /hostedZoneId must match/);
     assert.throws(() => settings({ launchTemplateVersion: '$Latest' }), /launchTemplateVersion must match/);
     assert.throws(() => settings({ import: 'yes' }), /import must be true or false/);
     assert.throws(() => settings({ ownerInboxVersion: '0' }), /ownerInboxVersion must be a whole number/);
     assert.throws(() => settings({ oldServers: 'web-1' }), /oldServers: "web-1" is not an instance id/);
   });
 
-  it('puts every stack in the account and region of the context', () => {
+  it('puts every stack in the account and region of the context, and the edge stack in us-east-1', () => {
     const built = build({ account: '111122223333', region: 'eu-west-1' });
     for (const stack of [built.access, built.server, built.mail, built.inbound]) {
       assert.equal(stack.account, '111122223333');
       assert.equal(stack.region, 'eu-west-1');
     }
+    assert.equal(built.edge.account, '111122223333');
+    assert.equal(built.edge.region, 'us-east-1');
     built.templates.inbound.hasResourceProperties('AWS::S3::Bucket', { BucketName: 'glazecalc-mail-111122223333' });
   });
 });

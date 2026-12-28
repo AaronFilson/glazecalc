@@ -67,6 +67,43 @@ export function headerProblems(headers, url) {
 const isStaging = (url) => new URL(url).hostname.startsWith('staging.');
 
 /**
+ * Parses a robots.txt file into User-agent groups: each agent name (lowercased)
+ * mapped to its directive lines (e.g. "disallow: /api/").
+ * @param {string} text
+ * @returns {Map<string, string[]>}
+ */
+function parseRobotsGroups(text) {
+  const groups = new Map();
+  let currentAgents = [];
+  let sawRule = false;
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.replace(/#.*$/, '').trim();
+    if (!line) {
+      currentAgents = [];
+      sawRule = false;
+      continue;
+    }
+    const match = /^([A-Za-z-]+)\s*:\s*(.*)$/.exec(line);
+    if (!match) continue;
+    const field = match[1].toLowerCase();
+    const value = match[2].trim();
+    if (field === 'user-agent') {
+      if (sawRule) {
+        currentAgents = [];
+        sawRule = false;
+      }
+      const agent = value.toLowerCase();
+      currentAgents.push(agent);
+      if (!groups.has(agent)) groups.set(agent, []);
+    } else if (field !== 'sitemap' && currentAgents.length) {
+      sawRule = true;
+      for (const agent of currentAgents) groups.get(agent).push(`${field}: ${value}`);
+    }
+  }
+  return groups;
+}
+
+/**
  * What is wrong with /robots.txt for production or staging.
  * @param {number} status
  * @param {string} text
@@ -76,14 +113,21 @@ const isStaging = (url) => new URL(url).hostname.startsWith('staging.');
 export function robotsProblems(status, text, base) {
   if (status !== 200) return [`answered ${status}`];
   const problems = [];
+  const groups = parseRobotsGroups(text);
+  const wildcard = groups.get('*') ?? [];
   if (isStaging(base)) {
-    if (!/^Disallow:\s*\/\s*$/m.test(text)) problems.push('staging does not disallow /');
+    if (!wildcard.includes('disallow: /')) problems.push('staging does not disallow /');
     if (/^Sitemap:/im.test(text)) problems.push('staging names a sitemap');
     return problems;
   }
-  if (/^Disallow:\s*\/\s*$/m.test(text)) problems.push('production disallows /');
-  if (!/^Disallow:\s*\/api\/\s*$/m.test(text)) problems.push('does not disallow /api/');
-  if (!/^Disallow:\s*\/mcp\s*$/m.test(text)) problems.push('does not disallow /mcp');
+  if (wildcard.includes('disallow: /')) problems.push('production disallows /');
+  if (!wildcard.includes('disallow: /api/')) problems.push('does not disallow /api/');
+  if (!wildcard.includes('disallow: /mcp')) problems.push('does not disallow /mcp');
+  for (const [agent, rules] of groups) {
+    if (agent === '*' || rules.includes('disallow: /')) continue;
+    if (!rules.includes('disallow: /api/')) problems.push(`${agent} does not disallow /api/`);
+    if (!rules.includes('disallow: /mcp')) problems.push(`${agent} does not disallow /mcp`);
+  }
   if (!text.includes(`Sitemap: ${base}/sitemap.xml`)) problems.push(`lacks Sitemap: ${base}/sitemap.xml`);
   return problems;
 }
