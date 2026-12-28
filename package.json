@@ -80,7 +80,7 @@
   "homepage": "https://github.com/AaronFilson/glazecalc#readme",
   "dependencies": {
     "@modelcontextprotocol/server": "2.6.0",
-    "@simplewebauthn/server": "14.1.0",
+    "@simplewebauthn/server": "14.2.1",
     "bcrypt": "6.0.0",
     "express": "5.3.0",
     "express-rate-limit": "8.7.6",
