@@ -9,8 +9,7 @@
 //   409 { code: 'record-conflict', record }   the record is at another revision; `record` is how it is now
 //   404 { code: 'record-gone' }               there is no such record any more (removed, or in the Trash)
 //
-// A record saved before revisions has none: it reads as 0, and the boot
-// migration (server/lib/record_rev_migration.ts) writes 0 to it.
+// A record with no rev field reads as 0.
 import type { Request } from 'express';
 import { say } from './messages.ts';
 import type { Reply } from './rest_changes.ts';
@@ -64,7 +63,7 @@ export const revInput = (value: unknown): number | undefined =>
 
 /**
  * The part of a record's filter that holds it to a revision; nothing for no
- * revision. 0 also matches a record that has none (not migrated yet).
+ * revision. 0 also matches a record with no rev field.
  */
 export const revFilter = (rev: number | undefined): Record<string, unknown> => {
   if (rev === undefined) return {};

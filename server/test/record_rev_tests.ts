@@ -1,5 +1,4 @@
 import { Types } from 'mongoose';
-import { addMissingRevs } from '../lib/record_rev_migration.ts';
 import { ifMatchOf, revFilter, revOf } from '../lib/record_rev.ts';
 import Note from '../models/note.ts';
 import Recipe from '../models/recipe.ts';
@@ -238,29 +237,6 @@ describe('Record revisions: rev, updatedAt and If-Match', () => {
       expect(revFilter(undefined)).to.eql({});
       expect(revFilter(2)).to.eql({ rev: 2 });
       expect(revFilter(0)).to.have.property('$or');
-    });
-  });
-
-  describe('the start-up migration', () => {
-    it('gives older records a rev of 0 once, and leaves counted ones alone', async () => {
-      const owner = String(user._id);
-      const old = new Types.ObjectId();
-      await Recipe.collection.insertOne({ ...recipe, _id: old, ownedBy: owner });
-      const counted = await create();
-      await change(counted._id, 'Changed', '"0"');
-      await User.collection.updateOne({ _id: user._id }, { $unset: { prefsRev: 1, pricesRev: 1 } });
-
-      const first = await addMissingRevs();
-      expect(first.records).to.be.at.least(1);
-      expect(first.accounts).to.be.at.least(1);
-      expect(await Recipe.collection.countDocuments({ rev: { $exists: false } })).to.equal(0);
-      expect(((await Recipe.collection.findOne({ _id: old })) as { rev?: number }).rev).to.equal(0);
-      expect((await stored(counted._id)).rev).to.equal(1);
-      const row = (await User.collection.findOne({ _id: user._id })) as { prefsRev?: number; pricesRev?: number };
-      expect([row.prefsRev, row.pricesRev]).to.eql([0, 0]);
-
-      const second = await addMissingRevs();
-      expect(second).to.eql({ records: 0, accounts: 0 });
     });
 
     it('lets a record with no rev be changed from If-Match 0', async () => {

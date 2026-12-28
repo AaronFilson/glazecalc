@@ -1,7 +1,7 @@
 // What holds for every stack: cdk-nag passes (and really runs), everything is
-// retained, nothing the import cannot take (separate IAM policies, template
-// parameters, references across stacks), no private address in a template,
-// import mode, and the settings' checks.
+// retained, nothing separate from its role/user (separate IAM policies,
+// template parameters, references across stacks), no private address in a
+// template, and the settings' checks.
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
@@ -69,44 +69,16 @@ describe('the app', () => {
     }
   });
 
-  it('in import mode, leaves out only what the first deploy after the import adds', () => {
-    const live = build({ import: 'true' }).templates;
-    const normal = builtWithDefaults().templates;
-    // Every other stack is the same.
-    assert.deepEqual(live.access.toJSON(), normal.access.toJSON());
-    assert.deepEqual(live.mail.toJSON(), normal.mail.toJSON());
-    assert.deepEqual(live.edge.toJSON(), normal.edge.toJSON());
-
-    // Server: no TLS-only policy on the backup bucket (it has none live), and
-    // no termination protection on the instance.
-    const server = structuredClone(normal.server.toJSON());
-    delete server.Resources[normal.server.getResourceId('AWS::S3::BucketPolicy')];
-    delete server.Resources[normal.server.getResourceId('AWS::EC2::Instance')].Properties.DisableApiTermination;
-    assert.deepEqual(live.server.toJSON(), server);
-
-    // Inbound: the mail bucket's policy is SES's statement alone, as it is live.
-    const inbound = structuredClone(normal.inbound.toJSON());
-    const policyId = normal.inbound.getResourceId('AWS::S3::BucketPolicy');
-    const statements = inbound.Resources[policyId].Properties.PolicyDocument.Statement as { Effect: string }[];
-    inbound.Resources[policyId].Properties.PolicyDocument.Statement = statements.filter((s) => s.Effect !== 'Deny');
-    assert.deepEqual(live.inbound.toJSON(), inbound);
-  });
-
   it('checks the settings, from cdk.json or -c', () => {
     const settings = (context: Record<string, unknown>) => readSettings(glazecalcApp({ context }).app.node);
     assert.equal(settings({}).account, '724654236968');
     assert.equal(settings({}).hostedZoneId, 'Z383KEIS9CPHD5');
-    assert.equal(settings({ import: 'true' }).import, true);
-    assert.equal(settings({ import: false }).import, false);
     assert.equal(settings({ ownerInboxVersion: '3' }).ownerInboxVersion, 3);
-    assert.deepEqual(settings({ oldServers: 'i-0123456789abcdef0' }).oldServers, ['i-0123456789abcdef0']);
     assert.throws(() => settings({ account: '72465423696' }), /account must match/);
     assert.throws(() => settings({ region: 'Oregon' }), /region must match/);
     assert.throws(() => settings({ hostedZoneId: '/hostedzone/Z383KEIS9CPHD5' }), /hostedZoneId must match/);
     assert.throws(() => settings({ launchTemplateVersion: '$Latest' }), /launchTemplateVersion must match/);
-    assert.throws(() => settings({ import: 'yes' }), /import must be true or false/);
     assert.throws(() => settings({ ownerInboxVersion: '0' }), /ownerInboxVersion must be a whole number/);
-    assert.throws(() => settings({ oldServers: 'web-1' }), /oldServers: "web-1" is not an instance id/);
   });
 
   it('puts every stack in the account and region of the context, and the edge stack in us-east-1', () => {

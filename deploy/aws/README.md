@@ -22,8 +22,7 @@ these commands.
   snapshots of any volume, parameters under `/glazecalc/`, the backup bucket and objects in it,
   alarms named `glazecalc-*`, Data Lifecycle Manager policies, budgets, and the service-linked
   role `AWSServiceRoleForCloudWatchEvents` (for the alarms' EC2 actions). It may change DNS
-  records only for glazecalcapp.com and its subdomains, and stop, start or terminate the two old
-  servers and read their console output.
+  records only for glazecalcapp.com and its subdomains.
 
 Defaults chosen in these files, change them before running if you decide otherwise:
 region **us-west-2** (where the old instance is), image registry **GHCR**, MongoDB

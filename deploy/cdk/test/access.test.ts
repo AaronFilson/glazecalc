@@ -105,9 +105,5 @@ describe('access stack', () => {
       JSON.stringify(role.Properties!.Policies),
       /"arn:aws:ssm:eu-west-1:111122223333:document\/glazecalc-deploy"/
     );
-    // An instance list of none drops the operator policy's OldServers statement.
-    const { templates: none } = build({ oldServers: '' });
-    const operator = resourceNamed(none.access, 'AWS::IAM::ManagedPolicy', 'ManagedPolicyName', 'glazecalc-operator');
-    assert.doesNotMatch(JSON.stringify(operator.Properties!.PolicyDocument), /OldServers/);
   });
 });

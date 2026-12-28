@@ -32,24 +32,10 @@ export interface Settings {
    */
   readonly ownerInboxVersion: number;
   /**
-   * The instances from before this setup, which the operator policy lets the
-   * CLI user stop, start or terminate, and read the console output of
-   * (deploy/aws/README.md, step 0). Empty once they are gone, and the
-   * policy's OldServers statement goes with them.
-   */
-  readonly oldServers: readonly string[];
-  /**
    * The SES bounce-rate reputation alarm. deploy/aws/README.md, section 14,
-   * gives this default but not the live name: check it before the import.
+   * gives this default.
    */
   readonly bounceAlarmName: string;
-  /**
-   * The stacks as they are live today, for cdk import (README.md, "Bringing the
-   * live resources under CDK"): without the changes this app makes on top
-   * (TLS-only bucket policies, termination protection), which the first
-   * cdk deploy after the import then makes in the open.
-   */
-  readonly import: boolean;
 }
 
 export const DEFAULTS: Settings = {
@@ -62,9 +48,7 @@ export const DEFAULTS: Settings = {
   launchTemplateVersion: '1',
   rootDeviceName: '/dev/xvda',
   ownerInboxVersion: 1,
-  oldServers: ['i-07a925b2d7d19f991', 'i-052d3dcd53fa88288'],
-  bounceAlarmName: 'glazecalc-ses-bounce-rate',
-  import: false
+  bounceAlarmName: 'glazecalc-ses-bounce-rate'
 };
 
 /** Each setting's check: a value that would make a wrong ARN or name stops the synth. */
@@ -87,19 +71,6 @@ export function readSettings(node: Node): Settings {
     const fallback = DEFAULTS[key];
     if (given === undefined) return fallback;
     // -c key=value always gives a string; cdk.json gives JSON types.
-    if (Array.isArray(fallback)) {
-      const list = Array.isArray(given) ? given.map(String) : String(given).split(',').filter(Boolean);
-      for (const id of list) {
-        if (!/^i-[0-9a-f]{8,17}$/.test(id))
-          throw new Error(`Context ${key}: ${JSON.stringify(id)} is not an instance id.`);
-      }
-      return list as unknown as Settings[K];
-    }
-    if (typeof fallback === 'boolean') {
-      if (given === true || given === 'true') return true as Settings[K];
-      if (given === false || given === 'false') return false as Settings[K];
-      throw new Error(`Context ${key} must be true or false, not ${JSON.stringify(given)}.`);
-    }
     if (typeof fallback === 'number') {
       const value = typeof given === 'number' ? given : Number(given);
       if (!Number.isInteger(value) || value < 1) {
@@ -124,9 +95,7 @@ export function readSettings(node: Node): Settings {
     launchTemplateVersion: read('launchTemplateVersion'),
     rootDeviceName: read('rootDeviceName'),
     ownerInboxVersion: read('ownerInboxVersion'),
-    oldServers: read('oldServers'),
-    bounceAlarmName: read('bounceAlarmName'),
-    import: read('import')
+    bounceAlarmName: read('bounceAlarmName')
   };
 }
 

@@ -152,15 +152,6 @@
       "Resource": "arn:aws:ec2:us-west-2:724654236968:*/*"
     },
     {
-      "Sid": "OldServers",
-      "Effect": "Allow",
-      "Action": ["ec2:StopInstances", "ec2:StartInstances", "ec2:TerminateInstances", "ec2:GetConsoleOutput"],
-      "Resource": [
-        "arn:aws:ec2:us-west-2:724654236968:instance/i-07a925b2d7d19f991",
-        "arn:aws:ec2:us-west-2:724654236968:instance/i-052d3dcd53fa88288"
-      ]
-    },
-    {
       "Sid": "Snapshots",
       "Effect": "Allow",
       "Action": "ec2:CreateSnapshot",

@@ -1,9 +1,12 @@
 #!/usr/bin/env bash
 # Turns on HTTPS for glazecalcapp.com: gets a Let's Encrypt certificate with
-# certbot and switches nginx from glazecalc-http.conf to glazecalc.conf.
+# certbot (for glazecalcapp.com, www.glazecalcapp.com and origin.glazecalcapp.com)
+# and switches nginx from glazecalc-http.conf to glazecalc.conf.
 #
-# Run once as root after the DNS switch: Let's Encrypt checks both names over
-# port 80, so they must already point at this instance. Running it again is
+# Run once as root after DNS is in place: origin.glazecalcapp.com must point at
+# this instance's Elastic IP, while glazecalcapp.com and www.glazecalcapp.com
+# may resolve either here or to CloudFront (which forwards
+# /.well-known/acme-challenge/ to origin.glazecalcapp.com). Running it again is
 # safe; it keeps the current certificate and refreshes the nginx files
 # (install-nginx.sh). certbot.timer renews the certificate and reloads nginx
 # afterwards. Deploys install the nginx files themselves, so after the first
@@ -17,28 +20,20 @@
 #                                 (certbot --expand) and turns on its nginx site,
 #                                 nginx/glazecalc-staging.conf. Its DNS record
 #                                 must exist first (deploy/README.md, Staging).
-#   ./enable-https.sh --with-origin
-#                                 also origin.glazecalcapp.com, the direct origin
-#                                 hostname CloudFront connects to over HTTPS
-#                                 (deploy/cdk/README.md, glazecalc-edge). Its A
-#                                 record must point at this instance first.
 #
-# Without --with-staging or --with-origin the certificate keeps the names it
-# has: production's two, plus staging or origin if added before (a run without
-# a flag never removes a name; deploy/README.md, Staging, says how to retire
-# one). The nginx files come from the commits production and staging run
-# (master's before the first deploy); GLAZECALC_STAGING_REF (a branch or commit)
-# takes the staging site's file from there instead.
+# Without --with-staging the certificate keeps the names it has: production's
+# three, plus staging if added before (a run without the flag never removes a
+# name; deploy/README.md, Staging, says how to retire one). The nginx files
+# come from the commits production and staging run (master's before the first
+# deploy); GLAZECALC_STAGING_REF (a branch or commit) takes the staging site's
+# file from there instead.
 set -euo pipefail
 
 with_staging=false
-with_origin=false
 certbot_args=()
 for arg in "$@"; do
   if [ "$arg" = --with-staging ]; then
     with_staging=true
-  elif [ "$arg" = --with-origin ]; then
-    with_origin=true
   else
     certbot_args+=("$arg")
   fi
@@ -52,20 +47,15 @@ if [[ ! "$staging_ref" =~ ^[A-Za-z0-9_][A-Za-z0-9._/-]*$ ]] || [[ "$staging_ref"
   exit 2
 fi
 
-domains=(glazecalcapp.com www.glazecalcapp.com)
+domains=(glazecalcapp.com www.glazecalcapp.com "$origin")
 cert=/etc/letsencrypt/live/glazecalcapp.com/cert.pem
 has_staging=false
-has_origin=false
-if [ -f "$cert" ]; then
-  san=$(openssl x509 -in "$cert" -noout -ext subjectAltName 2>/dev/null || true)
-  if printf '%s\n' "$san" | grep -Eq "DNS:${staging}(,|$)"; then has_staging=true; fi
-  if printf '%s\n' "$san" | grep -Eq "DNS:${origin}(,|$)"; then has_origin=true; fi
+if [ -f "$cert" ] && openssl x509 -in "$cert" -noout -ext subjectAltName 2>/dev/null | grep -Eq "DNS:${staging}(,|$)"; then
+  has_staging=true
 fi
 if [ "$with_staging" = true ] || [ "$has_staging" = true ]; then domains+=("$staging"); fi
-if [ "$with_origin" = true ] || [ "$has_origin" = true ]; then domains+=("$origin"); fi
 expand=()
-if { [ "$with_staging" = true ] && [ "$has_staging" = false ]; } \
-  || { [ "$with_origin" = true ] && [ "$has_origin" = false ]; }; then
+if [ "$with_staging" = true ] && [ "$has_staging" = false ]; then
   expand=(--expand)
 fi
 
@@ -74,16 +64,14 @@ imds() { curl -fsS -H "X-aws-ec2-metadata-token: $token" "http://169.254.169.254
 region=$(imds placement/region)
 public_ip=$(imds public-ipv4)
 
-origin_active=false
-if [ "$with_origin" = true ] || [ "$has_origin" = true ]; then origin_active=true; fi
 for name in "${domains[@]}"; do
   # getent fails when the name does not resolve at all; report that below too.
   resolved=$(getent ahostsv4 "$name" | awk 'NR == 1 { print $1 }' || true)
-  # Once CloudFront sits in front of glazecalcapp.com, www.glazecalcapp.com and
-  # staging.glazecalcapp.com, those names resolve to CloudFront (which forwards
-  # /.well-known/acme-challenge/ to origin.glazecalcapp.com), while
-  # origin.glazecalcapp.com must always point at this instance's Elastic IP.
-  if [ "$origin_active" = true ] && [ "$name" != "$origin" ]; then
+  # CloudFront sits in front of glazecalcapp.com, www.glazecalcapp.com and
+  # staging.glazecalcapp.com (forwarding /.well-known/acme-challenge/ to
+  # origin.glazecalcapp.com), while origin.glazecalcapp.com points directly at
+  # this instance's Elastic IP.
+  if [ "$name" != "$origin" ]; then
     if [ -z "$resolved" ]; then
       echo "$name does not resolve in DNS." >&2
       exit 1
