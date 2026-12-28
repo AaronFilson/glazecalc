@@ -118,16 +118,9 @@ else
 fi
 
 # The nginx log rotation (14 days, as the privacy notice says), with
-# production's files. Debian's cloud image has no logrotate, and an instance
-# set up before setup-instance.sh installed it rotated nothing, so it is
-# installed here once (its logrotate.timer runs daily). A failed download or
+# production's files (logrotate.timer runs daily). A failed download or
 # an invalid file leaves the one in use, saying why.
 if [ "$site" = production ]; then
-  if ! command -v logrotate > /dev/null; then
-    echo 'nginx: logrotate is not installed, so the logs are never rotated; installing it.'
-    DEBIAN_FRONTEND=noninteractive apt-get -o DPkg::Lock::Timeout=120 install -y -q logrotate > /dev/null \
-      || echo 'nginx: could not install logrotate (above); install it by hand: apt-get install -y logrotate' >&2
-  fi
   if ! curl -fsSL "$raw/logrotate/nginx" -o "$new/logrotate-nginx"; then
     echo 'nginx: could not download the log rotation; the current one is unchanged.' >&2
   elif ! command -v logrotate > /dev/null; then

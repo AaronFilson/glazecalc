@@ -57,7 +57,7 @@ export class InboundStack extends Stack {
       bucketName: `glazecalc-mail-${account}`,
       blockPublicAccess: BlockPublicAccess.BLOCK_ALL,
       encryption: BucketEncryption.S3_MANAGED,
-      enforceSSL: !settings.import,
+      enforceSSL: true,
       lifecycleRules: [
         {
           id: 'expire-mail',
@@ -82,13 +82,6 @@ export class InboundStack extends Stack {
       reason:
         'Only SES writes here and only the forwarder reads, one object a message; a second bucket for access logs would be one more to keep private and expire, for a few messages a month.'
     });
-    if (settings.import) {
-      Validations.of(this.mail).acknowledge({
-        id: 'AwsSolutions-S10',
-        reason:
-          "Import mode: the bucket policy as it is live (SES's statement only). The deploy after the import adds the TLS-only statement."
-      });
-    }
 
     // mail-forwarder-trust.json and mail-forwarder-policy.json. Written out:
     // the bucket's grantRead would add s3:GetObject*, s3:GetBucket* and

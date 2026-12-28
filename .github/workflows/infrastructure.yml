@@ -1,10 +1,10 @@
 name: Infrastructure
 
 # The AWS setup as CDK stacks (deploy/cdk): synthesizes them, which runs
-# cdk-nag's AWS Solutions rules on every template, in normal and import mode,
-# and runs the tests against the JSON documents in deploy/aws/ and the
-# snapshots. Nothing here signs in to AWS: synthesizing needs no account, and
-# deploying stays by hand (deploy/cdk/README.md).
+# cdk-nag's AWS Solutions rules on every template, and runs the tests against
+# the JSON documents in deploy/aws/ and the snapshots. Nothing here signs in
+# to AWS: synthesizing needs no account, and deploying stays by hand
+# (deploy/cdk/README.md).
 on:
   push:
     branches: [master]
@@ -69,12 +69,9 @@ jobs:
         run: npm run typecheck
 
       # cdk-nag runs as the app synthesizes: an unacknowledged finding fails
-      # it, and --strict fails on any warning too. Import mode is what
-      # cdk import would use, so it must pass the same rules.
+      # it, and --strict fails on any warning too.
       - name: Synthesize, with cdk-nag
-        run: |
-          npx --no-install cdk synth --quiet --strict
-          npx --no-install cdk synth --quiet --strict -c import=true
+        run: npx --no-install cdk synth --quiet --strict
 
       - name: Tests
         run: npm test

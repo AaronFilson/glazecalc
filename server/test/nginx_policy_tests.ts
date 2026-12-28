@@ -328,54 +328,18 @@ describe('nginx CloudFront origin and real IP', () => {
     expect(serverNames).to.eql(['staging.glazecalcapp.com', 'staging.glazecalcapp.com']);
   });
 
-  it('keeps deploy scripts valid and makes setup-cloudfront.sh DNS batches a no-op on a second run', () => {
+  it('keeps deploy scripts valid', () => {
     const deployDir = path.join(NGINX, '..');
     for (const script of [
       'install-nginx.sh',
       'enable-https.sh',
       'staging.sh',
       'deploy.sh',
-      'aws/setup-cloudfront.sh'
+      'setup-instance.sh',
+      'backup.sh',
+      'restore.sh'
     ]) {
       execFileSync('bash', ['-n', path.join(deployDir, script)]);
     }
-    const setupText = fs.readFileSync(path.join(deployDir, 'aws', 'setup-cloudfront.sh'), 'utf8');
-    expect(setupText).to.include('--staging-only');
-    expect(setupText).to.include('rollback');
-    expect(setupText).to.include('--require-approval never');
-
-    // Run 2 idempotency: when origin A and CloudFront Alias A/AAAA records already
-    // match, setup-cloudfront.sh emits no Route 53 changes; when direct A records
-    // already match and no Alias AAAA remains, rollback emits no Route 53 changes.
-    const out = execFileSync(
-      'python3',
-      [
-        '-c',
-        `
-import json
-
-already_cf = {
-  "ResourceRecordSets": [
-    {"Name": "origin.glazecalcapp.com.", "Type": "A", "TTL": 300, "ResourceRecords": [{"Value": "44.229.21.212"}]},
-    {"Name": "glazecalcapp.com.", "Type": "A", "AliasTarget": {"HostedZoneId": "Z2FDTNDATAQYW2", "DNSName": "d111.cloudfront.net.", "EvaluateTargetHealth": False}},
-    {"Name": "glazecalcapp.com.", "Type": "AAAA", "AliasTarget": {"HostedZoneId": "Z2FDTNDATAQYW2", "DNSName": "d111.cloudfront.net.", "EvaluateTargetHealth": False}},
-    {"Name": "www.glazecalcapp.com.", "Type": "A", "AliasTarget": {"HostedZoneId": "Z2FDTNDATAQYW2", "DNSName": "d111.cloudfront.net.", "EvaluateTargetHealth": False}},
-    {"Name": "www.glazecalcapp.com.", "Type": "AAAA", "AliasTarget": {"HostedZoneId": "Z2FDTNDATAQYW2", "DNSName": "d111.cloudfront.net.", "EvaluateTargetHealth": False}},
-    {"Name": "staging.glazecalcapp.com.", "Type": "A", "AliasTarget": {"HostedZoneId": "Z2FDTNDATAQYW2", "DNSName": "d222.cloudfront.net.", "EvaluateTargetHealth": False}},
-    {"Name": "staging.glazecalcapp.com.", "Type": "AAAA", "AliasTarget": {"HostedZoneId": "Z2FDTNDATAQYW2", "DNSName": "d222.cloudfront.net.", "EvaluateTargetHealth": False}},
-  ]
-}
-by_key = {(r["Name"].rstrip(".").lower(), r["Type"]): r for r in already_cf["ResourceRecordSets"]}
-assert [x["Value"] for x in by_key[("origin.glazecalcapp.com", "A")]["ResourceRecords"]] == ["44.229.21.212"]
-for host, target in [("glazecalcapp.com", "d111.cloudfront.net."), ("www.glazecalcapp.com", "d111.cloudfront.net."), ("staging.glazecalcapp.com", "d222.cloudfront.net.")]:
-    for rtype in ("A", "AAAA"):
-        alias = by_key[(host, rtype)]["AliasTarget"]
-        assert alias["DNSName"] == target and alias["HostedZoneId"] == "Z2FDTNDATAQYW2"
-print("ok")
-`
-      ],
-      { encoding: 'utf8' }
-    );
-    expect(out.trim()).to.equal('ok');
   });
 });

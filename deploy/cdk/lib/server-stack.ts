@@ -56,7 +56,7 @@ export class ServerStack extends Stack {
       blockPublicAccess: BlockPublicAccess.BLOCK_ALL,
       encryption: BucketEncryption.S3_MANAGED,
       // Requests without TLS are refused (the AWS CLI on the instance always uses it).
-      enforceSSL: !settings.import,
+      enforceSSL: true,
       lifecycleRules: [
         {
           id: 'expire-dumps',
@@ -71,13 +71,6 @@ export class ServerStack extends Stack {
       reason:
         'Only the instance role reads and writes here, a few objects a night; a second bucket for access logs would be one more to keep private and expire, for a one-instance app (docs/adr/0001).'
     });
-    if (settings.import) {
-      Validations.of(this.backups).acknowledge({
-        id: 'AwsSolutions-S10',
-        reason:
-          'Import mode: the bucket as it is live, with no policy. The deploy after the import adds the TLS-only one.'
-      });
-    }
 
     // The scripts on the instance find the bucket by this parameter (backup.sh, restore.sh).
     new StringParameter(this, 'BackupBucketParameter', {
@@ -202,7 +195,7 @@ export class ServerStack extends Stack {
       launchTemplate: { launchTemplateId: this.launchTemplate.ref, version: settings.launchTemplateVersion },
       tags: nameAndApp,
       // The one copy of the database between backups: refuse to terminate it by mistake.
-      ...(settings.import ? {} : { disableApiTermination: true })
+      disableApiTermination: true
     });
     Validations.of(this.instance).acknowledge(
       {
@@ -216,12 +209,6 @@ export class ServerStack extends Stack {
           "Basic monitoring's five-minute metrics are enough here, and detailed monitoring is billed; the status checks the alarms watch come every minute without it."
       }
     );
-    if (settings.import) {
-      Validations.of(this.instance).acknowledge({
-        id: 'AwsSolutions-EC29',
-        reason: 'Import mode: the instance as it is live. The deploy after the import turns termination protection on.'
-      });
-    }
 
     // Step 9: the address DNS points at.
     new CfnEIP(this, 'ElasticIp', { domain: 'vpc', instanceId: this.instance.ref, tags: nameAndApp });

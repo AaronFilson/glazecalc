@@ -190,7 +190,7 @@ export class AccessStack extends Stack {
  * t4g.small, changes DNS only for the domain, and reads the rest. Close to
  * IAM's 6,144-character limit for a managed policy.
  */
-function operatorPolicyDocument({ account, region, domain, oldServers }: Settings): PolicyDocument {
+function operatorPolicyDocument({ account, region, domain }: Settings): PolicyDocument {
   const ec2 = `arn:aws:ec2:${region}:${account}`;
   const snapshots = `arn:aws:ec2:${region}::snapshot/*`;
   const backups = `arn:aws:s3:::glazecalc-backups-${account}`;
@@ -316,16 +316,6 @@ function operatorPolicyDocument({ account, region, domain, oldServers }: Setting
         conditions: { StringEquals: { [`aws:ResourceTag/${APP_TAG.key}`]: APP_TAG.value } }
       }),
       new PolicyStatement({ sid: 'AttachIp', actions: ['ec2:AssociateAddress'], resources: [`${ec2}:*/*`] }),
-      // The servers from before this setup, to stop or retire; none once they are gone.
-      ...(oldServers.length === 0
-        ? []
-        : [
-            new PolicyStatement({
-              sid: 'OldServers',
-              actions: ['ec2:StopInstances', 'ec2:StartInstances', 'ec2:TerminateInstances', 'ec2:GetConsoleOutput'],
-              resources: oldServers.map((id) => `${ec2}:instance/${id}`)
-            })
-          ]),
       new PolicyStatement({
         sid: 'Snapshots',
         actions: ['ec2:CreateSnapshot'],

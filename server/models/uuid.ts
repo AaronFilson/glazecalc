@@ -18,7 +18,7 @@ const isStandardUuid = (uuid: string): boolean => {
   return standardUuids.has(uuid);
 };
 
-// No default: a record read without one (saved before UUIDs, until the migration gives it one) has none,
+// No default: a record read without one has none,
 // rather than a new one at every read. A new record is given one as it is saved (keepUuidOwn).
 export const uuidField = { uuid: { type: String } };
 
