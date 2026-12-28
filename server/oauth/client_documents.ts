@@ -23,7 +23,7 @@ import type { AdapterPayload, ClientMetadata } from 'oidc-provider';
 import * as log from '../lib/log.ts';
 import AccessToken from '../models/access_token.ts';
 import { OAuthRecord, recordKey } from './adapter.ts';
-import { CACHE_SECONDS, countFetch, guardedFetch } from './cimd.ts';
+import { CACHE_SECONDS, countFetch, expectDocumentFetch, guardedFetch } from './cimd.ts';
 
 const KIND = 'ClientDocument';
 /** After a check that could not be made or did not pass, how long until the next. */
@@ -103,7 +103,8 @@ const checkAgain = async (
   let fresh: AdapterPayload | undefined;
   let seconds = RETRY_SECONDS;
   try {
-    // redirect: 'manual', as oidc-provider fetches a document: never followed, and never taken for a key set (cimd.ts).
+    // Marked as a document fetch so private_key_jwt mode never mistakes it for a key set (cimd.ts).
+    expectDocumentFetch(clientId);
     const res = await guardedFetch(clientId, {
       method: 'GET',
       headers: { accept: 'application/json' },

@@ -305,8 +305,22 @@ export const addressKey = networkKey;
 export interface Asking {
   address: string | undefined;
   fetchesUntil?: number;
+  documentHref?: string;
 }
 let asking = (): Asking | undefined => undefined;
+const outsideRequest: { documentHref?: string } = {};
+
+/** Marks the next fetch of `url` as a client metadata document fetch (provider.ts allowFetch, client_documents.ts). */
+export const expectDocumentFetch = (url: string): void => {
+  (asking() ?? outsideRequest).documentHref = new URL(url).href;
+};
+
+const consumeDocumentFetch = (url: string): boolean => {
+  const holder = asking() ?? outsideRequest;
+  if (holder.documentHref !== new URL(url).href) return false;
+  delete holder.documentHref;
+  return true;
+};
 /** Sets where the request being answered comes from (server/oauth/provider.ts); gives back the one it replaces. */
 export const whoIsAsking = (request: () => Asking | undefined): (() => Asking | undefined) => {
   const before = asking;
@@ -345,6 +359,7 @@ export const countFetch = ({ address, host }: FetchFor, now = Date.now()): boole
 export const resetFetchCount = (): void => {
   fetchTimes = new Map();
   keySets.clear();
+  delete outsideRequest.documentHref;
 };
 
 /** What `work` gives, or the signal's reason as soon as it aborts, whichever comes first. */
@@ -409,7 +424,7 @@ export const guardedFetch = async (input: string | URL, init: RequestInit = {}):
   const url = String(input);
   if ((init.method ?? 'GET').toUpperCase() !== 'GET') throw new Error('only GET');
   if (!allowedClientIdUrl(url)) throw new Error('address not allowed');
-  if (isKeySetFetch(init)) return fetchKeySet(url, init);
+  if (isKeySetFetch(url)) return fetchKeySet(url, init);
   const answer = await fetchRaw(url, init);
   return responseOf(answer.status, answer.body, {
     'content-type': answer.headers['content-type'],
@@ -419,13 +434,14 @@ export const guardedFetch = async (input: string | URL, init: RequestInit = {}):
 };
 
 // An app's keys (private_key_jwt). oidc-provider fetches two things only: an
-// app's document, always with redirect: 'manual' (and client_documents.ts
-// asks the same), and the keys at the jwks_uri of an app whose document
-// passed checkClientMetadata, without. Sector identifiers and request objects
-// are refused or off. So with the mode on, a fetch without redirect: 'manual'
-// is a key set, and is held to the stricter rules here: were oidc-provider
-// ever to fetch a document another way, it would fail checkJwks and be
-// refused, never let through.
+// app's document (always authorized first through allowFetch in provider.ts, or
+// re-checked in client_documents.ts, both calling expectDocumentFetch) and the
+// keys at the jwks_uri of an app whose document passed checkClientMetadata
+// (both with redirect: 'manual' since oidc-provider 9.16.4). Sector identifiers
+// and request objects are refused or off. So with the mode on, any fetch not
+// preceded by expectDocumentFetch is a key set, and is held to the stricter
+// rules here: were oidc-provider ever to fetch a document another way, it would
+// fail checkJwks and be refused, never let through.
 //
 // A stranger can make the server fetch key sets (a token request with a junk
 // assertion, for an app whose keys are due), so the fetches have a budget,
@@ -460,8 +476,10 @@ export const MOST_KEYS = 5;
 /** At most this many key sets kept in memory that are not proven, and that are. */
 export const MOST_KEY_SETS = { unproven: 200, proven: 1000 } as const;
 
-const isKeySetFetch = (init: RequestInit): boolean =>
-  cimdAuthMode() === 'private_key_jwt' && init.redirect !== 'manual';
+const isKeySetFetch = (url: string): boolean => {
+  const isDocument = consumeDocumentFetch(url);
+  return !isDocument && cimdAuthMode() === 'private_key_jwt';
+};
 
 /** Members of a private or symmetric key: never in a public key set. */
 const PRIVATE_MEMBERS = ['d', 'p', 'q', 'dp', 'dq', 'qi', 'oth', 'k'];

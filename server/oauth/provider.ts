@@ -62,6 +62,7 @@ import {
   cimdAuthMode,
   CLIENT_KEY_ALGS,
   countFetch,
+  expectDocumentFetch,
   guardedFetch,
   markKeySetProven,
   MOST_BYTES,
@@ -524,9 +525,13 @@ const configuration = (mode: CimdAuthMode): Configuration => ({
       enabled: true,
       // Experimental in oidc-provider: draft 03 of the Client ID Metadata Document, acknowledged.
       ack: 'draft-03',
-      allowFetch: (_ctx, clientId) =>
-        allowedClientIdUrl(clientId) &&
-        countFetch({ address: current.getStore()?.address, host: new URL(clientId).host }),
+      allowFetch: (_ctx, clientId) => {
+        const allowed =
+          allowedClientIdUrl(clientId) &&
+          countFetch({ address: current.getStore()?.address, host: new URL(clientId).host });
+        if (allowed) expectDocumentFetch(clientId);
+        return allowed;
+      },
       // Every app is allowed; one with a working connection has its document kept from now on (client_documents.ts).
       allowClient: async (_ctx, client) => {
         await keepClientDocument(client.clientId, client.metadata()).catch((err: unknown) =>
