@@ -25,6 +25,10 @@ updates:
       # The types follow the Node release the app runs on (24 LTS), moved with it.
       - dependency-name: '@types/node'
         update-types: ['version-update:semver-major']
+      # Bootstrap 5.3's SCSS still calls Sass 1's global red()/green()/blue(), removed in Sass 2,
+      # and @angular/build pairs with sass-embedded ^1.70.0.
+      - dependency-name: sass-embedded
+        update-types: ['version-update:semver-major']
 
   # The MCP conformance suite and Inspector CI installs apart (scripts/mcp-conformance/).
   - package-ecosystem: npm

@@ -17,21 +17,34 @@
 #                                 (certbot --expand) and turns on its nginx site,
 #                                 nginx/glazecalc-staging.conf. Its DNS record
 #                                 must exist first (deploy/README.md, Staging).
+#   ./enable-https.sh --with-origin
+#                                 also origin.glazecalcapp.com, the direct origin
+#                                 hostname CloudFront connects to over HTTPS
+#                                 (deploy/cdk/README.md, glazecalc-edge). Its A
+#                                 record must point at this instance first.
 #
-# Without --with-staging the certificate keeps the names it has: production's
-# two, and the staging name only if it was added before (a run without the flag
-# never removes it; deploy/README.md, Staging, says how to retire it). The
-# nginx files come from the commits production and staging run (master's before
-# the first deploy); GLAZECALC_STAGING_REF (a branch or commit) takes the staging
-# site's file from there instead.
+# Without --with-staging or --with-origin the certificate keeps the names it
+# has: production's two, plus staging or origin if added before (a run without
+# a flag never removes a name; deploy/README.md, Staging, says how to retire
+# one). The nginx files come from the commits production and staging run
+# (master's before the first deploy); GLAZECALC_STAGING_REF (a branch or commit)
+# takes the staging site's file from there instead.
 set -euo pipefail
 
 with_staging=false
+with_origin=false
 certbot_args=()
 for arg in "$@"; do
-  if [ "$arg" = --with-staging ]; then with_staging=true; else certbot_args+=("$arg"); fi
+  if [ "$arg" = --with-staging ]; then
+    with_staging=true
+  elif [ "$arg" = --with-origin ]; then
+    with_origin=true
+  else
+    certbot_args+=("$arg")
+  fi
 done
 staging=staging.glazecalcapp.com
+origin=origin.glazecalcapp.com
 staging_ref=${GLAZECALC_STAGING_REF:-master}
 # It goes into a URL path: no "..", and no leading "/", "-" or ".".
 if [[ ! "$staging_ref" =~ ^[A-Za-z0-9_][A-Za-z0-9._/-]*$ ]] || [[ "$staging_ref" == *..* ]]; then
@@ -42,22 +55,40 @@ fi
 domains=(glazecalcapp.com www.glazecalcapp.com)
 cert=/etc/letsencrypt/live/glazecalcapp.com/cert.pem
 has_staging=false
-if [ -f "$cert" ] && openssl x509 -in "$cert" -noout -ext subjectAltName 2>/dev/null | grep -q "DNS:$staging"; then
-  has_staging=true
+has_origin=false
+if [ -f "$cert" ]; then
+  san=$(openssl x509 -in "$cert" -noout -ext subjectAltName 2>/dev/null || true)
+  if printf '%s\n' "$san" | grep -Eq "DNS:${staging}(,|$)"; then has_staging=true; fi
+  if printf '%s\n' "$san" | grep -Eq "DNS:${origin}(,|$)"; then has_origin=true; fi
 fi
 if [ "$with_staging" = true ] || [ "$has_staging" = true ]; then domains+=("$staging"); fi
+if [ "$with_origin" = true ] || [ "$has_origin" = true ]; then domains+=("$origin"); fi
 expand=()
-if [ "$with_staging" = true ] && [ "$has_staging" = false ]; then expand=(--expand); fi
+if { [ "$with_staging" = true ] && [ "$has_staging" = false ]; } \
+  || { [ "$with_origin" = true ] && [ "$has_origin" = false ]; }; then
+  expand=(--expand)
+fi
 
 token=$(curl -fsS -X PUT http://169.254.169.254/latest/api/token -H 'X-aws-ec2-metadata-token-ttl-seconds: 300')
 imds() { curl -fsS -H "X-aws-ec2-metadata-token: $token" "http://169.254.169.254/latest/meta-data/$1"; }
 region=$(imds placement/region)
 public_ip=$(imds public-ipv4)
 
+origin_active=false
+if [ "$with_origin" = true ] || [ "$has_origin" = true ]; then origin_active=true; fi
 for name in "${domains[@]}"; do
   # getent fails when the name does not resolve at all; report that below too.
   resolved=$(getent ahostsv4 "$name" | awk 'NR == 1 { print $1 }' || true)
-  if [ "$resolved" != "$public_ip" ]; then
+  # Once CloudFront sits in front of glazecalcapp.com, www.glazecalcapp.com and
+  # staging.glazecalcapp.com, those names resolve to CloudFront (which forwards
+  # /.well-known/acme-challenge/ to origin.glazecalcapp.com), while
+  # origin.glazecalcapp.com must always point at this instance's Elastic IP.
+  if [ "$origin_active" = true ] && [ "$name" != "$origin" ]; then
+    if [ -z "$resolved" ]; then
+      echo "$name does not resolve in DNS." >&2
+      exit 1
+    fi
+  elif [ "$resolved" != "$public_ip" ]; then
     echo "$name resolves to '${resolved:-nothing}', not this instance ($public_ip)." >&2
     echo 'Point DNS here first (deploy/aws/README.md, DNS switch), then run this again.' >&2
     exit 1
@@ -72,10 +103,10 @@ if [ -n "$email" ]; then contact=(--email "$email"); else contact=(--register-un
 
 certbot certonly --webroot --webroot-path /var/www/certbot \
   --non-interactive --agree-tos "${contact[@]}" \
-  --cert-name glazecalcapp.com "${domains[@]/#/--domain=}" "${expand[@]}" \
-  --keep-until-expiring --deploy-hook 'systemctl reload nginx' "${certbot_args[@]}"
+  --cert-name glazecalcapp.com "${domains[@]/#/--domain=}" ${expand[@]+"${expand[@]}"} \
+  --keep-until-expiring --deploy-hook 'systemctl reload nginx' ${certbot_args[@]+"${certbot_args[@]}"}
 
-if [[ " ${certbot_args[*]} " == *' --dry-run '* ]]; then
+if [[ " ${certbot_args[*]:-} " == *' --dry-run '* ]]; then
   echo 'Dry run passed; nothing was changed.'
   exit 0
 fi

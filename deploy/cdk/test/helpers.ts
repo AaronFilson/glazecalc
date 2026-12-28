@@ -10,7 +10,13 @@ export type Json = null | boolean | number | string | Json[] | { [key: string]: 
 export type Resource = { Type: string; Properties?: Record<string, Json>; [key: string]: Json | undefined };
 
 export interface Built extends GlazecalcApp {
-  readonly templates: { access: Template; server: Template; mail: Template; inbound: Template };
+  readonly templates: {
+    access: Template;
+    server: Template;
+    mail: Template;
+    inbound: Template;
+    edge: Template;
+  };
 }
 
 /** cdk.json's context (the feature flags), which the CLI gives the app: the tests build what cdk synth builds. */
@@ -41,7 +47,8 @@ export function build(context: Record<string, unknown> = {}): Built {
       access: Template.fromStack(built.access),
       server: Template.fromStack(built.server),
       mail: Template.fromStack(built.mail),
-      inbound: Template.fromStack(built.inbound)
+      inbound: Template.fromStack(built.inbound),
+      edge: Template.fromStack(built.edge)
     }
   };
 }

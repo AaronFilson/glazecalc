@@ -94,6 +94,13 @@ describe('the live checks', () => {
     );
     expect(robotsProblems(200, robots, prod)).to.eql([]);
     expect(robotsProblems(200, robots.replace(/Disallow: \/mcp\r?\n/, ''), prod)).to.include('does not disallow /mcp');
+    expect(
+      robotsProblems(
+        200,
+        'User-agent: *\nDisallow: /api/\nDisallow: /mcp\n\nUser-agent: Applebot\nCrawl-delay: 5\nDisallow: /api/\n\nSitemap: https://glazecalcapp.com/sitemap.xml\n',
+        prod
+      )
+    ).to.include('applebot does not disallow /mcp');
     expect(robotsProblems(200, robots, stage)).to.include('staging does not disallow /');
     expect(robotsProblems(200, 'User-agent: *\nDisallow: /\n', stage)).to.eql([]);
     expect(robotsProblems(200, 'User-agent: *\nDisallow: /\n', prod)).to.include('production disallows /');
