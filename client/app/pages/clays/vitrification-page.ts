@@ -353,7 +353,7 @@ export class VitrificationPage {
 
   protected readonly crumbs = computed<Crumb[]>(() => [
     { name: 'Glazecalc', path: '/' },
-    { name: translate('nav.clays'), path: '/clays' },
+    { name: translate('clay.directory.crumb'), path: '/clays' },
     { name: translate('clay.vitrification.title'), path: '/vitrification' }
   ]);
 

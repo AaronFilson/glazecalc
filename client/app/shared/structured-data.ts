@@ -1,7 +1,8 @@
 import { DOCUMENT } from '@angular/common';
 import { Component, DestroyRef, InjectionToken, Renderer2, effect, inject, input } from '@angular/core';
 import { ogImageFile } from '../../../lib/og-images';
-import { languagePrefix } from '../../../lib/regions/languages';
+import { REGION_CODES } from '../../../lib/regions';
+import { LIVE_LANGUAGES, languagePrefix } from '../../../lib/regions/languages';
 import { pathIn } from '../i18n/language';
 import { conesLabel, withoutBrand } from './title-labels';
 
@@ -76,6 +77,7 @@ export function webApplication(description: string, language: string, address: s
     author: AUTHOR,
     image: imageAddress(language),
     inLanguage: language,
+    countriesSupported: REGION_CODES.join(' '),
     url: address,
     sameAs: 'https://github.com/AaronFilson/glazecalc'
   };
@@ -85,9 +87,10 @@ export function webApplication(description: string, language: string, address: s
  * The home page's data: its WebApplication, and on the site's own home page
  * (the English one at the root) a WebSite too, in one @graph, which is where
  * Google reads the site's name for its results
- * (https://developers.google.com/search/docs/appearance/site-names). The other
- * languages' home pages are subdirectories, which Google does not read for the
- * name, so they keep the WebApplication alone.
+ * (https://developers.google.com/search/docs/appearance/site-names) and the
+ * full list of live language editions. The other languages' home pages are
+ * subdirectories, which Google does not read for the name, so they keep the
+ * WebApplication alone.
  */
 export function homeData(description: string, language: string, address: string): object {
   const app = webApplication(description, language, address);
@@ -95,8 +98,37 @@ export function homeData(description: string, language: string, address: string)
   const { '@context': context, ...rest } = app as Record<string, unknown>;
   return {
     '@context': context,
-    '@graph': [{ '@type': 'WebSite', '@id': SITE + '/#website', name: 'Glazecalc', url: SITE + '/' }, rest]
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        '@id': SITE + '/#website',
+        name: 'Glazecalc',
+        url: SITE + '/',
+        inLanguage: [...LIVE_LANGUAGES]
+      },
+      rest
+    ]
   };
+}
+
+/**
+ * Schema.org spatialCoverage (Country or regional Place) for ISO 3166-1 alpha-2 or catalog region codes
+ * ('UK' normalized to 'GB', 'EU' as a supranational Place); undefined when none apply.
+ */
+export function spatialCoverage(codes: ReadonlyArray<string> | undefined | null): object | object[] | undefined {
+  if (!codes?.length) return undefined;
+  const seen = new Set<string>();
+  const places: object[] = [];
+  for (const raw of codes) {
+    const trimmed = raw.trim().toUpperCase();
+    if (!trimmed) continue;
+    const code = trimmed === 'UK' ? 'GB' : trimmed;
+    if (seen.has(code)) continue;
+    seen.add(code);
+    places.push({ '@type': code === 'EU' ? 'Place' : 'Country', name: code });
+  }
+  if (!places.length) return undefined;
+  return places.length === 1 ? places[0] : places;
 }
 
 /**

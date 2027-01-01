@@ -71,6 +71,7 @@ describe('SharedPage', () => {
     });
     expect(header).toBe(SECRET);
     expect(text(fixture, 'h1')).toBe('Class clear');
+    expect(text(fixture, 'nav.crumbs [aria-current="page"]')).toBe('Class clear');
     expect(text(fixture, '.shared-table tbody')).toContain('Whiting');
     expect(text(fixture, '.shared-notes')).toContain('Fire to cone 6.');
     // The same unity formula as the owner's page, borrowed chemistry and all.
@@ -223,6 +224,7 @@ describe('SharedPage', () => {
       req.flush({ code: 'not-shared', msg: 'Not shared' }, { status: 404, statusText: 'Not Found' })
     );
     expect(text(gone.fixture, 'h1')).toBe('This recipe is not shared');
+    expect(text(gone.fixture, 'nav.crumbs [aria-current="page"]')).toBe('Shared recipe');
     const bare = await open('');
     expect(text(bare.fixture, 'h1')).toBe('This recipe is not shared');
   });
@@ -540,6 +542,7 @@ describe('SharedPage (?kind=clay)', () => {
     expect(root.querySelectorAll('.shared-table').length).toBe(0);
     expect(root.querySelector('.shared-notes')).toBeNull();
     expect(text(fixture, '.shared-kicker')).toBe('Shared clay body');
+    expect(text(fixture, 'nav.crumbs [aria-current="page"]')).toBe('Shared recipe');
   });
 
   it('opens shared clay in workspace (starting trial or surviving trial failure) and saves a copy when signed in', async () => {
@@ -637,5 +640,6 @@ describe('SharedPage (?kind=clay)', () => {
       .flush(SHARED_CLAY);
     await settle(fixture);
     expect(text(fixture, 'h1')).toBe('Studio Cone 6 Porcelain');
+    expect(text(fixture, 'nav.crumbs [aria-current="page"]')).toBe('Studio Cone 6 Porcelain');
   });
 });

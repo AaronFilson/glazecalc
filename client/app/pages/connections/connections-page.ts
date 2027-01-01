@@ -11,9 +11,11 @@ import {
   type MovedEntry
 } from '../../core/connections.service';
 import { errorMessage } from '../../core/error-message';
+import { Breadcrumb } from '../../shared/breadcrumb';
 import { DatePipe } from '../../shared/format-pipes';
 import { Notices, NoticesList } from '../../shared/notices';
 import { PageHeader } from '../../shared/page-header';
+import { type Crumb, withoutBrand } from '../../shared/structured-data';
 
 /** The name of each kind of record, as the Trash shows it (the notebook messages). */
 const KINDS: Record<string, string> = {
@@ -68,8 +70,9 @@ interface Detail {
  */
 @Component({
   selector: 'gc-connections-page',
-  imports: [DatePipe, NoticesList, PageHeader, RouterLink, TranslocoDirective],
+  imports: [Breadcrumb, DatePipe, NoticesList, PageHeader, RouterLink, TranslocoDirective],
   template: `<ng-container *transloco="let t">
+    <gc-breadcrumb [crumbs]="crumbs()" />
     <gc-page-header [title]="t('account.apps.title')" [lead]="t('account.apps.lead')" />
 
     <gc-notices [notices]="notices" />
@@ -445,6 +448,11 @@ export class ConnectionsPage implements OnInit {
   protected readonly asking = signal<string | null>(null);
   private readonly open = signal<ReadonlyMap<string, Detail>>(new Map());
   protected readonly workingCount = computed(() => this.service.list()?.filter((row) => row.working).length ?? 0);
+  protected readonly crumbs = computed<Crumb[]>(() => [
+    { name: withoutBrand(translate('titles.home')), path: '/home' },
+    { name: translate('nav.account'), path: '/account' },
+    { name: translate('account.apps.title'), path: '/account/apps' }
+  ]);
 
   async ngOnInit(): Promise<void> {
     try {

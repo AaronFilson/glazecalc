@@ -9,7 +9,7 @@ import { formatFormula } from '../../../../lib/chemistry';
 import { materialSlug } from '../../../../lib/material-slug';
 import { regionFor } from '../../../../lib/regions';
 import { AuthService } from '../../core/auth.service';
-import { FIRST_RENDER } from '../../core/first-render';
+import { FIRST_RENDER, prerenderRegion } from '../../core/first-render';
 import { Recipe } from '../../core/models';
 import { PendingRecipeService } from '../../core/pending-recipe.service';
 import { PreferencesService } from '../../core/preferences.service';
@@ -27,6 +27,7 @@ import {
   StructuredData,
   article,
   pageAddress,
+  spatialCoverage,
   withoutBrand
 } from '../../shared/structured-data';
 import { RecipeLimits } from '../recipe/recipe-limits';
@@ -580,6 +581,8 @@ export class FamousGlazePage {
     const contentLang = this.english() ? 'en' : this.language;
     const address = pageAddress(contentLang, this.path());
     const citations = glaze.sources.map((s) => s.url ?? (s.isbn ? `ISBN ${s.isbn}` : s.citation));
+    const nativeRegion = prerenderRegion(glaze.native.lang);
+    const coverage = spatialCoverage([...(nativeRegion ? [nativeRegion] : []), 'US', 'GB', 'EU', 'AU', 'JP']);
     return article(
       headline,
       description,
@@ -592,7 +595,8 @@ export class FamousGlazePage {
         published: this.pagePublished(address),
         extra: {
           ...(!isNativeRedundant(name, native) && { alternateName: native }),
-          ...(citations.length && { citation: citations })
+          ...(citations.length && { citation: citations }),
+          ...(coverage && { spatialCoverage: coverage })
         }
       }
     );

@@ -1,5 +1,6 @@
 import { Component, computed, input, output } from '@angular/core';
 import { TranslocoDirective } from '@jsverse/transloco';
+import { hreflangTagsFor } from '../../../lib/regions/languages';
 import { languageName } from './language';
 import { languageSections } from './language-groups';
 
@@ -27,7 +28,7 @@ let nextId = 0;
               <a
                 [href]="href()(code)"
                 [attr.lang]="code"
-                [attr.hreflang]="hreflang() ? code : null"
+                [attr.hreflang]="hreflang() ? hreflangOf(code) : null"
                 translate="no"
                 [attr.aria-current]="code === current() ? ariaCurrent() : null"
                 (click)="picked.emit({ event: $event, code })"
@@ -88,6 +89,7 @@ export class LanguageLinks {
   readonly picked = output<{ event: MouseEvent; code: string }>();
 
   protected readonly languageName = languageName;
+  protected readonly hreflangOf = (code: string): string | null => hreflangTagsFor(code)[0] ?? null;
   protected readonly sections = computed(() => languageSections(this.languages()));
   private readonly uid = 'language-group-' + nextId++;
 

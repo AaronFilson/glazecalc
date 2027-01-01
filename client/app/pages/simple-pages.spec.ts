@@ -159,6 +159,14 @@ describe('static pages', () => {
     ]);
     // No heading level is added to the page's outline (a heading after the h2 would be one more to skip).
     expect(nav.querySelectorAll('h1, h2, h3, h4, h5, h6')).toHaveLength(0);
+    // Google-valid hreflang attributes on regional and 3-letter URL codes (and none on Cebuano).
+    const hreflangFor = (lang: string) => nav.querySelector(`a[lang="${lang}"]`)?.getAttribute('hreflang') ?? null;
+    expect([hreflangFor('es-419'), hreflangFor('fil'), hreflangFor('ckb'), hreflangFor('ceb')]).toEqual([
+      'es-MX',
+      'tl',
+      'ku-Arab',
+      null
+    ]);
   });
 
   it('leaves the language list off the about page while only English is offered', async () => {
@@ -259,12 +267,22 @@ describe('LandingPage', () => {
       (el: HTMLElement) => el.getAttribute('href') ?? el.textContent?.trim()
     );
     expect(cta).toEqual(['Try it now', '/signup']);
-    // Links to the site's main guide and reference hubs.
+    // Links to the site's main guide, reference, clay and comparison hubs.
     expect(
       [...fixture.nativeElement.querySelectorAll('.landing-links a')].map((a: HTMLAnchorElement) =>
         a.getAttribute('href')
       )
-    ).toEqual(['/guides', '/cones', '/materials', '/famous-glazes', '/advice']);
+    ).toEqual([
+      '/guides',
+      '/cones',
+      '/materials',
+      '/materials/compare',
+      '/clays',
+      '/shrinkage',
+      '/vitrification',
+      '/famous-glazes',
+      '/advice'
+    ]);
   });
 });
 

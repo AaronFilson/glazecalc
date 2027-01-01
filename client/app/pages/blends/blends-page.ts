@@ -18,6 +18,7 @@ import { ClayService } from '../../core/clay.service';
 import { errorMessage } from '../../core/error-message';
 import { Additive, Clay, Recipe, RecipeMaterial } from '../../core/models';
 import { PreferencesService } from '../../core/preferences.service';
+import { Breadcrumb } from '../../shared/breadcrumb';
 import { Busy } from '../../shared/busy';
 import { localDate } from '../../shared/dates';
 import { sideAsSeen } from '../../shared/bidi';
@@ -26,6 +27,7 @@ import { fixed, percent } from '../../shared/format';
 import { Notices, NoticesList } from '../../shared/notices';
 import { NumberInput } from '../../shared/number-input';
 import { PageHeader } from '../../shared/page-header';
+import { type Crumb, withoutBrand } from '../../shared/structured-data';
 import { formatWeight, toGrams, unitLabel } from '../../shared/weights';
 import { evaluate } from '../recipe/recipe-analysis';
 
@@ -104,8 +106,18 @@ interface TileRecipe {
  */
 @Component({
   selector: 'gc-blends-page',
-  imports: [FormsModule, IsolatedPipe, NoticesList, NumberInput, PageHeader, RouterLink, TranslocoDirective],
+  imports: [
+    Breadcrumb,
+    FormsModule,
+    IsolatedPipe,
+    NoticesList,
+    NumberInput,
+    PageHeader,
+    RouterLink,
+    TranslocoDirective
+  ],
   template: `<ng-container *transloco="let t">
+    <gc-breadcrumb class="no-print" [crumbs]="crumbs()" />
     <gc-page-header [title]="t('recipe.blends.title')" [lead]="t('recipe.blends.lead')" />
     <p class="no-print">
       <a [routerLink]="targetKind() === 'clay' ? '/clay' : '/recipe'">
@@ -605,6 +617,13 @@ export class BlendsPage implements OnInit {
   protected readonly empty: ReadonlySet<number> = new Set();
 
   protected readonly targetKind = signal<'glaze' | 'clay'>('glaze');
+  protected readonly crumbs = computed<Crumb[]>(() => [
+    { name: withoutBrand(translate('titles.home')), path: '/home' },
+    this.targetKind() === 'clay'
+      ? { name: translate('nav.clays'), path: '/clay' }
+      : { name: translate('nav.recipes'), path: '/recipe' },
+    { name: translate('recipe.blends.title'), path: '/blends' }
+  ]);
   protected readonly myRecipes = signal<Recipe[]>([]);
   protected readonly myClays = signal<Clay[]>([]);
   protected readonly activeSources = computed<Recipe[]>(() => {

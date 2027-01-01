@@ -1094,13 +1094,54 @@ describe('pages in each language', () => {
       const live = languages.LIVE_LANGUAGES;
       const page = '/materials/silica';
       const address = (code: string) => SITE + languages.languagePrefix(code) + page;
+      const wantedHreflangs = live.reduce((sum, code) => sum + languages.hreflangTagsFor(code).length, 0) + 1;
       for (const code of live) {
         const map = sitemap(SITE, live, languages.REFERENCE_LANGUAGES, {}, code);
         const entry = new RegExp(`<url><loc>${address(code)}</loc>.*?</url>`).exec(map)?.[0] ?? '';
         expect(entry, code).not.to.equal('');
-        expect(entry.match(/hreflang="/g), code).to.have.length(live.length + 1);
-        expect(entry, code).to.include(`hreflang="x-default" href="${address('en')}"`);
+        if (languages.hreflangTagsFor(code).length > 0) {
+          expect(entry.match(/hreflang="/g), code).to.have.length(wantedHreflangs);
+          expect(entry, code).to.include(`hreflang="x-default" href="${address('en')}"`);
+        } else {
+          expect(entry, code).not.to.include('hreflang=');
+        }
       }
+      // Valid ISO 639-1 / ISO 15924 / ISO 3166-1 alpha-2 hreflang tags for regional and 3-letter URL locales.
+      const es419Html = pageHtml(HTML, '/es-419/guides', SITE);
+      expect(es419Html).to.include('<html lang="es-419" dir="ltr">');
+      expect(es419Html).not.to.include('hreflang="es-419"');
+      for (const tag of ['es-MX', 'es-AR', 'es-CO', 'es-CL', 'es-PE', 'es-US']) {
+        expect(es419Html).to.include(
+          `<link rel="alternate" hreflang="${tag}" href="https://glazecalcapp.com/es-419/guides" />`
+        );
+      }
+      expect(es419Html).to.include(
+        '<link rel="alternate" hreflang="es-ES" href="https://glazecalcapp.com/es/guides" />'
+      );
+      expect(es419Html).to.include(
+        '<link rel="alternate" hreflang="pt" href="https://glazecalcapp.com/pt-PT/guides" />'
+      );
+      expect(es419Html).to.include(
+        '<link rel="alternate" hreflang="tl-PH" href="https://glazecalcapp.com/fil/guides" />'
+      );
+      expect(es419Html).not.to.include('hreflang="fil"');
+      expect(es419Html).to.include(
+        '<link rel="alternate" hreflang="ku-Arab" href="https://glazecalcapp.com/ckb/guides" />'
+      );
+      expect(es419Html).not.to.include('hreflang="ckb"');
+      expect(es419Html).not.to.include('hreflang="ceb"');
+      // Cebuano has no ISO 639-1 code: self-canonical and indexed in its own sitemap with no non-reciprocal hreflang cluster.
+      const cebHtml = pageHtml(HTML, '/ceb/guides', SITE);
+      expect(cebHtml).to.include('<html lang="ceb" dir="ltr">');
+      expect(cebHtml).to.include('<link rel="canonical" href="https://glazecalcapp.com/ceb/guides" />');
+      expect(cebHtml).not.to.include('noindex');
+      expect(cebHtml).not.to.include('hreflang=');
+      const cebMap = sitemap(SITE, live, languages.REFERENCE_LANGUAGES, {}, 'ceb');
+      expect(cebMap).to.include('<loc>https://glazecalcapp.com/ceb/guides</loc>');
+      expect(cebMap).not.to.include('hreflang=');
+      // When only one offered language has an ISO 639-1 hreflang tag (e.g. ['en', 'ceb']), neither emits a 1-language cluster.
+      expect(pageHtml(HTML, '/guides', SITE, {}, ['en', 'ceb'])).not.to.include('hreflang=');
+      expect(sitemap(SITE, ['en', 'ceb'], ['en', 'ceb'], {})).not.to.include('hreflang=');
       const all = sitemap(SITE, live, languages.REFERENCE_LANGUAGES, {});
       expect(all.match(new RegExp(`<loc>[^<]*${page}</loc>`, 'g'))).to.have.length(live.length);
     });

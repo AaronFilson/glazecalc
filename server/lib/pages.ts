@@ -292,11 +292,17 @@ export function pageHtml(
     head.push(`<link rel="canonical" href="${attribute(here)}" />`);
     if (!live.includes(code)) {
       head.push('<meta name="robots" content="noindex" />');
-    } else if (offered.length > 1) {
-      for (const other of offered) {
-        head.push(`<link rel="alternate" hreflang="${other}" href="${attribute(addressIn(site, other, page))}" />`);
+    } else {
+      const hreflangOffered = offered.filter((other) => languages.hreflangTagsFor(other).length > 0);
+      if (hreflangOffered.length > 1 && languages.hreflangTagsFor(code).length > 0) {
+        for (const other of hreflangOffered) {
+          const href = attribute(addressIn(site, other, page));
+          for (const tag of languages.hreflangTagsFor(other)) {
+            head.push(`<link rel="alternate" hreflang="${tag}" href="${href}" />`);
+          }
+        }
+        head.push(`<link rel="alternate" hreflang="x-default" href="${attribute(addressIn(site, 'en', page))}" />`);
       }
-      head.push(`<link rel="alternate" hreflang="x-default" href="${attribute(addressIn(site, 'en', page))}" />`);
     }
   }
   // Link previews read these; og:locale:alternate lists the other languages offered.
@@ -384,20 +390,24 @@ export function sitemap(
     const offered = offeredIn(page, live, reference);
     const codes = only ? (offered.includes(only) ? [only] : []) : offered;
     if (!codes.length) return [];
+    const hreflangOffered = offered.filter((other) => languages.hreflangTagsFor(other).length > 0);
     const others =
-      offered.length > 1
-        ? offered
-            .map(
-              (other) =>
-                `<xhtml:link rel="alternate" hreflang="${other}" href="${attribute(addressIn(site, other, page))}"/>`
-            )
+      hreflangOffered.length > 1
+        ? hreflangOffered
+            .flatMap((other) => {
+              const href = attribute(addressIn(site, other, page));
+              return languages
+                .hreflangTagsFor(other)
+                .map((tag) => `<xhtml:link rel="alternate" hreflang="${tag}" href="${href}"/>`);
+            })
             .join('') +
           // As each page's own head has it (pageHtml).
           `<xhtml:link rel="alternate" hreflang="x-default" href="${attribute(addressIn(site, 'en', page))}"/>`
         : '';
-    return codes.map(
-      (code) => `  <url><loc>${attribute(addressIn(site, code, page))}</loc>${lastmod(code, page)}${others}</url>`
-    );
+    return codes.map((code) => {
+      const links = languages.hreflangTagsFor(code).length > 0 ? others : '';
+      return `  <url><loc>${attribute(addressIn(site, code, page))}</loc>${lastmod(code, page)}${links}</url>`;
+    });
   });
   return [
     '<?xml version="1.0" encoding="UTF-8"?>',

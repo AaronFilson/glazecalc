@@ -20,7 +20,7 @@ import { fixed, listOf, upTo } from '../../shared/format';
 import { CATEGORY_LABELS, hasLead, statusText } from '../../shared/library-info';
 import { Breadcrumb } from '../../shared/breadcrumb';
 import { PageHeader } from '../../shared/page-header';
-import { type Crumb, StructuredData, referencePage, withoutBrand } from '../../shared/structured-data';
+import { type Crumb, StructuredData, referencePage, spatialCoverage, withoutBrand } from '../../shared/structured-data';
 import { withDescriptionSummary } from '../../i18n/titles';
 import { libraryKey } from '../recipe/recipe-library';
 import { SHORT_NAME } from './material-route';
@@ -622,6 +622,7 @@ export class MaterialInfoPage {
         [material.name, ...this.localizedAliases(), ...(material.aliases ?? [])].map((s) => s.trim()).filter(Boolean)
       )
     ].filter((alt) => alt.toLowerCase() !== displayName.toLowerCase());
+    const coverage = spatialCoverage(material.region);
     // At the page's own address in a language it is translated into (lib/pages.js); the English in any other.
     return referencePage(
       title,
@@ -630,7 +631,10 @@ export class MaterialInfoPage {
       this.crumbs(),
       'WebPage',
       this.translated() ? this.language : 'en',
-      alternates.length ? { alternateName: alternates } : {}
+      {
+        ...(alternates.length ? { alternateName: alternates } : {}),
+        ...(coverage ? { spatialCoverage: coverage } : {})
+      }
     );
   });
 

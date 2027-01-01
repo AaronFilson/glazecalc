@@ -22,6 +22,7 @@ import { errorMessage } from '../../core/error-message';
 import { Additive, AdditiveUnit, Clay, Material, Recipe } from '../../core/models';
 import { PendingClayService } from '../../core/pending-clay.service';
 import { PendingRecipeService } from '../../core/pending-recipe.service';
+import { Breadcrumb } from '../../shared/breadcrumb';
 import { Busy } from '../../shared/busy';
 import { localDate } from '../../shared/dates';
 import { IsolatedPipe } from '../../shared/format-pipes';
@@ -29,6 +30,7 @@ import { fixed, formatLocale, notANumber, parseNumber, typedDecimalMark, upTo } 
 import { Notices, NoticesList } from '../../shared/notices';
 import { NumberInput } from '../../shared/number-input';
 import { PageHeader } from '../../shared/page-header';
+import { type Crumb, withoutBrand } from '../../shared/structured-data';
 import { evaluate } from '../recipe/recipe-analysis';
 import { silicaAluminaRatio, unityColumns } from '../recipe/unity-formula';
 import { FiringBlock, firingFromLines, readFiring, readsDecimalComma } from '../../../../lib/cones/firing';
@@ -96,8 +98,18 @@ const HOW_NOTES: Partial<Record<MatchHow, string>> = {
  */
 @Component({
   selector: 'gc-import-page',
-  imports: [FormsModule, IsolatedPipe, NoticesList, NumberInput, PageHeader, RouterLink, TranslocoDirective],
+  imports: [
+    Breadcrumb,
+    FormsModule,
+    IsolatedPipe,
+    NoticesList,
+    NumberInput,
+    PageHeader,
+    RouterLink,
+    TranslocoDirective
+  ],
   template: `<ng-container *transloco="let t">
+    <gc-breadcrumb class="no-print" [crumbs]="crumbs()" />
     <gc-page-header [title]="t('recipe.import.title')" [lead]="t('recipe.import.lead')" />
     <p class="no-print">
       <a [routerLink]="saveAs() === 'clay' ? '/clay' : '/recipe'">
@@ -573,6 +585,13 @@ export class ImportPage implements OnInit {
   private readonly injector = inject(Injector);
   private readonly locale = inject(LocaleService);
   private readonly recipes = this.resources.for<Recipe>('recipe');
+  protected readonly crumbs = computed<Crumb[]>(() => [
+    { name: withoutBrand(translate('titles.home')), path: '/home' },
+    this.saveAs() === 'clay'
+      ? { name: translate('nav.clays'), path: '/clay' }
+      : { name: translate('nav.recipes'), path: '/recipe' },
+    { name: translate('recipe.import.title'), path: '/import' }
+  ]);
   private readonly materials = this.resources.for<Material>('materials');
   private readonly additives = this.resources.for<Additive>('additives');
 

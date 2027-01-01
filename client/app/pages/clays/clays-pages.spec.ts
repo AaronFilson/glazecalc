@@ -277,8 +277,29 @@ describe('ClaysPage (/clays)', () => {
     expect(el.textContent).toContain('Standard clays directory');
     expect(el.querySelector('.guide-note')).toBeNull();
     expect(el.querySelectorAll('.clay-dir-link').length).toBe(STANDARD_CLAYS.length);
+    const witgertLink = [...el.querySelectorAll<HTMLAnchorElement>('.clay-dir-link')].find(
+      (a) => a.textContent?.trim() === 'Witgert Nr. 11'
+    )!;
+    expect(witgertLink.getAttribute('href')).toBe('/de/clays/witgert-nr-11');
+    expect(witgertLink.getAttribute('hreflang')).toBeNull();
+    const enRefLink = [...el.querySelectorAll<HTMLAnchorElement>('.clay-dir-link')].find(
+      (a) => a.textContent?.trim() === 'Reference Cellulose Paper Clay'
+    )!;
+    expect(enRefLink.getAttribute('href')).toBe('/clays/reference-paper-clay');
+    expect(enRefLink.getAttribute('hreflang')).toBe('en');
+    // Left-click navigates within the reader's language via Router; modifier click leaves the native href to the browser.
+    const deNavSpy = vi.spyOn(TestBed.inject(Router), 'navigateByUrl').mockResolvedValue(true);
+    const cmdClick = new MouseEvent('click', { bubbles: true, cancelable: true, button: 0, metaKey: true });
+    enRefLink.dispatchEvent(cmdClick);
+    expect(cmdClick.defaultPrevented).toBe(false);
+    expect(deNavSpy).not.toHaveBeenCalled();
+    const leftClick = new MouseEvent('click', { bubbles: true, cancelable: true, button: 0 });
+    enRefLink.dispatchEvent(leftClick);
+    expect(leftClick.defaultPrevented).toBe(true);
+    expect(deNavSpy).toHaveBeenCalledWith('/clays/reference-paper-clay');
     const deLd = JSON.parse(document.head.querySelector('script[type="application/ld+json"]')!.textContent!);
     expect(deLd['@graph'][0].inLanguage).toBe('de');
+    expect(deLd['@graph'][0].mainEntity.itemListElement.length).toBe(STANDARD_CLAYS.length);
 
     const untranslated = await renderClaysPage('en-XA');
     expect(untranslated.el.querySelector('.guide-note')?.textContent).toContain(
@@ -325,6 +346,12 @@ describe('ClaysPage (/clays)', () => {
 
     expect(el.querySelector('#clays-compare-heading')?.textContent).toContain('Comparing 3 clays');
     const compareSection = el.querySelector('#clays-compare-heading')!.closest('section')!;
+    const headerLinks = [...compareSection.querySelectorAll<HTMLAnchorElement>('thead th a')];
+    expect(headerLinks.map((a) => [a.getAttribute('href'), a.getAttribute('hreflang')])).toEqual([
+      ['/clays/reference-paper-clay', null],
+      ['/clays/clayworks-southern-ice-porcelain', null],
+      ['/de/clays/witgert-nr-11', 'de']
+    ]);
     expect(compareSection.textContent).toContain('Total shrinkage (%)');
     expect(compareSection.textContent).toContain('Particle size');
     expect(compareSection.textContent).toContain('120 mesh');

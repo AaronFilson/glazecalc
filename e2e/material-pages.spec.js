@@ -3,7 +3,7 @@
 // visitor who comes from a search: a recipe with the material in it at once (a trial, not asked), or an
 // account, after which they are back on the page.
 const { test, expect } = require('@playwright/test');
-const { LIVE_LANGUAGES, REFERENCE_LANGUAGES } = require('../lib/regions/languages');
+const { LIVE_LANGUAGES, REFERENCE_LANGUAGES, hreflangTagsFor } = require('../lib/regions/languages');
 const { uniqueEmail } = require('./helpers');
 const { nextEmail } = require('./mail');
 
@@ -21,7 +21,8 @@ test.describe('a material page in German', () => {
     expect(html).toContain('<html lang="de"');
     expect(html).toMatch(/<link rel="canonical" href="[^"]*\/de\/materials\/silica" \/>/);
     expect(html).not.toContain('noindex');
-    for (const code of offered) expect(html, code).toContain(`hreflang="${code}"`);
+    for (const code of offered)
+      for (const tag of hreflangTagsFor(code)) expect(html, code).toContain(`hreflang="${tag}"`);
     expect(html).toMatch(/hreflang="x-default" href="[^"]*\/materials\/silica"/);
     // Drawn in German before any script: no notice that it is in English, no note in English.
     expect(html).not.toContain('class="guide-note"');

@@ -11,6 +11,7 @@ import {
   sitemapProblems,
   videosIn
 } from '../../scripts/live-check.mjs';
+import languages from '../../lib/regions/languages.js';
 import { pageHtml, prerenderedKey, sitemap, sitemapIndex } from '../lib/pages.ts';
 import { expect } from './support/app.ts';
 
@@ -128,9 +129,17 @@ describe('the live checks', () => {
     );
     const nativeClay = pageHtml(shell, '/de/clays/witgert-nr-10', prod);
     expect(seoPageProblems(nativeClay, '/de/clays/witgert-nr-10', prod, { singleLanguage: true })).to.eql([]);
+    const wantedHreflangs =
+      languages.LIVE_LANGUAGES.reduce((sum, code) => sum + languages.hreflangTagsFor(code).length, 0) + 1;
     expect(seoPageProblems(indexed, '/de/guides/firing', prod, { singleLanguage: true })).to.include(
-      'has 106 hreflang links on a single-language page'
+      `has ${wantedHreflangs} hreflang links on a single-language page`
     );
+    expect(
+      seoPageProblems(indexed.replace('hreflang="es-MX"', 'hreflang="es-419"'), '/de/guides/firing', prod)
+    ).to.include('carries invalid hreflang="es-419"');
+    expect(sitemapProblems(200, sitemap(prod, undefined, undefined, {}, 'ceb'), prod, 'ceb')).to.eql([]);
+    const cebPage = pageHtml(shell, '/ceb/guides/firing', prod);
+    expect(seoPageProblems(cebPage, '/ceb/guides/firing', prod)).to.eql([]);
   });
 
   it("can check John Britt's videos the course companion links, by YouTube's oEmbed, when asked", () => {
