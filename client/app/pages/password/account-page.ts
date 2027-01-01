@@ -14,9 +14,11 @@ import { ExportSection } from './export-section';
 import { ImportSection } from './import-section';
 import { OfflineRecords } from '../../core/offline-records';
 import { OfflineRecordsSection } from './offline-records-section';
+import { Breadcrumb } from '../../shared/breadcrumb';
 import { FieldCheck, FieldChecks, emailAddress, filled, newPassword, samePassword } from '../../shared/field-checks';
 import { Notices, NoticesList } from '../../shared/notices';
 import { PageHeader } from '../../shared/page-header';
+import { type Crumb, withoutBrand } from '../../shared/structured-data';
 import { SettingsSection } from './settings-section';
 import { SharedRecipes } from './shared-section';
 import { ProvidersSection } from './providers-section';
@@ -40,6 +42,7 @@ type Confirming = 'password' | 'email' | 'delete';
 @Component({
   selector: 'gc-account-page',
   imports: [
+    Breadcrumb,
     DatePipe,
     ExportSection,
     FieldCheck,
@@ -59,6 +62,7 @@ type Confirming = 'password' | 'email' | 'delete';
     TranslocoDirective
   ],
   template: `<ng-container *transloco="let t">
+    <gc-breadcrumb [crumbs]="crumbs()" />
     @if (auth.trial(); as trial) {
       <gc-page-header
         [title]="t('account.account.trialTitle')"
@@ -357,6 +361,10 @@ type Confirming = 'password' | 'email' | 'delete';
 })
 export class AccountPage {
   protected readonly auth = inject(AuthService);
+  protected readonly crumbs = computed<Crumb[]>(() => [
+    { name: withoutBrand(translate('titles.home')), path: '/home' },
+    { name: translate(this.auth.trial() ? 'nav.trialAccount' : 'nav.account'), path: '/account' }
+  ]);
   /** Whether Google, GitHub or Microsoft sign-in is on here, so the page has a section for it. */
   private readonly providersOn = signal(false);
   private readonly signInProviders = inject(SIGN_IN_PROVIDERS);

@@ -633,13 +633,15 @@ describe('ImportPage', () => {
       const clayBtn = root.querySelector('#import-save-clay') as HTMLButtonElement;
       const glazeBtn = root.querySelector('#import-save-glaze') as HTMLButtonElement;
       expect(clayBtn.getAttribute('aria-pressed')).toBe('true');
-      expect(root.querySelector('a[href="/clay"]')?.textContent?.trim()).toBe('Back to clays');
+      expect(root.querySelector('nav.crumbs a[href="/clay"]')?.textContent?.trim()).toBe('Clays');
+      expect(root.querySelector('p a[href="/clay"]')?.textContent?.trim()).toBe('Back to clays');
 
       // Toggle to Glaze recipe and back to Clay body / slip via mode buttons
       glazeBtn.click();
       await settle(fixture);
       expect(glazeBtn.getAttribute('aria-pressed')).toBe('true');
-      expect(root.querySelector('a[href="/recipe"]')?.textContent?.trim()).toBe('Back to your recipes');
+      expect(root.querySelector('nav.crumbs a[href="/recipe"]')?.textContent?.trim()).toBe('Recipes');
+      expect(root.querySelector('p a[href="/recipe"]')?.textContent?.trim()).toBe('Back to your recipes');
 
       clayBtn.click();
       await settle(fixture);

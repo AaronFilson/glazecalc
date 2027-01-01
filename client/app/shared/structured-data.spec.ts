@@ -1,5 +1,7 @@
 import { Component, signal } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
+import { REGION_CODES } from '../../../lib/regions';
+import { LIVE_LANGUAGES } from '../../../lib/regions/languages';
 import {
   AUTHOR,
   PAGE_MODIFIED,
@@ -12,6 +14,7 @@ import {
   jsonForScript,
   pageAddress,
   referencePage,
+  spatialCoverage,
   webApplication,
   withoutBrand
 } from './structured-data';
@@ -71,7 +74,8 @@ describe('structured data', () => {
         '@type': 'WebSite',
         '@id': 'https://glazecalcapp.com/#website',
         name: 'Glazecalc',
-        url: 'https://glazecalcapp.com/'
+        url: 'https://glazecalcapp.com/',
+        inLanguage: [...LIVE_LANGUAGES]
       },
       expect.objectContaining({ '@type': 'WebApplication', name: 'Glazecalc', url: 'https://glazecalcapp.com/' })
     ]);
@@ -99,9 +103,18 @@ describe('structured data', () => {
       author: AUTHOR,
       image: imageAddress('en'),
       inLanguage: 'en',
+      countriesSupported: REGION_CODES.join(' '),
       url: 'https://glazecalcapp.com/',
       sameAs: 'https://github.com/AaronFilson/glazecalc'
     });
+    expect(spatialCoverage(undefined)).toBeUndefined();
+    expect(spatialCoverage(['  '])).toBeUndefined();
+    expect(spatialCoverage(['jp'])).toEqual({ '@type': 'Country', name: 'JP' });
+    expect(spatialCoverage(['UK', 'GB', 'EU', 'US'])).toEqual([
+      { '@type': 'Country', name: 'GB' },
+      { '@type': 'Place', name: 'EU' },
+      { '@type': 'Country', name: 'US' }
+    ]);
     expect(article('h', 'd', 'de', address)).not.toHaveProperty('dateModified');
     expect(article('h', 'd', 'de', address, '2026-10-01')).toMatchObject({
       '@type': 'Article',

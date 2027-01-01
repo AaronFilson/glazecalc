@@ -18,7 +18,9 @@ import { Additive, Clay, Recipe } from '../../core/models';
 import { PendingClayService } from '../../core/pending-clay.service';
 import { PendingRecipeService } from '../../core/pending-recipe.service';
 import { bodyClassLabel, clayFiringText, formingLabel, readerOf, sheetRows } from '../../i18n/clay-labels';
+import { Breadcrumb } from '../../shared/breadcrumb';
 import { Busy } from '../../shared/busy';
+import { type Crumb, withoutBrand } from '../../shared/structured-data';
 import { localDate } from '../../shared/dates';
 import { fixed } from '../../shared/format';
 import { DatePipe } from '../../shared/format-pipes';
@@ -71,6 +73,7 @@ type View = 'recipe' | 'worked';
 @Component({
   selector: 'gc-shared-page',
   imports: [
+    Breadcrumb,
     ConeSummaries,
     DatePipe,
     RecipeHazards,
@@ -82,6 +85,7 @@ type View = 'recipe' | 'worked';
     WorkedCalculation
   ],
   template: `<ng-container *transloco="let t">
+    <gc-breadcrumb class="no-print" [crumbs]="crumbs()" />
     @if (recipe(); as recipe) {
       <header class="page-header">
         <p class="shared-kicker">{{ t('recipe.shared.kicker') }}</p>
@@ -768,6 +772,19 @@ export class SharedPage implements OnInit {
   private readonly pendingRecipe = inject(PendingRecipeService);
   private readonly pendingClay = inject(PendingClayService);
   private readonly recipesApi = inject(ApiResourceFactory).for<Recipe>('recipe');
+  protected readonly crumbs = computed<Crumb[]>(() => {
+    const sharedClay = this.clay();
+    const sharedRecipe = this.recipe();
+    const current = sharedClay
+      ? sharedClay.name.trim() || sharedClay.title?.trim() || withoutBrand(translate('titles.shared'))
+      : sharedRecipe
+        ? this.title()
+        : withoutBrand(translate('titles.shared'));
+    return [
+      { name: 'Glazecalc', path: '/' },
+      { name: current, path: '/shared' }
+    ];
+  });
   private readonly claysApi = inject(ClayService);
 
   protected readonly recipe = signal<SharedRecipe | null>(null);

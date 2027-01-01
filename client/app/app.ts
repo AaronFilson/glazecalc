@@ -364,6 +364,7 @@ const APP_PAGES = [
           <a routerLink="/cones">{{ conesLabel(t('titles.cones')) }}</a>
           <a routerLink="/materials">{{ t('nav.materials') }}</a>
           @if (clayToolsTranslated) {
+            <a routerLink="/materials/compare">{{ withoutBrand(t('titles.materialsCompare')) }}</a>
             <a routerLink="/clays">{{ t('nav.clays') }}</a>
             <a routerLink="/shrinkage">{{ withoutBrand(t('titles.shrinkage')) }}</a>
             <a routerLink="/vitrification">{{ withoutBrand(t('titles.vitrification')) }}</a>

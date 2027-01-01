@@ -1,16 +1,18 @@
 import { HttpClient, HttpErrorResponse } from '@angular/common/http';
-import { Component, OnInit, afterNextRender, inject, Injector, signal } from '@angular/core';
+import { Component, OnInit, afterNextRender, computed, inject, Injector, signal } from '@angular/core';
 import { TranslocoDirective, translate } from '@jsverse/transloco';
 import { marker } from '@jsverse/transloco-keys-manager/marker';
 import { firstValueFrom } from 'rxjs';
 import { API_BASE } from '../../core/api-base';
 import { errorMessage, isOffline } from '../../core/error-message';
 import { OfflineRecords } from '../../core/offline-records';
+import { Breadcrumb } from '../../shared/breadcrumb';
 import { Busy } from '../../shared/busy';
 import { DatePipe } from '../../shared/format-pipes';
 import { Notices, NoticesList } from '../../shared/notices';
 import { PageHeader } from '../../shared/page-header';
 import { RemoveButton } from '../../shared/remove-button';
+import { type Crumb, withoutBrand } from '../../shared/structured-data';
 
 /** What GET /api/trash/getAll lists (server/routes/trash_routes.ts). */
 export interface TrashEntry {
@@ -43,8 +45,9 @@ const OTHER_KIND = marker('notebook.trash.kinds.other');
  */
 @Component({
   selector: 'gc-trash-page',
-  imports: [DatePipe, NoticesList, PageHeader, RemoveButton, TranslocoDirective],
+  imports: [Breadcrumb, DatePipe, NoticesList, PageHeader, RemoveButton, TranslocoDirective],
   template: `<ng-container *transloco="let t">
+    <gc-breadcrumb [crumbs]="crumbs()" />
     <gc-page-header [title]="t('notebook.trash.title')" [lead]="t('notebook.trash.lead')" />
     <gc-notices [notices]="notices" />
 
@@ -180,6 +183,10 @@ export class TrashPage implements OnInit {
   protected readonly problems = signal<ReadonlyMap<string, string>>(new Map());
   protected readonly askingEmpty = signal(false);
   protected readonly emptying = new Busy();
+  protected readonly crumbs = computed<Crumb[]>(() => [
+    { name: withoutBrand(translate('titles.home')), path: '/home' },
+    { name: translate('nav.trash'), path: '/trash' }
+  ]);
 
   async ngOnInit(): Promise<void> {
     try {

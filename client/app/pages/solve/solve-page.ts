@@ -12,11 +12,13 @@ import { PendingRecipeService } from '../../core/pending-recipe.service';
 import { PreferencesService } from '../../core/preferences.service';
 import { ShelfService } from '../../core/shelf.service';
 import { RichText } from '../../i18n/rich-text';
+import { Breadcrumb } from '../../shared/breadcrumb';
 import { FieldCheck, FieldChecks, numberCheck } from '../../shared/field-checks';
 import { fixed, formatPlain, listOf, notANumber, plainNumber } from '../../shared/format';
 import { hasLead } from '../../shared/library-info';
 import { NumberInput } from '../../shared/number-input';
 import { PageHeader } from '../../shared/page-header';
+import { type Crumb, withoutBrand } from '../../shared/structured-data';
 import { OwnLimitsNote } from '../recipe/own-limits-note';
 import { TryMaterial, oxideLabel, oxideName } from '../recipe/pool';
 import { RecipeHazards, hazardSources } from '../recipe/recipe-hazards';
@@ -95,6 +97,7 @@ interface Result {
 @Component({
   selector: 'gc-solve-page',
   imports: [
+    Breadcrumb,
     FieldCheck,
     FormsModule,
     NumberInput,
@@ -108,6 +111,7 @@ interface Result {
     TranslocoDirective
   ],
   template: `<ng-container *transloco="let t">
+    <gc-breadcrumb class="no-print" [crumbs]="crumbs()" />
     <gc-page-header [title]="t('recipe.solve.title')" [lead]="t('recipe.solve.lead')" />
     <p>
       <a routerLink="/recipe">{{ t('recipe.import.backToRecipes') }}</a>
@@ -533,6 +537,11 @@ export class SolvePage implements OnInit {
   private readonly materials = this.resources.for<Material>('materials');
   protected readonly shelf = inject(ShelfService);
   protected readonly shelfSaved = signal(false);
+  protected readonly crumbs = computed<Crumb[]>(() => [
+    { name: withoutBrand(translate('titles.home')), path: '/home' },
+    { name: translate('nav.recipes'), path: '/recipe' },
+    { name: translate('recipe.solve.title'), path: '/solve' }
+  ]);
   private readonly preferences = inject(PreferencesService);
   private readonly pending = inject(PendingRecipeService);
   private readonly router = inject(Router);

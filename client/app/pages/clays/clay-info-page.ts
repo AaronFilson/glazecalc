@@ -26,7 +26,14 @@ import { PAGE_LANGUAGE } from '../../i18n/language';
 import { Breadcrumb } from '../../shared/breadcrumb';
 import { fixed, listOf } from '../../shared/format';
 import { PageHeader } from '../../shared/page-header';
-import { StructuredData, type Crumb, conesLabel, referencePage, withoutBrand } from '../../shared/structured-data';
+import {
+  StructuredData,
+  type Crumb,
+  conesLabel,
+  referencePage,
+  spatialCoverage,
+  withoutBrand
+} from '../../shared/structured-data';
 import { bodyClassSpecOf, clayPath, isMissingCone6Absorption, sheetTotalShrinkage } from './standard-clays';
 
 /**
@@ -415,15 +422,11 @@ export class ClayInfoPage {
     const title = withoutBrand(translate('titles.clayInfo', { name: c.name }));
     const summary = claySummary(c, this.reader());
     const description = translate('meta.clayInfo', { name: c.name, summary });
-    return referencePage(
-      title,
-      description,
-      clayPath(c),
-      this.crumbs(),
-      'WebPage',
-      c.lang || 'en',
-      c.aliases?.length ? { alternateName: c.aliases } : {}
-    );
+    const coverage = spatialCoverage(c.region);
+    return referencePage(title, description, clayPath(c), this.crumbs(), 'WebPage', c.lang || 'en', {
+      ...(c.aliases?.length ? { alternateName: c.aliases } : {}),
+      ...(coverage ? { spatialCoverage: coverage } : {})
+    });
   });
 
   protected rangeText(min: number | undefined, max: number | undefined, unit: string): string {

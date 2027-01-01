@@ -43,3 +43,5 @@ export function pagePath(pathname: string): string;
 export function textKey(text: string): string;
 /** Where a language's pages start, before the page's path: '' for English, /de for German. */
 export function languagePrefix(code: string): string;
+/** Google-valid hreflang tag(s) (ISO 639-1 + optional ISO 15924 + optional ISO 3166-1 alpha-2) for `code`. */
+export function hreflangTagsFor(code: string): ReadonlyArray<string>;

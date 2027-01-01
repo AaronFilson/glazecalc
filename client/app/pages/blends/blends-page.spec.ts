@@ -606,7 +606,8 @@ describe('BlendsPage', () => {
 
       const root: HTMLElement = fixture.nativeElement;
       expect(text(fixture, '.blend-need-two')).toContain('Save at least two clays');
-      expect(root.querySelector('a[href="/clay"]')?.textContent?.trim()).toBe('Back to clays');
+      expect(root.querySelector('nav.crumbs a[href="/clay"]')?.textContent?.trim()).toBe('Clays');
+      expect(root.querySelector('p a[href="/clay"]')?.textContent?.trim()).toBe('Back to clays');
 
       // Clicking Clays & slips while already in clay mode is a no-op
       (root.querySelector('#blend-mode-clay') as HTMLButtonElement).click();
@@ -617,7 +618,8 @@ describe('BlendsPage', () => {
       (root.querySelector('#blend-mode-glaze') as HTMLButtonElement).click();
       await settle(fixture);
       expect(root.querySelector('#blend-mode-glaze')?.getAttribute('aria-pressed')).toBe('true');
-      expect(root.querySelector('a[href="/recipe"]')?.textContent?.trim()).toBe('Back to your recipes');
+      expect(root.querySelector('nav.crumbs a[href="/recipe"]')?.textContent?.trim()).toBe('Recipes');
+      expect(root.querySelector('p a[href="/recipe"]')?.textContent?.trim()).toBe('Back to your recipes');
 
       // Toggle back to Clays & slips mode -> does not re-fetch /clays/getAll once already loaded
       (root.querySelector('#blend-mode-clay') as HTMLButtonElement).click();

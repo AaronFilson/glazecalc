@@ -176,7 +176,11 @@ export function sitemapProblems(status, xml, base, code) {
   ).length;
   if (locs.length !== expected) problems.push(`lists ${locs.length} URLs, expected ${expected}`);
   if (locs.some((loc) => !loc.startsWith(base + '/'))) problems.push(`names a URL outside ${base}`);
-  if (!xml.includes('hreflang="x-default"')) problems.push('lacks hreflang="x-default"');
+  if (languages.hreflangTagsFor(code).length > 0) {
+    if (!xml.includes('hreflang="x-default"')) problems.push('lacks hreflang="x-default"');
+  } else if (xml.includes('hreflang=')) {
+    problems.push(`carries non-reciprocal hreflang in /sitemaps/${code}.xml`);
+  }
   return problems;
 }
 
@@ -211,10 +215,16 @@ export function seoPageProblems(
     if (hreflangs.length) problems.push(`has ${hreflangs.length} hreflang links on a single-language page`);
   } else {
     if (hasNoindex) problems.push('carries meta noindex on an indexed page');
-    const wantedCount = languages.LIVE_LANGUAGES.length + 1;
+    const code = languages.languageOfPath(pagePath);
+    const wantedCount =
+      languages.hreflangTagsFor(code).length > 0
+        ? languages.LIVE_LANGUAGES.reduce((sum, c) => sum + languages.hreflangTagsFor(c).length, 0) + 1
+        : 0;
+    const invalidTag = hreflangs.find((tag) => !/^(?:x-default|[a-z]{2}(?:-[A-Z][a-z]{3})?(?:-[A-Z]{2})?)$/.test(tag));
+    if (invalidTag) problems.push(`carries invalid hreflang="${invalidTag}"`);
     if (hreflangs.length !== wantedCount) {
       problems.push(`has ${hreflangs.length} hreflang links, expected ${wantedCount}`);
-    } else if (!hreflangs.includes('x-default')) {
+    } else if (wantedCount > 0 && !hreflangs.includes('x-default')) {
       problems.push('lacks hreflang="x-default"');
     }
   }

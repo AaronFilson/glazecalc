@@ -236,7 +236,7 @@ export class MaterialComparePage implements OnInit {
 
   protected readonly crumbs = computed<Crumb[]>(() => [
     { name: 'Glazecalc', path: '/' },
-    { name: translate('nav.materials'), path: '/materials' },
+    { name: translate('reference.materials.crumb'), path: '/materials' },
     { name: translate('clay.compare.title'), path: '/materials/compare' }
   ]);
 

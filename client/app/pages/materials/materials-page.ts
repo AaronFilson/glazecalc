@@ -1,12 +1,20 @@
 import { Component, computed, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { TranslocoDirective, TranslocoService, translate } from '@jsverse/transloco';
+import { languagePrefix } from '../../../../lib/regions/languages';
 import { PAGE_LANGUAGE } from '../../i18n/language';
 import { RichText } from '../../i18n/rich-text';
 import { CATEGORY_LABELS, byNameIn, folded, statusText } from '../../shared/library-info';
 import { Breadcrumb } from '../../shared/breadcrumb';
 import { PageHeader } from '../../shared/page-header';
-import { type Crumb, StructuredData, referencePage, withoutBrand } from '../../shared/structured-data';
+import {
+  SITE,
+  type Crumb,
+  StructuredData,
+  conesLabel,
+  referencePage,
+  withoutBrand
+} from '../../shared/structured-data';
 import { REFERENCE_LANGUAGE_LIST } from './reference-text';
 import { STANDARD_MATERIALS, localizedMaterialLabel, materialPath, materialSlug } from './standard-materials';
 
@@ -31,6 +39,13 @@ import { STANDARD_MATERIALS, localizedMaterialLabel, materialPath, materialSlug 
         [links]="{ mixing: '/guides/safe-mixing', home: '/guides/home-safety' }"
       />
     </p>
+    <div class="tool-links no-print">
+      <a class="btn btn-light border btn-sm" routerLink="/materials/compare">{{
+        withoutBrand(t('titles.materialsCompare'))
+      }}</a>
+      <a class="btn btn-light border btn-sm" routerLink="/clays">{{ t('nav.clays') }}</a>
+      <a class="btn btn-light border btn-sm" routerLink="/cones">{{ conesLabel(t('titles.cones')) }}</a>
+    </div>
     <div class="materials-filter mb-3 no-print">
       <label class="form-label" for="materials-search">{{ t('reference.materials.filterLabel') }}</label>
       <input
@@ -65,6 +80,12 @@ import { STANDARD_MATERIALS, localizedMaterialLabel, materialPath, materialSlug 
     </p>
   </ng-container>`,
   styles: `
+    .tool-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
     .materials-search-input {
       max-width: 24rem;
     }
@@ -83,6 +104,8 @@ import { STANDARD_MATERIALS, localizedMaterialLabel, materialPath, materialSlug 
   `
 })
 export class MaterialsPage {
+  protected readonly conesLabel = conesLabel;
+  protected readonly withoutBrand = withoutBrand;
   private readonly transloco = inject(TranslocoService);
   protected readonly language = inject(PAGE_LANGUAGE);
   /** Whether the page is in a language the reference pages are translated into (English is). */
@@ -142,14 +165,27 @@ export class MaterialsPage {
   ]);
 
   /** What search engines read about the page (shared/structured-data.ts). */
-  protected readonly structured = computed(() =>
-    referencePage(
+  protected readonly structured = computed(() => {
+    const lang = this.translated ? this.language : 'en';
+    const prefix = languagePrefix(lang);
+    return referencePage(
       withoutBrand(translate('titles.materials')),
       translate('meta.materials'),
       '/materials',
       this.crumbs(),
       'CollectionPage',
-      this.translated ? this.language : 'en'
-    )
-  );
+      lang,
+      {
+        mainEntity: {
+          '@type': 'ItemList',
+          numberOfItems: STANDARD_MATERIALS.length,
+          itemListElement: STANDARD_MATERIALS.map((material, idx) => ({
+            '@type': 'ListItem',
+            position: idx + 1,
+            url: `${SITE}${prefix}${materialPath(material)}`
+          }))
+        }
+      }
+    );
+  });
 }

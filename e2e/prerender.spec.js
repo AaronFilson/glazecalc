@@ -125,14 +125,15 @@ test.describe('structured data', () => {
     await expect(page.locator('main nav.crumbs, nav.crumbs')).toHaveCount(0);
     await expect.poll(() => jsonLd(page)).toHaveLength(1);
     const [graph] = await jsonLd(page);
-    // The site's own home page names the site too (WebSite), for search results.
+    // The site's own home page names the site too (WebSite), for search results, with its live languages.
     expect(graph['@context']).toBe('https://schema.org');
-    expect(graph['@graph'][0]).toEqual({
+    expect(graph['@graph'][0]).toMatchObject({
       '@id': 'https://glazecalcapp.com/#website',
       '@type': 'WebSite',
       name: 'Glazecalc',
       url: 'https://glazecalcapp.com/'
     });
+    expect(graph['@graph'][0].inLanguage).toEqual(expect.arrayContaining(['en', 'de', 'ja', 'es-419']));
     const data = graph['@graph'][1];
     expect(data).toMatchObject({
       '@type': 'WebApplication',

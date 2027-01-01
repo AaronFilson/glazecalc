@@ -194,8 +194,9 @@ test.describe('the page of a standard material', () => {
     expect(html).toMatch(canonical('/materials/ferro-frit-3134'));
     expect(html).not.toContain('noindex');
     // Each translated language's copy beside it (e2e/material-pages.spec.js has the German).
+    const { hreflangTagsFor } = require('../lib/regions/languages');
     for (const code of REFERENCE_LANGUAGES.filter((c) => LIVE_LANGUAGES.includes(c)))
-      expect(html, code).toContain(`hreflang="${code}"`);
+      for (const tag of hreflangTagsFor(code)) expect(html, code).toContain(`hreflang="${tag}"`);
     expect(html).toMatch(/<meta name="description" content="Ferro Frit 3134 \(SiO₂ [^)]+\): oxide analysis/);
     expect(html).toContain('"@type":"BreadcrumbList"');
     // The analysis and the hazards are in the HTML itself.

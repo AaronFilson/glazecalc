@@ -3,7 +3,7 @@ import { Component, computed, inject, signal } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
 import { TranslocoDirective, translate } from '@jsverse/transloco';
 import { BODY_CLASSES, compareSheets } from '../../../../lib/body';
-import { languagePrefix } from '../../../../lib/regions/languages';
+import { hreflangTagsFor, languagePrefix } from '../../../../lib/regions/languages';
 import { AuthService } from '../../core/auth.service';
 import { LocaleService } from '../../core/locale.service';
 import type { Clay } from '../../core/models';
@@ -98,7 +98,13 @@ const MAX_COMPARE = 3;
                 <th scope="col">{{ t('clay.compare.property') }}</th>
                 @for (c of compared(); track slugOf(c)) {
                   <th scope="col">
-                    <a [routerLink]="pathOf(c)" [attr.lang]="c.lang || null">{{ c.name }}</a>
+                    <a
+                      [href]="nativeHref(c)"
+                      [attr.lang]="!isSameLanguage(c) ? c.lang || 'en' : null"
+                      [attr.hreflang]="!isSameLanguage(c) ? hreflangOf(c) : null"
+                      (click)="openClayLink($event, c)"
+                      >{{ c.name }}</a
+                    >
                     <button
                       type="button"
                       class="btn btn-link btn-sm p-0"
@@ -149,7 +155,7 @@ const MAX_COMPARE = 3;
         {{ t('clay.directory.catalogHeading', { count: standardClays.length }) }}
       </h2>
       @for (group of byClass(); track group.key) {
-        <details [open]="$index === 0" class="class-group">
+        <details open class="class-group">
           <summary>
             <strong>{{ group.label }}</strong>
             <span class="muted"> ({{ group.items.length }})</span>
@@ -157,7 +163,13 @@ const MAX_COMPARE = 3;
           <ul class="clay-dir-grid">
             @for (clay of group.items; track slugOf(clay)) {
               <li class="clay-dir-card">
-                <a class="clay-dir-link" [routerLink]="pathOf(clay)" [attr.lang]="clay.lang || null">
+                <a
+                  class="clay-dir-link"
+                  [href]="nativeHref(clay)"
+                  [attr.lang]="!isSameLanguage(clay) ? clay.lang || 'en' : null"
+                  [attr.hreflang]="!isSameLanguage(clay) ? hreflangOf(clay) : null"
+                  (click)="openClayLink($event, clay)"
+                >
                   {{ clay.name }}
                 </a>
                 <div class="small muted">
@@ -253,6 +265,9 @@ export class ClaysPage {
 
   protected readonly slugOf = slugOfClay;
   protected readonly pathOf = clayPath;
+  protected readonly isSameLanguage = (clay: Clay): boolean => (clay.lang || 'en') === this.language;
+  protected readonly nativeHref = (clay: Clay): string => languagePrefix(clay.lang || 'en') + clayPath(clay);
+  protected readonly hreflangOf = (clay: Clay): string | null => hreflangTagsFor(clay.lang || 'en')[0] ?? null;
   private readonly locale = inject(LocaleService);
   protected readonly firingOf = (clay: Clay): string => clayFiringText(clay, readerOf(this.locale));
   protected readonly shrinkOf = sheetTotalShrinkage;
@@ -300,7 +315,7 @@ export class ClaysPage {
         mainEntity: {
           '@type': 'ItemList',
           numberOfItems: STANDARD_CLAYS.length,
-          itemListElement: STANDARD_CLAYS.slice(0, 50).map((clay, idx) => ({
+          itemListElement: STANDARD_CLAYS.map((clay, idx) => ({
             '@type': 'ListItem',
             position: idx + 1,
             name: clay.name,
@@ -339,6 +354,12 @@ export class ClaysPage {
 
   protected openClay(clay: Clay): void {
     void this.router.navigateByUrl(clayPath(clay));
+  }
+
+  protected openClayLink(event: MouseEvent, clay: Clay): void {
+    if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    this.openClay(clay);
   }
 
   protected async addCustomClay(name: string): Promise<void> {
